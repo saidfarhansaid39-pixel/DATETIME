@@ -1,9 +1,9 @@
-generator client {
+﻿generator client {
   provider = "prisma-client-js"
 }
 
 datasource db {
-  provider = "sqlite"
+  provider = "postgresql"
   url      = env("DATABASE_URL")
 }
 
@@ -161,7 +161,7 @@ model Layout {
   updatedAt    DateTime @updatedAt
 }
 
-// ── Matrix Mesh Network Models ────────────────────────────
+// â”€â”€ Matrix Mesh Network Models â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 model Tool {
   id          String        @id @default(cuid())
@@ -203,7 +203,7 @@ model CountryTool {
   @@index([toolId])
 }
 
-// ── API Cache Models ─────────────────────────────────────
+// â”€â”€ API Cache Models â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 model WeatherData {
   citySlug  String   @id
@@ -226,7 +226,7 @@ model ExchangeRate {
   @@index([baseCode])
 }
 
-// ── Live API Cache Models ──────────────────────────────────
+// â”€â”€ Live API Cache Models â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 model TimezoneInfo {
   id              String   @id @default(cuid())
@@ -253,3 +253,4 @@ model LanguageTool {
   @@id([langCode, toolId])
   @@index([toolId])
 }
+
