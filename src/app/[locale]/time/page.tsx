@@ -31,6 +31,10 @@ export default function TimePage() {
     { id: "world-clock", title: t("worldClock"), description: t("worldClockDesc"), icon: "🕐", href: "/time/world-clock", category: cat },
     { id: "timezone-converter", title: t("timezoneConverter"), description: t("timezoneConverterDesc"), icon: "🔄", href: "/time/timezone-converter", category: cat },
     { id: "meeting-planner", title: t("meetingPlanner"), description: t("meetingPlannerDesc"), icon: "🤝", href: "/time/meeting-planner", category: cat },
+    { id: "time-difference", title: "Time Difference", description: "Compare local times between any two cities.", icon: "🌍", href: "/time/time-difference", category: cat },
+    { id: "personal-world-clock", title: "Personal World Clock", description: "Save your favorite cities in a personal clock.", icon: "🕐", href: "/time/personal-world-clock", category: cat },
+    { id: "event-announcer", title: "Event Time Announcer", description: "Show an event time in many cities at once.", icon: "📣", href: "/time/event-announcer", category: cat },
+    { id: "dst-changes", title: "DST Changes Worldwide", description: "See when clocks move forward and back.", icon: "🔁", href: "/time/dst-changes", category: cat },
   ];
 
   return (

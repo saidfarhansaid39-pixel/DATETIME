@@ -33,6 +33,12 @@ export default function CalendarPage() {
     { id: "yearly-calendar", title: t("yearlyCalendar"), description: `${t("yearlyCalendarDesc")} ${currentYear}`, icon: "📅", href: `/calendar/${currentYear}`, category: cat },
     { id: "holidays", title: t("holidays"), description: t("holidaysDesc"), icon: "🎉", href: "/holidays", category: cat },
     { id: "events", title: t("events"), description: t("eventsDesc"), icon: "📌", href: "/calendar/events", category: cat },
+    { id: "monthly", title: "Monthly Calendar", description: "View any month of any year.", icon: "📅", href: "/calendar/monthly", category: cat },
+    { id: "printable", title: "Printable Calendar", description: "Generate a printable month or year calendar.", icon: "🖨️", href: "/calendar/printable", category: cat },
+    { id: "on-this-day", title: "On This Day", description: "Historical events for any date.", icon: "📜", href: "/calendar/on-this-day", category: cat },
+    { id: "fun-holidays", title: "Fun Holidays", description: "Unusual observances from around the world.", icon: "🎊", href: "/calendar/fun-holidays", category: cat },
+    { id: "months", title: "Months of the Year", description: "Month lengths and the origin of their names.", icon: "📆", href: "/calendar/months", category: cat },
+    { id: "days", title: "Days of the Week", description: "Weekday names, abbreviations and origins.", icon: "📖", href: "/calendar/days", category: cat },
   ];
 
   return (

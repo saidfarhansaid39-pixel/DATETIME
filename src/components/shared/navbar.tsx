@@ -15,6 +15,8 @@ import {
   X,
   ChevronDown,
   Wrench,
+  Timer,
+  Code2,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { usePathname } from "@/i18n/navigation";
@@ -36,6 +38,8 @@ const primaryItems = [
 
 const moreItems = [
   { href: "/astronomy", label: "nav.astronomy", icon: Sun },
+  { href: "/timers", label: "nav.timers", icon: Timer },
+  { href: "/widgets", label: "nav.widgets", icon: Code2 },
   { href: "/languages", label: "nav.languages", icon: Languages },
   { href: "/keyboards", label: "nav.keyboards", icon: Keyboard },
   { href: "/tools", label: "nav.tools", icon: Wrench },

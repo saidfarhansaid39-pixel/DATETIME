@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Link } from "@/i18n/navigation";
 import { getAlternates } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
@@ -32,6 +33,11 @@ export default async function WeatherPage({ params }: { params: Promise<{ locale
     <>
       <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title") }]} />
       <WeatherHubClient />
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-4">
+        <Link href="/weather/forecast" className="inline-flex items-center gap-2 text-sm px-4 py-2 rounded-lg border border-border hover:bg-accent transition-colors">
+          📖 Weather forecast guide — 2-week, hourly, historical and climate data →
+        </Link>
+      </div>
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
         <MatrixNavigation
           locale={locale}

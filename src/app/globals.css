@@ -78,3 +78,29 @@
     }
   }
 }
+
+.print-only {
+  display: none;
+}
+
+@media print {
+  .no-print,
+  header,
+  footer {
+    display: none !important;
+  }
+  .print-only {
+    display: block;
+  }
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .rounded-xl,
+  .rounded-2xl {
+    border-radius: 0 !important;
+  }
+  @page {
+    margin: 12mm;
+  }
+}

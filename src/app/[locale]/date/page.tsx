@@ -32,6 +32,11 @@ export default function DatePage() {
     { id: "duration-calculator", title: t("durationCalculator"), description: t("durationCalculatorDesc"), icon: "📅", href: "/date/duration-calculator", category: cat },
     { id: "age-calculator", title: t("ageCalculator"), description: t("ageCalculatorDesc"), icon: "🎂", href: "/date/age-calculator", category: cat },
     { id: "business-days", title: t("businessDays"), description: t("businessDaysDesc"), icon: "💼", href: "/date/business-days", category: cat },
+    { id: "date-calculator", title: "Date Calculator", description: "Add or subtract days, weeks, months, or years.", icon: "📆", href: "/date/date-calculator", category: cat },
+    { id: "weekday-calculator", title: "Weekday Calculator", description: "Find the weekday of any date.", icon: "🗓️", href: "/date/weekday-calculator", category: cat },
+    { id: "week-number", title: "Week Number", description: "Find the ISO week number of any date.", icon: "🔢", href: "/date/week-number", category: cat },
+    { id: "time-duration", title: "Time Duration", description: "Calculate the time between two moments.", icon: "⏱️", href: "/date/time-duration", category: cat },
+    { id: "time-calculator", title: "Time Calculator", description: "Add or subtract hours, minutes, and seconds.", icon: "🕒", href: "/date/time-calculator", category: cat },
   ];
 
   return (

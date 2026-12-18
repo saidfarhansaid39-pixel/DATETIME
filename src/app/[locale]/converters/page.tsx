@@ -32,6 +32,7 @@ export default async function ConvertersPage({ params }: { params: Promise<{ loc
     { id: "unit", title: t("unit"), description: t("unitDesc"), icon: "📐", href: "/converters/unit", category: cat },
     { id: "currency", title: t("currency"), description: t("currencyDesc"), icon: "💰", href: "/converters/currency", category: cat },
     { id: "temperature", title: t("temperature"), description: t("temperatureDesc"), icon: "🌡️", href: "/converters/temperature", category: cat },
+    { id: "roman-numerals", title: "Roman Numerals", description: "Convert between numbers and Roman numerals.", icon: "🏛️", href: "/converters/roman-numerals", category: cat },
   ];
 
   return (

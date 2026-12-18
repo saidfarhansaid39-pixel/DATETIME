@@ -31,6 +31,11 @@ export default function AstronomyPage() {
     { id: "sunrise-sunset", title: t("sunriseSunset"), description: t("sunriseSunsetDesc"), icon: "🌅", href: "/astronomy/sunrise-sunset", category: cat },
     { id: "moon-phase", title: t("moonPhase"), description: t("moonPhaseDesc"), icon: "🌙", href: "/astronomy/moon-phase", category: cat },
     { id: "eclipse", title: t("eclipse"), description: t("eclipseDesc"), icon: "🌑", href: "/astronomy/eclipse", category: cat },
+    { id: "seasons", title: "Seasons Calculator", description: "Find the current season and next equinox or solstice.", icon: "🌸", href: "/astronomy/seasons", category: cat },
+    { id: "day-night-map", title: "Day and Night Map", description: "How the day/night boundary moves around Earth.", icon: "🌗", href: "/astronomy/day-night-map", category: cat },
+    { id: "night-sky", title: "Tonight's Sky", description: "Planets and stars visible after dark.", icon: "✨", href: "/astronomy/night-sky", category: cat },
+    { id: "meteor-showers", title: "Meteor Showers", description: "Annual meteor shower calendar and peak dates.", icon: "☄️", href: "/astronomy/meteor-showers", category: cat },
+    { id: "planets", title: "Planets Guide", description: "Facts about all eight planets.", icon: "🪐", href: "/astronomy/planets", category: cat },
   ];
 
   return (

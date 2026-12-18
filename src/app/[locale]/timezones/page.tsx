@@ -53,6 +53,33 @@ export default async function TimezonesIndexPage({ params }: { params: Promise<{
         {t("description")}
       </p>
 
+      <div className="grid gap-3 sm:grid-cols-3 mb-10">
+        <Link href="/timezones/abbreviations">
+          <Card className="h-full hover:border-primary/20 hover:shadow-md transition-all">
+            <CardContent className="p-4">
+              <CardTitle className="text-base mb-1">Time Zone Abbreviations</CardTitle>
+              <CardDescription>What UTC, GMT, EST, PST, CET and other codes mean.</CardDescription>
+            </CardContent>
+          </Card>
+        </Link>
+        <Link href="/timezones/map">
+          <Card className="h-full hover:border-primary/20 hover:shadow-md transition-all">
+            <CardContent className="p-4">
+              <CardTitle className="text-base mb-1">World Time Zone Map</CardTitle>
+              <CardDescription>How UTC offsets and the date line divide the globe.</CardDescription>
+            </CardContent>
+          </Card>
+        </Link>
+        <Link href="/time/dst-changes">
+          <Card className="h-full hover:border-primary/20 hover:shadow-md transition-all">
+            <CardContent className="p-4">
+              <CardTitle className="text-base mb-1">DST Changes Worldwide</CardTitle>
+              <CardDescription>When clocks move forward or back around the world.</CardDescription>
+            </CardContent>
+          </Card>
+        </Link>
+      </div>
+
       {offsetGroups.map((offset) => {
         const group = timezones.filter((tz) => tz.offset === offset);
         return (

@@ -71,7 +71,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
 <div class="col"><div class="num" id="mins">--</div><div class="txt">Mins</div></div>
 <div class="col"><div class="num" id="secs">--</div><div class="txt">Secs</div></div>
 </div>
-<div class="footer"><a href="https://timeanddate.org" target="_blank" rel="noopener">Powered by datetimefrom.com</a></div>
+<div class="footer"><a href="https://datetimefrom.com" target="_blank" rel="noopener">Powered by datetimefrom.com</a></div>
 </div>
 <script>
 (function(){
