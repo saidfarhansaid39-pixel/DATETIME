@@ -6,6 +6,7 @@ import { prisma } from "@/lib/prisma";
 import { getWeatherForCity } from "@/lib/api/weatherService";
 import { getExchangeRate } from "@/lib/api/exchangeService";
 import { JsonLd } from "@/components/shared/json-ld";
+import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
 import MatrixNavigation from "@/components/mesh/MatrixNavigation";
 import CountryDetailClient from "./client-page";
 
