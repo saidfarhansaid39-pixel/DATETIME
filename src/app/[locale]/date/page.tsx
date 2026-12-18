@@ -37,6 +37,9 @@ export default function DatePage() {
     { id: "week-number", title: "Week Number", description: "Find the ISO week number of any date.", icon: "🔢", href: "/date/week-number", category: cat },
     { id: "time-duration", title: "Time Duration", description: "Calculate the time between two moments.", icon: "⏱️", href: "/date/time-duration", category: cat },
     { id: "time-calculator", title: "Time Calculator", description: "Add or subtract hours, minutes, and seconds.", icon: "🕒", href: "/date/time-calculator", category: cat },
+    { id: "doomsday", title: "Doomsday Calculator", description: "Find any date's weekday with the Doomsday rule.", icon: "📆", href: "/date/doomsday", category: cat },
+    { id: "date-pattern", title: "Date Pattern Calculator", description: "See a date in many common formats.", icon: "🗓️", href: "/date/date-pattern", category: cat },
+    { id: "age-seconds", title: "Age in Seconds", description: "Your age in days, hours, minutes and seconds.", icon: "⏳", href: "/date/age-seconds", category: cat },
   ];
 
   return (

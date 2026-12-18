@@ -75,6 +75,12 @@ export default async function ToolsPage({ params }: { params: Promise<{ locale: 
     { id: "planets", title: "Planets Guide", description: "Facts about the eight planets.", icon: "🪐", href: "/astronomy/planets", category: commonT("nav.astronomy") },
     { id: "forecast", title: "Forecast Guide", description: "2-week, hourly, historical and climate data.", icon: "🌦️", href: "/weather/forecast", category: commonT("nav.weather") },
     { id: "widgets", title: "Free Widgets", description: "Embed a clock, countdown or weather widget.", icon: "🧩", href: "/widgets", category: "Widgets" },
+    { id: "utc", title: "UTC Time", description: "Current Coordinated Universal Time.", icon: "🌐", href: "/time/utc", category: commonT("nav.time") },
+    { id: "doomsday", title: "Doomsday Calculator", description: "Find a date's weekday with the Doomsday rule.", icon: "📆", href: "/date/doomsday", category: commonT("nav.date") },
+    { id: "date-pattern", title: "Date Pattern Calculator", description: "Format a date in many common patterns.", icon: "🗓️", href: "/date/date-pattern", category: commonT("nav.date") },
+    { id: "age-seconds", title: "Age in Seconds", description: "Your exact age in days, hours, minutes and seconds.", icon: "⏳", href: "/date/age-seconds", category: commonT("nav.date") },
+    { id: "themed-countdown", title: "Themed Countdowns", description: "Countdowns to New Year, Christmas and more.", icon: "🎉", href: "/timers/themed", category: "Timers" },
+    { id: "moonlight", title: "Moonlight World Map", description: "How moonlight illuminates Earth's night side.", icon: "🌕", href: "/astronomy/moonlight-map", category: commonT("nav.astronomy") },
   ];
 
   return (

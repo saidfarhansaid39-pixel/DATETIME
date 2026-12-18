@@ -36,6 +36,7 @@ export default function AstronomyPage() {
     { id: "night-sky", title: "Tonight's Sky", description: "Planets and stars visible after dark.", icon: "✨", href: "/astronomy/night-sky", category: cat },
     { id: "meteor-showers", title: "Meteor Showers", description: "Annual meteor shower calendar and peak dates.", icon: "☄️", href: "/astronomy/meteor-showers", category: cat },
     { id: "planets", title: "Planets Guide", description: "Facts about all eight planets.", icon: "🪐", href: "/astronomy/planets", category: cat },
+    { id: "moonlight", title: "Moonlight World Map", description: "How the Moon lights Earth's night side.", icon: "🌕", href: "/astronomy/moonlight-map", category: cat },
   ];
 
   return (
