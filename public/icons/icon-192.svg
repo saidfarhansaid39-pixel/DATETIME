@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="24" y1="24" x2="168" y2="168" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18181b"/>
+      <stop offset="1" stop-color="#3f3f46"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="42" fill="url(#bg)"/>
+  <circle cx="92" cy="88" r="44" stroke="#ffffff" stroke-width="5" opacity="0.95"/>
+  <circle cx="92" cy="88" r="4" fill="#ffffff"/>
+  <path d="M92 88V58" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M92 88L114 102" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M120 132H150M138 120L150 132L138 144" stroke="#a1a1aa" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="92" cy="40" r="3.2" fill="#ffffff" opacity="0.9"/>
+  <circle cx="140" cy="88" r="3.2" fill="#ffffff" opacity="0.9"/>
+  <circle cx="92" cy="136" r="3.2" fill="#ffffff" opacity="0.45"/>
+  <circle cx="44" cy="88" r="3.2" fill="#ffffff" opacity="0.9"/>
+  <text x="96" y="170" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">datetimefrom</text>
+</svg>

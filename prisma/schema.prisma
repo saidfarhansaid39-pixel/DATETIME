@@ -1,0 +1,255 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Country {
+  id        String   @id @default(cuid())
+  code      String   @unique
+  name      String
+  nativeName String
+  flag      String
+  capital   String
+  currency  String
+  phoneCode String
+  cities    City[]
+  holidays  Holiday[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Region {
+  id          String   @id @default(cuid())
+  code        String
+  name        String
+  countryCode String
+  cities      City[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@unique([code, countryCode])
+  @@index([countryCode])
+}
+
+model City {
+  id           String     @id // URL-safe slug (e.g., "casablanca", "london-gb")
+  name         String     // Clean ASCII display name
+  countryCode  String
+  regionCode   String?
+  country      Country    @relation(fields: [countryCode], references: [code])
+  region       Region?    @relation(fields: [regionCode, countryCode], references: [code, countryCode])
+  timezone     String
+  lat          Float
+  lng          Float
+  population   Int
+  geonameId    Int?       @unique // GeoNames stable identifier
+  translations String    @default("[]") // JSON string of alternate names: [{"lang":"en","name":"..."}]
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+
+  @@index([countryCode])
+  @@index([timezone])
+  @@index([regionCode])
+}
+
+model Timezone {
+  id             String   @id @default(cuid())
+  name           String   @unique
+  abbreviation   String
+  offset         String
+  offsetMinutes  Int
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}
+
+model Language {
+  id         String         @id @default(cuid())
+  code       String         @unique
+  name       String
+  nativeName String
+  direction  String         @default("ltr")
+  speakers   Int
+  createdAt  DateTime       @default(now())
+  updatedAt  DateTime       @updatedAt
+}
+
+model Holiday {
+  id             String   @id @default(cuid())
+  slug           String   @unique
+  name           String
+  localName      String?
+  description    String?
+  countryCode    String
+  country        Country  @relation(fields: [countryCode], references: [code])
+  regionCode     String?
+  type           String   @default("public")
+  dateFixed      String?  // "MM-DD" for fixed-date holidays, null for movable
+  recurrenceRule String?  // DSL: "easter", "easter:+1", "weekday:Nth:DOW:MM", "islamic:MM-DD", "lunar:MM-DD"
+  source         String?  // "nager", "manual"
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@index([countryCode])
+  @@index([slug])
+  @@index([type])
+}
+
+model CalendarEvent {
+  id          String   @id @default(cuid())
+  title       String
+  description String?
+  date        DateTime
+  year        Int
+  type        String   @default("event")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([year])
+  @@index([date])
+}
+
+model CurrencyRate {
+  id        String   @id @default(cuid())
+  fromCode  String
+  toCode    String
+  rate      Float
+  date      DateTime @default(now())
+  createdAt DateTime @default(now())
+
+  @@unique([fromCode, toCode, date])
+  @@index([fromCode, toCode])
+}
+
+model SearchEntry {
+  id         String   @id @default(cuid())
+  entityType String
+  entityId   String
+  name       String
+  nameLocal  String?
+  context    String?
+  tags       String   // comma-separated searchable tokens
+  rank       Int
+  popularity Int      @default(0)
+  metadata   String?  // JSON string: extra payload (slug, href, icon, etc.)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([name])
+  @@index([entityType, rank])
+  @@index([popularity])
+}
+
+model SearchSession {
+  id        String   @id @default(cuid())
+  sessionId String   @unique
+  queries   String   @default("[]")
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Layout {
+  id           String   @id @default(cuid())
+  languageCode String   @unique
+  keyMap       Json     // { "row1": [...], "row2": [...] }
+  seoContent   String?  // SEO-optimized HTML content for the keyboard page
+  faqContent   Json?    // FAQ Q&A pairs for JSON-LD and display
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+// ── Matrix Mesh Network Models ────────────────────────────
+
+model Tool {
+  id          String        @id @default(cuid())
+  slug        String        @unique
+  name        String
+  category    String
+  description String?
+  icon        String?
+  path        String
+  sortOrder   Int           @default(0)
+
+  cityTools    CityTool[]
+  countryTools CountryTool[]
+  langTools    LanguageTool[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model CityTool {
+  citySlug String // references City.slug from static data (not a Prisma FK)
+  toolId   String
+  rank     Int @default(0)
+
+  tool Tool @relation(fields: [toolId], references: [id], onDelete: Cascade)
+
+  @@id([citySlug, toolId])
+  @@index([toolId])
+}
+
+model CountryTool {
+  countryCode String // references Country.code from static data (not a Prisma FK)
+  toolId      String
+  rank        Int @default(0)
+
+  tool Tool @relation(fields: [toolId], references: [id], onDelete: Cascade)
+
+  @@id([countryCode, toolId])
+  @@index([toolId])
+}
+
+// ── API Cache Models ─────────────────────────────────────
+
+model WeatherData {
+  citySlug  String   @id
+  tempC     Float
+  condition String
+  icon      String
+  humidity  Int
+  windKph   Float
+  updatedAt DateTime @updatedAt
+}
+
+model ExchangeRate {
+  id          String   @id @default(cuid())
+  baseCode    String
+  targetCode  String
+  rate        Float
+  lastUpdated DateTime @updatedAt
+
+  @@unique([baseCode, targetCode])
+  @@index([baseCode])
+}
+
+// ── Live API Cache Models ──────────────────────────────────
+
+model TimezoneInfo {
+  id              String   @id @default(cuid())
+  timezoneName    String   @unique
+  abbreviation    String
+  dst             Boolean
+  dstFrom         String?  // ISO datetime when DST starts
+  dstUntil        String?  // ISO datetime when DST ends
+  dstOffset       Int?     // DST offset in seconds
+  rawOffset       Int      // Standard offset in seconds
+  utcOffset       String   // e.g. "+01:00"
+  unixtime        BigInt
+  datetimeIso     String
+  fetchedAt       DateTime @updatedAt
+}
+
+model LanguageTool {
+  langCode String // references Language.code from static data (not a Prisma FK)
+  toolId   String
+  rank     Int @default(0)
+
+  tool Tool @relation(fields: [toolId], references: [id], onDelete: Cascade)
+
+  @@id([langCode, toolId])
+  @@index([toolId])
+}

@@ -1,0 +1,210 @@
+import type { MetadataRoute } from "next";
+import { countries, cities, languages, timezones, getCountrySlug, getTimezoneSlug } from "@/lib/data";
+import { getStaticCitySlugs } from "@/lib/cities-server";
+import { getAllHolidaySlugs } from "@/lib/holiday-engine";
+import { locales } from "@/i18n/request";
+
+const BASE_URL = "https://datetimefrom.com";
+const STABLE_DATE = new Date();
+const CHUNK_SIZE = 45000;
+
+function localeUrl(locale: string, path: string): string {
+  return `${BASE_URL}/${locale}${path}`;
+}
+
+async function buildEntries(): Promise<MetadataRoute.Sitemap> {
+  const staticPaths = [
+    { path: "", priority: 1.0 },
+    { path: "/time", priority: 0.9 },
+    { path: "/time/world-clock", priority: 0.8 },
+    { path: "/time/timezone-converter", priority: 0.7 },
+    { path: "/time/meeting-planner", priority: 0.6 },
+    { path: "/date", priority: 0.9 },
+    { path: "/date/duration-calculator", priority: 0.7 },
+    { path: "/date/age-calculator", priority: 0.7 },
+    { path: "/date/business-days", priority: 0.6 },
+    { path: "/calendar", priority: 0.8 },
+    { path: "/calendar/events", priority: 0.6 },
+    { path: "/calculators", priority: 0.9 },
+    { path: "/calculators/finance", priority: 0.7 },
+    { path: "/calculators/health", priority: 0.7 },
+    { path: "/calculators/math", priority: 0.6 },
+    { path: "/calculators/education", priority: 0.6 },
+    { path: "/converters", priority: 0.9 },
+    { path: "/converters/unit", priority: 0.7 },
+    { path: "/converters/currency", priority: 0.8 },
+    { path: "/converters/temperature", priority: 0.6 },
+    { path: "/countries", priority: 0.8 },
+    { path: "/cities", priority: 0.8 },
+    { path: "/timezones", priority: 0.8 },
+    { path: "/holidays", priority: 0.8 },
+    { path: "/astronomy", priority: 0.8 },
+    { path: "/astronomy/moon-phase", priority: 0.7 },
+    { path: "/astronomy/sunrise-sunset", priority: 0.6 },
+    { path: "/astronomy/eclipse", priority: 0.5 },
+    { path: "/weather", priority: 0.7 },
+    { path: "/languages", priority: 0.8 },
+    { path: "/keyboards", priority: 0.6 },
+  ];
+
+  const allCitySlugs = await getStaticCitySlugs();
+  const topCities = allCitySlugs.slice(0, 13000);
+
+  const entries: MetadataRoute.Sitemap = [];
+
+  for (const locale of locales) {
+    for (const sp of staticPaths) {
+      entries.push({
+        url: localeUrl(locale, sp.path),
+        lastModified: STABLE_DATE,
+        changeFrequency: sp.priority === 1.0 ? "daily" as const : "weekly" as const,
+        priority: sp.priority,
+      });
+    }
+
+    for (const slug of topCities) {
+      entries.push({
+        url: localeUrl(locale, `/time/city/${slug}`),
+        lastModified: STABLE_DATE,
+        changeFrequency: "hourly" as const,
+        priority: 0.7,
+      });
+    }
+
+    for (const country of countries) {
+      entries.push({
+        url: localeUrl(locale, `/countries/${getCountrySlug(country)}`),
+        lastModified: STABLE_DATE,
+        changeFrequency: "monthly" as const,
+        priority: 0.6,
+      });
+    }
+
+    for (const country of countries) {
+      entries.push({
+        url: localeUrl(locale, `/holidays/${country.code.toLowerCase()}`),
+        lastModified: STABLE_DATE,
+        changeFrequency: "monthly" as const,
+        priority: 0.5,
+      });
+    }
+
+    for (const tz of timezones) {
+      entries.push({
+        url: localeUrl(locale, `/timezones/${getTimezoneSlug(tz)}`),
+        lastModified: STABLE_DATE,
+        changeFrequency: "monthly" as const,
+        priority: 0.5,
+      });
+    }
+
+    for (const lang of languages) {
+      entries.push({
+        url: localeUrl(locale, `/languages/${lang.code}`),
+        lastModified: STABLE_DATE,
+        changeFrequency: "monthly" as const,
+        priority: 0.5,
+      });
+
+      entries.push({
+        url: localeUrl(locale, `/keyboards/${lang.code}`),
+        lastModified: STABLE_DATE,
+        changeFrequency: "monthly" as const,
+        priority: 0.4,
+      });
+    }
+
+    for (const year of [2025, 2026, 2027, 2028]) {
+      entries.push({
+        url: localeUrl(locale, `/calendar/${year}`),
+        lastModified: STABLE_DATE,
+        changeFrequency: "yearly" as const,
+        priority: 0.5,
+      });
+    }
+
+    for (const country of countries) {
+      for (const year of [2026, 2027, 2028, 2029, 2030]) {
+        entries.push({
+          url: localeUrl(locale, `/holidays/${country.code.toLowerCase()}/${year}`),
+          lastModified: STABLE_DATE,
+          changeFrequency: "yearly" as const,
+          priority: 0.5,
+        });
+      }
+    }
+  }
+
+  const cityPairs: { a: string; b: string }[] = [];
+  const topPopulationCities = [...cities].sort((a, b) => b.population - a.population).slice(0, 10);
+  for (let i = 0; i < topPopulationCities.length; i++) {
+    for (let j = i + 1; j < topPopulationCities.length; j++) {
+      cityPairs.push({ a: topPopulationCities[i].slug, b: topPopulationCities[j].slug });
+    }
+  }
+
+  const countryPairs: string[][] = [];
+  const comparisonCountries = ["us", "gb", "ca", "au", "de", "fr", "jp", "cn", "in", "br"];
+  for (let i = 0; i < comparisonCountries.length; i++) {
+    for (let j = i + 1; j < comparisonCountries.length; j++) {
+      const slugA = countries.find(c => c.code === comparisonCountries[i].toUpperCase())?.name.toLowerCase().replace(/\s+/g, "-");
+      const slugB = countries.find(c => c.code === comparisonCountries[j].toUpperCase())?.name.toLowerCase().replace(/\s+/g, "-");
+      if (slugA && slugB) countryPairs.push([slugA, slugB]);
+    }
+  }
+
+  for (const locale of locales) {
+    for (const pair of cityPairs) {
+      entries.push({
+        url: localeUrl(locale, `/compare/cities/${pair.a}-vs-${pair.b}`),
+        lastModified: STABLE_DATE,
+        changeFrequency: "monthly" as const,
+        priority: 0.4,
+      });
+    }
+    for (const [a, b] of countryPairs) {
+      entries.push({
+        url: localeUrl(locale, `/compare/countries/${a}-vs-${b}`),
+        lastModified: STABLE_DATE,
+        changeFrequency: "monthly" as const,
+        priority: 0.4,
+      });
+    }
+  }
+
+  const holidaySlugs = getAllHolidaySlugs();
+  for (const locale of locales) {
+    for (const slug of holidaySlugs) {
+      entries.push({
+        url: localeUrl(locale, `/holiday/${slug}`),
+        lastModified: STABLE_DATE,
+        changeFrequency: "monthly" as const,
+        priority: 0.5,
+      });
+    }
+  }
+
+  return entries;
+}
+
+let cachedEntries: Promise<MetadataRoute.Sitemap> | null = null;
+
+function getEntries(): Promise<MetadataRoute.Sitemap> {
+  if (!cachedEntries) cachedEntries = buildEntries();
+  return cachedEntries;
+}
+
+export async function generateSitemaps() {
+  const entries = await getEntries();
+  const count = Math.max(1, Math.ceil(entries.length / CHUNK_SIZE));
+  return Array.from({ length: count }, (_, id) => ({ id: String(id) }));
+}
+
+export default async function sitemap(props: {
+  id: Promise<string> | string;
+}): Promise<MetadataRoute.Sitemap> {
+  const rawId = typeof props.id === "string" ? props.id : await props.id;
+  const id = Number(rawId) || 0;
+  const entries = await getEntries();
+  return entries.slice(id * CHUNK_SIZE, (id + 1) * CHUNK_SIZE);
+}

@@ -1,0 +1,59 @@
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { getAlternates } from "@/lib/seo-helpers";
+import { getTranslations } from "next-intl/server";
+import { countries } from "@/lib/data";
+import { JsonLd } from "@/components/shared/json-ld";
+import MatrixNavigation from "@/components/mesh/MatrixNavigation";
+import CountryHolidaysClient from "./client-page";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string; country: string }> }): Promise<Metadata> {
+  const { locale, country } = await params;
+  return {
+    title: `Holidays in ${country.toUpperCase()}`,
+    description: `Public holidays for ${country.toUpperCase()}.`,
+    alternates: getAlternates(locale, `/holidays/${country}`),
+  };
+}
+
+export default async function CountryHolidaysPage({
+  params,
+}: {
+  params: Promise<{ locale: string; country: string }>;
+}) {
+  const { locale, country } = await params;
+
+  const countryData = countries.find((c) => c.code === country.toUpperCase());
+  if (!countryData) notFound();
+  const countrySchema = countryData ? {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Country",
+        name: countryData.name,
+        identifier: countryData.code,
+        alternateName: countryData.nativeName,
+        address: { "@type": "PostalAddress", addressCountry: countryData.code },
+      },
+      {
+        "@type": "WebPage",
+        name: `Holidays in ${countryData.name}`,
+        description: `Public holidays, bank holidays, and observances in ${countryData.name}.`,
+      },
+    ],
+  } : null;
+
+  return (
+    <>
+      {countrySchema && <JsonLd data={countrySchema as Record<string, unknown>} />}
+      <CountryHolidaysClient />
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
+        <MatrixNavigation
+          locale={locale}
+          country={country.toUpperCase()}
+          currentPath={`/${locale}/holidays/${country}`}
+        />
+      </div>
+    </>
+  );
+}

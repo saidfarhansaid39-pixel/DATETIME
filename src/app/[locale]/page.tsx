@@ -1,0 +1,207 @@
+import { Link } from "@/i18n/navigation";
+import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
+import type { Metadata } from "next";
+import { getAlternates } from "@/lib/seo-helpers";
+import { SearchBar } from "@/components/shared/search-bar";
+import { ToolCard } from "@/components/shared/tool-card";
+import { Button } from "@/components/ui/button";
+import { countries, cities, languages } from "@/lib/data";
+import type { ToolCardData } from "@/lib/types";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "home" });
+  const common = await getTranslations({ locale, namespace: "common" });
+  return {
+    title: `${common("siteName")} — ${t("heroTitle")}`,
+    description: t("heroDescription"),
+    keywords: ["world clock", "time converter", "date calculator", "unit converter", "online tools", "utility hub", "timezone converter", "currency converter"],
+    openGraph: {
+      title: common("siteName"),
+      description: t("heroDescription"),
+      type: "website",
+    },
+    alternates: getAlternates(locale, ""),
+  };
+}
+
+export default function HomePage() {
+  const t = useTranslations("home");
+  const tTime = useTranslations("time");
+  const tDate = useTranslations("date");
+  const tConv = useTranslations("converters");
+  const tAstro = useTranslations("astronomy");
+  const tCalc = useTranslations("calculators");
+  const commonT = useTranslations("common");
+  const popularTools: ToolCardData[] = [
+    { id: "world-clock", title: tTime("worldClock"), description: tTime("worldClockDesc"), icon: "🕐", href: "/time/world-clock", category: commonT("nav.time") },
+    { id: "timezone-converter", title: tTime("timezoneConverter"), description: tTime("timezoneConverterDesc"), icon: "🔄", href: "/time/timezone-converter", category: commonT("nav.time") },
+    { id: "date-duration", title: tDate("durationCalculator"), description: tDate("durationCalculatorDesc"), icon: "📅", href: "/date/duration-calculator", category: commonT("nav.date") },
+    { id: "age-calculator", title: tDate("ageCalculator"), description: tDate("ageCalculatorDesc"), icon: "🎂", href: "/date/age-calculator", category: commonT("nav.date") },
+    { id: "unit-converter", title: tConv("unit"), description: tConv("unitDesc"), icon: "📐", href: "/converters/unit", category: commonT("nav.converters") },
+    { id: "currency-converter", title: tConv("currency"), description: tConv("currencyDesc"), icon: "💰", href: "/converters/currency", category: commonT("nav.converters") },
+    { id: "moon-phase", title: tAstro("moonPhase"), description: tAstro("moonPhaseDesc"), icon: "🌙", href: "/astronomy/moon-phase", category: commonT("nav.astronomy") },
+    { id: "business-days", title: tDate("businessDays"), description: tDate("businessDaysDesc"), icon: "💼", href: "/date/business-days", category: commonT("nav.date") },
+    { id: "meeting-planner", title: tTime("meetingPlanner"), description: tTime("meetingPlannerDesc"), icon: "🤝", href: "/time/meeting-planner", category: commonT("nav.time") },
+  ];
+  const trendingCalculators: ToolCardData[] = [
+    { id: "loan-calc", title: tCalc("loanCalculator"), description: tCalc("loanCalculatorDesc"), icon: "🏦", href: "/calculators/finance", category: commonT("subCategories.finance") },
+    { id: "bmi-calc", title: tCalc("bmiCalculator"), description: tCalc("bmiCalculatorDesc"), icon: "⚕️", href: "/calculators/health", category: commonT("subCategories.health") },
+    { id: "tip-calc", title: tCalc("tipCalculator"), description: tCalc("tipCalculatorDesc"), icon: "💵", href: "/calculators/finance", category: commonT("subCategories.finance") },
+    { id: "grade-calc", title: tCalc("gradeCalculator"), description: tCalc("gradeCalculatorDesc"), icon: "🎓", href: "/calculators/education", category: commonT("subCategories.education") },
+  ];
+
+  return (
+    <div className="flex flex-col">
+      <section className="relative overflow-hidden py-10 sm:py-20 lg:py-36">
+        <div className="absolute inset-0 bg-gradient-to-b from-primary/5 via-transparent to-transparent" />
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative">
+          <h1 className="mb-4 text-3xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+            {t("heroTitle")}
+          </h1>
+          <p className="mx-auto mb-8 max-w-2xl text-base text-muted-foreground sm:mb-10 sm:text-xl">
+            {t("heroDescription")}
+          </p>
+          <SearchBar />
+          <div className="mt-6 flex flex-wrap justify-center gap-x-3 gap-y-1 text-sm text-muted-foreground">
+            <span>Popular:</span>
+            {popularTools.slice(0, 5).map((tool) => (
+              <Link
+                key={tool.id}
+                href={tool.href}
+                className="inline-block py-1 hover:text-foreground transition-colors underline underline-offset-4"
+              >
+                {tool.title}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-10 sm:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-2 sm:mb-8">
+            <h2 className="text-xl font-bold sm:text-3xl">{t("popularTools")}</h2>
+            <Button variant="ghost" size="sm" asChild>
+              <Link href="/tools">{t("viewAll")}</Link>
+            </Button>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {popularTools.map((tool) => (
+              <ToolCard key={tool.id} tool={tool} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-10 sm:py-20 bg-muted/30">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-2 sm:mb-8">
+            <h2 className="text-xl font-bold sm:text-3xl">{t("trendingCalculators")}</h2>
+            <Button variant="ghost" size="sm" asChild>
+              <Link href="/calculators">{t("viewAll")}</Link>
+            </Button>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {trendingCalculators.map((tool) => (
+              <ToolCard key={tool.id} tool={tool} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-10 sm:py-20 bg-muted/30">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-2xl sm:text-3xl font-bold mb-4">{t("guidesTitle")}</h2>
+          <p className="text-muted-foreground mb-8 max-w-2xl">{t("guidesDescription")}</p>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <Link
+              href="/guides/timezones"
+              className="rounded-xl border border-border bg-card p-5 hover:border-primary/30 hover:shadow-lg transition-all group"
+            >
+              <p className="text-lg mb-1">🕐</p>
+              <p className="font-semibold group-hover:text-primary transition-colors">{t("guideTimezonesTitle")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{t("guideTimezonesDesc")}</p>
+            </Link>
+            <Link
+              href="/guides/dst"
+              className="rounded-xl border border-border bg-card p-5 hover:border-primary/30 hover:shadow-lg transition-all group"
+            >
+              <p className="text-lg mb-1">🌞</p>
+              <p className="font-semibold group-hover:text-primary transition-colors">{t("guideDstTitle")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{t("guideDstDesc")}</p>
+            </Link>
+            <Link
+              href="/holidays/today"
+              className="rounded-xl border border-border bg-card p-5 hover:border-primary/30 hover:shadow-lg transition-all group"
+            >
+              <p className="text-lg mb-1">🎉</p>
+              <p className="font-semibold group-hover:text-primary transition-colors">{t("guideHolidaysTitle")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{t("guideHolidaysDesc")}</p>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-10 sm:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="mb-5 text-xl font-bold sm:mb-8 sm:text-3xl">{t("exploreCountries")}</h2>
+          <div className="flex flex-wrap gap-3">
+            {countries.slice(0, 12).map((country) => (
+              <Link
+                key={country.code}
+                href={`/holidays/${country.code.toLowerCase()}`}
+                className="inline-flex items-center gap-2 rounded-xl border border-border bg-card px-4 py-2.5 text-sm hover:border-primary/30 hover:shadow-sm transition-all"
+              >
+                <span className="text-lg">{country.flag}</span>
+                <span className="font-medium">{country.name}</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-10 sm:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="mb-5 text-xl font-bold sm:mb-8 sm:text-3xl">{t("exploreLanguages")}</h2>
+          <div className="flex flex-wrap gap-3">
+            {languages.slice(0, 12).map((lang) => (
+              <Link
+                key={lang.code}
+                href={`/languages/${lang.code}`}
+                className="inline-flex items-center gap-2 rounded-xl border border-border bg-card px-4 py-2.5 text-sm hover:border-primary/30 hover:shadow-sm transition-all"
+              >
+                <span className="font-medium">{lang.nativeName}</span>
+                <span className="text-muted-foreground">({lang.name})</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-10 sm:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="mb-5 text-xl font-bold sm:mb-8 sm:text-3xl">{t("exploreCities")}</h2>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {cities.slice(0, 8).map((city, index) => (
+              <Link key={`${city.slug}-${index}`} href={`/time/city/${city.slug}`}
+                className="rounded-2xl border border-border bg-card p-4 hover:border-primary/20 hover:shadow-lg transition-all sm:p-5"
+              >
+                <p className="font-semibold group-hover:text-primary transition-colors">
+                  {city.name}
+                </p>
+                <p className="text-sm text-muted-foreground mt-1">
+                  {city.countryName}
+                </p>
+                <p className="text-xs text-muted-foreground mt-2">
+                  {city.timezone.replace("_", " ")}
+                </p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
