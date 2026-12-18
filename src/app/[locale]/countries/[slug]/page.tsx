@@ -13,13 +13,16 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale, slug } = await params;
   const country = countries.find((c) => getCountrySlug(c) === slug);
   if (!country) return {};
+  const title = `Current Time in ${country.name} — Timezones, Cities & Holidays`;
+  const description = `Current local time in ${country.name}, including timezones, major cities, holidays, weather, and country facts. Plan travel and calls with accurate ${country.name} time information.`;
   return {
-    title: `${country.name}`,
-    description: `Current time, cities, holidays, timezones and information for ${country.name}.`,
+    title,
+    description,
     keywords: [`${country.name}`, `${country.name} current time`, `${country.name} timezone`, `${country.name} holidays`, `${country.name} cities`, `${country.name} information`],
     openGraph: {
-      title: `${country.name}`,
-      description: `Current time, cities, holidays, timezones and information for ${country.name}.`,
+      title,
+      description,
+      type: "website",
     },
     alternates: getAlternates(locale, `/countries/${slug}`),
   };

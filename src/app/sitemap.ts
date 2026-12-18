@@ -38,6 +38,8 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
     { path: "/cities", priority: 0.8 },
     { path: "/timezones", priority: 0.8 },
     { path: "/holidays", priority: 0.8 },
+    { path: "/holidays/today", priority: 0.7 },
+    { path: "/holidays/upcoming", priority: 0.7 },
     { path: "/astronomy", priority: 0.8 },
     { path: "/astronomy/moon-phase", priority: 0.7 },
     { path: "/astronomy/sunrise-sunset", priority: 0.6 },
@@ -45,6 +47,13 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
     { path: "/weather", priority: 0.7 },
     { path: "/languages", priority: 0.8 },
     { path: "/keyboards", priority: 0.6 },
+    { path: "/compare", priority: 0.7 },
+    { path: "/regions", priority: 0.7 },
+    { path: "/guides/dst", priority: 0.6 },
+    { path: "/guides/leap-year", priority: 0.6 },
+    { path: "/guides/timezone-anomalies", priority: 0.6 },
+    { path: "/guides/timezones", priority: 0.6 },
+    { path: "/guides/utc-vs-gmt", priority: 0.6 },
   ];
 
   const allCitySlugs = await getStaticCitySlugs();
@@ -181,6 +190,32 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
         changeFrequency: "monthly" as const,
         priority: 0.5,
       });
+    }
+  }
+
+  const topSeoCities = topCities.slice(0, 2000);
+  const sunMoonCities = topCities.slice(0, 300);
+  const sunMoonYears = [2025, 2026, 2027];
+  for (const locale of locales) {
+    for (const slug of topSeoCities) {
+      entries.push({ url: localeUrl(locale, `/weather/${slug}`), lastModified: STABLE_DATE, changeFrequency: "hourly" as const, priority: 0.6 });
+      entries.push({ url: localeUrl(locale, `/current-time-in/${slug}`), lastModified: STABLE_DATE, changeFrequency: "hourly" as const, priority: 0.6 });
+      entries.push({ url: localeUrl(locale, `/what-time-is-it-in/${slug}`), lastModified: STABLE_DATE, changeFrequency: "hourly" as const, priority: 0.5 });
+    }
+    for (const slug of sunMoonCities) {
+      for (const year of sunMoonYears) {
+        entries.push({ url: localeUrl(locale, `/sun/${slug}/${year}`), lastModified: STABLE_DATE, changeFrequency: "yearly" as const, priority: 0.4 });
+        entries.push({ url: localeUrl(locale, `/moon/${slug}/${year}`), lastModified: STABLE_DATE, changeFrequency: "yearly" as const, priority: 0.4 });
+      }
+    }
+    for (const country of countries) {
+      const slug = getCountrySlug(country);
+      entries.push({ url: localeUrl(locale, `/climate/${slug}`), lastModified: STABLE_DATE, changeFrequency: "monthly" as const, priority: 0.4 });
+      entries.push({ url: localeUrl(locale, `/geography/${slug}`), lastModified: STABLE_DATE, changeFrequency: "monthly" as const, priority: 0.4 });
+      entries.push({ url: localeUrl(locale, `/economy/${slug}`), lastModified: STABLE_DATE, changeFrequency: "monthly" as const, priority: 0.4 });
+    }
+    for (const pair of cityPairs) {
+      entries.push({ url: localeUrl(locale, `/distance/${pair.a}/${pair.b}`), lastModified: STABLE_DATE, changeFrequency: "monthly" as const, priority: 0.4 });
     }
   }
 

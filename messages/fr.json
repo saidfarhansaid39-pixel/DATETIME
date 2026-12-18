@@ -454,7 +454,14 @@
     "temperatureFAQ3Q": "Existe-t-il une référence de formule disponible ?",
     "temperatureFAQ3A": "Oui, l'outil affiche la formule de conversion utilisée pour chaque calcul afin que vous puissiez comprendre comment le résultat a été obtenu et apprendre les mathématiques sous-jacentes.",
     "temperatureFAQ4Q": "Puis-je comparer toutes les échelles de température à la fois ?",
-    "temperatureFAQ4A": "Oui, vous pouvez consulter un tableau comparatif côte à côte montrant la même valeur de température exprimée dans toutes les échelles prises en charge simultanément, vous offrant une vue d'ensemble complète."
+    "temperatureFAQ4A": "Oui, vous pouvez consulter un tableau comparatif côte à côte montrant la même valeur de température exprimée dans toutes les échelles prises en charge simultanément, vous offrant une vue d'ensemble complète.",
+    "amount": "Montant",
+    "from": "De",
+    "to": "Vers",
+    "convertCurrencies": "Convertir des devises",
+    "rateComparison": "Comparaison des taux",
+    "popularPairs": "Paires populaires",
+    "lastUpdated": "Dernière mise à jour"
   },
   "astronomy": {
     "title": "Astronomie – Heures de lever et coucher du soleil, phases de lune et éclipses",
@@ -639,7 +646,9 @@
       "countries": "Pays"
     },
     "yearly": "Jours fériés en {country} {year}",
-    "browseCountries": "Parcourir les jours fériés par pays"
+    "browseCountries": "Parcourir les jours fériés par pays",
+    "today": "Aujourd’hui",
+    "upcoming": "À venir"
   },
   "regions": {
     "title": "Régions",

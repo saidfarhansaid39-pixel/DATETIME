@@ -107,7 +107,7 @@ export default function ConvertersCurrencyClient() {
       <ErrorBoundary type="converter">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
           <Breadcrumbs items={[{ label: commonT("nav.converters"), href: "/converters" }, { label: t("currency") }]} className="mb-6" />
-          <p className="text-lg text-muted-foreground mb-8">Convert currencies</p>
+          <p className="text-lg text-muted-foreground mb-8">{t("convertCurrencies")}</p>
           <Card><CardContent className="space-y-5 p-4 sm:space-y-6 sm:p-8"><Skeleton className="h-10 w-full" /><Skeleton className="h-10 w-full" /><Skeleton className="h-20 w-full" /></CardContent></Card>
         </div>
       </ErrorBoundary>
@@ -124,13 +124,13 @@ export default function ConvertersCurrencyClient() {
           <CardContent className="space-y-5 p-4 sm:space-y-6 sm:p-8">
             <div className="grid sm:grid-cols-2 gap-4">
               <div className="space-y-2">
-                <label className="text-sm font-medium">Amount</label>
+                <label className="text-sm font-medium">{t("amount")}</label>
                 <Input type="number" step="any" value={amount} onChange={(e) => setAmount(e.target.value)} />
               </div>
             </div>
             <div className="grid sm:grid-cols-2 gap-4">
               <div className="space-y-2">
-                <label className="text-sm font-medium">From</label>
+                <label className="text-sm font-medium">{t("from")}</label>
                 <Select value={fromCurrency} onValueChange={setFromCurrency}>
                   <SelectTrigger><SelectValue /></SelectTrigger>
                   <SelectContent>
@@ -143,7 +143,7 @@ export default function ConvertersCurrencyClient() {
                 </Select>
               </div>
               <div className="space-y-2">
-                <label className="text-sm font-medium">To</label>
+                <label className="text-sm font-medium">{t("to")}</label>
                 <Select value={toCurrency} onValueChange={setToCurrency}>
                   <SelectTrigger><SelectValue /></SelectTrigger>
                   <SelectContent>
@@ -172,7 +172,7 @@ export default function ConvertersCurrencyClient() {
 
         <Card className="mt-6">
           <CardHeader>
-            <CardTitle>Rate Comparison</CardTitle>
+            <CardTitle>{t("rateComparison")}</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="w-full h-64">
@@ -190,7 +190,7 @@ export default function ConvertersCurrencyClient() {
 
         <Card className="mt-6">
           <CardHeader>
-            <CardTitle>Popular Pairs</CardTitle>
+            <CardTitle>{t("popularPairs")}</CardTitle>
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
@@ -208,7 +208,7 @@ export default function ConvertersCurrencyClient() {
               })}
             </div>
             {lastUpdate && (
-              <p className="text-xs text-muted-foreground mt-4">Last updated: {new Date(lastUpdate).toLocaleString()}</p>
+              <p className="text-xs text-muted-foreground mt-4">{t("lastUpdated")}: {new Date(lastUpdate).toLocaleString()}</p>
             )}
           </CardContent>
         </Card>

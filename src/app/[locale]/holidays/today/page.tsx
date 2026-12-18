@@ -51,8 +51,8 @@ export default async function HolidaysTodayPage({ params }: { params: Promise<{ 
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-      <Breadcrumbs items={[{ label: t("title"), href: "/holidays" }, { label: "Today" }]} className="mb-6" />
-      <h1 className="text-3xl sm:text-4xl font-bold mb-2">Holidays Today — {todayLabel}</h1>
+      <Breadcrumbs items={[{ label: t("title"), href: "/holidays" }, { label: t("today") }]} className="mb-6" />
+      <h1 className="text-3xl sm:text-4xl font-bold mb-2">{t("today")} — {todayLabel}</h1>
       <p className="text-lg text-muted-foreground mb-8">
         {items.length > 0
           ? `${items.length} holiday${items.length > 1 ? "s" : ""} observed today across tracked countries.`

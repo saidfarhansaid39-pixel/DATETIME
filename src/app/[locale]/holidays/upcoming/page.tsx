@@ -46,8 +46,8 @@ export default async function UpcomingHolidaysPage({ params }: { params: Promise
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-      <Breadcrumbs items={[{ label: t("title"), href: "/holidays" }, { label: "Upcoming" }]} className="mb-6" />
-      <h1 className="text-3xl sm:text-4xl font-bold mb-2">Upcoming Holidays Worldwide</h1>
+      <Breadcrumbs items={[{ label: t("title"), href: "/holidays" }, { label: t("upcoming") }]} className="mb-6" />
+      <h1 className="text-3xl sm:text-4xl font-bold mb-2">{t("upcoming")}</h1>
       <p className="text-lg text-muted-foreground mb-8">Public holidays and observances for the next 60 days (live from Nager.Date).</p>
 
       {items.length === 0 ? (

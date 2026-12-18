@@ -49,6 +49,9 @@ export function websiteSchema() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "datetimefrom.com",
+    alternateName: "UtilityHub",
     url: "https://datetimefrom.com",
+    inLanguage: ["en", "fr", "ar"],
+    description: "World clock, timezone converter, astronomy tools, weather, holidays, and calculators.",
   };
 }

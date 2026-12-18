@@ -454,7 +454,14 @@
     "temperatureFAQ3Q": "Is there a formula reference available?",
     "temperatureFAQ3A": "Yes, the tool shows the conversion formula used for each calculation so you can understand how the result was derived and learn the underlying mathematics.",
     "temperatureFAQ4Q": "Can I compare all temperature scales at once?",
-    "temperatureFAQ4A": "Yes, you can view a side-by-side comparison table showing the same temperature value expressed in all supported scales simultaneously, giving you a complete overview."
+    "temperatureFAQ4A": "Yes, you can view a side-by-side comparison table showing the same temperature value expressed in all supported scales simultaneously, giving you a complete overview.",
+    "amount": "Amount",
+    "from": "From",
+    "to": "To",
+    "convertCurrencies": "Convert currencies",
+    "rateComparison": "Rate Comparison",
+    "popularPairs": "Popular Pairs",
+    "lastUpdated": "Last updated"
   },
   "astronomy": {
     "title": "Astronomy – Sunrise & Sunset Times, Moon Phases & Eclipses",
@@ -639,7 +646,9 @@
       "countries": "Countries"
     },
     "yearly": "Holidays in {country} {year}",
-    "browseCountries": "Browse Holidays by Country"
+    "browseCountries": "Browse Holidays by Country",
+    "today": "Today",
+    "upcoming": "Upcoming"
   },
   "regions": {
     "title": "Regions",
