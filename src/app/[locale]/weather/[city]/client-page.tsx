@@ -50,7 +50,7 @@ export default function CityWeatherClient() {
         }
       }
 
-      const url = `https://api.open-meteo.com/v1/forecast?latitude=${city.lat}&longitude=${city.lng}&current_weather=true&hourly=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation_probability,weather_code&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset,uv_index_max&timezone=auto&forecast_days=7`;
+      const url = `https://api.open-meteo.com/v1/forecast?latitude=${city.lat}&longitude=${city.lng}&current_weather=true&hourly=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation_probability,weather_code&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset,uv_index_max&timezone=auto&forecast_days=16`;
 
       try {
         const r = await fetch(url, { cache: "no-store" });
@@ -167,7 +167,7 @@ export default function CityWeatherClient() {
 
           <Card className="mb-6">
             <CardContent className="p-4 sm:p-6">
-              <h2 className="text-lg font-semibold mb-4">{t("forecast7")}</h2>
+              <h2 className="text-lg font-semibold mb-4">16-Day Temperature Outlook</h2>
               <ResponsiveContainer width="100%" height={256}>
                 <BarChart data={dailyChartData}>
                   <CartesianGrid strokeDasharray="3 3" />
@@ -192,8 +192,8 @@ export default function CityWeatherClient() {
           {weather.daily.length > 0 && (
             <Card>
               <CardContent className="p-4 sm:p-6">
-                <h2 className="text-lg font-semibold mb-4">{t("forecast3")}</h2>
-                <div className="grid grid-cols-1 gap-2 min-[360px]:grid-cols-2 sm:grid-cols-4 sm:gap-3 lg:grid-cols-7">
+                <h2 className="text-lg font-semibold mb-4">Daily outlook — next 16 days</h2>
+                <div className="grid grid-cols-1 gap-2 min-[360px]:grid-cols-2 sm:grid-cols-4 sm:gap-3 lg:grid-cols-8">
                   {weather.daily.map((d) => (
                     <div key={d.date} className="rounded-xl bg-muted/50 p-2.5 text-center sm:p-3">
                       <p className="text-sm font-medium">{new Date(d.date).toLocaleDateString("en", { weekday: "short" })}</p>
@@ -202,6 +202,7 @@ export default function CityWeatherClient() {
                     </div>
                   ))}
                 </div>
+                <p className="text-xs text-muted-foreground mt-4">Forecasts beyond 7 days are indicative and become less reliable with distance.</p>
               </CardContent>
             </Card>
           )}

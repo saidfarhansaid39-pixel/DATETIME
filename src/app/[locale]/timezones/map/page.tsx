@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { infoMetadata, InfoPage, type InfoPageConfig } from "@/components/shared/info-page";
+import { cities } from "@/lib/data";
+import InteractiveTimezoneMap, { type MapCity } from "./interactive-map";
 
 const config: InfoPageConfig = {
   path: "/timezones/map",
@@ -36,6 +38,8 @@ const config: InfoPageConfig = {
         { label: "Time difference", href: "/time/time-difference" },
         { label: "Time zone converter", href: "/time/timezone-converter" },
         { label: "Browse all time zones", href: "/timezones" },
+        { label: "Day & night map", href: "/astronomy/day-night-map" },
+        { label: "New Year countdown", href: "/timers/new-year" },
       ],
     },
   ],
@@ -47,5 +51,14 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 }
 
 export default function Page() {
-  return <InfoPage config={config} />;
+  const mapCities: MapCity[] = [...cities]
+    .sort((a, b) => b.population - a.population)
+    .slice(0, 90)
+    .map((c) => ({ slug: c.slug, name: c.name, lat: c.lat, lng: c.lng, timezone: c.timezone, countryName: c.countryName }));
+  return (
+    <>
+      <InteractiveTimezoneMap cities={mapCities} />
+      <InfoPage config={config} />
+    </>
+  );
 }

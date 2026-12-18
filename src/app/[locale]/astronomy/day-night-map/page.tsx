@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { infoMetadata, InfoPage, type InfoPageConfig } from "@/components/shared/info-page";
+import { cities } from "@/lib/data";
+import InteractiveDayNightMap from "./interactive-map";
 
 const config: InfoPageConfig = {
   path: "/astronomy/day-night-map",
@@ -27,6 +29,7 @@ const config: InfoPageConfig = {
         { label: "Sunrise and sunset", href: "/astronomy/sunrise-sunset" },
         { label: "Sun by city and year", href: "/sun/london/2026" },
         { label: "Moon phases", href: "/astronomy/moon-phase" },
+        { label: "Moon distance", href: "/astronomy/moon-distance" },
         { label: "Seasons calculator", href: "/astronomy/seasons" },
       ],
     },
@@ -39,5 +42,14 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 }
 
 export default function Page() {
-  return <InfoPage config={config} />;
+  const mapCities = [...cities]
+    .sort((a, b) => b.population - a.population)
+    .slice(0, 90)
+    .map((c) => ({ slug: c.slug, name: c.name, lat: c.lat, lng: c.lng, timezone: c.timezone, countryName: c.countryName }));
+  return (
+    <>
+      <InteractiveDayNightMap cities={mapCities} />
+      <InfoPage config={config} />
+    </>
+  );
 }

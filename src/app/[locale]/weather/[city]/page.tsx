@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   if (!city) return {};
   return {
     title: `Weather in ${city.name}, ${city.countryName}`,
-    description: `Current weather conditions and 3-day forecast for ${city.name}, ${city.countryName}.`,
+    description: `Current weather conditions, hourly outlook and 16-day forecast for ${city.name}, ${city.countryName}.`,
     alternates: getAlternates(locale, `/weather/${slug}`),
   };
 }

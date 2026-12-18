@@ -24,6 +24,7 @@ export default async function TimersPage({ params }: { params: Promise<{ locale:
     { href: "/timers/timer", title: "Timer", desc: "Set a countdown timer with an alarm.", icon: Hourglass },
     { href: "/timers/countdown", title: "Countdown to Any Date", desc: "Create a countdown to any future date and time.", icon: AlarmClock },
     { href: "/timers/themed", title: "Themed Countdowns", desc: "Countdowns to New Year, Christmas and more.", icon: AlarmClock },
+    { href: "/timers/new-year", title: "New Year Countdown", desc: "See who celebrates the New Year first, time zone by time zone.", icon: AlarmClock },
   ];
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">

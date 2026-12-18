@@ -30,6 +30,7 @@ export default function AstronomyPage() {
   const tools: ToolCardData[] = [
     { id: "sunrise-sunset", title: t("sunriseSunset"), description: t("sunriseSunsetDesc"), icon: "🌅", href: "/astronomy/sunrise-sunset", category: cat },
     { id: "moon-phase", title: t("moonPhase"), description: t("moonPhaseDesc"), icon: "🌙", href: "/astronomy/moon-phase", category: cat },
+    { id: "moon-distance", title: "Moon Distance Calculator", description: "How far is the Moon from Earth today? Find perigee, apogee and phase.", icon: "🌝", href: "/astronomy/moon-distance", category: cat },
     { id: "eclipse", title: t("eclipse"), description: t("eclipseDesc"), icon: "🌑", href: "/astronomy/eclipse", category: cat },
     { id: "seasons", title: "Seasons Calculator", description: "Find the current season and next equinox or solstice.", icon: "🌸", href: "/astronomy/seasons", category: cat },
     { id: "day-night-map", title: "Day and Night Map", description: "How the day/night boundary moves around Earth.", icon: "🌗", href: "/astronomy/day-night-map", category: cat },
