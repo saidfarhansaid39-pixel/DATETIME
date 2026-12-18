@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { getAlternates } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
+import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { getUpcomingHolidaysWorldwide } from "@/lib/api/holidayService";
@@ -17,8 +18,9 @@ function formatDate(dateStr: string, locale: string): string {
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "holidays" });
   return {
-    title: "Upcoming Holidays Worldwide",
+    title: t("upcoming"),
     description: "Browse upcoming public holidays and observances around the world.",
     keywords: ["upcoming holidays", "holidays this month", "next month holidays", "public holidays calendar", "observances coming up"],
     alternates: getAlternates(locale, "/holidays/upcoming"),
@@ -46,6 +48,7 @@ export default async function UpcomingHolidaysPage({ params }: { params: Promise
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: "/holidays" }, { label: t("upcoming") }]} />
       <Breadcrumbs items={[{ label: t("title"), href: "/holidays" }, { label: t("upcoming") }]} className="mb-6" />
       <h1 className="text-3xl sm:text-4xl font-bold mb-2">{t("upcoming")}</h1>
       <p className="text-lg text-muted-foreground mb-8">Public holidays and observances for the next 60 days (live from Nager.Date).</p>

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { getAlternates } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
+import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { getTodayHolidaysWorldwide } from "@/lib/api/holidayService";
@@ -10,19 +11,12 @@ import { countries } from "@/lib/data";
 
 export const revalidate = 3600;
 
-function getMonthName(m: number): string {
-  return ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][m];
-}
-
-function getOrdinal(d: number): string {
-  if (d > 3 && d < 21) return "th";
-  return ["st", "nd", "rd"][(d % 10) - 1] || "th";
-}
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "holidays" });
   return {
-    title: "Holidays Today",
+    title: t("today"),
     description: "See public holidays being observed today around the world.",
     keywords: ["holidays today", "today's holidays", "what holiday is today", "holidays on this date", "observances today"],
     alternates: getAlternates(locale, "/holidays/today"),
@@ -51,6 +45,7 @@ export default async function HolidaysTodayPage({ params }: { params: Promise<{ 
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: "/holidays" }, { label: t("today") }]} />
       <Breadcrumbs items={[{ label: t("title"), href: "/holidays" }, { label: t("today") }]} className="mb-6" />
       <h1 className="text-3xl sm:text-4xl font-bold mb-2">{t("today")} — {todayLabel}</h1>
       <p className="text-lg text-muted-foreground mb-8">
