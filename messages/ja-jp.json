@@ -1524,7 +1524,14 @@
     "histWeatherCondition": "天候",
     "histWeatherChart": "日別の最高気温と最低気温",
     "histWeatherNote": "データはOpen-Meteoアーカイブ（ERA5再解析）によるもので、現地観測値と異なる場合があります。",
-    "histWeatherBack": "現在の予報"
+    "histWeatherBack": "現在の予報",
+    "calEventTitle": "マイイベント",
+    "calEventDate": "イベントの日付",
+    "calEventName": "イベント名",
+    "calEventAdd": "イベントを追加",
+    "calEventEmpty": "カスタムイベントはまだありません。",
+    "calEventRemove": "削除",
+    "calEventNote": "イベントはこのブラウザにのみ保存され、印刷または保存時にカレンダーへ反映されます。"
   },
   "infoPages": {
     "calendarMonths": {

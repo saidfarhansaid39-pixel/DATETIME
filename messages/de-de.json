@@ -1524,7 +1524,14 @@
     "histWeatherCondition": "Wetterlage",
     "histWeatherChart": "Tägliche Höchst- und Tiefsttemperaturen",
     "histWeatherNote": "Die Daten stammen aus dem Open-Meteo-Archiv (ERA5-Reanalyse) und können von lokalen Messungen abweichen.",
-    "histWeatherBack": "Aktuelle Vorhersage"
+    "histWeatherBack": "Aktuelle Vorhersage",
+    "calEventTitle": "Meine Termine",
+    "calEventDate": "Termindatum",
+    "calEventName": "Terminbezeichnung",
+    "calEventAdd": "Termin hinzufügen",
+    "calEventEmpty": "Noch keine eigenen Termine.",
+    "calEventRemove": "Entfernen",
+    "calEventNote": "Ihre Termine bleiben nur in diesem Browser und erscheinen beim Drucken oder Speichern des Kalenders."
   },
   "infoPages": {
     "calendarMonths": {

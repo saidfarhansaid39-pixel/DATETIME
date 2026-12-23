@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
-import { MonthGrid } from "@/components/shared/month-grid";
+import { MonthGrid, type CalendarEvent } from "@/components/shared/month-grid";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -21,6 +21,21 @@ const PAPER_SIZES: Record<string, { label: string; w: string; h: string }> = {
 };
 
 const COUNTRY_OPTIONS = [...countries].sort((a,b)=>a.name.localeCompare(b.name));
+const EVENTS_KEY = "utilityhub_calendar_events";
+
+function readStoredEvents(): CalendarEvent[] {
+  try {
+    const raw = localStorage.getItem(EVENTS_KEY);
+    if (!raw) return [];
+    const parsed: unknown = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return parsed.filter((e): e is CalendarEvent =>
+      Boolean(e && typeof e === "object" && typeof (e as CalendarEvent).date === "string" && typeof (e as CalendarEvent).title === "string")
+    );
+  } catch {
+    return [];
+  }
+}
 
 function iso(d: Date) { return d.toISOString().slice(0,10); }
 function startOfWeek(date: Date, firstDay: number) {
@@ -54,6 +69,29 @@ export default function Client() {
   const [holidays, setHolidays] = useState<Holiday[]>([]);
   const [holidayStatus, setHolidayStatus] = useState<"idle"|"loading"|"error"|"ready">("idle");
   const [holidaySource, setHolidaySource] = useState<string>("");
+  const [events, setEvents] = useState<CalendarEvent[]>([]);
+  const [eventDate, setEventDate] = useState(iso(now));
+  const [eventName, setEventName] = useState("");
+
+  useEffect(() => {
+    let cancelled = false;
+    Promise.resolve().then(() => {
+      if (!cancelled) setEvents(readStoredEvents());
+    });
+    return () => { cancelled = true; };
+  }, []);
+
+  const saveEvents = (next: CalendarEvent[]) => {
+    setEvents(next);
+    try { localStorage.setItem(EVENTS_KEY, JSON.stringify(next)); } catch { /* storage unavailable */ }
+  };
+  const addEvent = () => {
+    const name = eventName.trim();
+    if (!name || !eventDate) return;
+    saveEvents([...events, { date: eventDate, title: name }]);
+    setEventName("");
+  };
+  const removeEvent = (index: number) => saveEvents(events.filter((_, i) => i !== index));
 
   const yearsToLoad = useMemo(() => {
     if (view === "range") {
@@ -64,35 +102,33 @@ export default function Client() {
   }, [view, year, rangeStart, rangeEnd]);
 
   useEffect(() => {
-    if (!showHolidays) { setHolidays([]); setHolidayStatus("idle"); return; }
+    if (!showHolidays) return;
     let cancelled = false;
-    (async () => {
+    Promise.resolve().then(async () => {
       setHolidayStatus("loading");
       try {
         const results = await Promise.all(yearsToLoad.map(async (y) => {
           const r = await fetch(`/api/holidays?country=${encodeURIComponent(country)}&year=${y}`);
           if (!r.ok) throw new Error("holiday fetch failed");
-          const data = await r.json();
-          return (data.holidays || []) as any[];
+          const data = (await r.json()) as { holidays?: Array<{ date: string; name?: string; localName?: string; type?: string }> };
+          return data.holidays || [];
         }));
         if (cancelled) return;
-        const flat: Holiday[] = results.flat().map((h:any) => ({ date: h.date, name: h.name || h.localName, localName: h.localName || h.name, countryCode: country, type: h.type || "Public" }));
+        const flat: Holiday[] = results.flat().map((h) => ({ date: h.date, name: h.name || h.localName || "", localName: h.localName || h.name || "", countryCode: country, type: h.type || "Public" }));
         setHolidays(flat);
         setHolidaySource(`Nager.Date (date.nager.at), ${yearsToLoad.join(", ")}`);
         setHolidayStatus("ready");
       } catch {
         if (!cancelled) { setHolidays([]); setHolidayStatus("error"); }
       }
-    })();
+    });
     return () => { cancelled = true; };
   }, [country, yearsToLoad, showHolidays]);
 
-  const monthHolidays = (y:number, m:number) => holidays.filter((h) => { const d=h.date.slice(0,10); return d.startsWith(`${y}-${String(m+1).padStart(2,"0")}-`); });
+  const visibleHolidays = showHolidays ? holidays : [];
+  const monthHolidays = (y:number, m:number) => visibleHolidays.filter((h) => { const d=h.date.slice(0,10); return d.startsWith(`${y}-${String(m+1).padStart(2,"0")}-`); });
 
-  const paperSpec = PAPER_SIZES[paper];
   const isLandscape = orientation === "landscape";
-  const pageW = isLandscape ? paperSpec.h : paperSpec.w;
-  const pageH = isLandscape ? paperSpec.w : paperSpec.h;
 
   const title = useMemo(() => {
     if (view === "month") return new Intl.DateTimeFormat(calLocale, { month:"long", year:"numeric" }).format(new Date(year, month, 1));
@@ -185,7 +221,7 @@ export default function Client() {
             </select>
           </label>
           <label className="text-sm block">{t("orientation")}
-            <select value={orientation} onChange={(e)=>setOrientation(e.target.value as any)} className="mt-1.5 w-full rounded-lg border border-border bg-background px-3 py-2 text-sm">
+            <select value={orientation} onChange={(e)=>setOrientation(e.target.value as "portrait" | "landscape")} className="mt-1.5 w-full rounded-lg border border-border bg-background px-3 py-2 text-sm">
               <option value="portrait">{t("portrait")}</option><option value="landscape">{t("landscape")}</option>
             </select>
           </label>
@@ -196,6 +232,32 @@ export default function Client() {
           </label>
           <label className="flex items-center gap-2 text-sm pt-6"><input type="checkbox" checked={weekNumbers} onChange={(e)=>setWeekNumbers(e.target.checked)} /> {t("weekNumbers")}</label>
           <label className="flex items-center gap-2 text-sm pt-6"><input type="checkbox" checked={showHolidays} onChange={(e)=>setShowHolidays(e.target.checked)} /> {t("showHolidays")}</label>
+        </CardContent>
+      </Card>
+
+      <Card className="mb-6 no-print">
+        <CardContent className="p-4 sm:p-5 space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-base font-semibold">{t("calEventTitle")}</h2>
+            <span className="text-xs text-muted-foreground">{t("calEventNote")}</span>
+          </div>
+          <div className="grid gap-2 sm:grid-cols-[14rem_1fr_auto] items-end">
+            <label className="text-sm block">{t("calEventDate")}<Input type="date" value={eventDate} onChange={(e)=>setEventDate(e.target.value)} className="mt-1" /></label>
+            <label className="text-sm block">{t("calEventName")}<Input type="text" value={eventName} onChange={(e)=>setEventName(e.target.value)} onKeyDown={(e)=>{ if(e.key==="Enter"){ e.preventDefault(); addEvent(); } }} className="mt-1" /></label>
+            <Button onClick={addEvent} disabled={!eventName.trim() || !eventDate}>{t("calEventAdd")}</Button>
+          </div>
+          {events.length === 0 ? (
+            <p className="text-sm text-muted-foreground">{t("calEventEmpty")}</p>
+          ) : (
+            <ul className="divide-y divide-border text-sm max-h-40 overflow-y-auto">
+              {events.map((ev, idx) => (
+                <li key={`${ev.date}-${ev.title}-${idx}`} className="flex items-center justify-between gap-2 py-1.5">
+                  <span><span className="font-mono text-muted-foreground me-2">{ev.date}</span>{ev.title}</span>
+                  <button type="button" onClick={()=>removeEvent(idx)} className="text-xs text-destructive hover:underline">{t("calEventRemove")}</button>
+                </li>
+              ))}
+            </ul>
+          )}
         </CardContent>
       </Card>
 
@@ -210,12 +272,12 @@ export default function Client() {
 
         {view === "year" && (
           <div className={isLandscape ? "grid gap-4 md:grid-cols-3 xl:grid-cols-4" : "grid gap-4 md:grid-cols-2 xl:grid-cols-3"}>
-            {Array.from({length:12},(_,i)=><MonthGrid key={i} year={year} month={i} compact locale={calLocale} firstDayOfWeek={firstDay} weekNumbers={weekNumbers} holidays={showHolidays?monthHolidays(year,i):[]} design={design} />)}
+            {Array.from({length:12},(_,i)=><MonthGrid key={i} year={year} month={i} compact locale={calLocale} firstDayOfWeek={firstDay} weekNumbers={weekNumbers} holidays={showHolidays?monthHolidays(year,i):[]} events={events} design={design} />)}
           </div>
         )}
         {view === "month" && (
           <div className="max-w-4xl">
-            <MonthGrid year={year} month={month} locale={calLocale} firstDayOfWeek={firstDay} weekNumbers={weekNumbers} holidays={showHolidays?monthHolidays(year,month):[]} design={design} />
+            <MonthGrid year={year} month={month} locale={calLocale} firstDayOfWeek={firstDay} weekNumbers={weekNumbers} holidays={showHolidays?monthHolidays(year,month):[]} events={events} design={design} />
             {showHolidays && monthHolidays(year,month).length>0 && (
               <div className="mt-4 text-sm">
                 <p className="font-medium mb-2">{t("holidaysInMonth")}</p>
@@ -228,18 +290,18 @@ export default function Client() {
           <div className="overflow-x-auto">
             <table className="w-full border-collapse border border-border text-sm">
               <thead><tr>{weekDays.map((d)=><th key={d.toISOString()} className="border border-border p-2 bg-accent/20 text-left">{new Intl.DateTimeFormat(calLocale,{weekday:"long",month:"short",day:"numeric",timeZone:"UTC"}).format(d)}</th>)}</tr></thead>
-              <tbody><tr>{weekDays.map((d)=>{ const ds=iso(d); const hs=holidays.filter(h=>h.date.slice(0,10)===ds); return <td key={ds} className="border border-border p-3 align-top h-32"><div className="font-semibold mb-2">{d.getUTCDate()}</div>{showHolidays && hs.map(h=><div key={h.name} className="text-xs text-rose-600 dark:text-rose-300 mb-1">• {h.localName||h.name}</div>)}</td>; })}</tr></tbody>
+              <tbody><tr>{weekDays.map((d)=>{ const ds=iso(d); const hs=visibleHolidays.filter(h=>h.date.slice(0,10)===ds); const evs=events.filter(e=>e.date.slice(0,10)===ds); return <td key={ds} className="border border-border p-3 align-top h-32"><div className="font-semibold mb-2">{d.getUTCDate()}</div>{showHolidays && hs.map(h=><div key={h.name} className="text-xs text-rose-600 dark:text-rose-300 mb-1">• {h.localName||h.name}</div>)}{evs.map((ev,i)=><div key={`${ev.date}-${i}`} className="text-xs text-blue-600 dark:text-blue-300 mb-1">• {ev.title}</div>)}</td>; })}</tr></tbody>
             </table>
           </div>
         )}
         {view === "range" && (
           <div className={isLandscape ? "grid gap-4 md:grid-cols-3 xl:grid-cols-4" : "grid gap-4 md:grid-cols-2 xl:grid-cols-3"}>
-            {rangeMonths.map(({y,m})=><MonthGrid key={`${y}-${m}`} year={y} month={m} compact locale={calLocale} firstDayOfWeek={firstDay} weekNumbers={weekNumbers} holidays={showHolidays?monthHolidays(y,m):[]} design={design} />)}
+            {rangeMonths.map(({y,m})=><MonthGrid key={`${y}-${m}`} year={y} month={m} compact locale={calLocale} firstDayOfWeek={firstDay} weekNumbers={weekNumbers} holidays={showHolidays?monthHolidays(y,m):[]} events={events} design={design} />)}
             {rangeMonths.length===0 && <p className="text-muted-foreground">{t("invalidRange")}</p>}
           </div>
         )}
 
-        {showHolidays && holidays.length>0 && (view==="year" || view==="range") && (
+        {showHolidays && visibleHolidays.length>0 && (view==="year" || view==="range") && (
           <div className="mt-6 text-xs text-muted-foreground break-inside-avoid">
             <p className="font-medium text-foreground mb-1">{t("holidays")}</p>
             <p>{t("holidaysSource")}: {holidaySource}. {t("holidayYearNote")}</p>

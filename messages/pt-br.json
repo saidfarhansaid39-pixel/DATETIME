@@ -1524,7 +1524,14 @@
     "histWeatherCondition": "Condição",
     "histWeatherChart": "Temperaturas máximas e mínimas diárias",
     "histWeatherNote": "Os dados vêm do arquivo Open-Meteo (reanálise ERA5) e podem diferir de medições locais.",
-    "histWeatherBack": "Previsão atual"
+    "histWeatherBack": "Previsão atual",
+    "calEventTitle": "Meus eventos",
+    "calEventDate": "Data do evento",
+    "calEventName": "Nome do evento",
+    "calEventAdd": "Adicionar evento",
+    "calEventEmpty": "Nenhum evento personalizado ainda.",
+    "calEventRemove": "Remover",
+    "calEventNote": "Seus eventos ficam apenas neste navegador e aparecem ao imprimir ou salvar o calendário."
   },
   "infoPages": {
     "calendarMonths": {

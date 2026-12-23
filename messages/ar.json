@@ -1493,7 +1493,14 @@
     "histWeatherCondition": "الحالة",
     "histWeatherChart": "درجات الحرارة العظمى والصغرى اليومية",
     "histWeatherNote": "تأتي البيانات من أرشيف Open-Meteo (إعادة تحليل ERA5) وقد تختلف عن قياسات المحطات المحلية.",
-    "histWeatherBack": "التوقعات الحالية"
+    "histWeatherBack": "التوقعات الحالية",
+    "calEventTitle": "أحداثي",
+    "calEventDate": "تاريخ الحدث",
+    "calEventName": "اسم الحدث",
+    "calEventAdd": "إضافة حدث",
+    "calEventEmpty": "لا توجد أحداث مخصصة بعد.",
+    "calEventRemove": "حذف",
+    "calEventNote": "تبقى أحداثك في هذا المتصفح فقط وتظهر عند طباعة التقويم أو حفظه."
   },
   "infoPages": {
     "calendarMonths": {

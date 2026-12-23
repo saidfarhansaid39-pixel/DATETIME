@@ -1494,7 +1494,14 @@
     "histWeatherCondition": "Conditions",
     "histWeatherChart": "Températures maximales et minimales quotidiennes",
     "histWeatherNote": "Les données proviennent des archives Open-Meteo (réanalyse ERA5) et peuvent différer des mesures de station locales.",
-    "histWeatherBack": "Prévisions actuelles"
+    "histWeatherBack": "Prévisions actuelles",
+    "calEventTitle": "Mes événements",
+    "calEventDate": "Date de l’événement",
+    "calEventName": "Nom de l’événement",
+    "calEventAdd": "Ajouter",
+    "calEventEmpty": "Aucun événement personnalisé.",
+    "calEventRemove": "Supprimer",
+    "calEventNote": "Vos événements restent dans ce navigateur et figurent sur le calendrier imprimé ou enregistré."
   },
   "infoPages": {
     "calendarMonths": {

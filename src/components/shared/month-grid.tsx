@@ -1,8 +1,7 @@
 ﻿import { cn } from "@/lib/utils";
 
-const DEFAULT_WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
-
 type Holiday = { date: string; name: string; localName?: string };
+export type CalendarEvent = { date: string; title: string };
 
 export type MonthGridProps = {
   year: number;
@@ -12,6 +11,7 @@ export type MonthGridProps = {
   firstDayOfWeek?: 0 | 1 | 2 | 3 | 4 | 5 | 6; // 0=Sun
   weekNumbers?: boolean;
   holidays?: Holiday[];
+  events?: CalendarEvent[];
   design?: "minimal" | "professional" | "colorful";
   showHeader?: boolean;
 };
@@ -40,7 +40,7 @@ function weekdayLabels(locale: string, firstDayOfWeek: number) {
   return labels;
 }
 
-export function MonthGrid({ year, month, compact = false, locale = "en-US", firstDayOfWeek = 0, weekNumbers = false, holidays = [], design = "professional", showHeader = true }: MonthGridProps) {
+export function MonthGrid({ year, month, compact = false, locale = "en-US", firstDayOfWeek = 0, weekNumbers = false, holidays = [], events = [], design = "professional", showHeader = true }: MonthGridProps) {
   const firstOfMonth = new Date(year, month, 1);
   const startDay = (firstOfMonth.getDay() - firstDayOfWeek + 7) % 7;
   const daysInMonth = new Date(year, month + 1, 0).getDate();
@@ -52,6 +52,13 @@ export function MonthGrid({ year, month, compact = false, locale = "en-US", firs
     const arr = holidayMap.get(key) || [];
     arr.push(h);
     holidayMap.set(key, arr);
+  }
+  const eventMap = new Map<string, string[]>();
+  for (const e of events) {
+    const key = e.date.slice(0, 10);
+    const arr = eventMap.get(key) || [];
+    arr.push(e.title);
+    eventMap.set(key, arr);
   }
 
   const cells: (number | null)[] = [
@@ -89,12 +96,13 @@ export function MonthGrid({ year, month, compact = false, locale = "en-US", firs
               {week.map((day, i) => {
                 const iso = day ? isoDate(year, month, day) : "";
                 const hs = day ? holidayMap.get(iso) : undefined;
+                const evs = day ? eventMap.get(iso) : undefined;
                 const isHoliday = Boolean(hs && hs.length > 0);
                 const weekend = ((firstDayOfWeek + i) % 7 === 0) || ((firstDayOfWeek + i) % 7 === 6);
                 return (
                   <div
                     key={i}
-                    title={hs?.map((h) => h.localName || h.name).join(", ")}
+                    title={[...(hs?.map((h) => h.localName || h.name) ?? []), ...(evs ?? [])].join(", ")}
                     className={cn(
                       "min-h-[2.25rem] border-b border-r border-border/50 p-1 text-center",
                       compact ? "text-xs py-1.5 min-h-0" : "py-2 text-sm",
@@ -107,6 +115,7 @@ export function MonthGrid({ year, month, compact = false, locale = "en-US", firs
                   >
                     <div>{day ?? ""}</div>
                     {day && isHoliday && !compact && <div className="mt-0.5 text-[9px] leading-tight truncate text-rose-600 dark:text-rose-300 print:text-[8px]">{hs![0].localName || hs![0].name}</div>}
+                    {day && evs && evs.length > 0 && <div className="mt-0.5 text-[9px] leading-tight truncate text-blue-600 dark:text-blue-300 print:text-[8px]">{evs[0]}</div>}
                   </div>
                 );
               })}

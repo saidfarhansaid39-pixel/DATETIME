@@ -1493,7 +1493,14 @@
     "histWeatherCondition": "Condition",
     "histWeatherChart": "Daily high and low temperatures",
     "histWeatherNote": "Historical weather comes from the Open-Meteo archive (ERA5 reanalysis) and may differ from local station measurements.",
-    "histWeatherBack": "Current forecast"
+    "histWeatherBack": "Current forecast",
+    "calEventTitle": "My events",
+    "calEventDate": "Event date",
+    "calEventName": "Event name",
+    "calEventAdd": "Add event",
+    "calEventEmpty": "No custom events yet.",
+    "calEventRemove": "Remove",
+    "calEventNote": "Your events stay in this browser only and are included when you print or save the calendar."
   },
   "infoPages": {
     "calendarMonths": {
