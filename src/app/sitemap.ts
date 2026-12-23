@@ -6,7 +6,6 @@ import { locales } from "@/i18n/locale-registry";
 import { isIndexableLocalePath } from "@/i18n/pilot-policy";
 
 const BASE_URL = "https://datetimefrom.com";
-const STABLE_DATE = new Date();
 const CHUNK_SIZE = 45000;
 
 function localeUrl(locale: string, path: string): string {
@@ -110,7 +109,6 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       if (!shouldIncludeInSitemap(locale, sp.path)) continue;
       entries.push({
         url: localeUrl(locale, sp.path),
-        lastModified: STABLE_DATE,
         changeFrequency: sp.priority === 1.0 ? "daily" as const : "weekly" as const,
         priority: sp.priority,
       });
@@ -121,7 +119,6 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
         url: localeUrl(locale, p),
-        lastModified: STABLE_DATE,
         changeFrequency: "hourly" as const,
         priority: 0.7,
       });
@@ -132,7 +129,6 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
         url: localeUrl(locale, p),
-        lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.6,
       });
@@ -143,7 +139,6 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
         url: localeUrl(locale, p),
-        lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.5,
       });
@@ -154,7 +149,6 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
         url: localeUrl(locale, p),
-        lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.5,
       });
@@ -165,7 +159,6 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
         url: localeUrl(locale, p),
-        lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.5,
       });
@@ -173,7 +166,6 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       const kp = `/keyboards/${lang.code}`;
       if (shouldIncludeInSitemap(locale, kp)) entries.push({
         url: localeUrl(locale, kp),
-        lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.4,
       });
@@ -184,7 +176,6 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
         url: localeUrl(locale, p),
-        lastModified: STABLE_DATE,
         changeFrequency: "yearly" as const,
         priority: 0.5,
       });
@@ -196,8 +187,7 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
         if (!shouldIncludeInSitemap(locale, p)) continue;
         entries.push({
           url: localeUrl(locale, p),
-          lastModified: STABLE_DATE,
-          changeFrequency: "yearly" as const,
+            changeFrequency: "yearly" as const,
           priority: 0.5,
         });
       }
@@ -228,7 +218,6 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
         url: localeUrl(locale, p),
-        lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.4,
       });
@@ -238,7 +227,6 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
         url: localeUrl(locale, p),
-        lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.4,
       });
@@ -252,7 +240,6 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
         url: localeUrl(locale, p),
-        lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.5,
       });
@@ -265,29 +252,29 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
   for (const locale of locales) {
     for (const slug of topSeoCities) {
       const wp = `/weather/${slug}`;
-      if (shouldIncludeInSitemap(locale, wp)) entries.push({ url: localeUrl(locale, wp), lastModified: STABLE_DATE, changeFrequency: "hourly" as const, priority: 0.6 });
+      if (shouldIncludeInSitemap(locale, wp)) entries.push({ url: localeUrl(locale, wp), changeFrequency: "hourly" as const, priority: 0.6 });
       const cp = `/current-time-in/${slug}`;
-      if (shouldIncludeInSitemap(locale, cp)) entries.push({ url: localeUrl(locale, cp), lastModified: STABLE_DATE, changeFrequency: "hourly" as const, priority: 0.6 });
+      if (shouldIncludeInSitemap(locale, cp)) entries.push({ url: localeUrl(locale, cp), changeFrequency: "hourly" as const, priority: 0.6 });
       const qp = `/what-time-is-it-in/${slug}`;
-      if (shouldIncludeInSitemap(locale, qp)) entries.push({ url: localeUrl(locale, qp), lastModified: STABLE_DATE, changeFrequency: "hourly" as const, priority: 0.5 });
+      if (shouldIncludeInSitemap(locale, qp)) entries.push({ url: localeUrl(locale, qp), changeFrequency: "hourly" as const, priority: 0.5 });
     }
     for (const slug of sunMoonCities) {
       for (const year of sunMoonYears) {
         const sp = `/sun/${slug}/${year}`;
-        if (shouldIncludeInSitemap(locale, sp)) entries.push({ url: localeUrl(locale, sp), lastModified: STABLE_DATE, changeFrequency: "yearly" as const, priority: 0.4 });
+        if (shouldIncludeInSitemap(locale, sp)) entries.push({ url: localeUrl(locale, sp), changeFrequency: "yearly" as const, priority: 0.4 });
         const mp = `/moon/${slug}/${year}`;
-        if (shouldIncludeInSitemap(locale, mp)) entries.push({ url: localeUrl(locale, mp), lastModified: STABLE_DATE, changeFrequency: "yearly" as const, priority: 0.4 });
+        if (shouldIncludeInSitemap(locale, mp)) entries.push({ url: localeUrl(locale, mp), changeFrequency: "yearly" as const, priority: 0.4 });
       }
     }
     for (const country of countries) {
       const slug = getCountrySlug(country);
       for (const p of [`/climate/${slug}`, `/geography/${slug}`, `/economy/${slug}`]) {
-        if (shouldIncludeInSitemap(locale, p)) entries.push({ url: localeUrl(locale, p), lastModified: STABLE_DATE, changeFrequency: "monthly" as const, priority: 0.4 });
+        if (shouldIncludeInSitemap(locale, p)) entries.push({ url: localeUrl(locale, p), changeFrequency: "monthly" as const, priority: 0.4 });
       }
     }
     for (const pair of cityPairs) {
       const p = `/distance/${pair.a}/${pair.b}`;
-      if (shouldIncludeInSitemap(locale, p)) entries.push({ url: localeUrl(locale, p), lastModified: STABLE_DATE, changeFrequency: "monthly" as const, priority: 0.4 });
+      if (shouldIncludeInSitemap(locale, p)) entries.push({ url: localeUrl(locale, p), changeFrequency: "monthly" as const, priority: 0.4 });
     }
   }
 
