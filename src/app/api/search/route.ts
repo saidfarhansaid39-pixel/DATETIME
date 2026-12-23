@@ -60,63 +60,35 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ results: entries, query: q, cached: "redis" }, { headers: cacheHeaders });
   }
 
-  let results: SearchEntry[];
+  let results: SearchEntry[] = [];
   try {
-    const rows = await prisma.$queryRawUnsafe<Record<string, unknown>[]>(
-      `SELECT se.*
-       FROM search_entry_fts
-       JOIN SearchEntry se ON se.rowid = search_entry_fts.rowid
-       WHERE search_entry_fts MATCH ?
-       ORDER BY search_entry_fts.rank
-       LIMIT ?`,
-      q,
-      limit * 2
-    );
-
-    results = rows.map((r) => ({
-      id: r.id as string,
-      entityType: r.entityType as string,
-      entityId: r.entityId as string,
-      name: r.name as string,
-      nameLocal: r.nameLocal as string | null,
-      context: r.context as string | null,
-      tags: r.tags as string,
-      rank: r.rank as number,
-      popularity: r.popularity as number,
-      metadata: r.metadata as string | null,
-      createdAt: new Date(r.createdAt as string),
-      updatedAt: new Date(r.updatedAt as string),
-    }));
-
-    if (results.length === 0) throw new Error("FTS5 empty, falling back");
-  } catch {
-    try {
-      const entries = await prisma.searchEntry.findMany({
-        where: {
-          OR: [
-            { name: { contains: q } },
-            { context: { contains: q } },
-            { tags: { contains: q } },
-          ],
-        },
-        orderBy: [
-          { rank: "desc" },
-          { popularity: "desc" },
+    const entries = await prisma.searchEntry.findMany({
+      where: {
+        OR: [
+          { name: { contains: q, mode: "insensitive" } },
+          { nameLocal: { contains: q, mode: "insensitive" } },
+          { context: { contains: q, mode: "insensitive" } },
+          { tags: { contains: q, mode: "insensitive" } },
         ],
-        take: limit * 2,
-      });
+      },
+      orderBy: [
+        { rank: "desc" },
+        { popularity: "desc" },
+      ],
+      take: limit * 2,
+    });
 
-      results = entries
-        .sort((a, b) => {
-          const aStarts = a.name.toLowerCase().startsWith(q.toLowerCase()) ? 0 : 1;
-          const bStarts = b.name.toLowerCase().startsWith(q.toLowerCase()) ? 0 : 1;
-          return aStarts - bStarts;
-        })
-        .slice(0, limit);
-    } catch (fallbackErr) {
-      console.error("Search fallback error:", fallbackErr);
-      return NextResponse.json({ results: [], query: q, cached: "error" }, { headers: cacheHeaders });
-    }
+    const qLower = q.toLowerCase();
+    results = entries
+      .sort((a, b) => {
+        const aStarts = a.name.toLowerCase().startsWith(qLower) ? 0 : 1;
+        const bStarts = b.name.toLowerCase().startsWith(qLower) ? 0 : 1;
+        return aStarts - bStarts;
+      })
+      .slice(0, limit);
+  } catch (err) {
+    console.error("Search error:", err);
+    return NextResponse.json({ results: [], query: q, cached: "error" }, { headers: cacheHeaders });
   }
 
   await searchCache.set(q, results);
