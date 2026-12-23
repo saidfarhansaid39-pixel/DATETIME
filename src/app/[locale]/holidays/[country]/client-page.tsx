@@ -26,6 +26,7 @@ export default function CountryHolidaysClient() {
   const params = useParams();
   const countryCode = params.country as string;
   const t = useTranslations("holidays");
+  const te = useTranslations("toolExtras");
 
   const country = countries.find((c) => c.code === countryCode.toUpperCase());
 
@@ -128,10 +129,10 @@ export default function CountryHolidaysClient() {
           />
         )}
 
-        {liveLoading && <p className="text-muted-foreground text-sm">Loading live holiday data...</p>}
+        {liveLoading && <p className="text-muted-foreground text-sm">{te("loadingLiveHolidayData")}</p>}
 
         {!liveLoading && filteredHolidays.length === 0 ? (
-          <p className="text-muted-foreground">No holidays found.</p>
+          <p className="text-muted-foreground">{te("noHolidaysFound")}</p>
         ) : (
           <div className="space-y-6">
             {liveHolidays && (

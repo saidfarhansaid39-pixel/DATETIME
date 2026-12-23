@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { getAlternates } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
+import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
 import { Card, CardContent, CardTitle, CardDescription } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { languages } from "@/lib/data";
@@ -11,7 +12,7 @@ import { languages } from "@/lib/data";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "keyboards" });
-  return { title: `${t("title")}`, description: "Virtual keyboards for different languages.", alternates: getAlternates(locale, "/keyboards") };
+  return { title: t("title"), description: t("description"), alternates: getAlternates(locale, "/keyboards") };
 }
 
 export default function KeyboardsPage() {
@@ -20,9 +21,10 @@ export default function KeyboardsPage() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+      <BreadcrumbJsonLd items={[{ label: commonT("nav.home"), href: "/" }, { label: commonT("nav.keyboards") }]} />
       <Breadcrumbs items={[{ label: commonT("nav.keyboards") }]} className="mb-6" />
       <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("title")}</h1>
-      <p className="text-lg text-muted-foreground mb-8">Virtual keyboards for different languages</p>
+      <p className="text-lg text-muted-foreground mb-8">{t("description")}</p>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {languages.map((lang) => (
           <Link key={lang.code} href={`/keyboards/${lang.code}`}>

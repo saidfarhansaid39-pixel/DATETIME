@@ -1,17 +1,19 @@
 import type { Metadata } from "next";
 import { getAlternates } from "@/lib/seo-helpers";
 import { languages } from "@/lib/data";
+import { getTranslations } from "next-intl/server";
 import MatrixNavigation from "@/components/mesh/MatrixNavigation";
 import LanguagesLanguageClient from "./client-page";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; language: string }> }): Promise<Metadata> {
   const { locale, language } = await params;
   const lang = languages.find(l => l.code === language);
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   return {
-    title: lang ? `${lang.name} (${lang.nativeName})` : `Language: ${language}`,
+    title: lang ? `${lang.name} (${lang.nativeName})` : `${te("language")}: ${language}`,
     description: lang
-      ? `Information about the ${lang.name} language. ${lang.speakers > 0 ? `Approximately ${(lang.speakers / 1e6).toFixed(0)} million speakers worldwide.` : ""} Direction: ${lang.direction === "rtl" ? "Right-to-left" : "Left-to-right"}.`
-      : `Language information and facts for code: ${language}.`,
+      ? `${te("languageInfoAbout", { name: lang.name })} ${lang.speakers > 0 ? te("approxSpeakers", { count: (lang.speakers / 1e6).toFixed(0) }) : ""} ${te("directionLabel")}: ${lang.direction === "rtl" ? te("rightToLeft") : te("leftToRight")}.`
+      : `${te("languageInfoCode", { code: language })}`,
     alternates: getAlternates(locale, `/languages/${language}`),
   };
 }

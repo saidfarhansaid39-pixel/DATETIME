@@ -9,15 +9,14 @@ import AstronomySunriseSunsetClient from "./client-page";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "astronomy" });
+  const title = t("sunriseSunset");
+  const description = t("sunriseSunsetDesc");
   return {
-    title: `Sunrise & Sunset Times \u2013 Golden Hour & Daylight Hours for Any City`,
-    description: "Exact sunrise and sunset times for any city and date, with golden hour, blue hour, twilight schedule, solar noon, and daylight duration calculations.",
+    title,
+    description,
     keywords: ["sunrise time today", "sunset time tonight", "golden hour calculator", "daylight hours", "twilight times", "sun calculator"],
-    openGraph: {
-      title: `Sunrise & Sunset Times \u2013 Golden Hour & Daylight Hours for Any City`,
-      description: "Calculate sunrise, sunset, and daylight hours for any city worldwide.",
-      type: "website",
-    },
+    openGraph: { title, description, type: "website" },
     alternates: getAlternates(locale, "/astronomy/sunrise-sunset"),
   };
 }
@@ -25,11 +24,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function SunriseSunsetPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "astronomy" });
+  const common = await getTranslations({ locale, namespace: "common" });
 
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "Sunrise & Sunset Calculator",
+    name: t("sunriseSunset"),
     url: `https://datetimefrom.com/${locale}/astronomy/sunrise-sunset`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
@@ -37,7 +37,7 @@ export default async function SunriseSunsetPage({ params }: { params: Promise<{ 
 
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: `/${locale}/astronomy` }, { label: t("sunriseSunset") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: `/${locale}/astronomy` }, { label: t("sunriseSunset") }]} />
       <JsonLd data={webAppSchema as Record<string, unknown>} />
       <h1 className="sr-only">{t("sunriseSunset")}</h1>
       <AstronomySunriseSunsetClient />

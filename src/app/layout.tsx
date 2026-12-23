@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getLocale } from "next-intl/server";
@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { organizationSchema, websiteSchema } from "@/lib/seo";
 import { JsonLd } from "@/components/shared/json-ld";
 import Script from "next/script";
+import { getDirection, getHtmlLang } from "@/i18n/locale-registry";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -75,8 +76,8 @@ export default async function RootLayout({
 
   return (
     <html
-      lang={locale}
-      dir={locale === "ar" ? "rtl" : "ltr"}
+      lang={getHtmlLang(locale)}
+      dir={getDirection(locale)}
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
       suppressHydrationWarning
     >

@@ -9,7 +9,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Link } from "@/i18n/navigation";
-import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
+import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "@/components/charts/lazy-recharts";
 
 const SYNODIC = 29.530588853;
 const J2000 = Date.UTC(2000, 0, 1, 12, 0, 0);
@@ -52,7 +52,8 @@ function extremeInWindow(date: Date, wantPerigee: boolean): Date {
 }
 
 export default function MoonDistanceClient() {
-  const t = useTranslations("common");
+  const t = useTranslations("toolExtras");
+  const commonT = useTranslations("common");
   const [date, setDate] = useState(() => new Date().toISOString().slice(0, 10));
   const [time, setTime] = useState(() => new Date().toISOString().slice(11, 16));
 
@@ -78,24 +79,21 @@ export default function MoonDistanceClient() {
   return (
     <ErrorBoundary type="astronomy">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-        <Breadcrumbs items={[{ label: t("nav.astronomy"), href: "/astronomy" }, { label: "Moon Distance" }]} className="mb-6" />
-        <h1 className="text-3xl sm:text-4xl font-bold mb-4">Moon Distance Calculator</h1>
-        <p className="text-lg text-muted-foreground mb-8 max-w-2xl">
-          How far is the Moon from Earth? Enter any date and time (UTC) to see the approximate distance,
-          lunar phase, and the nearest perigee and apogee.
-        </p>
+        <Breadcrumbs items={[{ label: commonT("nav.astronomy"), href: "/astronomy" }, { label: t("moonDistanceTitle") }]} className="mb-6" />
+        <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("moonDistanceTitle")}</h1>
+        <p className="text-lg text-muted-foreground mb-8 max-w-2xl">{t("moonDistanceIntro")}</p>
 
         <Card className="mb-8">
           <CardContent className="p-5 sm:p-6">
             <div className="flex flex-wrap items-end gap-3">
-              <label className="text-sm block">Date
+              <label className="text-sm block">{t("date")}
                 <Input type="date" value={date} onChange={(e) => setDate(e.target.value)} className="mt-1.5" />
               </label>
-              <label className="text-sm block">Time (UTC)
+              <label className="text-sm block">{t("timeUtc")}
                 <Input type="time" value={time} onChange={(e) => setTime(e.target.value)} className="mt-1.5" />
               </label>
               <Button variant="outline" onClick={() => { setDate(new Date().toISOString().slice(0, 10)); setTime(new Date().toISOString().slice(11, 16)); }}>
-                Now
+                {t("now")}
               </Button>
             </div>
           </CardContent>
@@ -104,21 +102,21 @@ export default function MoonDistanceClient() {
         {result && (
           <>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 mb-8">
-              <Card><CardContent className="p-5"><p className="text-xs text-muted-foreground">Distance from Earth</p><p className="text-2xl font-bold mt-1">{Math.round(result.km).toLocaleString()} km</p><p className="text-sm text-muted-foreground">{Math.round(result.miles).toLocaleString()} mi</p></CardContent></Card>
-              <Card><CardContent className="p-5"><p className="text-xs text-muted-foreground">Light travel time</p><p className="text-2xl font-bold mt-1">{result.lightSeconds.toFixed(2)} s</p><p className="text-sm text-muted-foreground">one way</p></CardContent></Card>
-              <Card><CardContent className="p-5"><p className="text-xs text-muted-foreground">Lunar phase</p><p className="text-xl font-bold mt-1">{result.phase.name}</p><p className="text-sm text-muted-foreground">{Math.round(result.phase.illumination * 100)}% illuminated</p></CardContent></Card>
-              <Card><CardContent className="p-5"><p className="text-xs text-muted-foreground">Orbital position</p><Badge className="mt-2">{result.km < 380000 ? "Near perigee" : result.km > 400000 ? "Near apogee" : "Between extremes"}</Badge></CardContent></Card>
+              <Card><CardContent className="p-5"><p className="text-xs text-muted-foreground">{t("distanceFromEarth")}</p><p className="text-2xl font-bold mt-1">{Math.round(result.km).toLocaleString()} km</p><p className="text-sm text-muted-foreground">{Math.round(result.miles).toLocaleString()} mi</p></CardContent></Card>
+              <Card><CardContent className="p-5"><p className="text-xs text-muted-foreground">{t("lightTravelTime")}</p><p className="text-2xl font-bold mt-1">{result.lightSeconds.toFixed(2)} s</p><p className="text-sm text-muted-foreground">{t("oneWay")}</p></CardContent></Card>
+              <Card><CardContent className="p-5"><p className="text-xs text-muted-foreground">{t("lunarPhase")}</p><p className="text-xl font-bold mt-1">{result.phase.name}</p><p className="text-sm text-muted-foreground">{Math.round(result.phase.illumination * 100)}% {t("illuminated")}</p></CardContent></Card>
+              <Card><CardContent className="p-5"><p className="text-xs text-muted-foreground">{t("orbitalPosition")}</p><Badge className="mt-2">{result.km < 380000 ? t("nearPerigee") : result.km > 400000 ? t("nearApogee") : t("betweenExtremes")}</Badge></CardContent></Card>
             </div>
 
             <Card className="mb-8">
               <CardContent className="p-5 sm:p-6">
-                <CardTitle className="text-lg mb-4">Distance over 31 days</CardTitle>
+                <CardTitle className="text-lg mb-4">{t("distanceOver31Days")}</CardTitle>
                 <ResponsiveContainer width="100%" height={280}>
                   <LineChart data={result.chart}>
                     <CartesianGrid strokeDasharray="3 3" />
                     <XAxis dataKey="day" tick={{ fontSize: 10 }} minTickGap={20} />
                     <YAxis domain={["dataMin - 1000", "dataMax + 1000"]} tick={{ fontSize: 10 }} tickFormatter={(v: number) => `${Math.round(v / 1000)}k`} />
-                    <Tooltip formatter={(v) => [`${Number(v).toLocaleString()} km`, "Distance"]} />
+                    <Tooltip formatter={(v: unknown) => [`${Number(v).toLocaleString()} km`, "Distance"]} />
                     <Line type="monotone" dataKey="km" stroke="#6366f1" strokeWidth={2} dot={false} />
                   </LineChart>
                 </ResponsiveContainer>
@@ -126,20 +124,16 @@ export default function MoonDistanceClient() {
             </Card>
 
             <div className="grid gap-4 sm:grid-cols-2 mb-8">
-              <Card><CardContent className="p-5"><p className="text-sm font-semibold">Nearest perigee (closest)</p><p className="text-lg mt-1">{result.perigee.toISOString().slice(0, 16).replace("T", " ")} UTC</p><p className="text-sm text-muted-foreground">{Math.round(moonDistance(result.perigee)).toLocaleString()} km</p></CardContent></Card>
-              <Card><CardContent className="p-5"><p className="text-sm font-semibold">Nearest apogee (farthest)</p><p className="text-lg mt-1">{result.apogee.toISOString().slice(0, 16).replace("T", " ")} UTC</p><p className="text-sm text-muted-foreground">{Math.round(moonDistance(result.apogee)).toLocaleString()} km</p></CardContent></Card>
+              <Card><CardContent className="p-5"><p className="text-sm font-semibold">{t("nearestPerigee")}</p><p className="text-lg mt-1">{result.perigee.toISOString().slice(0, 16).replace("T", " ")} UTC</p><p className="text-sm text-muted-foreground">{Math.round(moonDistance(result.perigee)).toLocaleString()} km</p></CardContent></Card>
+              <Card><CardContent className="p-5"><p className="text-sm font-semibold">{t("nearestApogee")}</p><p className="text-lg mt-1">{result.apogee.toISOString().slice(0, 16).replace("T", " ")} UTC</p><p className="text-sm text-muted-foreground">{Math.round(moonDistance(result.apogee)).toLocaleString()} km</p></CardContent></Card>
             </div>
           </>
         )}
 
         <Card>
           <CardContent className="p-5 sm:p-6">
-            <CardTitle className="text-lg mb-2">About this calculation</CardTitle>
-            <p className="text-sm text-muted-foreground leading-relaxed">
-              The Moon travels around Earth on an elliptical orbit, so its distance changes from about 356,500 km
-              at perigee to about 406,700 km at apogee. This tool uses a simplified mean-anomaly approximation,
-              which is accurate to within roughly a few hundred kilometres — useful for planning, not for spacecraft navigation.
-            </p>
+            <CardTitle className="text-lg mb-2">{t("aboutCalculation")}</CardTitle>
+            <p className="text-sm text-muted-foreground leading-relaxed">{t("moonDistanceAbout")}</p>
             <div className="flex flex-wrap gap-2 mt-4">
               <Link href="/astronomy/moon-phase" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent">Moon phase →</Link>
               <Link href="/astronomy/night-sky" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent">Night sky →</Link>

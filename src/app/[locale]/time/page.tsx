@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
@@ -20,6 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       type: "website",
     },
     alternates: getAlternates(locale, "/time"),
+    robots: getRobotsForLocalePath(locale, "/time"),
   };
 }
 
@@ -28,14 +29,14 @@ export default function TimePage() {
   const commonT = useTranslations("common");
   const cat = commonT("nav.time");
   const tools: ToolCardData[] = [
-    { id: "world-clock", title: t("worldClock"), description: t("worldClockDesc"), icon: "🕐", href: "/time/world-clock", category: cat },
+    { id: "world-clock", title: t("worldClock"), description: t("worldClockDesc"), icon: "🌍", href: "/time/world-clock", category: cat },
     { id: "timezone-converter", title: t("timezoneConverter"), description: t("timezoneConverterDesc"), icon: "🔄", href: "/time/timezone-converter", category: cat },
-    { id: "meeting-planner", title: t("meetingPlanner"), description: t("meetingPlannerDesc"), icon: "🤝", href: "/time/meeting-planner", category: cat },
-    { id: "time-difference", title: "Time Difference", description: "Compare local times between any two cities.", icon: "🌍", href: "/time/time-difference", category: cat },
-    { id: "personal-world-clock", title: "Personal World Clock", description: "Save your favorite cities in a personal clock.", icon: "🕐", href: "/time/personal-world-clock", category: cat },
-    { id: "event-announcer", title: "Event Time Announcer", description: "Show an event time in many cities at once.", icon: "📣", href: "/time/event-announcer", category: cat },
-    { id: "dst-changes", title: "DST Changes Worldwide", description: "See when clocks move forward and back.", icon: "🔁", href: "/time/dst-changes", category: cat },
-    { id: "utc", title: "UTC Time", description: "Current Coordinated Universal Time and Unix timestamp.", icon: "🌐", href: "/time/utc", category: cat },
+    { id: "meeting-planner", title: t("meetingPlanner"), description: t("meetingPlannerDesc"), icon: "📅", href: "/time/meeting-planner", category: cat },
+    { id: "time-difference", title: t("timeDifference"), description: t("timeDifferenceDesc"), icon: "↔️", href: "/time/time-difference", category: cat },
+    { id: "personal-world-clock", title: t("personalWorldClock"), description: t("personalWorldClockDesc"), icon: "⭐", href: "/time/personal-world-clock", category: cat },
+    { id: "event-announcer", title: t("eventAnnouncer"), description: t("eventAnnouncerDesc"), icon: "📣", href: "/time/event-announcer", category: cat },
+    { id: "dst-changes", title: t("dstChanges"), description: t("dstChangesDesc"), icon: "🕰️", href: "/time/dst-changes", category: cat },
+    { id: "utc", title: t("utcTime"), description: t("utcTimeDesc"), icon: "🌐", href: "/time/utc", category: cat },
   ];
 
   return (

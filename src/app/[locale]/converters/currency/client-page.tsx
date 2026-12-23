@@ -1,6 +1,6 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useState, useEffect, useMemo } from "react";
 import { ErrorBoundary } from "@/components/shared/error-boundary";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
@@ -8,8 +8,9 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer } from "recharts";
+import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer } from "@/components/charts/lazy-recharts";
 import { getCurrencyName, getCurrencySymbol } from "@/lib/currency-meta";
+import { getDefaultCurrency } from "@/lib/market-format";
 
 const DEFAULT_POPULAR_PAIRS: [string, string][] = [
   ["USD", "EUR"],
@@ -26,16 +27,26 @@ type RatesResponse = {
   updatedAt: string;
 };
 
-export default function ConvertersCurrencyClient() {
+type Props = {
+  initialRates: Record<string, number>;
+  initialCodes: string[];
+  initialUpdatedAt: string;
+};
+
+export default function ConvertersCurrencyClient({ initialRates, initialCodes, initialUpdatedAt }: Props) {
   const t = useTranslations("converters");
   const commonT = useTranslations("common");
-  const [fromCurrency, setFromCurrency] = useState("USD");
-  const [toCurrency, setToCurrency] = useState("EUR");
+  const locale = useLocale();
+  const marketCurrency = getDefaultCurrency(locale);
+  const defaultFrom = initialCodes.includes(marketCurrency) ? marketCurrency : (initialCodes.includes("USD") ? "USD" : (initialCodes[0] ?? "USD"));
+  const defaultTo = initialCodes.includes(defaultFrom === "USD" ? "EUR" : "USD") ? (defaultFrom === "USD" ? "EUR" : "USD") : (initialCodes.find((c) => c !== defaultFrom) ?? "EUR");
+  const [fromCurrency, setFromCurrency] = useState(defaultFrom);
+  const [toCurrency, setToCurrency] = useState(defaultTo);
   const [amount, setAmount] = useState("100");
-  const [rates, setRates] = useState<Record<string, number> | null>(null);
-  const [currencyCodes, setCurrencyCodes] = useState<string[]>(["USD", "EUR"]);
-  const [loading, setLoading] = useState(true);
-  const [lastUpdate, setLastUpdate] = useState<string | null>(null);
+  const [rates, setRates] = useState<Record<string, number> | null>(initialRates);
+  const [currencyCodes, setCurrencyCodes] = useState<string[]>(initialCodes);
+  const [loading, setLoading] = useState(false);
+  const [lastUpdate, setLastUpdate] = useState<string | null>(initialUpdatedAt);
 
   useEffect(() => {
     let cancelled = false;
@@ -118,7 +129,7 @@ export default function ConvertersCurrencyClient() {
     <ErrorBoundary type="converter">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
         <Breadcrumbs items={[{ label: commonT("nav.converters"), href: "/converters" }, { label: t("currency") }]} className="mb-6" />
-        <p className="text-lg text-muted-foreground mb-8">Convert currencies</p>
+        <p className="text-lg text-muted-foreground mb-8">{t("convertCurrencies")}</p>
 
         <Card>
           <CardContent className="space-y-5 p-4 sm:space-y-6 sm:p-8">

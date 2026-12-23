@@ -11,12 +11,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "converters" });
   return {
-    title: `${t("temperature")}`,
-    description: "Convert between Celsius, Fahrenheit, Kelvin, and more temperature scales.",
+    title: t("temperature"),
+    description: t("temperatureDesc"),
     keywords: ["temperature converter", "celsius to fahrenheit", "fahrenheit to celsius", "kelvin converter", "temperature conversion"],
     openGraph: {
-      title: `${t("temperature")}`,
-      description: "Convert between Celsius, Fahrenheit, Kelvin, and more temperature scales.",
+      title: t("temperature"),
+      description: t("temperatureDesc"),
       type: "website",
     },
     alternates: getAlternates(locale, "/converters/temperature"),
@@ -26,11 +26,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function TemperaturePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "converters" });
+  const common = await getTranslations({ locale, namespace: "common" });
 
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "Temperature Converter",
+    name: t("temperature"),
     url: `https://datetimefrom.com/${locale}/converters/temperature`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
@@ -38,7 +39,7 @@ export default async function TemperaturePage({ params }: { params: Promise<{ lo
 
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: `/${locale}/converters` }, { label: t("temperature") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: `/${locale}/converters` }, { label: t("temperature") }]} />
       <JsonLd data={webAppSchema as Record<string, unknown>} />
       <h1 className="sr-only">{t("temperature")}</h1>
       <ConvertersTemperatureClient />

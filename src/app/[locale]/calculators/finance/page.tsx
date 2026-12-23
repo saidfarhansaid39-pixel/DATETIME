@@ -12,11 +12,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const t = await getTranslations({ locale, namespace: "calculators" });
   return {
     title: `${t("finance")}`,
-    description: "Free online finance calculators. Loan calculator, tip calculator, mortgage calculator, and more.",
+    description: t("financeDesc"),
     keywords: ["finance calculator", "loan calculator", "tip calculator", "mortgage calculator", "financial tools"],
     openGraph: {
       title: `${t("finance")}`,
-      description: "Free online finance calculators for loans, tips, mortgages, and investments.",
+      description: t("financeDesc"),
       type: "website",
     },
     alternates: getAlternates(locale, "/calculators/finance"),
@@ -26,11 +26,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function FinancePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "calculators" });
+  const common = await getTranslations({ locale, namespace: "common" });
 
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "Finance Calculators",
+    name: t("finance"),
     url: `https://datetimefrom.com/${locale}/calculators/finance`,
     applicationCategory: "FinanceApplication",
     operatingSystem: "All",
@@ -38,7 +39,7 @@ export default async function FinancePage({ params }: { params: Promise<{ locale
 
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: `/${locale}/calculators` }, { label: t("finance") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: `/${locale}/calculators` }, { label: t("finance") }]} />
       <JsonLd data={webAppSchema as Record<string, unknown>} />
       <h1 className="sr-only">{t("finance")}</h1>
       <CalculatorsFinanceClient />

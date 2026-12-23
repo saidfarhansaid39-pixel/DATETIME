@@ -1,55 +1,48 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
+import { Suspense } from "react";
 import { getAlternates } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
-import { JsonLd } from "@/components/shared/json-ld";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
-import MatrixNavigation from "@/components/mesh/MatrixNavigation";
-import { ToolContent } from "@/components/seo/tool-content";
 import TimeMeetingPlannerClient from "./client-page";
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+type Props = {
+  params: Promise<{ locale: string }>;
+  searchParams?: Promise<Record<string, string | string[] | undefined>>;
+};
+
+export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const { locale } = await params;
+  const sp = (await searchParams) || {};
+  const hasPlan = Boolean(sp.plan);
   const t = await getTranslations({ locale, namespace: "time" });
+  const x = await getTranslations({ locale, namespace: "toolExtras" });
+  const title = `${t("meetingPlanner")} - ${t("meetingPlannerDesc")}`;
+  const description = x("meetingPlannerLead");
   return {
-    title: `${t("meetingPlanner")}`,
-    description: "Plan meetings across different time zones. Find the best time for international conference calls.",
-    keywords: ["meeting planner", "meeting time", "cross timezone meeting", "conference call planner", "world clock meeting"],
-    openGraph: {
-      title: `${t("meetingPlanner")}`,
-      description: "Plan meetings across different time zones.",
-      type: "website",
-    },
+    title,
+    description,
     alternates: getAlternates(locale, "/time/meeting-planner"),
+    robots: hasPlan ? { index: false, follow: true } : undefined,
+    openGraph: { title, description, type: "website" },
   };
 }
 
-export default async function MeetingPlannerPage({ params }: { params: Promise<{ locale: string }> }) {
+export default async function TimeMeetingPlannerPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
+  const common = await getTranslations({ locale, namespace: "common" });
   const t = await getTranslations({ locale, namespace: "time" });
-
-  const webAppSchema = {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    name: "Meeting Planner",
-    url: `https://datetimefrom.com/${locale}/time/meeting-planner`,
-    applicationCategory: "UtilityApplication",
-    operatingSystem: "All",
-  };
-
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: `/${locale}/time` }, { label: t("meetingPlanner") }]} />
-      <JsonLd data={webAppSchema as Record<string, unknown>} />
-      <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("meetingPlanner")}</h1>
-      <TimeMeetingPlannerClient />
-      <ToolContent locale={locale} ns="time" toolKey="meetingPlanner" />
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
-        <MatrixNavigation
-          locale={locale}
-          tool="meeting-planner"
-          currentPath={`/${locale}/time/meeting-planner`}
-        />
-      </div>
+      <BreadcrumbJsonLd
+        items={[
+          { label: common("nav.home"), href: "/" },
+          { label: common("nav.time"), href: "/time" },
+          { label: t("meetingPlanner") },
+        ]}
+      />
+      <Suspense>
+        <TimeMeetingPlannerClient />
+      </Suspense>
     </>
   );
 }

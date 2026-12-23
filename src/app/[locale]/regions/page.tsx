@@ -13,13 +13,14 @@ export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "regions" });
   return {
-    title: "Regions",
-    description: "Browse all regions and their cities by country worldwide.",
+    title: t("title"),
+    description: t("description"),
     keywords: ["world regions", "regions by country", "administrative regions", "country regions", "world subdivisions"],
     openGraph: {
-      title: "Regions",
-      description: "Browse all regions and their cities by country worldwide.",
+      title: t("title"),
+      description: t("description"),
       type: "website",
     },
     alternates: getAlternates(locale, "/regions"),
@@ -29,10 +30,16 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function RegionsIndexPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations("regions");
+  const common = await getTranslations({ locale, namespace: "common" });
 
-  const regions = await prisma.region.findMany({
-    orderBy: [{ countryCode: "asc" }, { name: "asc" }],
-  });
+  let regions: { id: string; code: string; name: string; countryCode: string }[] = [];
+  try {
+    regions = await prisma.region.findMany({
+      orderBy: [{ countryCode: "asc" }, { name: "asc" }],
+    });
+  } catch {
+    regions = [];
+  }
 
   const grouped = regions.reduce<Record<string, typeof regions>>((acc, r) => {
     if (!acc[r.countryCode]) acc[r.countryCode] = [];
@@ -48,7 +55,7 @@ export default async function RegionsIndexPage({ params }: { params: Promise<{ l
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title") }]} />
       <Breadcrumbs items={[{ label: t("title") }]} className="mb-6" />
       <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("title")}</h1>
       <p className="text-lg text-muted-foreground mb-8">

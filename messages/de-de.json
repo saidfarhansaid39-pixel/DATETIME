@@ -1,0 +1,2557 @@
+{
+  "common": {
+    "siteName": "datetimefrom.com",
+    "tagline": "Zeit, Datum und Umrechnungstools der Weltklasse",
+    "search": "Suchen",
+    "nav": {
+      "home": "Startseite",
+      "time": "Zeit",
+      "date": "Datum",
+      "calendar": "Kalender",
+      "calculators": "Rechner",
+      "converters": "Umrechner",
+      "holidays": "Feiertage",
+      "astronomy": "Astronomie",
+      "weather": "Wetter",
+      "languages": "Sprachen",
+      "keyboards": "Tastaturen",
+      "tools": "Werkzeuge",
+      "timers": "Timer",
+      "widgets": "Widgets",
+      "more": "Mehr",
+      "countries": "Länder",
+      "cities": "Städte",
+      "timezones": "Zeitzonen",
+      "compare": "Vergleichen",
+      "guides": "Leitfäden",
+      "apiDocs": "API-Dokumentation"
+    },
+    "footer": {
+      "about": "Über uns",
+      "privacy": "Datenschutz",
+      "terms": "Nutzungsbedingungen",
+      "contact": "Kontakt",
+      "copyright": "© 2026 datetimefrom.com. Alle Rechte vorbehalten.",
+      "description": "datetimefrom.com – erstklassige Dienstprogramme für Uhrzeit, Datum, Berechnungen und mehr.",
+      "tools": "Werkzeuge",
+      "resources": "Ressourcen",
+      "legal": "Rechtliches",
+      "rights": "Alle Rechte vorbehalten."
+    },
+    "time": {
+      "worldClock": "Weltzeituhr",
+      "timezoneConverter": "Zeitzonen-Umrechner",
+      "meetingPlanner": "Meeting-Planer"
+    },
+    "date": {
+      "durationCalculator": "Dauer-Rechner",
+      "ageCalculator": "Altersrechner",
+      "businessDays": "Arbeitstage"
+    },
+    "converters": {
+      "unit": "Einheitenumrechner",
+      "currency": "Währungsrechner",
+      "temperature": "Temperaturumrechner"
+    },
+    "subCategories": {
+      "finance": "Finanzen",
+      "health": "Gesundheit",
+      "math": "Mathematik",
+      "education": "Bildung"
+    },
+    "quickLinks": "Schnellzugriff",
+    "toolContent": {
+      "headingAbout": "?ber dieses Tool",
+      "headingHowTo": "So verwenden Sie es",
+      "headingFeatures": "Funktionen",
+      "faqHeading": "Häufig gestellte Fragen",
+      "relatedHeading": "Verwandte Tools"
+    },
+    "searchRecent": "Letzte Suchen",
+    "searchNoResults": "Keine Ergebnisse für \"{query}\"",
+    "close": "Schließen",
+    "openMenu": "Men? ?ffnen",
+    "closeMenu": "Menü schließen",
+    "language": "Sprache",
+    "home": "Startseite",
+    "searchPlaceholder": "Stadt, Land, Zeitzone oder Tool suchen...",
+    "darkMode": "Dunkelmodus",
+    "lightMode": "Hellmodus",
+    "menu": "Menü",
+    "loading": "Wird geladen...",
+    "error": "Etwas ist schiefgelaufen",
+    "retry": "Erneut versuchen",
+    "backToHome": "Zurück zur Startseite",
+    "viewAll": "Alle anzeigen",
+    "learnMore": "Mehr erfahren",
+    "getStarted": "Loslegen",
+    "popular": "Beliebt",
+    "trending": "Trend",
+    "new": "Neu",
+    "related": "Verwandte Tools",
+    "share": "Teilen",
+    "copy": "Kopieren",
+    "copied": "Kopiert!",
+    "notFoundTitle": "Seite nicht gefunden",
+    "notFoundDesc": "Die gesuchte Seite existiert nicht.",
+    "goHome": "Zur Startseite",
+    "errorTitle": "Etwas ist schiefgelaufen",
+    "errorDesc": "Beim Laden dieser Seite ist ein unerwarteter Fehler aufgetreten.",
+    "tryAgain": "Erneut versuchen",
+    "oops": "Hoppla",
+    "toggleTheme": "Design wechseln",
+    "breadcrumb": "Brotkrumen",
+    "days": "Days"
+  },
+  "home": {
+    "heroTitle": "Die weltweit besten Tools für Zeit, Datum und Umrechnung",
+    "heroDescription": "Weltklasse-Tools für Zeit, Datum, Wetter, Feiertage und Umrechnungen — für Deutschland und weltweit.",
+    "popularTools": "Beliebte Tools",
+    "trendingCalculators": "Beliebte Rechner",
+    "exploreCountries": "Länder entdecken",
+    "exploreLanguages": "Sprachen entdecken",
+    "exploreCities": "Städte entdecken",
+    "viewAll": "Alle anzeigen",
+    "guidesTitle": "Leitfäden & Referenzen",
+    "guidesDescription": "Wichtige Themen zu Zeit, Datum und Kalender verstehen.",
+    "guideTimezonesTitle": "Zeitzonen verstehen",
+    "guideTimezonesDesc": "Wie UTC-Offsets und Zeitzonen funktionieren",
+    "guideDstTitle": "Sommerzeit erklärt",
+    "guideDstDesc": "Warum sich die Uhren ändern und wie es funktioniert",
+    "guideHolidaysTitle": "Heutige Feiertage weltweit",
+    "guideHolidaysDesc": "Welche Feiertage werden heute gefeiert?"
+  },
+  "time": {
+    "title": "Zeit-Tools",
+    "description": "Weltuhr, Zeitzonen-Umrechner, Meeting-Planer und mehr.",
+    "introTitle": "Warum unsere Zeit-Tools nutzen?",
+    "introContent": "Unsere Zeittools helfen Ihnen, weltweit in Verbindung zu bleiben. Egal, ob Sie die aktuelle Uhrzeit in einer anderen Stadt überprüfen, zwischen Zeitzonen umrechnen oder Besprechungen mit internationalen Kollegen planen müssen, unsere Suite von Zeitdienstprogrammen liefert genaue Echtzeitinformationen. Alle Tools sind kostenlos, reaktionsschnell und funktionieren auf jedem Gerät.",
+    "worldClock": "Weltuhr",
+    "worldClockDesc": "Aktuelle Uhrzeit in Städten weltweit",
+    "timezoneConverter": "Zeitzonen-Umrechner",
+    "timezoneConverterDesc": "Zeit zwischen Zeitzonen umrechnen",
+    "meetingPlanner": "Meeting-Planer",
+    "meetingPlannerDesc": "Die beste Zeit für globale Meetings finden",
+    "worldClockAbout": "Die Weltzeituhr zeigt die aktuelle Ortszeit für Städte in allen Zeitzonen weltweit an. Unabhängig davon, ob Sie die Uhrzeit in Tokio, London, New York oder Sydney überprüfen müssen, bietet unser Tool genaue Echtzeitinformationen, einschließlich UTC-Offsets und Sommerzeitstatus. Bleiben Sie weltweit in Verbindung, indem Sie überall die genaue Uhrzeit kennen.",
+    "worldClockHowTo": [
+      "Search for any city using the search bar or browse by region.",
+      "View current local time with seconds, date, and timezone info.",
+      "Check DST status and UTC offset for each city.",
+      "Click a city for detailed time information and additional data.",
+      "Bookmark frequently viewed cities for quick access."
+    ],
+    "worldClockFeatures": [
+      "Real-time local time display with automatic updates",
+      "Searchable database of thousands of cities worldwide",
+      "DST-aware: automatically adjusts for daylight saving changes",
+      "12-hour and 24-hour format support",
+      "Works on desktop, tablet, and mobile devices"
+    ],
+    "worldClockFAQ1Q": "Was ist eine Weltuhr?",
+    "worldClockFAQ1A": "Eine Weltzeituhr zeigt die aktuelle Ortszeit für Städte in verschiedenen Zeitzonen weltweit an. Unsere Weltzeituhr bietet Echtzeitinformationen für Tausende von Städten und zeigt auf einen Blick Datum, Uhrzeit, UTC-Offset und Sommerzeitstatus an.",
+    "worldClockFAQ2Q": "Berücksichtigt die Weltzeituhr die Sommerzeit?",
+    "worldClockFAQ2A": "Ja, unsere Weltzeituhr berücksichtigt automatisch Sommerzeitänderungen. Es verfolgt das Start- und Enddatum der Sommerzeit für jede Region und passt die angezeigte Zeit entsprechend an, um sicherzustellen, dass Sie immer die richtige Ortszeit sehen.",
+    "worldClockFAQ3Q": "Wie genau ist die Weltuhr?",
+    "worldClockFAQ3A": "Die Weltzeituhr bietet eine sekundengenaue Echtzeitgenauigkeit. Die Zeiten werden mit Systemzeitquellen synchronisiert und automatisch aktualisiert, um etwaige Änderungen der Zeitzonenregeln oder Sommerzeitübergänge widerzuspiegeln.",
+    "worldClockFAQ4Q": "Kann ich mehrere Städte gleichzeitig sehen?",
+    "worldClockFAQ4A": "Ja, Sie können nach mehreren Städten suchen und diese zu Ihrer benutzerdefinierten Liste hinzufügen. Auf diese Weise können Sie die aktuelle Uhrzeit an mehreren Standorten gleichzeitig anzeigen und so die Zeiten in verschiedenen Regionen problemlos vergleichen.",
+    "timezoneConverterAbout": "Der Zeitzonenkonverter rechnet die Zeit zwischen verschiedenen Zeitzonen weltweit sofort um. Dieses Tool eignet sich perfekt für die Planung internationaler Anrufe, die Reiseplanung oder die Koordination mit Remote-Teams und beseitigt Zeitzonenverwirrungen. Wählen Sie einfach Ihre Quell- und Zielzeitzone aus, um genaue Konvertierungsergebnisse mit automatisch angewendeten DST-Anpassungen zu erhalten.",
+    "timezoneConverterHowTo": [
+      "Select your source timezone from the dropdown or search by city.",
+      "Enter the date and time you want to convert.",
+      "Choose the target timezone for conversion.",
+      "View the converted result with DST adjustments included.",
+      "Add multiple time zones to compare times side by side."
+    ],
+    "timezoneConverterFeatures": [
+      "Accurate time conversion between any two time zones",
+      "DST-aware: automatically adjusts for daylight saving time",
+      "Search by city name, country, or timezone abbreviation",
+      "Compare multiple time zones simultaneously",
+      "Instant results with no page reload needed"
+    ],
+    "timezoneConverterFAQ1Q": "Was ist ein Zeitzonen-Umrechner?",
+    "timezoneConverterFAQ1A": "Mit einem Zeitzonenkonverter können Sie eine bestimmte Zeit von einer Zeitzone in eine andere umrechnen. Unser Tool berechnet sofort die entsprechende Zeit in jeder Zielzeitzone und berücksichtigt dabei UTC-Offsets und Sommerzeitanpassungen.",
+    "timezoneConverterFAQ2Q": "Bewältigt der Zeitzonenkonverter die Sommerzeit?",
+    "timezoneConverterFAQ2A": "Absolut. Unser Konverter wendet automatisch Sommerzeitanpassungen basierend auf dem Datum und den DST-Regeln der jeweiligen Region an und gewährleistet so das ganze Jahr über genaue Umrechnungen.",
+    "timezoneConverterFAQ3Q": "Kann ich mehrere Zeitzonen gleichzeitig vergleichen?",
+    "timezoneConverterFAQ3A": "Ja, Sie können mehrere Zielzeitzonen hinzufügen, um eine einzelne Quellzeit gleichzeitig über mehrere Zonen hinweg zu vergleichen. Dies ist besonders nützlich für die Koordination zwischen verteilten Teams.",
+    "timezoneConverterFAQ4Q": "Ist der Zeitzonen-Umrechner genau?",
+    "timezoneConverterFAQ4A": "Ja, unser Konverter verwendet aktuelle Zeitzonendatenbanken und Sommerzeitregeln, um präzise Konvertierungen bereitzustellen. Die Ergebnisse spiegeln reale Offsets einschließlich etwaiger saisonaler Veränderungen wider.",
+    "meetingPlannerAbout": "Der Besprechungsplaner hilft Ihnen, Besprechungen über mehrere Zeitzonen hinweg zu planen, indem er sich überschneidende Geschäftszeiten findet. Dieses Tool ist ideal für Remote-Teams, internationale Telefonkonferenzen und Webinare und zeigt an, wann alle Teilnehmer an verschiedenen Standorten verfügbar sind. Wählen Sie Städte oder Zeitzonen aus und sehen Sie sofort die besten Besprechungszeiten.",
+    "meetingPlannerHowTo": [
+      "Add meeting participants by selecting their city or timezone.",
+      "View the interactive grid showing working hours across time zones.",
+      "Identify overlapping business hours when everyone is available.",
+      "Click any time slot to select and share it with your team.",
+      "Generate a shareable link for team coordination."
+    ],
+    "meetingPlannerFeatures": [
+      "Find overlapping hours across any number of time zones",
+      "Visual time grid for quick availability comparison",
+      "Supports all major time zones and world cities",
+      "DST-aware: automatically adjusts for seasonal changes",
+      "Shareable meeting time links for team coordination"
+    ],
+    "meetingPlannerFAQ1Q": "Was ist ein Meeting-Planer?",
+    "meetingPlannerFAQ1A": "Ein Besprechungsplaner hilft Ihnen, den besten Zeitpunkt für eine Besprechung zu finden, wenn sich die Teilnehmer in unterschiedlichen Zeitzonen befinden. Es visualisiert die Arbeitszeiten aller Teilnehmer in einem Raster, um überlappende Verfügbarkeiten aufzuzeigen.",
+    "meetingPlannerFAQ2Q": "Wie findet der Meeting-Planer ?berschneidungen?",
+    "meetingPlannerFAQ2A": "Der Planer erstellt ein farbcodiertes Zeitraster, das die örtlichen Geschäftszeiten jedes Teilnehmers anzeigt. Es hebt die Zeitfenster hervor, in denen alle oder die meisten Teilnehmer gleichzeitig verfügbar sind, und erleichtert so die Auswahl des optimalen Besprechungszeitpunkts.",
+    "meetingPlannerFAQ3Q": "Kann ich Meeting-Zeiten speichern oder teilen?",
+    "meetingPlannerFAQ3A": "Ja, Sie können für jede ausgewählte Besprechungszeit einen gemeinsam nutzbaren Link generieren. Dieser Link behält die Zeitzoneninformationen bei, sodass den Empfängern die Besprechungszeit in ihrer eigenen Ortszeit angezeigt wird.",
+    "meetingPlannerFAQ4Q": "Übernimmt der Besprechungsplaner die Arbeitszeiten?",
+    "meetingPlannerFAQ4A": "Ja, Sie können die Geschäftszeiten für jeden Teilnehmer individuell an seinen Arbeitsplan anpassen. Der Planer verwendet diese benutzerdefinierten Stunden, um die besten überlappenden Fenster für Ihr Meeting zu finden.",
+    "fromLabel": "From",
+    "toLabel": "To",
+    "dateLabel": "Date",
+    "timeLabel": "Time",
+    "swapLabel": "Zeitzonen tauschen",
+    "subtitle": "Weltuhren, Zeitzonenumrechner und mehr",
+    "timeDifference": "Zeitunterschied",
+    "timeDifferenceDesc": "Zeitunterschied zwischen zwei Städten berechnen",
+    "utc": "UTC-Zeit",
+    "utcDesc": "Aktuelle koordinierte Weltzeit",
+    "personalWorldClock": "Persönliche Weltuhr",
+    "personalWorldClockDesc": "Speichern Sie Ihre Lieblingsstädte in einer persönlichen Uhr.",
+    "eventAnnouncer": "Event-Zeitansager",
+    "eventAnnouncerDesc": "Zeigen Sie eine Eventzeit in vielen Städten gleichzeitig an.",
+    "dstChanges": "Sommerzeitänderungen weltweit",
+    "dstChangesDesc": "Sehen Sie, wann Uhren vor- oder zurückgestellt werden.",
+    "utcTime": "UTC-Zeit",
+    "utcTimeDesc": "Aktuelle koordinierte Weltzeit und Unix-Zeitstempel."
+  },
+  "date": {
+    "title": "Datumstools",
+    "description": "Datumsdauer, Altersrechner, Arbeitstage und mehr.",
+    "introTitle": "Planen und kalkulieren Sie präzise",
+    "introContent": "Mit unseren Datumstools können Sie ganz einfach die Zeit zwischen Daten messen, das genaue Alter berechnen und Geschäftstage für die Projektplanung ermitteln. Ob Sie Meilensteine ​​verfolgen, Verträge vorbereiten oder einfach nur neugierig sind, diese Rechner liefern sofort genaue Ergebnisse.",
+    "durationCalculator": "Datumsdauer-Rechner",
+    "durationCalculatorDesc": "Berechnen Sie die genaue Dauer zwischen Daten",
+    "ageCalculator": "Altersrechner",
+    "ageCalculatorDesc": "Berechnen Sie das genaue Alter in Jahren, Monaten und Tagen",
+    "businessDays": "Arbeitstage-Rechner",
+    "businessDaysDesc": "Berechnen Sie Arbeitstage zwischen Daten",
+    "durationCalculatorAbout": "Der Datumsdauerrechner berechnet präzise die Zeit zwischen zwei beliebigen Daten. Ganz gleich, ob Sie den Zeitplan eines Projekts verfolgen, bis zu einem Ereignis herunterzählen oder Ihr Alter in Tagen berechnen, dieses Tool liefert Ergebnisse in Jahren, Monaten, Tagen, Stunden, Minuten und Sekunden. Perfekt für Planung, historische Analyse und Neugier.",
+    "durationCalculatorHowTo": [
+      "Select the start date using the date picker.",
+      "Select the end date you want to measure to.",
+      "Click Calculate to see the exact duration between the two dates.",
+      "View results broken down by years, months, days, hours, minutes, and seconds.",
+      "Use the preset options for common date ranges."
+    ],
+    "durationCalculatorFeatures": [
+      "Precise calculation down to the second",
+      "Results displayed in multiple time units",
+      "Intuitive date picker interface",
+      "Preset date ranges for common calculations",
+      "Works with past, present, and future dates"
+    ],
+    "durationCalculatorFAQ1Q": "Was ist eine Datumsdauer?",
+    "durationCalculatorFAQ1A": "Die Datumsdauer ist die Zeitspanne zwischen zwei Daten, gemessen in Jahren, Monaten, Tagen, Stunden, Minuten und Sekunden. Unser Rechner liefert eine genaue Aufschlüsselung des Intervalls in mehrere Einheiten auf einmal.",
+    "durationCalculatorFAQ2Q": "Kann ich die Dauer in verschiedenen Einheiten berechnen?",
+    "durationCalculatorFAQ2A": "Ja, der Rechner zeigt automatisch die Dauer in Jahren, Monaten, Wochen, Tagen, Stunden, Minuten und Sekunden gleichzeitig an, sodass Sie ein vollständiges Bild der Zeitspanne erhalten.",
+    "durationCalculatorFAQ3Q": "Beinhaltet die Dauer sowohl das Start- als auch das Enddatum?",
+    "durationCalculatorFAQ3A": "Standardmäßig misst der Rechner die genaue Zeit, die zwischen den beiden Daten verstrichen ist. Sie können je nach Ihren spezifischen Anforderungen wählen, ob Sie das Enddatum einschließen oder ausschließen möchten.",
+    "durationCalculatorFAQ4Q": "Kann ich vergangene Daten verwenden?",
+    "durationCalculatorFAQ4A": "Absolut. Der Rechner funktioniert mit beliebigen Daten in der Vergangenheit, Gegenwart oder Zukunft und eignet sich daher zum Zählen der Zeit seit historischen Ereignissen oder für die Vorausplanung.",
+    "ageCalculatorAbout": "Der Altersrechner berechnet Ihr genaues Alter in Jahren, Monaten, Tagen, Stunden, Minuten und Sekunden basierend auf Ihrem Geburtsdatum. Außerdem werden die Anzahl der Tage bis zu Ihrem nächsten Geburtstag, Ihr Geburtstag in der Woche und interessante Fakten über Ihr Alter angezeigt. Ein schnelles und genaues Tool für alle, die ihr genaues Alter wissen möchten.",
+    "ageCalculatorHowTo": [
+      "Enter your date of birth using the date picker.",
+      "Optionally set a reference date (defaults to today).",
+      "Click Calculate to compute your exact age.",
+      "View your age in years, months, days, hours, and minutes.",
+      "Check how many days until your next birthday."
+    ],
+    "ageCalculatorFeatures": [
+      "Calculates age down to the second",
+      "Shows days until next birthday",
+      "Displays birth day of the week",
+      "Custom reference date support",
+      "Instant results as you type"
+    ],
+    "ageCalculatorFAQ1Q": "Wie funktioniert die Altersberechnung?",
+    "ageCalculatorFAQ1A": "Der Altersrechner berechnet Ihr genaues Alter, indem er Ihr Geburtsdatum von einem Referenzdatum (normalerweise heute) abzieht. Er ermittelt die genaue Anzahl an Jahren, Monaten, Tagen, Stunden und Minuten, die Sie gelebt haben.",
+    "ageCalculatorFAQ2Q": "Welche Einheiten zeigt der Altersrechner an?",
+    "ageCalculatorFAQ2A": "Der Rechner zeigt Ihr Alter in Jahren, Monaten, Tagen, Stunden, Minuten und Sekunden an. Außerdem wird angezeigt, wie viele Tage bis zu Ihrem nächsten Geburtstag verbleiben und an welchem ​​Wochentag Sie geboren wurden.",
+    "ageCalculatorFAQ3Q": "Kann ich das Alter zu einem bestimmten Datum berechnen?",
+    "ageCalculatorFAQ3A": "Ja, Sie können ein benutzerdefiniertes Referenzdatum festlegen, anstatt das heutige Datum zu verwenden. Dies ist nützlich, um zu berechnen, wie alt Sie an einem zukünftigen Datum sein werden oder wie alt Sie an einem vergangenen Datum waren.",
+    "ageCalculatorFAQ4Q": "Berücksichtigt der Altersrechner Schaltjahre?",
+    "ageCalculatorFAQ4A": "Ja, Schaltjahre werden bei der Berechnung vollständig berücksichtigt. Der Algorithmus verarbeitet die Geburtstage am 29. Februar und den zusätzlichen Tag in Schaltjahren korrekt, um präzise Ergebnisse zu gewährleisten.",
+    "businessDaysAbout": "Der Geschäftstagerechner zählt die Anzahl der Arbeitstage zwischen zwei Daten, Wochenenden ausgenommen und optional Feiertage ausgenommen. Unverzichtbar für Projektplanung, Vertragszeitpläne, Versandschätzungen und Personalberechnungen. Ermitteln Sie schnell, wie viele Werktage für eine bestimmte Frist verbleiben.",
+    "businessDaysHowTo": [
+      "Select the start date for your calculation.",
+      "Select the end date.",
+      "Optionally select a country to exclude its public holidays.",
+      "Click Calculate to see the number of business days.",
+      "View the result alongside total calendar days for comparison."
+    ],
+    "businessDaysFeatures": [
+      "Excludes weekends automatically",
+      "Optional holiday exclusion by country",
+      "Shows both business and total calendar days",
+      "Supports any date range from past to future",
+      "Useful for project deadlines and contract timelines"
+    ],
+    "businessDaysFAQ1Q": "Was zählt als Werktag?",
+    "businessDaysFAQ1A": "Ein Werktag ist in der Regel jeder Wochentag von Montag bis Freitag, ausgenommen Wochenenden und Feiertage. Unser Rechner schließt Samstage und Sonntage standardmäßig aus und kann auch aufgelistete Feiertage entfernen.",
+    "businessDaysFAQ2Q": "Kann ich Feiertage von der Berechnung ausschließen?",
+    "businessDaysFAQ2A": "Ja, Sie können ein Land auswählen und dessen Feiertage werden von der Zählung der Werktage ausgeschlossen. Dies ist nützlich für Projektfristen und Vertragslaufzeiten in bestimmten Regionen.",
+    "businessDaysFAQ3Q": "Warum werden Wochenenden bei Arbeitstagen ausgeschlossen?",
+    "businessDaysFAQ3A": "Wochenenden (Samstag und Sonntag) sind in den meisten Ländern traditionell arbeitsfreie Tage. Das Konzept der Geschäftstage folgt den Standardkonventionen für die Arbeitswoche, die in den Bereichen Finanzen, Verträge und Projektmanagement verwendet werden.",
+    "businessDaysFAQ4Q": "Kann ich Werktage für zukünftige Termine berechnen?",
+    "businessDaysFAQ4A": "Ja, der Rechner unterstützt jeden Datumsbereich in der Vergangenheit, Gegenwart oder Zukunft. Sie können im Voraus planen, indem Sie berechnen, wie viele Werktage bis zu einer Frist verbleiben.",
+    "dateCalculator": "Datumsrechner",
+    "dateCalculatorDesc": "Addieren oder subtrahieren Sie Tage, Wochen, Monate oder Jahre zu einem Datum.",
+    "weekdayCalculator": "Wochentagsrechner",
+    "weekdayCalculatorDesc": "Finden Sie heraus, auf welchen Wochentag ein Datum fällt.",
+    "weekNumber": "Kalenderwoche",
+    "weekNumberDesc": "Finden Sie die ISO-Kalenderwoche für jedes Datum.",
+    "timeDuration": "Zeitdauer",
+    "timeDurationDesc": "Berechnen Sie die Zeit zwischen zwei Zeitpunkten.",
+    "timeCalculator": "Zeitrechner",
+    "timeCalculatorDesc": "Addieren oder subtrahieren Sie Stunden, Minuten und Sekunden.",
+    "doomsday": "Doomsday-Rechner",
+    "doomsdayDesc": "Finden Sie den Wochentag eines Datums mit der Doomsday-Regel.",
+    "datePattern": "Datumsmuster-Rechner",
+    "datePatternDesc": "Sehen Sie ein Datum in vielen gängigen Formaten.",
+    "ageSeconds": "Alter in Sekunden",
+    "ageSecondsDesc": "Ihr Alter in Tagen, Stunden, Minuten und Sekunden."
+  },
+  "calendar": {
+    "title": "Kalender",
+    "description": "Jahreskalender, Feiertage und Ereignisse.",
+    "introTitle": "Ihre komplette Kalender-Ressource",
+    "introContent": "Durchsuchen Sie Jahreskalender, überprüfen Sie weltweite Feiertage und verfolgen Sie wichtige Ereignisse. Unsere Kalendertools helfen Ihnen bei der Vorausplanung, indem sie klare druckbare Kalenderansichten und umfassende Feiertagsdaten für jedes Land bereitstellen.",
+    "yearlyCalendar": "Jahreskalender",
+    "yearlyCalendarDesc": "Vollständigen Kalender für das Jahr anzeigen",
+    "holidays": "Holidays",
+    "holidaysDesc": "Nationale und gesetzliche Feiertage weltweit",
+    "events": "Events",
+    "eventsDesc": "Wichtige Termine und Ereignisse",
+    "subtitle": "Kalender, Ereignisse und wichtige Daten",
+    "onThisDay": "An diesem Tag",
+    "monthly": "Monatskalender",
+    "monthlyDesc": "Sehen Sie jeden Monat eines beliebigen Jahres.",
+    "printable": "Druckbarer Kalender",
+    "printableDesc": "Erstellen Sie einen druckbaren Monats- oder Jahreskalender.",
+    "onThisDayDesc": "Historische Ereignisse für jedes Datum.",
+    "funHolidays": "Kuriose Feiertage",
+    "funHolidaysDesc": "Ungewöhnliche Gedenktage aus aller Welt.",
+    "months": "Monate des Jahres",
+    "monthsDesc": "Monatslängen und Herkunft ihrer Namen.",
+    "days": "Wochentage",
+    "daysDesc": "Wochentagsnamen, Abkürzungen und Herkunft."
+  },
+  "calculators": {
+    "title": "Calculators",
+    "description": "Finanz-, Mathe-, Gesundheits- und Bildungsrechner.",
+    "introTitle": "Mit Vertrauen berechnen",
+    "introContent": "Von Finanzen und Gesundheit bis hin zu Mathematik und Bildung decken unsere Rechner ein breites Spektrum an Bedürfnissen ab. Jeder Rechner liefert klare Ergebnisse und hilfreiche Informationen zur Unterstützung Ihrer Entscheidungen. Aus Datenschutzgründen werden alle Berechnungen in Ihrem Browser durchgeführt.",
+    "finance": "Finanzrechner",
+    "financeDesc": "Kredit-, Hypotheken-, Trinkgeld- und Investmentrechner",
+    "math": "Mathe-Rechner",
+    "mathDesc": "Prozent-, Bruch-, Algebra- und Geometrie-Tools",
+    "health": "Gesundheitsrechner",
+    "healthDesc": "BMI-, BMR-, Kalorien- und Fitnessrechner",
+    "education": "Bildungsrechner",
+    "educationDesc": "Noten-, GPA- und Lernplanungs-Tools",
+    "loanCalculator": "Kreditrechner",
+    "loanCalculatorDesc": "Monatliche Kreditraten berechnen",
+    "bmiCalculator": "BMI-Rechner",
+    "bmiCalculatorDesc": "Berechnen Sie Ihren Body-Mass-Index",
+    "tipCalculator": "Trinkgeldrechner",
+    "tipCalculatorDesc": "Berechnen Sie die Trinkgeldbeträge im Restaurant",
+    "gradeCalculator": "Notenrechner",
+    "gradeCalculatorDesc": "Berechnen Sie Ihre Abschlussnote",
+    "financeAbout": "Unsere Finanzrechner helfen Ihnen bei der einfachen Verwaltung Ihrer persönlichen und geschäftlichen Finanzen. Von der Berechnung der Kreditzahlung bis zur Aufteilung der Trinkgelder und Investitionsprognosen liefern diese Tools genaue Finanzschätzungen. Egal, ob Sie einen größeren Einkauf planen, ein Budget erstellen oder einfach nur eine Restaurantrechnung aufteilen möchten – finden Sie den richtigen Rechner für Ihre Bedürfnisse.",
+    "financeHowTo": [
+      "Select a finance tool from the available calculators.",
+      "Enter the required financial values such as loan amount or interest rate.",
+      "Adjust parameters like term length or payment frequency.",
+      "View the calculated results with detailed breakdowns.",
+      "Use the results to make informed financial decisions."
+    ],
+    "financeFeatures": [
+      "Loan calculator with amortization schedules",
+      "Tip calculator for easy bill splitting",
+      "Mortgage payment estimates",
+      "Investment return projections",
+      "Instant results with clear financial summaries"
+    ],
+    "financeFAQ1Q": "Welche Finanzrechner gibt es?",
+    "financeFAQ1A": "Unsere Suite umfasst Kreditrechner, Hypothekenzahlungsrechner, Trinkgeldrechner für Restaurants, Kapitalrenditeprojektoren und Währungsumrechner für die Finanzplanung. Jedes Tool deckt einen bestimmten finanziellen Bedarf ab.",
+    "financeFAQ2Q": "Sind die Finanzberechnungen genau?",
+    "financeFAQ2A": "Ja, bei allen Berechnungen werden Standardfinanzformeln (z. B. Tilgungspläne für Kredite und Standardzinsaufzinsung) verwendet, um genaue Schätzungen zu erstellen, die für die persönliche Planung geeignet sind.",
+    "financeFAQ3Q": "Sind meine Finanzdaten privat?",
+    "financeFAQ3A": "Absolut. Alle Berechnungen werden vollständig in Ihrem Browser durchgeführt – es werden keine Daten an einen Server gesendet. Ihre Kreditbeträge, Einkommenszahlen oder andere Finanzinformationen verlassen niemals Ihr Gerät.",
+    "financeFAQ4Q": "Kann ich meine Berechnungsergebnisse speichern?",
+    "financeFAQ4A": "Die Ergebnisse werden übersichtlich auf dem Bildschirm angezeigt und können ausgedruckt oder als Screenshot erstellt werden. Da es sich um einen browserinternen Ansatz handelt, entfällt die Speicherung auf dem Server, Sie können die Ergebnisse jedoch ganz einfach selbst aufzeichnen.",
+    "healthAbout": "Die Gesundheitsrechner helfen Ihnen, wichtige Gesundheitskennzahlen zu verfolgen und zu verstehen. Berechnen Sie Ihren Body-Mass-Index (BMI), Ihren Grundumsatz (BMR), Ihren Kalorienbedarf und mehr. Diese Tools bieten schnelle Einblicke zur Unterstützung Ihrer Gesundheits- und Fitnessreise, unabhängig davon, ob Sie Ihr Gewicht überwachen, Mahlzeiten planen oder Fitnessziele festlegen.",
+    "healthHowTo": [
+      "Choose a health calculator from the available options.",
+      "Enter your personal data such as height, weight, and age.",
+      "View your calculated health metric instantly.",
+      "Review the interpretation and category of your result.",
+      "Use the information to guide your health and fitness decisions."
+    ],
+    "healthFeatures": [
+      "BMI calculator with weight category classification",
+      "BMR calculator for calorie intake planning",
+      "Fitness and activity level assessments",
+      "Instant results with clear health categories",
+      "Privacy-focused: all calculations done in your browser"
+    ],
+    "healthFAQ1Q": "Was ist BMI?",
+    "healthFAQ1A": "Der BMI (Body Mass Index) ist ein Maß für den Körperfettanteil basierend auf Größe und Gewicht. Sie wird berechnet, indem Sie Ihr Gewicht in Kilogramm durch das Quadrat Ihrer Körpergröße in Metern dividieren. Das Ergebnis ordnet Sie den Kategorien „Untergewicht“, „Normal“, „Übergewicht“ oder „Fettleibig“ zu.",
+    "healthFAQ2Q": "Was ist BMR?",
+    "healthFAQ2A": "BMR (Basal Metabolic Rate) ist die Anzahl an Kalorien, die Ihr Körper im Ruhezustand benötigt, um Grundfunktionen wie Atmung, Kreislauf und Zellproduktion aufrechtzuerhalten. Es bietet eine Grundlage für die Planung der täglichen Kalorienaufnahme und der Diätziele.",
+    "healthFAQ3Q": "Sind die Gesundheitsberechnungen genau?",
+    "healthFAQ3A": "Gesundheitsrechner liefern Schätzungen auf der Grundlage allgemein anerkannter Formeln. Für die BMI- und BMR-Berechnungen werden medizinische Standardformeln verwendet, die einzelnen Ergebnisse können jedoch variieren. Konsultieren Sie immer einen Arzt, um medizinischen Rat einzuholen.",
+    "healthFAQ4Q": "Sind meine Gesundheitsdaten privat?",
+    "healthFAQ4A": "Ja, alle Berechnungen erfolgen in Ihrem Browser. Ihre Größe, Ihr Gewicht, Ihr Alter und andere persönliche Daten werden niemals an einen Server übertragen oder gespeichert, um absolute Privatsphäre zu gewährleisten.",
+    "mathAbout": "Die mathematischen Rechner verarbeiten ein breites Spektrum mathematischer Operationen, von der Grundrechenart bis zur fortgeschrittenen Algebra. Ganz gleich, ob Sie Prozentberechnungen, Bruchoperationen, Geometrielöser oder algebraische Ausdrücke benötigen, diese Tools liefern schnell genaue Ergebnisse. Perfekt für Studenten, Lehrer und Berufstätige.",
+    "mathHowTo": [
+      "Select the math calculator that matches your need.",
+      "Enter your numerical values in the input fields.",
+      "Click Calculate to compute the result.",
+      "Review the step-by-step solution when available.",
+      "Use the result for your homework, work, or projects."
+    ],
+    "mathFeatures": [
+      "Percentage, fraction, and decimal calculators",
+      "Algebraic expression solver",
+      "Geometry and trigonometry tools",
+      "Step-by-step solutions for learning",
+      "Covers K-12 and college-level math"
+    ],
+    "mathFAQ1Q": "Welche Arten von Mathematik werden unterstützt?",
+    "mathFAQ1A": "Unsere mathematischen Rechner decken Prozentsätze, Brüche, Dezimalzahlen, Algebra (Ausdruckslösung), Geometrie (Fläche, Umfang, Volumen) und grundlegende Trigonometrie ab. Es gibt Tools, die für Mathematik auf K-12- und College-Niveau geeignet sind.",
+    "mathFAQ2Q": "Zeigt der Rechner Schritt-für-Schritt-Lösungen an?",
+    "mathFAQ2A": "Ja, viele unserer Mathe-Rechner bieten eine schrittweise Aufschlüsselung des Lösungsprozesses. Dies hilft den Schülern, die Methodik hinter der Antwort zu erlernen, nicht nur das Endergebnis.",
+    "mathFAQ3Q": "Kann ich die Mathe-Rechner auf dem Handy nutzen?",
+    "mathFAQ3A": "Ja, alle Rechner reagieren vollständig und funktionieren nahtlos auf Smartphones und Tablets. Die Benutzeroberfläche passt sich an kleinere Bildschirme an und behält dabei alle Funktionen bei.",
+    "mathFAQ4Q": "Ist der Mathe-Rechner kostenlos?",
+    "mathFAQ4A": "Ja, alle Mathe-Rechner sind völlig kostenlos, ohne Werbung, ohne Registrierung und ohne Nutzungsbeschränkungen. Sie sind so konzipiert, dass sie für Schüler, Lehrer und Fachleute gleichermaßen zugänglich sind.",
+    "educationAbout": "Die Bildungsrechner helfen Schülern und Lehrern bei der Verwaltung akademischer Berechnungen. Berechnen Sie Abschlussnoten, GPA, gewichtete Durchschnittswerte und mehr. Ganz gleich, ob Sie als Schüler Ihre Leistungen verfolgen oder als Lehrer Klassennoten berechnen, diese Tools vereinfachen die Berechnung akademischer Zahlen.",
+    "educationHowTo": [
+      "Select the calculator you need from the available options.",
+      "Enter your grades or scores as prompted.",
+      "Specify weightings if applicable.",
+      "View your calculated GPA or final grade.",
+      "Adjust inputs to explore different scenarios."
+    ],
+    "educationFeatures": [
+      "Final grade calculator with weighted score support",
+      "GPA calculator for semester and cumulative averages",
+      "Grade percentage converter",
+      "Multiple grading scale support",
+      "Quick and easy to use for students and teachers"
+    ],
+    "educationFAQ1Q": "Was ist GPA?",
+    "educationFAQ1A": "GPA (Grade Point Average) ist eine numerische Darstellung der akademischen Leistung eines Schülers. Dabei werden die Noten auf einer standardisierten Skala (typischerweise 0,0 bis 4,0) gemittelt, um eine Gesamtmessung der akademischen Leistungen aller Kurse zu ermöglichen.",
+    "educationFAQ2Q": "Wie werden gewichtete Noten berechnet?",
+    "educationFAQ2A": "Bei gewichteten Noten wird jede Haus- oder Prüfungsnote mit ihrer Gewichtung (Prozentsatz der Endnote) multipliziert. Die Summe aller gewichteten Punkte ergibt die Endnote. Unser Rechner verarbeitet beliebig viele Aufgaben mit individueller Gewichtung.",
+    "educationFAQ3Q": "Kann ich mehrere Semester verfolgen?",
+    "educationFAQ3A": "Ja, der GPA-Rechner unterstützt das Hinzufügen mehrerer Semester oder Semester. Es berechnet die GPAs einzelner Semester und einen kumulativen GPA, der den Durchschnitt aller eingegebenen Semester bildet.",
+    "educationFAQ4Q": "Ist der Bildungsrechner kostenlos?",
+    "educationFAQ4A": "Ja, alle Bildungsrechner sind völlig kostenlos. Schüler und Lehrer können sie ohne Registrierung, Gebühren oder Einschränkungen nutzen."
+  },
+  "converters": {
+    "title": "Umrechner",
+    "description": "Einheiten-, Währungs-, Temperatur- und weitere Umrechner.",
+    "introTitle": "Alles sofort umrechnen",
+    "introContent": "Unsere Umrechner verarbeiten Einheiten, Währungen und Temperaturen präzise. Ganz gleich, ob Sie mit ausländischen Maßen kochen, internationale Reisen planen oder mit wissenschaftlichen Daten arbeiten – erhalten Sie in Sekundenschnelle genaue Umrechnungen.",
+    "unit": "Einheitenumrechner",
+    "unitDesc": "Konvertieren Sie zwischen Maßeinheiten",
+    "currency": "Währungsrechner",
+    "currencyDesc": "Mit aktuellen Wechselkursen umrechnen",
+    "temperature": "Temperaturumrechner",
+    "temperatureDesc": "Zwischen Temperaturskalen umrechnen",
+    "unitAbout": "Der Einheitenumrechner verarbeitet Umrechnungen über mehrere Messkategorien hinweg, darunter Länge, Masse, Volumen, Fläche, Geschwindigkeit, Temperatur und mehr. Ganz gleich, ob Sie Kilometer in Meilen, Kilogramm in Pfund oder Liter in Gallonen umrechnen müssen, dieses Tool liefert schnelle und genaue Ergebnisse für alle gängigen Einheitentypen.",
+    "unitHowTo": [
+      "Select the measurement category from the tabs (length, mass, volume, etc.).",
+      "Choose the source unit you want to convert from.",
+      "Enter the value you wish to convert.",
+      "Select the target unit to see the converted result instantly.",
+      "Swap the source and target units with a single click."
+    ],
+    "unitFeatures": [
+      "Supports 10+ measurement categories",
+      "Hundreds of unit options across all categories",
+      "Real-time conversion as you type",
+      "Swap button for quick inverse conversion",
+      "High precision results with appropriate decimal places"
+    ],
+    "unitFAQ1Q": "Welche Einheiten werden unterstützt?",
+    "unitFAQ1A": "Unser Einheitenumrechner unterstützt über 10 Messkategorien, darunter Länge, Masse, Volumen, Fläche, Geschwindigkeit, Temperatur, Zeit, Druck, Energie, Leistung und mehr, mit Hunderten von individuellen Einheitenoptionen.",
+    "unitFAQ2Q": "Wie genau sind die Umrechnungen?",
+    "unitFAQ2A": "Bei der Umrechnung werden präzise Umrechnungsfaktoren verwendet, die auf internationalen Standards basieren. Die Ergebnisse werden mit den entsprechenden Dezimalstellen angezeigt – typischerweise 6–10 signifikante Stellen, abhängig vom Gerätetyp.",
+    "unitFAQ3Q": "Kann ich zwischen verschiedenen Maßsystemen umrechnen?",
+    "unitFAQ3A": "Ja, der Konverter verarbeitet die Konvertierungen zwischen metrischen, imperialen und in den USA üblichen Systemen nahtlos. Sie können beispielsweise Kilometer in Meilen, Celsius in Fahrenheit oder Liter in Gallonen umrechnen.",
+    "unitFAQ4Q": "Gibt es voreingestellte Werte für gängige Umrechnungen?",
+    "unitFAQ4A": "Ja, viele Einheitenkategorien verfügen über Schnellvoreinstellungsschaltflächen für gängige Umrechnungspaare, z. B. Meilen in Kilometer oder Pfund in Kilogramm, wodurch Sie bei häufigen Berechnungen Zeit sparen.",
+    "currencyAbout": "Der Währungsumrechner bietet Live-Wechselkurse für alle wichtigen Weltwährungen. Egal, ob Sie internationale Reisen planen, grenzüberschreitende Transaktionen verwalten oder Devisenmärkte überwachen, dieses Tool liefert aktuelle Umrechnungskurse. Konvertieren Sie sofort zwischen USD, EUR, GBP, JPY und Dutzenden anderer Währungen.",
+    "currencyHowTo": [
+      "Select the source currency from the dropdown.",
+      "Enter the amount you want to convert.",
+      "Choose the target currency to see the converted amount.",
+      "View the live exchange rate used for the conversion.",
+      "Swap currencies with one click for reverse conversion."
+    ],
+    "currencyFeatures": [
+      "Live exchange rates updated regularly",
+      "Supports 150+ world currencies",
+      "Real-time conversion as you type",
+      "Swap button for quick inverse conversion",
+      "Useful for travel, business, and forex tracking"
+    ],
+    "currencyFAQ1Q": "Wie oft werden Wechselkurse aktualisiert?",
+    "currencyFAQ1A": "Die Wechselkurse werden den ganzen Tag über regelmäßig anhand zuverlässiger Finanzdatenquellen aktualisiert. Die genaue Häufigkeit hängt vom Datenanbieter ab, wobei die meisten wichtigen Währungen alle paar Minuten aktualisiert werden.",
+    "currencyFAQ2Q": "Welche Währungen werden unterstützt?",
+    "currencyFAQ2A": "Unser Währungsumrechner unterstützt über 150 Weltwährungen, darunter alle wichtigen Handelspaare wie USD, EUR, GBP, JPY, CNY, AUD, CAD, CHF und viele Währungen von Schwellenländern.",
+    "currencyFAQ3Q": "Ist die Nutzung des Währungsumrechners kostenlos?",
+    "currencyFAQ3A": "Ja, der Währungsumrechner ist völlig kostenlos, es sind keine Nutzungsbeschränkungen oder eine Registrierung erforderlich. Alle Konvertierungen sind sofort und gebührenfrei verfügbar.",
+    "currencyFAQ4Q": "Wie genau sind die Währungsumrechnungen?",
+    "currencyFAQ4A": "Für die Umrechnung werden Live-Mittelkurse verwendet, bei denen es sich um die gleichen Kurse handelt, die auch von großen Finanzinstituten verwendet werden. Beachten Sie, dass die tatsächlichen Bank- oder Überweisungsgebühren zusätzliche Gebühren oder Spreads beinhalten können.",
+    "temperatureAbout": "Der Temperaturkonverter rechnet sofort zwischen Celsius, Fahrenheit, Kelvin und anderen Temperaturskalen um. Egal, ob Sie eine Wettervorhersage überprüfen, Kochtemperaturen umrechnen oder mit wissenschaftlichen Messungen arbeiten müssen, dieses Tool bietet genaue Umrechnungen für alle gängigen Temperatureinheiten.",
+    "temperatureHowTo": [
+      "Select the source temperature scale.",
+      "Enter the temperature value to convert.",
+      "Choose the target temperature scale.",
+      "View the converted result instantly.",
+      "Swap scales with one click for reverse conversion."
+    ],
+    "temperatureFeatures": [
+      "Supports Celsius, Fahrenheit, Kelvin, and more",
+      "Instant conversion as you type",
+      "Swap button for quick inverse conversion",
+      "High precision results",
+      "Ideal for cooking, weather, and science use"
+    ],
+    "temperatureFAQ1Q": "Welche Temperaturskalen werden unterstützt?",
+    "temperatureFAQ1A": "Der Konverter unterstützt die Skalen Celsius, Fahrenheit, Kelvin, Rankine, Réaumur und Delisle. Sie können mit voller Präzision zwischen zwei beliebigen Maßstäben umrechnen.",
+    "temperatureFAQ2Q": "Wie wird die Temperaturumrechnung berechnet?",
+    "temperatureFAQ2A": "Die Umrechnungen verwenden Standardformeln. Zum Beispiel: Celsius in Fahrenheit = mal 9/5 plus 32. Celsius in Kelvin = plus 273,15.",
+    "temperatureFAQ3Q": "Gibt es eine Formelreferenz?",
+    "temperatureFAQ3A": "Ja, das Tool zeigt die für jede Berechnung verwendete Umrechnungsformel an, sodass Sie nachvollziehen können, wie das Ergebnis abgeleitet wurde, und die zugrunde liegende Mathematik erlernen können.",
+    "temperatureFAQ4Q": "Kann ich alle Temperaturskalen gleichzeitig vergleichen?",
+    "temperatureFAQ4A": "Ja, Sie können eine Vergleichstabelle nebeneinander anzeigen, in der derselbe Temperaturwert in allen unterstützten Skalen gleichzeitig angezeigt wird, sodass Sie einen vollständigen Überblick erhalten.",
+    "amount": "Amount",
+    "from": "From",
+    "to": "To",
+    "convertCurrencies": "Währungen umrechnen",
+    "rateComparison": "Tarifvergleich",
+    "popularPairs": "Beliebte Paare",
+    "lastUpdated": "Zuletzt aktualisiert",
+    "subtitle": "Einheiten, Währungen, Temperaturen und mehr",
+    "romanNumerals": "Römische Zahlen",
+    "romanNumeralsDesc": "Wandeln Sie zwischen Zahlen und römischen Zahlen um."
+  },
+  "astronomy": {
+    "title": "Astronomie ? Sonnenaufgang & Sonnenuntergang, Mondphasen & Finsternisse",
+    "description": "Sonnenaufgangs- und Sonnenuntergangszeiten, goldene Stunde, Dämmerungsplan, tägliche Mondphasen, Vollmondkalender und bevorstehende Finsternisse für jede Stadt weltweit.",
+    "introTitle": "Entdecken Sie den Himmel",
+    "introContent": "Entdecken Sie Sonnenaufgangs- und Sonnenuntergangszeiten, verfolgen Sie Mondphasen und bleiben Sie über bevorstehende Finsternisse informiert. Unsere Astronomie-Tools liefern präzise Himmelsdaten für jeden Ort weltweit, perfekt für Sterngucker, Fotografen und Outdoor-Enthusiasten.",
+    "sunriseSunset": "Sonnenaufgang und Sonnenuntergang",
+    "sunriseSunsetDesc": "Sonnenaufgang, Sonnenuntergang und Tageslichtstunden berechnen",
+    "moonPhase": "Mondphase",
+    "moonPhaseDesc": "Mondphasen und Mondkalender verfolgen",
+    "eclipse": "Eclipse-Kalender",
+    "eclipseDesc": "Kommende Sonnen- und Mondfinsternisse",
+    "sunriseSunsetAbout": "Der Sonnenaufgangs- und Sonnenuntergangsrechner liefert genaue tägliche Sonnenzeiten für jeden Ort weltweit. Egal, ob Sie Fotosessions oder Outdoor-Aktivitäten planen oder einfach nur neugierig auf die Tageslichtstunden sind, dieses Tool berechnet Sonnenaufgang, Sonnenuntergang, Sonnenmittag, Dämmerungszeiten und Tageslänge für jedes Datum und jeden Ort.",
+    "sunriseSunsetHowTo": [
+      "Enter a city name or select one from the list.",
+      "Choose the date you want solar times for.",
+      "View the calculated sunrise and sunset times.",
+      "Check civil, nautical, and astronomical twilight times.",
+      "See the total daylight duration for the selected date."
+    ],
+    "sunriseSunsetFeatures": [
+      "Precise sunrise and sunset times for any location",
+      "Includes civil, nautical, and astronomical twilight",
+      "Day length calculation with seasonal comparisons",
+      "Search by city name or coordinates",
+      "Useful for photographers, travelers, and outdoor planners"
+    ],
+    "sunriseSunsetFAQ1Q": "Wie werden Sonnenauf- und -untergangszeiten berechnet?",
+    "sunriseSunsetFAQ1A": "Die Zeiten werden mithilfe astronomischer Algorithmen berechnet, die die Erdrotation, die Umlaufbahnposition, die atmosphärische Brechung sowie den Breiten-, Längen- und Höhengrad des Beobachters berücksichtigen. Diese Berechnungen liefern Zeiten mit einer Genauigkeit von wenigen Minuten.",
+    "sunriseSunsetFAQ2Q": "Was ist Dämmerung?",
+    "sunriseSunsetFAQ2A": "Dämmerung ist die Zeit vor Sonnenaufgang und nach Sonnenuntergang, in der der Himmel teilweise beleuchtet ist. Es gibt drei Arten: zivile Dämmerung (am hellsten, Himmel sichtbar), nautische Dämmerung (Horizont sichtbar) und astronomische Dämmerung (dunkel genug für astronomische Beobachtungen).",
+    "sunriseSunsetFAQ3Q": "Wie beeinflusst der Standort Sonnenauf- und -untergangszeiten?",
+    "sunriseSunsetFAQ3A": "Der Standort bestimmt den Winkel der Sonne relativ zum Horizont. Der Breitengrad beeinflusst die Tageslänge und wie schnell die Sonne auf- und untergeht, während der Längengrad die absolute Uhrzeit bestimmt. Auch die Höhenlage kann die Zeiten leicht verschieben.",
+    "sunriseSunsetFAQ4Q": "Warum ändern sich die Zeiten für Sonnenaufgang und Sonnenuntergang täglich?",
+    "sunriseSunsetFAQ4A": "Die Zeiten ändern sich täglich, da die axiale Neigung und die elliptische Umlaufbahn der Erde dazu führen, dass sich die scheinbare Position der Sonne verschiebt. Dies führt im Laufe des Jahres zu unterschiedlichen Tageslängen – längere Tage im Sommer und kürzere Tage im Winter.",
+    "moonPhaseAbout": "Der Mondphasenkalender verfolgt die aktuelle Mondphase und bietet einen vollständigen Mondkalender für jeden Ort. Von Neumond bis Vollmond und alles dazwischen zeigt dieses Tool die Mondbeleuchtung, Mondaufgangs- und -untergangszeiten sowie bevorstehende Phasenwechsel an. Perfekt für Astronomen, Gärtner und Mondliebhaber.",
+    "moonPhaseHowTo": [
+      "Select a city to view local moon phase information.",
+      "Browse the lunar calendar to see phase changes throughout the month.",
+      "Check current moon illumination percentage.",
+      "View moonrise and moonset times for your location.",
+      "Look ahead to upcoming full moons and new moons."
+    ],
+    "moonPhaseFeatures": [
+      "Current moon phase with illumination percentage",
+      "Complete monthly lunar calendar view",
+      "Moonrise and moonset times for any location",
+      "Upcoming full moon and new moon dates",
+      "Suitable for astronomy, gardening, and planning"
+    ],
+    "moonPhaseFAQ1Q": "Wie viele Mondphasen gibt es?",
+    "moonPhaseFAQ1A": "Es gibt acht Hauptmondphasen: Neumond, zunehmende Sichel, erstes Viertel, zunehmender Mond, Vollmond, abnehmender Mond, letztes Viertel und abnehmende Sichel. Dieser Zyklus dauert etwa 29,5 Tage.",
+    "moonPhaseFAQ2Q": "Wann ist der nächste Vollmond?",
+    "moonPhaseFAQ2A": "Der Rechner zeigt das Datum und die Uhrzeit des nächsten Vollmonds basierend auf Ihrem aktuellen Datum und Standort an. Es bietet auch einen vollständigen Kalender der bevorstehenden Vollmonde und Neumonde.",
+    "moonPhaseFAQ3Q": "Was ist die Mondbeleuchtung?",
+    "moonPhaseFAQ3A": "Die Mondbeleuchtung ist der Prozentsatz der sichtbaren Mondoberfläche, der von der Erde aus gesehen von der Sonne beleuchtet wird. Sie reicht von 0 % bei Neumond bis 100 % bei Vollmond und ändert sich im Laufe des Mondzyklus allmählich.",
+    "moonPhaseFAQ4Q": "Kann ich zukünftige Mondphasen sehen?",
+    "moonPhaseFAQ4A": "Ja, Sie können im Mondkalender durch zukünftige Monate scrollen, um die vorhergesagten Mondphasen, Beleuchtungsprozentsätze und Mondaufgangs-/Monduntergangszeiten für jedes Datum anzuzeigen.",
+    "eclipseAbout": "Der Finsterniskalender zeigt kommende Sonnen- und Mondfinsternisse mit Datum, Typ und Sichtbarkeitsinformationen. Ob Astronomie-Fan oder Fotograf ? dieses Tool liefert alle wichtigen Finsternisdaten.",
+    "eclipseHowTo": [
+      "Browse the list of upcoming solar and lunar eclipses.",
+      "Click on any eclipse to see detailed information.",
+      "Check visibility regions to see if the eclipse is viewable from your location.",
+      "View eclipse type (total, partial, annular, penumbral).",
+      "Plan your observation with date and time information."
+    ],
+    "eclipseFeatures": [
+      "List of upcoming solar and lunar eclipses",
+      "Eclipse type classification with descriptions",
+      "Visibility information by geographic region",
+      "Dates and times for each eclipse event",
+      "Essential for astronomy planning and education"
+    ],
+    "eclipseFAQ1Q": "Welche Arten von Finsternissen gibt es?",
+    "eclipseFAQ1A": "Es gibt Sonnenfinsternisse (totale, partielle und ringförmige) und Mondfinsternisse (totale, partielle und Halbschattenfinsternisse). Sonnenfinsternisse treten auf, wenn der Mond die Sonne blockiert, während Mondfinsternisse auftreten, wenn die Erde das Sonnenlicht daran hindert, den Mond zu erreichen.",
+    "eclipseFAQ2Q": "Wann ist die nächste Sonnenfinsternis?",
+    "eclipseFAQ2A": "Der Sonnenfinsternis-Kalender listet alle bevorstehenden Sonnen- und Mondfinsternisse mit ihren Daten, Typen und allgemeinen Sichtbarkeitsregionen auf, sodass Sie das nächste von Ihrer Region aus sichtbare Ereignis finden können.",
+    "eclipseFAQ3Q": "Kann ich eine Finsternis von meinem Standort aus sehen?",
+    "eclipseFAQ3A": "Der Kalender gibt an, welche geografischen Regionen jede Sonnenfinsternis sehen können. Bei Mondfinsternissen ist die Sichtbarkeit breiter, während Sonnenfinsternisse nur entlang eines schmalen Pfades auf der Erdoberfläche sichtbar sind.",
+    "eclipseFAQ4Q": "Wie oft treten Finsternisse auf?",
+    "eclipseFAQ4A": "Sonnenfinsternisse treten 2?5 Mal pro Jahr auf, Mondfinsternisse 1?3 Mal pro Jahr. Totale Sonnenfinsternisse an einem bestimmten Ort sind selten ? typischerweise nur einmal alle paar hundert Jahre.",
+    "moonDistance": "Monddistanz-Rechner",
+    "moonDistanceDesc": "Wie weit ist der Mond heute von der Erde entfernt? Finden Sie Perigäum, Apogäum und Phase.",
+    "seasons": "Jahreszeiten-Rechner",
+    "seasonsDesc": "Finden Sie die aktuelle Jahreszeit und die nächste Tagundnachtgleiche oder Sonnenwende.",
+    "dayNightMap": "Tag-und-Nacht-Karte",
+    "dayNightMapDesc": "Wie sich die Tag-Nacht-Grenze um die Erde bewegt.",
+    "nightSky": "Heutiger Nachthimmel",
+    "nightSkyDesc": "Planeten und Sterne, die nach Einbruch der Dunkelheit sichtbar sind.",
+    "meteorShowers": "Meteorschauer",
+    "meteorShowersDesc": "Jährlicher Meteorschauer-Kalender und Spitzenzeiten.",
+    "planets": "Planeten-Guide",
+    "planetsDesc": "Fakten über alle acht Planeten.",
+    "moonlightMap": "Mondlicht-Weltkarte",
+    "moonlightMapDesc": "Wie der Mond die Nachtseite der Erde beleuchtet.",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "dayLength": "Day length"
+  },
+  "countries": {
+    "title": "Countries",
+    "description": "Durchsuchen Sie alle Länder und ihre Zeitzonen, Feiertage und Städte.",
+    "searchPlaceholder": "Länder suchen...",
+    "capital": "Capital",
+    "region": "Region",
+    "currency": "Currency",
+    "phoneCode": "Telefoncode",
+    "timezones": "Timezones",
+    "languages": "Languages",
+    "cities": "Cities",
+    "holidays": "Holidays",
+    "currentLocalTime": "Aktuelle Ortszeit (Hauptstadt)",
+    "majorCitiesIn": "Großstädte in",
+    "upcomingHolidaysIn": "Kommende Feiertage in",
+    "nearbyRegions": "Nahe gelegene Regionen",
+    "holidaysIn": "Feiertage in"
+  },
+  "timezones": {
+    "title": "Timezones",
+    "description": "Durchsuchen Sie alle IANA-Zeitzonen mit UTC-Offsets und Sommerzeitinformationen.",
+    "searchPlaceholder": "Zeitzonen durchsuchen...",
+    "dstInfo": "DST-Informationen",
+    "utcOffset": "UTC-Offset",
+    "abbreviation": "Abbreviation",
+    "offsetMinutes": "Offset (Minuten)",
+    "currentTime": "Aktuelle Zeit",
+    "citiesInTimezone": "Städte in dieser Zeitzone",
+    "countriesUsing": "Länder, die diese Zeitzone verwenden",
+    "relatedTimezones": "Verwandte Zeitzonen",
+    "dstObserved": "Sommerzeit beobachtet",
+    "currentOffset": "Aktueller Offset",
+    "dstOffset": "DST-Offset",
+    "yes": "Yes",
+    "no": "No",
+    "aheadOf": "voraus",
+    "behind": "behind",
+    "offsetHours": "Diese Zeitzone liegt {hours} Stunden {direction} UTC.",
+    "offsetMinutesStr": "Diese Zeitzone weicht um {minutes} Minuten von UTC ab.",
+    "dstMayApply": "In Regionen dieser Zeitzone kann in den Sommermonaten Sommerzeit gelten.",
+    "serverTime": "Serverzeit",
+    "abbreviationsTitle": "Zeitzonen-Abkürzungen",
+    "abbreviationsDesc": "Was UTC, GMT, EST, PST, CET und andere Codes bedeuten.",
+    "mapTitle": "Weltzeitzonenkarte",
+    "mapDesc": "Wie UTC-Offsets und die Datumsgrenze die Welt teilen.",
+    "dstChangesTitle": "Sommerzeitänderungen weltweit",
+    "dstChangesDesc": "Wann Uhren weltweit vor- oder zurückgestellt werden."
+  },
+  "tools": {
+    "title": "Alle Werkzeuge",
+    "description": "Durchsuchen Sie alle verfügbaren Tools und Dienstprogramme.",
+    "introTitle": "Finden Sie jedes Tool, das Sie brauchen",
+    "introContent": "Durchsuchen Sie unsere komplette Sammlung von Hilfswerkzeugen, geordnet nach Kategorien. Von Zeitumrechnern bis hin zu Gesundheitsrechnern ist jedes Tool darauf ausgelegt, schnell, genau und einfach zu bedienen zu sein. Alle Tools sind völlig kostenlos und erfordern keine Registrierung.",
+    "searchPlaceholder": "Suchwerkzeuge...",
+    "allTools": "Alle Werkzeuge",
+    "favorites": "Favorites",
+    "noResults": "Keine Tools entsprechen Ihrer Suche."
+  },
+  "weather": {
+    "title": "Wetter",
+    "description": "Wetterinformationen, Vorhersagen und Klimadaten für Städte weltweit.",
+    "introTitle": "Wetterinformationen weltweit",
+    "introContent": "Greifen Sie auf aktuelle Wetterbedingungen, Vorhersagen und Klimadaten für Städte auf der ganzen Welt zu. Unsere Wettertools liefern zuverlässige Informationen, die Ihnen bei der Planung Ihres Tages, Ihrer Reisen und Ihrer Aktivitäten helfen.",
+    "nav": {
+      "weather": "Weather"
+    },
+    "topCitiesSubtitle": "Wetter für Top-Städte der Welt",
+    "inCity": "Wetter in {city}",
+    "feelsLike": "Fühlt sich an wie {temp}°C",
+    "loadError": "Wetterdaten konnten nicht geladen werden",
+    "humidityPrecip": "Luftfeuchtigkeit & Niederschlag",
+    "forecast7": "7-Tage-Vorhersage",
+    "forecast3": "3-Tages-Vorhersage",
+    "humidity": "Humidity",
+    "humidityPct": "Luftfeuchtigkeit %",
+    "uvIndex": "UV-Index",
+    "wind": "Wind",
+    "liveNow": "Lebe jetzt",
+    "updatedAt": "Aktualisiert {time}",
+    "subtitle": "Aktuelles Wetter und Vorhersagen für Städte weltweit",
+    "forecastGuide": "Vorhersage-Leitfaden",
+    "forecastGuideDesc": "2-Wochen-, stündliche, historische und Klimadaten."
+  },
+  "cities": {
+    "title": "Cities",
+    "description": "Durchsuchen Sie Städte weltweit mit Zeit-, Wetter- und Astronomieinformationen.",
+    "searchPlaceholder": "Städte suchen...",
+    "noResults": "Keine Städte gefunden",
+    "loading": "Loading",
+    "cities": "cities",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page",
+    "of": "of"
+  },
+  "holidays": {
+    "title": "Feiertage",
+    "description": "Durchsuchen Sie Feiertage und Gedenktage weltweit.",
+    "selectCountry": "Wählen Sie ein Land aus",
+    "holidayPage": {
+      "title": "{name} ? Daten & Traditionen",
+      "description": "{name} wird in {count} Ländern gefeiert. Siehe Termine für 2026–2030.",
+      "celebratedIn": "Gefeiert in",
+      "dates": "Dates",
+      "type": "Type",
+      "country": "Country",
+      "overview": "Overview",
+      "noDescription": "Keine Beschreibung verfügbar.",
+      "countries": "Countries",
+      "notFound": "Feiertag nicht gefunden",
+      "year": "Jahr",
+      "date": "Datum",
+      "dayOfWeek": "Wochentag",
+      "alsoKnownAs": "Auch bekannt als \"{name}\""
+    },
+    "yearly": "Feiertage in {country} {year}",
+    "browseCountries": "Feiertage nach Land durchsuchen",
+    "today": "Today",
+    "upcoming": "Upcoming",
+    "subtitle": "Gesetzliche Feiertage in Deutschland und weltweit.",
+    "todayDesc": "Sehen Sie, welche Feiertage heute weltweit begangen werden.",
+    "upcomingDesc": "Durchsuchen Sie kommende Feiertage und Gedenktage weltweit.",
+    "noHolidaysToday": "Heute wurden in den verfolgten Ländern keine großen Feiertage gefunden.",
+    "noUpcomingHolidays": "Keine kommenden Feiertage gefunden.",
+    "browseAll": "Alle Feiertage durchsuchen",
+    "observedToday": "Heute begangene Feiertage in den verfolgten Ländern.",
+    "next60Days": "Feiertage und Gedenktage der nächsten 60 Tage (live von Nager.Date)."
+  },
+  "regions": {
+    "title": "Regions",
+    "description": "Durchsuchen Sie alle Regionen und ihre Städte weltweit.",
+    "cities": "Städte in",
+    "country": "Country",
+    "backToRegions": "Zurück zu den Regionen"
+  },
+  "keyboards": {
+    "title": "Virtuelle Tastaturen",
+    "description": "Tippen Sie in verschiedenen Sprachen mit virtuellen Tastaturen."
+  },
+  "matrix": {
+    "label": "Verwandte Tools und Regionen",
+    "toolsInRegion": "Für diese Region verfügbare Tools",
+    "regionsUsingTool": "Regionen, die dieses Tool nutzen",
+    "nearbyCities": "Städte in der Nähe",
+    "neighboringCountries": "Nachbarländer"
+  },
+  "languages": {
+    "title": "Weltsprachen",
+    "description": "Entdecken Sie Sprachen aus aller Welt"
+  },
+  "toolExtras": {
+    "moonDistanceTitle": "Mondentfernungs-Rechner",
+    "moonDistanceDesc": "Finden Sie heraus, wie weit der Mond jetzt oder an einem beliebigen Datum von der Erde entfernt ist. Sehen Sie sich Perigäum, Apogäum, Mondphase und eine ungefähre Entfernungskarte an.",
+    "moonDistanceIntro": "Wie weit ist der Mond von der Erde entfernt? Geben Sie ein beliebiges Datum und eine beliebige Uhrzeit (UTC) ein, um die ungefähre Entfernung, die Mondphase sowie das nächstgelegene Perigäum und Apogäum anzuzeigen.",
+    "date": "Date",
+    "timeUtc": "Zeit (UTC)",
+    "now": "Jetzt",
+    "distanceFromEarth": "Entfernung von der Erde",
+    "lightTravelTime": "Leichte Reisezeit",
+    "oneWay": "eine Möglichkeit",
+    "lunarPhase": "Mondphase",
+    "illuminated": "illuminated",
+    "orbitalPosition": "Orbitale Position",
+    "nearPerigee": "In der Nähe des Perigäums",
+    "nearApogee": "Nahe dem Höhepunkt",
+    "betweenExtremes": "Zwischen Extremen",
+    "distanceOver31Days": "Entfernung ?ber 31 Tage",
+    "nearestPerigee": "Nächstes Perigäum (am nächsten)",
+    "nearestApogee": "Nächster Apogäum (am weitesten)",
+    "aboutCalculation": "?ber diese Berechnung",
+    "moonDistanceAbout": "Der Mond umkreist die Erde auf einer elliptischen Bahn, sodass sich sein Abstand ständig ändert. Dieser Rechner schätzt die Entfernung von der mittleren Anomalie des Mondes und zeigt die nächstgelegenen und am weitesten entfernten Punkte im aktuellen Zyklus an.",
+    "moonDistanceHowTo": [
+      "Pick a date and time in UTC.",
+      "Read the distance in kilometres and miles.",
+      "Check the phase and whether the Moon is near perigee or apogee.",
+      "Use the chart to see how the distance changes over a month."
+    ],
+    "moonDistanceFeatures": [
+      "Distance in km and miles",
+      "Light travel time",
+      "Lunar phase and illumination",
+      "Nearest perigee and apogee"
+    ],
+    "moonDistanceFAQ1Q": "Wie weit ist der Mond von der Erde entfernt?",
+    "moonDistanceFAQ1A": "Die durchschnittliche Entfernung beträgt etwa 384.400 km. Sie reicht von etwa 356.500 km im Perigäum bis 406.700 km im Apogäum.",
+    "moonDistanceFAQ2Q": "Ist diese Berechnung exakt?",
+    "moonDistanceFAQ2A": "Es handelt sich um eine vereinfachte Näherung mit einer Genauigkeit von einigen hundert Kilometern. Es eignet sich zum Planen und Lernen, nicht für die Navigation von Raumfahrzeugen.",
+    "moonDistanceFAQ3Q": "Beeinflusst die Entfernung des Mondes die Gezeiten?",
+    "moonDistanceFAQ3A": "Ja. Der Mond ist der Haupttreiber der Gezeiten auf der Erde. Wenn es näher am Perigäum ist, können die Gezeitenbereiche etwas größer sein, insbesondere wenn Sonne und Mond auf einer Linie sind.",
+    "moonDistanceFAQ4Q": "Kann ich auf ein bestimmtes Datum verlinken?",
+    "moonDistanceFAQ4A": "Ja. Verwenden Sie die Steuerelemente für Datum und Uhrzeit, um einen Zeitpunkt auszuwählen, und kopieren Sie dann die Seiten-URL, um diese genaue Berechnung zu teilen.",
+    "newYearTitle": "Neujahrs-Countdown ? Wer feiert zuerst",
+    "newYearDesc": "Live-Countdown zum nächsten Neujahr auf der ganzen Welt. Sehen Sie, in welchen Zeitzonen der 1. Januar erstmals gefeiert wird und wie lange es in den einzelnen Zonen bis Mitternacht dauert.",
+    "newYearIntro": "Countdown bis zum nächsten 1. Januar in Zeitzonen auf der ganzen Welt. Das neue Jahr beginnt erstmals in UTC+14 und breitet sich nach Westen aus – volle 26 Stunden vergehen, bevor UTC−12 feiert.",
+    "localNewYear": "Nächstes Neujahr in Ihrer Region",
+    "whoFirst": "Wer feiert zuerst?",
+    "howTravels": "Wie das neue Jahr um die Welt wandert",
+    "days": "Tage",
+    "hrs": "Std",
+    "min": "Min",
+    "sec": "Sek",
+    "newYearAbout": "Das neue Jahr erreicht jede Zeitzone um Mitternacht. Da sich die Erde von West nach Ost dreht, feiern die frühesten zivilen Zeitzonen auf der internationalen Datumsgrenze zuerst.",
+    "newYearHowTo": [
+      "Check the countdown for your local time zone.",
+      "Compare zones to see who reaches midnight first.",
+      "Use the UTC+14 entry to see the first inhabited places to celebrate."
+    ],
+    "newYearFeatures": [
+      "Live local countdown",
+      "Ten major time zones ranked",
+      "UTC offset badges",
+      "Links to time zone guides"
+    ],
+    "newYearFAQ1Q": "Wo beginnt das neue Jahr zuerst?",
+    "newYearFAQ1A": "Kiritimati in Kiribati verwendet UTC+14, die früheste bürgerliche Zeit auf der Erde, und ist normalerweise der erste bewohnte Ort, an dem das neue Jahr begrüßt wird.",
+    "newYearFAQ2Q": "Warum liegen manche Orte einen Tag auseinander?",
+    "newYearFAQ2A": "Die internationale Datumsgrenze verläuft um Inseln und Länder herum, sodass Nachbarn einen Abstand von bis zu 26 Stunden nutzen können.",
+    "newYearFAQ3Q": "Welche bewohnten Orte nutzen UTC+14?",
+    "newYearFAQ3A": "Kiritimati und einige benachbarte Inseln in Kiribati verwenden UTC+14, die früheste zivile Zeitzone der Erde.",
+    "newYearFAQ4Q": "Verwendet der Countdown meine Ortszeit?",
+    "newYearFAQ4A": "Ja. Der Haupt-Countdown spiegelt die lokale Zeitzone Ihres Browsers wider, während die Rangliste anzeigt, wann Mitternacht in jeder aufgelisteten Zone ankommt.",
+    "personalEventsIntro": "Wichtige Termine und Ereignisse ? plus Ihre eigenen, in diesem Browser gespeicherten Ereignisse.",
+    "addYourOwn": "Fügen Sie Ihre eigene Veranstaltung hinzu",
+    "eventName": "Veranstaltungsname",
+    "type": "Type",
+    "addEvent": "Ereignis hinzufügen",
+    "savedLocally": "persönliche Ereignisse lokal gespeichert. Ereignisse bleiben auf diesem Gerät.",
+    "yours": "yours",
+    "delete": "Delete",
+    "personal": "Personal",
+    "meeting": "Meeting",
+    "birthday": "Birthday",
+    "appointment": "Appointment",
+    "other": "Other",
+    "tzMapTitle": "Interaktive Zeitzonenkarte",
+    "tzMapDesc": "Klicken Sie auf eine Stadtmarkierung, um deren aktuelle Ortszeit und UTC-Offset anzuzeigen. Farbige Bänder zeigen Standard-UTC-Offsets; Grenzen sind Näherungswerte und politische Grenzen können sie verschieben.",
+    "findCity": "Finden Sie eine Stadt...",
+    "noCity": "Keine passende Stadt auf der Karte.",
+    "observesDst": "Beachtet die Sommerzeit",
+    "noDst": "Keine Sommerzeit",
+    "fullCityInfo": "Vollständige Informationen zur Stadtzeit",
+    "dayNightTitle": "Interaktive Tag-&-Nacht-Karte",
+    "dayNightDesc": "Sehen Sie, welche Teile der Erde gerade Tageslicht haben, oder ziehen Sie den Zeitregler, um die Terminatorlinie zu bewegen. Gelb markiert Tageslicht; Dunkelblau markiert Nacht.",
+    "dayNightLive": "Live",
+    "chooseTime": "Wählen Sie die Zeit",
+    "daylight": "Daylight",
+    "night": "Night",
+    "dayLength": "Tageslänge",
+    "sunriseApprox": "Sonnenaufgang / Sonnenuntergang (lokale Sonnenzeit)",
+    "solarDeclination": "Sonnendeklination",
+    "subsolarLongitude": "Subsolarer Längengrad",
+    "worldSearchAll": "Alle Städte durchsuchen...",
+    "sortBy": "Sortieren nach",
+    "utcOffset": "UTC-Offset",
+    "localTime": "Ortszeit",
+    "cityName": "Stadtname",
+    "timezone": "Timezone",
+    "localDate": "Lokales Datum",
+    "addCity": "Fügen Sie eine Stadt hinzu",
+    "reset": "Reset",
+    "savedCities": "In diesem Browser gespeicherte Städte",
+    "remove": "Remove",
+    "noCities": "Keine Städte zum Anzeigen vorhanden. Fügen Sie oben eine hinzu oder löschen Sie Ihre Suche.",
+    "weather16Note": "Vorhersagen über 7 Tage hinaus sind Richtwerte und werden mit zunehmender Entfernung weniger zuverlässig.",
+    "embedTitle": "Einbettbare Widgets",
+    "embedDesc": "Fügen Sie Ihrer Website eine Live-Uhr, einen Countdown oder ein Wetterabzeichen hinzu. Kopieren Sie den folgenden Ausschnitt und fügen Sie ihn in eine beliebige HTML-Seite ein.",
+    "clockEmbed": "Live-Uhr-Widget",
+    "countdownEmbed": "Countdown-Widget",
+    "weatherEmbed": "Wetterabzeichen-Widget",
+    "copy": "Ausschnitt kopieren",
+    "copied": "Kopiert!",
+    "apiDocsTitle": "Kostenlose Zeit- und Datums-API",
+    "apiDocsDesc": "Nutzen Sie unsere öffentlichen JSON-Endpunkte für Wechselkurse, Feiertage, Zeitzoneninformationen und historische Ereignisse. Für die kostenlosen Endpunkte ist kein Konto erforderlich.",
+    "endpoint": "Endpoint",
+    "example": "Example",
+    "response": "Response",
+    "parameters": "Parameters",
+    "noAuth": "Keine Authentifizierung erforderlich",
+    "onThisDayTitle": "An diesem Tag in der Geschichte",
+    "onThisDayDesc": "Entdecken Sie historische Ereignisse an diesem Tag mit aktuellen Daten.",
+    "pickDate": "Wählen Sie ein Datum (Monat und Tag), um historische Ereignisse zu entdecken.",
+    "today": "Heute",
+    "loading": "Wird geladen...",
+    "noEvents": "Keine Ereignisse für dieses Datum gefunden.",
+    "onThisDaySource": "Datenquelle: byabbe.se/on-this-day (Wikimedia). Für einige Termine ist die Abdeckung möglicherweise begrenzt.",
+    "weatherIn": "Wetter in",
+    "weatherDesc": "Aktuelles Wetter, stündliche Übersicht und 16-Tage-Vorhersage für",
+    "currencyDesc": "Währungen mit aktuellen Wechselkursen umrechnen. Kostenloser Währungsrechner mit EUR, USD, GBP und mehr.",
+    "eventsDesc": "Wichtige Termine und Veranstaltungen weltweit. Durchsuchen Sie Feiertage, Gedenkfeiern und besondere Anlässe.",
+    "widgetsTitle": "Kostenlose Widgets für Ihre Website",
+    "widgetsDesc": "Fügen Sie Ihrer Website mit einer einfachen Iframe-Einbettung eine kostenlose Live-Uhr, einen Countdown oder ein Wetter-Widget hinzu.",
+    "add": "Hinzufügen",
+    "copyLink": "Link kopieren",
+    "utcOffsetComparison": "UTC-Versatz im Vergleich",
+    "daytime": "Tag",
+    "nighttime": "Nacht",
+    "moveUp": "Nach oben",
+    "moveDown": "Nach unten",
+    "dstActive": "Sommerzeit aktiv",
+    "shareWorldClock": "Diese Uhr teilen",
+    "meetingPlannerLead": "Finden Sie die beste Besprechungszeit über Zeitzonen hinweg – mit Arbeitszeiten und Sommerzeit.",
+    "meetingDate": "Besprechungsdatum",
+    "duration": "Dauer",
+    "utcSlot": "Ausgewählter UTC-Slot",
+    "workStart": "Arbeitsbeginn",
+    "workEnd": "Arbeitsende",
+    "workDays": "Arbeitstage",
+    "addParticipant": "Teilnehmer hinzufügen",
+    "bestTimes": "Beste Zeiten",
+    "recommended": "Empfohlen",
+    "allWithinWorkingHours": "Alle Teilnehmer sind innerhalb der Arbeitszeiten.",
+    "noPerfectSlot": "Kein perfekter Slot gefunden",
+    "noPerfectSlotDesc": "Wählen Sie den Slot mit den wenigsten Konflikten oder passen Sie die Arbeitszeiten an.",
+    "best": "Beste",
+    "meetingTimeline": "24-Stunden-Zeitachse",
+    "participant": "Teilnehmer",
+    "workingHours": "Arbeitszeit",
+    "inconvenient": "Ungünstig",
+    "outsideHours": "Außerhalb der Arbeitszeit",
+    "selectedSlotDetails": "Details zum ausgewählten Slot",
+    "nonexistentTime": "Diese lokale Zeit existiert wegen der Zeitumstellung nicht.",
+    "ambiguousTime": "Diese lokale Zeit ist mehrdeutig, weil die Uhr zurückgestellt wird.",
+    "nonWorkingDay": "Kein Arbeitstag",
+    "printableCalendar": "Druckbarer Kalender",
+    "printableCalendarDesc": "Create a printable calendar with holidays, custom styles, and PDF/HTML export.",
+    "printSavePdf": "Drucken / Als PDF speichern",
+    "downloadHtml": "HTML herunterladen",
+    "view": "Ansicht",
+    "yearly": "Jährlich",
+    "monthly": "Monatlich",
+    "weekly": "Wöchentlich",
+    "customRange": "Benutzerdefinierter Bereich",
+    "yearLabel": "Jahr",
+    "monthLabel": "Monat",
+    "weekOf": "Woche vom",
+    "startDate": "Startdatum",
+    "endDate": "Enddatum",
+    "country": "Land",
+    "languageLabel": "Sprache / Format",
+    "firstDayOfWeek": "Erster Wochentag",
+    "sunday": "Sonntag",
+    "monday": "Montag",
+    "paperSize": "Papierformat",
+    "orientation": "Ausrichtung",
+    "portrait": "Hochformat",
+    "landscape": "Querformat",
+    "design": "Design",
+    "minimal": "Minimal",
+    "professional": "Professionell",
+    "colorful": "Farbig",
+    "weekNumbers": "Wochennummern",
+    "showHolidays": "Feiertage",
+    "holidaysSource": "Feiertagsquelle",
+    "holidayYearNote": "Die Daten werden für das/die ausgewählte(n) Jahr(e) angezeigt.",
+    "holidayLoadError": "Feiertage konnten nicht geladen werden.",
+    "holidaysInMonth": "Feiertage in diesem Monat",
+    "invalidRange": "Bitte wählen Sie einen gültigen Datumsbereich (max. 24 Monate).",
+    "excludePublicHolidays": "Feiertage ausschließen",
+    "holidaysLoaded": "Feiertage geladen",
+    "weekendsOnly": "Nur Wochenenden (kein Feiertagskalender)",
+    "countBusinessDays": "Arbeitstage zählen",
+    "businessDaysResult": "Arbeitstage",
+    "totalCalendarDays": "Kalendertage gesamt",
+    "weekendDays": "Wochenendtage",
+    "publicHolidaysExcluded": "Ausgeschlossene Feiertage",
+    "businessDaysExplain": "Die Berechnung verwendet den Kalender des ausgewählten Landes. Standardmäßig ist das Startdatum ausgeschlossen und das Enddatum eingeschlossen; Wochenenden und Feiertage werden ausgeschlossen.",
+    "addBusinessDays": "Arbeitstage addieren",
+    "businessDaysToAdd": "Hinzuzufügende Arbeitstage",
+    "resultDate": "Ergebnisdatum",
+    "addBusinessDaysExplain": "Addiert Arbeitstage zum Startdatum und überspringt Wochenenden und (optional) Feiertage des ausgewählten Landes.",
+    "smartDateCalculator": "Intelligenter Datumsrechner",
+    "smartDateCalculatorDesc": "Berechnen Sie den Abstand zwischen Daten, addieren oder subtrahieren Sie Zeit, ermitteln Sie Ihr Alter oder zählen Sie Arbeitstage mit Landesfeiertagen.",
+    "betweenDates": "Zwischen Daten",
+    "addSubtract": "Addieren / subtrahieren",
+    "ageCalculator": "Altersrechner",
+    "businessDaysMode": "Arbeitstage",
+    "weeksAndDays": "Wochen & Tage",
+    "monthsAndDays": "Monate & Tage",
+    "yearsMonthsDays": "Jahre, Monate, Tage",
+    "direction": "Richtung",
+    "forward": "Vorwärts",
+    "backward": "Rückwärts",
+    "betweenExplain": "Kalendertage sind die absolute Tagesdifferenz. Arbeitstage schließen Wochenenden und (optional) Feiertage des ausgewählten Landes aus. Startdatum ausgeschlossen, Enddatum eingeschlossen.",
+    "startLabel": "Start",
+    "endLabel": "Ende",
+    "subtract": "Subtrahieren",
+    "daysLabel": "Tage",
+    "weeksLabel": "Wochen",
+    "monthsLabel": "Monate",
+    "yearsLabel": "Jahre",
+    "addExplain": "Addiert/subtrahiert Jahre, dann Monate, dann Tage (kalenderbewusst; Monatslängen und Schaltjahre werden berücksichtigt).",
+    "birthDate": "Geburtsdatum",
+    "asOfDate": "Stichtag",
+    "age": "Alter",
+    "totalMonths": "Monate gesamt",
+    "ageExplain": "Das Alter wird in Kalenderjahren, -monaten und -tagen berechnet (Schaltjahre und Monatslängen berücksichtigt).",
+    "countdownTitle": "Countdown bis zu einem Datum",
+    "countdownLead": "Erstellen Sie einen teilbaren Event-Countdown mit Zeitzone, Designs und Live-Vorschau.",
+    "createCountdown": "Countdown erstellen",
+    "editCountdown": "Countdown bearbeiten",
+    "timezoneLabel": "Zeitzone des Ereignisses",
+    "description": "Beschreibung (optional)",
+    "theme": "Design",
+    "saveCountdown": "Countdown speichern",
+    "saveChanges": "Änderungen speichern",
+    "newCountdown": "Neuer Countdown",
+    "countdownPreview": "Countdown-Vorschau",
+    "eventArrived": "Die Zeit ist gekommen!",
+    "eventArrivedDesc": "Dieser Countdown hat Null erreicht.",
+    "hoursShort": "Stunden",
+    "minutesShort": "Minuten",
+    "secondsShort": "Sekunden",
+    "downloadImage": "Bild herunterladen",
+    "savedCountdowns": "Ihre gespeicherten Countdowns",
+    "noSavedCountdowns": "Noch keine gespeicherten Countdowns. Erstellen Sie einen und klicken Sie auf Speichern.",
+    "savedLocallyCountdowns": "Lokal in diesem Browser gespeichert. Freigabelinks enthalten nur die von Ihnen gewählten Ereignisdetails.",
+    "sharedView": "Geteilte Countdown-Ansicht",
+    "countdownPrivacyNote": "Freigabelinks werden aus den Ereignisdetails erzeugt (kein Konto, keine privaten Nutzerdaten).",
+    "edit": "Bearbeiten",
+    "time": "Uhrzeit",
+    "stopwatchTitle": "Stoppuhr",
+    "stopwatchDesc": "Online-Stoppuhr mit Rundenzeiten. Starten, stoppen, zurücksetzen und Runden aufzeichnen.",
+    "timerTitle": "Online-Timer",
+    "timerDesc": "Stellen Sie einen Online-Countdown-Timer mit Alarm ein. Stunden, Minuten und Sekunden.",
+    "themedTimersTitle": "Thematische Timer",
+    "themedTimersDesc": "Countdown-Timer für häufige Aktivitäten wie Kochen, Training und Lernen.",
+    "timersTitle": "Timer & Countdowns",
+    "timersDesc": "Online-Stoppuhr, Timer und Countdown-Tools. Zeit erfassen, Alarme setzen und bis zu einem Datum zählen.",
+    "newYearCountdownTitle": "Neujahrs-Countdown",
+    "newYearCountdownDesc": "Sehen Sie, wer zuerst das neue Jahr feiert, Zeitzone für Zeitzone.",
+    "compareTitle": "Städte & Länder vergleichen",
+    "compareDesc": "Vergleichen Sie Städte und Länder nebeneinander — Zeit, Zeitzone, Bevölkerung und mehr.",
+    "compareCitiesTitle": "Städte vergleichen",
+    "compareCitiesDesc": "Vergleichen Sie Ortszeit, Zeitzone, UTC-Offset, Bevölkerung und Astronomie zwischen zwei Städten.",
+    "compareCountriesTitle": "Vergleich {a} vs {b}",
+    "compareCountriesDesc": "Vergleichen Sie {a} und {b} nebeneinander: Hauptstadt, Bevölkerung, Währung, Zeitzonen, Sprachen und mehr.",
+    "browseCities": "Städte durchsuchen",
+    "browseCountries": "Länder durchsuchen",
+    "cityNotFound": "Stadt nicht gefunden",
+    "weatherKeyword": "Wetter {city}",
+    "forecastKeyword": "{city} Vorhersage",
+    "temperatureKeyword": "Temperatur {city}",
+    "loadingCity": "Stadt wird geladen...",
+    "setLabel": "Setzen",
+    "pause": "Pause",
+    "timerFinished": "Timer abgelaufen!",
+    "start": "Start",
+    "stop": "Stopp",
+    "lap": "Runde",
+    "laps": "Runden",
+    "themedCountdowns": "Thematische Countdowns",
+    "themedCountdownsDesc": "Live-Countdowns zu beliebten Terminen auf der ganzen Welt.",
+    "createYourOwn": "Eigenen erstellen",
+    "newYear": "Neujahr",
+    "christmas": "Weihnachten",
+    "halloween": "Halloween",
+    "valentinesDay": "Valentinstag",
+    "independenceDayUS": "Unabhängigkeitstag (USA)",
+    "aprilFoolsDay": "Aprilscherz",
+    "aboutUtc": "?ber UTC",
+    "timezoneAnomaliesLink": "Zeitzonen-Anomalien",
+    "nyNoteKiritimati": "Erster bewohnter Ort, der das neue Jahr sieht",
+    "nyNoteSamoa": "?bersprang 2011 einen Tag",
+    "nyNoteAuckland": "Neujahr im Sommer",
+    "nyNoteSydney": "Neujahr im Sommer",
+    "nyNoteLondon": "UTC / GMT",
+    "nyNoteNewYork": "Östliche Zeit",
+    "nyNoteLosAngeles": "Pazifische Zeit",
+    "nyNoteHonolulu": "Eine der letzten Großstädte",
+    "myEvent": "Mein Ereignis",
+    "daysUpper": "TAGE",
+    "hoursUpper": "STUNDEN",
+    "minutesUpper": "MINUTEN",
+    "secondsUpper": "SEKUNDEN",
+    "slate": "Schiefer",
+    "ocean": "Ozean",
+    "sunset": "Sonnenuntergang",
+    "forest": "Wald",
+    "rose": "Rose",
+    "copyCode": "Code kopieren",
+    "copiedCode": "Kopiert!",
+    "embedGuide": "Leitfaden für einbettbare Widgets",
+    "apiDocsLink": "Kostenlose API-Dokumentation",
+    "hoursLabel": "Stunden",
+    "minutesLabel": "Minuten",
+    "startTime": "Startzeit",
+    "endTime": "Endzeit",
+    "result": "Ergebnis",
+    "isoWeek": "ISO-Woche",
+    "dateTimeOfBirth": "Geburtsdatum und -uhrzeit",
+    "totalSecondsLived": "Gesamt gelebte Sekunden",
+    "firstCity": "Erste Stadt",
+    "secondCity": "Zweite Stadt",
+    "sameTime": "Gleiche Zeit",
+    "ahead": "Voraus",
+    "behind": "Dahinter",
+    "hour": "Stunde",
+    "minute": "Minute",
+    "loanAmount": "Darlehensbetrag ($)",
+    "interestRate": "Zinssatz (%)",
+    "loanTermYears": "Laufzeit (Jahre)",
+    "monthlyPayment": "Monatliche Zahlung",
+    "totalPayment": "Gesamtzahlung",
+    "billAmount": "Rechnungsbetrag ($)",
+    "tipPercentage": "Trinkgeld (%)",
+    "tipAmount": "Trinkgeldbetrag",
+    "total": "Gesamt",
+    "metricKgCm": "Metrisch (kg/cm)",
+    "imperialLbIn": "Imperial (lb/in)",
+    "weight": "Gewicht",
+    "height": "Height",
+    "yourBmi": "Ihr BMI",
+    "underweight": "Untergewicht",
+    "normal": "Normal",
+    "overweight": "?bergewicht",
+    "obese": "Adipositas",
+    "gradesCommaSeparated": "Noten (kommagetrennt)",
+    "average": "Durchschnitt",
+    "letterGrade": "Notenbuchstabe",
+    "percentageCalculator": "Prozentrechner",
+    "value": "Wert",
+    "percentage": "Prozentsatz (%)",
+    "population": "Bevölkerung",
+    "sunrise": "Sonnenaufgang",
+    "moon": "Mond",
+    "illumination": "Beleuchtung",
+    "moonrise": "Mondaufgang",
+    "moonset": "Monduntergang",
+    "solarNoon": "Sonnenmittag",
+    "goldenHour": "Goldene Stunde",
+    "updatedJustNow": "Gerade aktualisiert",
+    "viewWeather": "Wetter anzeigen ?",
+    "fullDetails": "Alle Details ?",
+    "fullCityDetails": "Alle Stadtdetails ?",
+    "todaysSunriseSunset": "Heutiger Sonnenauf- und -untergang",
+    "upcomingHolidays": "Bevorstehende Feiertage",
+    "timezoneDetails": "Zeitzonendetails",
+    "fullName": "Vollständiger Name",
+    "coordinates": "Koordinaten",
+    "elevation": "Höhe",
+    "sameTimezone": "Gleiche Zeitzone",
+    "explore": "Entdecken",
+    "quickActions": "Schnellaktionen",
+    "detailedTimePage": "Detaillierte Zeitseite",
+    "cityInformation": "Stadtinformationen",
+    "nearbyCities": "Städte in der Nähe",
+    "exploreMore": "Mehr entdecken",
+    "dstObserved": "Sommerzeit wird beachtet",
+    "dstNotObserved": "Keine Sommerzeit",
+    "currentLocalTime": "Aktuelle Ortszeit",
+    "distance": "Entfernung",
+    "countryOverview": "Länderübersicht",
+    "geography": "Geografie",
+    "climate": "Klima",
+    "economy": "Wirtschaft",
+    "currency": "Währung",
+    "officialCurrencyCode": "Offizieller Währungscode",
+    "phoneCode": "Telefonvorwahl",
+    "internationalDialingCode": "Internationale Vorwahl",
+    "keyFacts": "Wichtige Fakten",
+    "region": "Region",
+    "subregion": "Unterregion",
+    "capital": "Hauptstadt",
+    "languages": "Sprachen",
+    "nativeName": "Einheimischer Name",
+    "countryCode": "Ländercode",
+    "capitalCoordinates": "Koordinaten der Hauptstadt",
+    "geographicDetails": "Geografische Details",
+    "dataNotYetAvailable": "Daten noch nicht verfügbar",
+    "noTimezoneDataAvailable": "Keine Zeitzonendaten verfügbar",
+    "geographicRange": "Geografischer Bereich",
+    "latitudeRange": "Breitengradbereich",
+    "longitudeRange": "Längengradbereich",
+    "coordinateDataNotYetAvailable": "Koordinatendaten sind noch nicht verfügbar",
+    "faq": "Häufig gestellte Fragen",
+    "nextFullMoon": "Nächster Vollmond",
+    "nextNewMoon": "Nächster Neumond",
+    "phase": "Phase",
+    "name": "Name",
+    "moonPhase": "Mondphase",
+    "month": "Monat",
+    "avgSunrise": "? Sonnenaufgang",
+    "avgSunset": "? Sonnenuntergang",
+    "avgDayLength": "Durchschn. Tageslänge",
+    "change": "?nderung",
+    "morningBegins": "Morgen beginnt",
+    "eveningEnds": "Abend endet",
+    "blueHour": "Blaue Stunde",
+    "noCitiesFound": "Keine Städte gefunden.",
+    "language": "Sprache",
+    "languageInfoAbout": "Informationen ?ber die Sprache {name}.",
+    "approxSpeakers": "Ungefähr {count} Millionen Sprecher weltweit.",
+    "directionLabel": "Richtung",
+    "rightToLeft": "Rechts nach links",
+    "leftToRight": "Links nach rechts",
+    "languageInfoCode": "Sprachinformationen und Fakten zum Code: {code}.",
+    "holidayLegend": "Feiertagslegende",
+    "countryDetails": "Länderdetails?",
+    "timeDifference": "Zeitunterschied",
+    "sideBySideComparison": "Vergleich nebeneinander",
+    "category": "Kategorie",
+    "viewTimePage": "{name} Zeitseite anzeigen",
+    "viewDetails": "Details zu {name} anzeigen",
+    "comparisonTable": "Vergleichstabelle",
+    "climateDataInfo": "Klimadaten und Zeitzoneninformationen für {name}.",
+    "currentLocalTimeIn": "Aktuelle Ortszeit in {name}",
+    "todayIn": "Heute in {name}",
+    "whatTimeIn": "Um wie viel Uhr in {name}?",
+    "timeIn": "Zeit in {name}",
+    "distanceBetween": "Entfernung zwischen {nameA} und {nameB}",
+    "distanceInfo": "{nameA} nach {nameB}: {km} km ({mi} mi) ? Flugzeit, Zeitunterschied & mehr.",
+    "km": "km",
+    "miles": "Meilen",
+    "flightTime": "Flugzeit",
+    "timeDiff": "Zeitunterschied",
+    "bearing": "Richtung",
+    "currentTimeIn": "Aktuelle Zeit in",
+    "straightLineDistance": "Luftlinienentfernung",
+    "from": "Von",
+    "to": "Nach",
+    "timeInCity": "Zeit in {name} ?",
+    "distanceDetails": "Entfernungsdetails",
+    "kilometers": "Kilometer",
+    "milesLabel": "Meilen",
+    "estimatedFlightTime": "Geschätzte Flugzeit",
+    "estimatedDrivingTime": "Geschätzte Fahrzeit",
+    "economicInfo": "Wirtschaftsindikatoren und Telekommunikationsinformationen für {name}.",
+    "aboutEconomy": "?ber die Wirtschaft von {name}",
+    "geographicFacts": "Geografische Fakten und Zahlen für {name}.",
+    "allMajorMoonPhases": "Alle wichtigen Mondphasen im Jahr {year}",
+    "moonAppearanceNote": "Jeder Punkt zeigt das Erscheinen des Mondes jede Nacht? Bewegen Sie den Mauszeiger für Details.",
+    "dailyMoonData": "Tägliche Monddaten für {name} ({year})",
+    "moonPhasesNear": "Mondphasen nahe {name}",
+    "todayInCity": "Heute in {name}",
+    "daylightDurationThroughout": "Tageslichtdauer in {name} im Laufe des Jahres {year}",
+    "monthlySunSummary": "Monatliche Sonnenzusammenfassung für {name} ({year})",
+    "fullSunCalendar": "Vollständiger Sonnenaufgangs- und Sonnenuntergangskalender für {year} für {name}",
+    "sunriseSunsetNear": "Sonnenaufgang und Sonnenuntergang um {name}",
+    "viewFullCityDetails": "Alle Stadtdetails anzeigen ?",
+    "astronomyTodayIn": "Astronomie heute in {name}",
+    "sameTimezoneCities": "Städte mit der gleichen Zeitzone",
+    "countryDetailsArrow": "Länderdetails?",
+    "yearlyCalendarFor": "Jahreskalender für {year}. Alle Monate, Wochen und Tage für {year} anzeigen.",
+    "yearlyCalendarForShort": "Jahreskalender für {year}.",
+    "printableCalendarTitle": "Druckbarer Kalender {year} - {name}",
+    "cityTimeWeatherMore": "{city}, {country}: Zeit, Wetter & mehr",
+    "climateTitle": "Klima in {name}",
+    "climateDesc": "Klima- und Zeitzoneninformationen für {name}, einschließlich Zeitzonen und geografische Koordinaten.",
+    "distanceMetaDesc": "Berechnen Sie den Abstand zwischen {a}, {aCountry} und {b}, {bCountry}. Anzeige in Kilometern und Meilen sowie der geschätzten Flugzeit.",
+    "economyTitle": "Wirtschaft in {name}",
+    "economyDesc": "Wirtschaftsindikatoren für {name}, einschließlich Währungs- und Telekommunikationsinformationen.",
+    "geographyTitle": "Geografie von {name}",
+    "geographyDesc": "Geografische Informationen für {name}, einschließlich Region, Unterregion, Sprachen und Hauptstadtkoordinaten.",
+    "holidaysIn": "Feiertage in {name}",
+    "publicHolidaysFor": "Feiertage für {name}.",
+    "publicHolidaysInCountry": "Gesetzliche Feiertage, Bankfeiertage und Gedenktage in {name}.",
+    "publicHolidaysInYear": "Gesetzliche Feiertage in {name} {year}",
+    "publicHolidaysInYearDesc": "{count} Feiertage und Feiertage in {name} für {year}.",
+    "keyboardTitle": "{name}-Tastatur – Kostenloses virtuelles Online-Tipptool für {name}",
+    "keyboardTitleAlt": "{name}-Tastatur - Tippe online auf {native}",
+    "regionTitle": "{region}, {country}",
+    "citiesInRegion": "Städte in {region}, {country}",
+    "timezoneTitle": "Zeitzone {name}",
+    "calendar": "Kalender",
+    "moonMetaTitle": "Mondphasen- und Vollmondkalender für {city}, {country} ({year})",
+    "moonMetaDesc": "Die heutige Mondphase in {city} sowie der komplette {year}-Mondkalender: genaue Neumond- und Vollmonddaten mit traditionellen Namen, blauen Monden, Mondauf- und -untergangszeiten und täglicher Beleuchtung.",
+    "sunMetaTitle": "Sonnenaufgangs- & Sonnenuntergangszeiten in {city}, {country} ({year})",
+    "sunMetaDesc": "Tägliche Sonnenaufgangs- und Sonnenuntergangszeiten für {city}, {country} in {year}. Sehen Sie sich den genauen Sonnenauf- und -untergang, die goldene Stunde, den Dämmerungsplan, den Sonnenhöchststand und die Tageslänge des heutigen Tages an.",
+    "currentTimeMetaTitle": "Aktuelle Zeit in {city}, {country} | Ortszeit jetzt",
+    "currentTimeMetaDesc": "Aktuelle Ortszeit in {city}, {country}. Zeitzone: {tz} ({abbr}), UTC-Offset: {offset}. Sonnenaufgang: {sunrise}, Sonnenuntergang: {sunset}.",
+    "currentTimeMetaTitleShort": "Aktuelle Zeit in {city}, {country}",
+    "currentTimeMetaDescShort": "Live-Ortszeit, Zeitzoneninformationen und Astronomie für {city}, {country}.",
+    "whatTimeMetaTitle": "Wie spät ist es in {city}, {country}? | Aktuelle Ortszeit",
+    "whatTimeMetaDesc": "Finden Sie die aktuelle Ortszeit in {city}, {country} heraus. Zeitzone: {tz} ({abbr}), Bevölkerung: {pop}. Sonnenaufgang: {sunrise}, Sonnenuntergang: {sunset}.",
+    "whatTimeMetaTitleShort": "Wie spät ist es in {city}, {country}?",
+    "whatTimeMetaDescShort": "Aktuelle Ortszeit, Zeitzone, Sonnenaufgang/-untergang und Wetter für {city}, {country}.",
+    "faqCurrentTimeQ": "Wie ist die aktuelle Zeit in {city}?",
+    "faqCurrentTimeA": "Die aktuelle Ortszeit in {city}, {country} wird auf dieser Seite in Echtzeit angezeigt. {city} liegt in der Zeitzone {tz} ({abbr}).",
+    "faqTimezoneQ": "Welche Zeitzone hat {city}?",
+    "faqTimezoneA": "{city} liegt in der Zeitzone {tz}, abgekürzt als {abbr}, mit einem UTC-Offset von {offset}.",
+    "faqCountryQ": "In welchem Land liegt {city}?",
+    "faqCountryA": "{city} liegt in {country}.",
+    "faqWhatTimeQ": "Wie spät ist es gerade {city}?",
+    "faqWhatTimeA": "Die aktuelle Ortszeit in {city}, {country} wird auf dieser Seite mit einer Live-Uhr angezeigt. {city} liegt in der Zeitzone {tz} ({abbr}), UTC-Offset {offset}.",
+    "faqWhatTimezoneQ": "Welche Zeitzone verwendet {city}?",
+    "faqWhatTimezoneA": "{city} verwendet die Zeitzone {tz} ({abbr}) mit einem UTC-Offset von {offset}. {dst}",
+    "faqPopulationQ": "Wie viele Einwohner hat {city}?",
+    "faqPopulationA": "{city} hat eine Bevölkerung von etwa {pop} Menschen und ist damit eine der bemerkenswertesten Städte im Jahr {country}.",
+    "faqSunQ": "Wann gehen Sonne in {city} heute auf und unter?",
+    "faqSunA": "Der heutige Sonnenaufgang im Jahr {city} ist um {sunrise} und der Sonnenuntergang um {sunset}. Die Tageslänge beträgt ca. {dayLength}.",
+    "keyboardMetaTitle": "{name}-Tastatur – Kostenloses virtuelles Online-Tipptool für {name}",
+    "keyboardMetaTitleAlt": "{name}-Tastatur - Tippe online auf {native}",
+    "fullCalendar": "Voller Kalender?",
+    "compareTime": "Zeit vergleichen",
+    "compareTimeDesc": "Vergleiche die aktuelle Zeit in {city} mit einer anderen Stadt.",
+    "searchForCity": "Stadt suchen...",
+    "embedThisClock": "Diese Uhr einbetten",
+    "embedClockDesc": "Zeige die aktuelle Zeit in {city} mit diesem einbettbaren Widget auf deiner Website an.",
+    "copyEmbedCode": "Einbettungscode kopieren",
+    "shift": "Umschalt",
+    "sunriseSunsetDetails": "Details zu Sonnenaufgang & Sonnenuntergang ?",
+    "dayNightMapAria": "Weltkarte mit aktuellen Tag- und Nachtregionen",
+    "timezoneMapAria": "Weltzeitzonenkarte mit Stadtmarkierungen",
+    "jumpToToday": "Zu heute springen",
+    "browseAnyMonth": "Beliebigen Monat durchsuchen. Heute ist hervorgehoben.",
+    "weekday": "Wochentag",
+    "doomsdayNote": "Doomsday-Daten: 1/3 (1/4 in Schaltjahren), 2/28 (2/29), 3/7, 4/4, 5/9, 6/6, 7/11, 8/8, 9/5, 10/10, 11/7, 12/12 ? sie fallen im selben Jahr alle auf denselben Wochentag.",
+    "dayOfWeek": "Wochentag",
+    "unixTimestamp": "Unix-Zeitstempel",
+    "iso8601": "ISO 8601",
+    "scale": "Skala",
+    "celsius": "Celsius",
+    "fahrenheit": "Fahrenheit",
+    "kelvin": "Kelvin",
+    "trackLunarPhases": "Mondphasen und Mondkalender verfolgen",
+    "illuminationCycle": "29,5-Tage-Beleuchtungszyklus",
+    "dayOfCycle": "Tag des Zyklus",
+    "illuminationPercent": "Beleuchtung %",
+    "dateAndTime": "Datum und Uhrzeit",
+    "citiesToAnnounce": "Städte zur Bekanntgabe",
+    "upToN": "(bis zu {n})",
+    "chooseValidDateTime": "Wählen Sie ein gültiges Datum und eine gültige Uhrzeit aus, um die Ankündigung anzuzeigen.",
+    "searchCity": "Stadt suchen...",
+    "noCitiesYet": "Noch keine Städte. Suchen Sie oben, um einen hinzuzufügen.",
+    "sunriseSunsetCalcDesc": "Sonnenaufgang, Sonnenuntergang und Tageslichtstunden berechnen",
+    "precipitation": "Niederschlag",
+    "cat_length": "Länge",
+    "cat_weight": "Gewicht",
+    "cat_volume": "Volumen",
+    "daylightDurationThroughoutYear": "Tageslichtdauer im Laufe des Jahres",
+    "widgetsIntro": "Betten Sie mit einer HTML-Zeile eine Live-Uhr, einen Countdown oder ein Wetter-Widget auf einer beliebigen Website ein. Widgets werden von datetimefrom.com gehostet, es ist also nichts zu installieren.",
+    "yourWebsiteAddress": "Adresse deiner Website",
+    "optionalAbsoluteUrl": "Optional ? wird verwendet, um eine absolute Einbettungs-URL zu erzeugen.",
+    "showsCurrentTimeInSelectedCity": "Zeigt die aktuelle Uhrzeit in der ausgewählten Stadt an.",
+    "countsDownToAnyDate": "Zählt bis zu jedem von Ihnen gewählten Datum herunter.",
+    "weatherWidget": "Wetter-Widget",
+    "showsCurrentWeatherForSelectedCity": "Zeigt das aktuelle Wetter für die ausgewählte Stadt an.",
+    "worldClockWidget": "Weltuhr-Widget",
+    "compactClockNoCity": "Eine kompakte Uhr ohne Stadtetikett.",
+    "clockPreview": "Uhr-Vorschau",
+    "weatherPreview": "Wetter-Vorschau",
+    "worldClock": "Weltuhr",
+    "countdown": "Countdown",
+    "eventLabel": "Ereignisname",
+    "embeddableWidgetsGuide": "Leitfaden für einbettbare Widgets?",
+    "freeApiDocs": "Kostenlose API-Dokumentation ?",
+    "enterPastDateTime": "Geben Sie ein gültiges Datum und eine gültige Uhrzeit in der Vergangenheit ein.",
+    "loadingLiveHolidayData": "Live-Feiertagsdaten werden geladen...",
+    "noHolidaysFound": "Keine Feiertage gefunden.",
+    "eventNamePlaceholder": "z. B. Geburtstagsfeier",
+    "popular": "Beliebt:",
+    "dstLabel": "Sommerzeit",
+    "standardOffset": "Standardversatz",
+    "greeting": "Greeting",
+    "totalSpeakers": "Sprecher insgesamt",
+    "countriesWhereSpoken": "Länder, in denen gesprochen wird",
+    "facts": "Fakten",
+    "script": "Schrift",
+    "liveTimezoneData": "Live-Zeitzonendaten",
+    "liveFromIana": "Live aus IANA-Zeitzonendaten (Intl)",
+    "timeGeneral": "Zeit/Allgemein",
+    "weather": "Wetter",
+    "timeZone": "Zeitzone",
+    "sunAndMoon": "Sonne & Mond",
+    "timezones": "Zeitzonen",
+    "majorCitiesIn": "Großstädte im Jahr {country}",
+    "viewAllCount": "Alle {count} anzeigen ?",
+    "populationDistribution": "Bevölkerungsverteilung",
+    "totalPopulationOfTop": "Gesamtbevölkerung der Top-{count}-Städte: {total}",
+    "moonIn": "Mond in {city}",
+    "realTime": "Echtzeit",
+    "humidity": "Luftfeuchtigkeit",
+    "wind": "Wind",
+    "tools": "Werkzeuge",
+    "currencyExchange": "Geldwechsel",
+    "amount": "Betrag",
+    "updatedFromExchangeRateApi": "Aktualisiert von exchangerate-api.com",
+    "quickLinks": "Schnelllinks",
+    "cities": "Städte",
+    "nearbyRegions": "Nahe Regionen",
+    "romanNumeralConverter": "Konverter für römische Zahlen",
+    "liveClock": "Live-Uhr",
+    "weatherInLondon": "Wetter in London",
+    "clockLabel": "Uhr",
+    "weatherLabel": "Wetter",
+    "hours": "Stunden",
+    "mins": "Min",
+    "secs": "Sek",
+    "timeHasArrived": "Die Zeit ist gekommen!",
+    "weatherDataUnavailable": "Wetterdaten nicht verfügbar",
+    "timeDifferenceFrom": "Zeitunterschied zu {city}",
+    "businessDaysLead": "Calculate working days between dates, excluding weekends and public holidays.",
+    "moonAge": "Moon age",
+    "city": "City",
+    "compareCountriesCardTitle": "Compare Countries",
+    "compareCountriesCardDesc": "Compare two countries side by side: capital, population, currency, timezones, languages, and more."
+  },
+  "infoPages": {
+    "calendarMonths": {
+      "title": "Monate des Jahres",
+      "description": "Eine Übersicht über die zwölf Monate des gregorianischen Kalenders, ihre Länge und die Herkunft ihrer Namen.",
+      "intro": "Der gregorianische Kalender teilt das Jahr in zwölf Monate mit 28 bis 31 Tagen ein. Erfahren Sie, wie jeder Monat zu seinem Namen kam und wie viele Tage er hat.",
+      "crumbs": [
+        {
+          "label": "Kalender",
+          "href": "/calendar"
+        },
+        {
+          "label": "Monate"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Januar",
+          "body": "31 Tage. Benannt nach Janus, dem römischen Gott der Anfänge."
+        },
+        {
+          "title": "Februar",
+          "body": "28 Tage (29 in Schaltjahren). Der kürzeste Monat, der alle vier Jahre verlängert wird."
+        },
+        {
+          "title": "März",
+          "body": "31 Tage. Benannt nach Mars, dem römischen Gott des Krieges."
+        },
+        {
+          "title": "April",
+          "body": "30 Tage. Möglicherweise vom lateinischen aperire, „öffnen“."
+        },
+        {
+          "title": "Mai",
+          "body": "31 Tage. Benannt nach Maia, einer römischen Göttin des Wachstums."
+        },
+        {
+          "title": "Juni",
+          "body": "30 Tage. Benannt nach Juno, der Königin der römischen Götter."
+        },
+        {
+          "title": "Juli",
+          "body": "31 Tage. Benannt nach Julius Caesar."
+        },
+        {
+          "title": "August",
+          "body": "31 Tage. Benannt nach Kaiser Augustus."
+        },
+        {
+          "title": "September",
+          "body": "30 Tage. Vom lateinischen septem, „sieben“."
+        },
+        {
+          "title": "Oktober",
+          "body": "31 Tage. Vom lateinischen octo, „acht“."
+        },
+        {
+          "title": "November",
+          "body": "30 Tage. Vom lateinischen novem, „neun“."
+        },
+        {
+          "title": "Dezember",
+          "body": "31 Tage. Vom lateinischen decem, „zehn“."
+        }
+      ]
+    },
+    "timeDstChanges": {
+      "title": "Zeitumstellungen weltweit",
+      "description": "Verfolgen Sie Zeitumstellungen weltweit: wann die Uhren vor- oder zurückgestellt werden, welche Länder die Sommerzeit beachten und wie sich die Abweichungen ändern.",
+      "intro": "Die Sommerzeit (DST) ist die Praxis, die Uhren in den wärmeren Monaten vorzustellen, um das abendliche Tageslicht besser zu nutzen. Etwa 70 Länder wenden sie an, und die Regeln unterscheiden sich von Region zu Region.",
+      "crumbs": [
+        {
+          "label": "Zeit",
+          "href": "/time"
+        },
+        {
+          "label": "Zeitumstellungen"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Wann die Uhren umgestellt werden",
+          "bullets": [
+            "Nordhalbkugel: Die Uhren werden meist im März vorgestellt und im Oktober oder November zurückgestellt.",
+            "Südhalbkugel: Die Uhren werden meist im September oder Oktober vorgestellt und im März oder April zurückgestellt.",
+            "In der EU und im Vereinigten Königreich erfolgen die Umstellungen am letzten Sonntag im März und Oktober.",
+            "In den Vereinigten Staaten beginnt die Sommerzeit am zweiten Sonntag im März und endet am ersten Sonntag im November."
+          ]
+        },
+        {
+          "title": "Regionen ohne Sommerzeit",
+          "body": "Viele Länder in der Nähe des Äquators haben nur geringe jahreszeitliche Schwankungen des Tageslichts und nutzen keine Sommerzeit. Dazu gehören der Großteil Afrikas, Indien, China, Japan und weite Teile Südamerikas. Einige Regionen haben die Sommerzeit in den letzten Jahren dauerhaft abgeschafft, darunter Russland (2014) und die Türkei (2016)."
+        },
+        {
+          "title": "Wie die Sommerzeit die Ortszeit beeinflusst",
+          "body": "Wenn die Sommerzeit beginnt, springen die Uhren eine Stunde vor – typischerweise wird aus 02:00 Uhr 03:00 Uhr – sodass der Tag nur 23 Stunden hat. Wenn sie endet, werden die Uhren eine Stunde zurückgestellt, wodurch der Tag 25 Stunden lang ist. Während dieser Übergänge gibt es manche Ortszeiten doppelt oder gar nicht.",
+          "links": [
+            {
+              "label": "Sommerzeit-Leitfaden",
+              "href": "/guides/dst"
+            },
+            {
+              "label": "Zeitzonen-Umrechner",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Zeitunterschied",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "Zeitzonen durchsuchen",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "timezonesAbbreviations": {
+      "title": "Zeitzonen-Abkürzungen",
+      "description": "Entdecken Sie gängige Zeitzonen-Abkürzungen wie UTC, GMT, EST, PST, CET und IST, was sie bedeuten und wo sie verwendet werden.",
+      "intro": "Zeitzonen-Abkürzungen sind kurze Codes zur Kennzeichnung von Zeitzonen und Sommerzeitregelungen. Viele Abkürzungen werden von mehreren Regionen gemeinsam genutzt, daher ist der UTC-Offset oft die verlässlichste Kennung.",
+      "crumbs": [
+        {
+          "label": "Zeitzonen",
+          "href": "/timezones"
+        },
+        {
+          "label": "Abkürzungen"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Universelle und globale Standards",
+          "body": "Diese Abkürzungen werden weltweit als Referenzpunkte verwendet und gehören nicht zu einer einzelnen Stadt oder einem einzelnen Land.",
+          "bullets": [
+            "UTC – Koordinierte Weltzeit, der moderne globale Zeitstandard.",
+            "GMT – Greenwich Mean Time, der historische Vorgänger von UTC.",
+            "UT – Universal Time, eine astronomische Zeitskala, die eng mit UTC verwandt ist.",
+            "Z – „Zulu“-Zeit, die Bezeichnung für UTC in Militär und Luftfahrt."
+          ]
+        },
+        {
+          "title": "Nordamerika",
+          "bullets": [
+            "EST / EDT – Eastern Standard / Daylight Time (UTC-5 / UTC-4).",
+            "CST / CDT – Central Standard / Daylight Time (UTC-6 / UTC-5).",
+            "MST / MDT – Mountain Standard / Daylight Time (UTC-7 / UTC-6).",
+            "PST / PDT – Pacific Standard / Daylight Time (UTC-8 / UTC-7).",
+            "AKST / AKDT – Alaska Standard / Daylight Time (UTC-9 / UTC-8).",
+            "HST – Hawaii Standard Time (UTC-10), keine Sommerzeit."
+          ]
+        },
+        {
+          "title": "Europa, Afrika und Asien",
+          "bullets": [
+            "GMT / BST – Vereinigtes Königreich (UTC+0 / UTC+1 im Sommer).",
+            "CET / CEST – Mitteleuropäische Zeit (UTC+1 / UTC+2).",
+            "EET / EEST – Osteuropäische Zeit (UTC+2 / UTC+3).",
+            "MSK – Moskauer Standardzeit (UTC+3), keine Sommerzeit.",
+            "IST – Indische Standardzeit (UTC+5:30).",
+            "JST – Japanische Standardzeit (UTC+9), keine Sommerzeit.",
+            "AEST / AEDT – Australische Ostzeit (UTC+10 / UTC+11)."
+          ]
+        },
+        {
+          "title": "Warum Abkürzungen mehrdeutig sein können",
+          "body": "Dieselbe Abkürzung kann unterschiedliche Offsets bezeichnen: „IST“ kann für India Standard Time, Irish Standard Time oder Israel Standard Time stehen. „CST“ kann Central Standard Time, China Standard Time oder Cuba Standard Time bedeuten. Bestätigen Sie immer die Stadt oder den UTC-Offset, wenn es auf Genauigkeit ankommt.",
+          "links": [
+            {
+              "label": "Zeitzonen-Umrechner",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Zeitunterschied",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "Alle Zeitzonen",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "timezonesMap": {
+      "title": "Weltkarte der Zeitzonen",
+      "description": "Verstehen Sie die Weltkarte der Zeitzonen: wie UTC-Offsets den Globus einteilen, warum Grenzen verlaufen und wie die Sommerzeit sie saisonal verändert.",
+      "intro": "Eine Zeitzonenkarte zeigt, wie die Welt in Regionen eingeteilt ist, die dieselbe Standardzeit teilen. Grenzen folgen selten geraden Linien – sie biegen sich aus politischen und praktischen Gründen um Länder, Bundesstaaten und Inseln.",
+      "crumbs": [
+        {
+          "label": "Zeitzonen",
+          "href": "/timezones"
+        },
+        {
+          "label": "Karte"
+        }
+      ],
+      "sections": [
+        {
+          "title": "So lesen Sie eine Zeitzonenkarte",
+          "body": "Jedes Band stellt einen UTC-Offset dar – den Unterschied zur koordinierten Weltzeit. Die Offsets reichen von UTC-12 bis UTC+14. Die internationale Datumsgrenze in der Nähe des 180. Längengrads ist der Ort, an dem sich das Kalenderdatum ändert.",
+          "bullets": [
+            "Farben oder Bänder zeigen Standard-Offsets, meist in ganzen oder halben Stunden.",
+            "Einige Regionen verwenden 30- oder 45-Minuten-Offsets, z. B. Indien (UTC+5:30) und Nepal (UTC+5:45).",
+            "Die Sommerzeit verschiebt viele Regionen während eines Teils des Jahres um eine Stunde nach vorn.",
+            "Politische Entscheidungen können Offsets und Grenzen kurzfristig ändern."
+          ]
+        },
+        {
+          "title": "Bemerkenswerte Merkmale von Zeitzonen",
+          "bullets": [
+            "Die internationale Datumsgrenze verläuft im Zickzack, damit Inselstaaten denselben Kalendertag haben.",
+            "Kiribati verwendet UTC+14, die am weitesten vorgestellte Zeitzone der Erde.",
+            "China erstreckt sich über fünf geografische Zeitzonen, verwendet aber eine einzige Standardzeit (UTC+8).",
+            "Die Zeitzone Pacific/Apia übersprang 2011 einen ganzen Tag, als sie die Datumsgrenze überquerte."
+          ]
+        },
+        {
+          "title": "Nach Stadt oder Land erkunden",
+          "body": "Nutzen Sie die folgenden Werkzeuge, um den genauen aktuellen Offset und die Ortszeit für jeden Ort zu finden, anstatt sich auf eine statische Karte zu verlassen.",
+          "links": [
+            {
+              "label": "Weltzeituhr",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "Persönliche Weltzeituhr",
+              "href": "/time/personal-world-clock"
+            },
+            {
+              "label": "Zeitunterschied",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "Zeitzonen-Umrechner",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Alle Zeitzonen durchsuchen",
+              "href": "/timezones"
+            },
+            {
+              "label": "Tag- und Nachtkarte",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "Neujahrs-Countdown",
+              "href": "/timers/new-year"
+            }
+          ]
+        }
+      ]
+    },
+    "weatherForecast": {
+      "title": "Leitfaden zur Wettervorhersage",
+      "description": "Verstehen Sie Wettervorhersagen: 2-Wochen-Ausblick, stündliche Vorhersagen, historisches Wetter und Klimanormalwerte – und wo Sie diese für jede Stadt finden.",
+      "intro": "Wetterdaten beantworten je nach Zeitraum unterschiedliche Fragen. Kurzfristige Vorhersagen sind sehr genau, während längerfristige Ausblicke und Klimadurchschnitte eher Muster als exakte Bedingungen beschreiben.",
+      "crumbs": [
+        {
+          "label": "Wetter",
+          "href": "/weather"
+        },
+        {
+          "label": "Vorhersage-Leitfaden"
+        }
+      ],
+      "sections": [
+        {
+          "title": "2-Wochen-Vorhersage",
+          "body": "Moderne numerische Wettermodelle können nützliche Ausblicke bis etwa 14 Tage im Voraus liefern. Die Zuverlässigkeit nimmt mit der Zeit ab: Die ersten 3–5 Tage sind in der Regel verlässlich, während die Tage 8–14 eher als Trends zu betrachten sind."
+        },
+        {
+          "title": "Stündliche Vorhersage",
+          "body": "Stündliche Vorhersagen zeigen Temperatur, Niederschlagswahrscheinlichkeit, Wind und Luftfeuchtigkeit für jede Stunde. Sie eignen sich ideal für die Planung von Outdoor-Aktivitäten und Pendelzeiten und sind in den nächsten 24–48 Stunden am genauesten."
+        },
+        {
+          "title": "Vergangene Woche und historisches Wetter",
+          "body": "Historische Wetteraufzeichnungen stammen von Wetterstationen und Reanalysemodellen. Sie sind nützlich, um zu verstehen, wie die Bedingungen an einem bestimmten Datum waren, wobei die Abdeckung je nach Region variiert."
+        },
+        {
+          "title": "Klimanormalwerte",
+          "body": "Klimanormalwerte sind 30-jährige Durchschnittswerte für Temperatur, Niederschlag und andere Messgrößen. Sie beschreiben, was für einen Ort und einen Monat typisch ist, und nicht, was an einem bestimmten Tag passieren wird.",
+          "links": [
+            {
+              "label": "Wetter-Übersicht",
+              "href": "/weather"
+            },
+            {
+              "label": "Wetter in Tokio",
+              "href": "/weather/tokyo"
+            },
+            {
+              "label": "Wetter in London",
+              "href": "/weather/london"
+            },
+            {
+              "label": "Wetter in New York",
+              "href": "/weather/new-york"
+            },
+            {
+              "label": "Klima nach Ländern",
+              "href": "/countries"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyMoonlightMap": {
+      "title": "Weltkarte des Mondlichts",
+      "description": "Erfahren Sie, wie Mondlicht die Erde beleuchtet: der beleuchtete Anteil, Mondaufgang und Monduntergang und warum der Mond jede Nacht zu unterschiedlichen Zeiten sichtbar ist.",
+      "intro": "So wie die Sonne die Hälfte der Erde beleuchtet, beleuchtet der Mond einen Teil der Nachtseite unseres Planeten. Wie viel Mondlicht Sie sehen, hängt von der Mondphase, seiner Position über dem Horizont und Ihrem Standort ab.",
+      "crumbs": [
+        {
+          "label": "Astronomie",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Mondlichtkarte"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Der beleuchtete Anteil",
+          "body": "Die Mondphase beschreibt, wie viel der sonnenbeschienenen Hälfte wir von der Erde aus sehen können: 0 % bei Neumond, 50 % beim ersten und letzten Viertel und 100 % bei Vollmond. Ein zunehmender Mond ist am Abend sichtbar; ein abnehmender Mond geht später auf und ist am besten vor der Morgendämmerung zu sehen."
+        },
+        {
+          "title": "Mondaufgang und Monduntergang",
+          "bullets": [
+            "Der Neumond geht etwa bei Sonnenaufgang auf und bei Sonnenuntergang unter, daher ist er meist unsichtbar.",
+            "Das erste Viertel geht etwa mittags auf und um Mitternacht unter.",
+            "Der Vollmond geht etwa bei Sonnenuntergang auf und bei Sonnenaufgang unter.",
+            "Das letzte Viertel geht etwa um Mitternacht auf und mittags unter."
+          ]
+        },
+        {
+          "title": "Mondlicht für Ihren Standort finden",
+          "body": "Nutzen Sie die Mondphasen- und jährlichen Mondtabellen, um den beleuchteten Anteil und die Mondaufgangszeiten für eine bestimmte Stadt und ein bestimmtes Datum zu sehen.",
+          "links": [
+            {
+              "label": "Mondphase",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "Mond nach Stadt und Jahr",
+              "href": "/moon/london/2026"
+            },
+            {
+              "label": "Tag- und Nachtkarte",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "Heutiger Nachthimmel",
+              "href": "/astronomy/night-sky"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyDayNightMap": {
+      "title": "Weltkarte von Tag und Nacht",
+      "description": "Erfahren Sie, wie die Weltkarte von Tag und Nacht funktioniert: die Terminatorlinie, die Erdrotation, die Jahreszeiten und warum die Tageslichtstunden je nach Breitengrad variieren.",
+      "intro": "In jedem Moment befindet sich etwa die Hälfte der Erde im Tageslicht und die Hälfte in Dunkelheit. Die Grenze zwischen beiden – der Terminator – wandert mit der Rotation des Planeten nach Westen und bestimmt für jeden Ort Sonnenaufgang und Sonnenuntergang.",
+      "crumbs": [
+        {
+          "label": "Astronomie",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Tag- und Nachtkarte"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Die Terminatorlinie",
+          "body": "Der Terminator ist die bewegliche Linie, die Tag von Nacht trennt. Auf einer flachen Karte ist sie keine gerade Linie: Ihre Kurve ändert sich mit der Jahreszeit, weil die Erdachse um etwa 23,4° geneigt ist.",
+          "bullets": [
+            "Orte östlich des Terminators haben den Sonnenaufgang bereits erlebt.",
+            "Orte westlich davon werden den Sonnenaufgang später sehen.",
+            "In der Nähe der Pole kann der Terminator monatelang über oder unter dem Horizont bleiben."
+          ]
+        },
+        {
+          "title": "Warum die Tageslichtstunden variieren",
+          "body": "Der Äquator erhält ganzjährig etwa 12 Stunden Tageslicht. Abseits des Äquators reichen die Tageslichtstunden von langen Sommertagen bis zu kurzen Wintertagen. Oberhalb der Polar- und Antarktiskreise kann die Sonne tagelang oder monatelang nicht auf- oder untergehen."
+        },
+        {
+          "title": "Sonnenaufgang und Sonnenuntergang für Ihre Stadt erkunden",
+          "links": [
+            {
+              "label": "Sonnenaufgang und Sonnenuntergang",
+              "href": "/astronomy/sunrise-sunset"
+            },
+            {
+              "label": "Sonne nach Stadt und Jahr",
+              "href": "/sun/london/2026"
+            },
+            {
+              "label": "Mondphasen",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "Monddistanz",
+              "href": "/astronomy/moon-distance"
+            },
+            {
+              "label": "Jahreszeiten-Rechner",
+              "href": "/astronomy/seasons"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyMeteorShowers": {
+      "title": "Kalender der Meteorschauer",
+      "description": "Ein Jahreskalender der wichtigsten Meteorschauer, ihrer Höhepunkte, Ursprungskometen und wie viele Meteore pro Stunde Sie erwarten können.",
+      "intro": "Meteorschauer treten auf, wenn die Erde Trümmer von Kometen oder Asteroiden durchquert. Sie wiederholen sich jedes Jahr zur gleichen Zeit, und jeder hat einen Radianten – den Punkt am Himmel, von dem die Meteore scheinbar ausgehen.",
+      "crumbs": [
+        {
+          "label": "Astronomie",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Meteorschauer"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Wichtige jährliche Meteorschauer",
+          "bullets": [
+            "Quadrantiden – Höhepunkt um den 3.–4. Januar, bis zu 80–100 Meteore/Stunde.",
+            "Perseiden – Höhepunkt um den 12.–13. August, bis zu 60–100 Meteore/Stunde; Trümmer des Kometen Swift–Tuttle.",
+            "Orioniden – Höhepunkt um den 21.–22. Oktober, etwa 20 Meteore/Stunde; Trümmer des Halleyschen Kometen.",
+            "Leoniden – Höhepunkt um den 17.–18. November, variable Raten; Trümmer des Kometen Tempel–Tuttle.",
+            "Geminiden – Höhepunkt um den 13.–14. Dezember, bis zu 120 Meteore/Stunde; einer der zuverlässigsten Schauer."
+          ]
+        },
+        {
+          "title": "So beobachten Sie einen Meteorschauer",
+          "body": "Suchen Sie sich einen dunklen Ort fernab vom Stadtlicht, geben Sie Ihren Augen mindestens 20 Minuten Zeit zur Anpassung und blicken Sie in Richtung des Sternbilds des Radianten. Die beste Sicht hat man meist in den Stunden nach Mitternacht, wenn Ihre Seite der Erde in den Trümmerstrom zeigt."
+        },
+        {
+          "title": "Weitere Astronomie-Ressourcen",
+          "links": [
+            {
+              "label": "Heutiger Nachthimmel",
+              "href": "/astronomy/night-sky"
+            },
+            {
+              "label": "Mondphase",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "Finsternis-Leitfaden",
+              "href": "/astronomy/eclipse"
+            },
+            {
+              "label": "Jahreszeiten-Rechner",
+              "href": "/astronomy/seasons"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyNightSky": {
+      "title": "Heutiger Nachthimmel – Planeten und Sterne",
+      "description": "Ein Leitfaden zum Sternbeobachten: welche Planeten und Sterne heute Nacht sichtbar sind, wie man sie findet und wie Mondlicht die Sichtbarkeit beeinflusst.",
+      "intro": "Der Nachthimmel verändert sich jeden Abend, während die Erde die Sonne umkreist. Planeten wandern vor dem Hintergrund der Sterne, der Mond durchläuft seine Phasen, und mit den Jahreszeiten kommen verschiedene Sternbilder in Sicht.",
+      "crumbs": [
+        {
+          "label": "Astronomie",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Nachthimmel"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Mit bloßem Auge sichtbare Planeten",
+          "bullets": [
+            "Merkur und Venus erscheinen nahe der Sonne, kurz nach Sonnenuntergang oder vor Sonnenaufgang.",
+            "Mars hat eine deutlich rötliche Farbe und kann wochenlang hell leuchten.",
+            "Jupiter ist nach Venus meist der zweithellste Planet und ist einen großen Teil des Jahres sichtbar.",
+            "Saturn erscheint als ruhiger gelblicher Punkt; ein kleines Teleskop zeigt seine Ringe."
+          ]
+        },
+        {
+          "title": "Sich am Himmel orientieren",
+          "body": "Beginnen Sie damit, den Großen Wagen zu finden, der auf der Nordhalbkugel zum Polarstern (Polaris) zeigt. Auf der Südhalbkugel nutzen Sie das Kreuz des Südens. Von dort aus können Sternkarten und Astronomie-Apps bestimmen, was sich gerade über Ihrem Standort befindet."
+        },
+        {
+          "title": "Wann beobachten",
+          "body": "Die besten Ansichten bieten klare, mondlose Nächte fernab von städtischer Lichtverschmutzung. Ein abnehmender Sichelmond oder Neumond sorgt für den dunkelsten Himmel, während ein Vollmond schwache Sterne überstrahlt.",
+          "links": [
+            {
+              "label": "Mondphase",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "Tag- und Nachtkarte",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "Meteorschauer",
+              "href": "/astronomy/meteor-showers"
+            },
+            {
+              "label": "Planeten-Leitfaden",
+              "href": "/astronomy/planets"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyPlanets": {
+      "title": "Planeten des Sonnensystems",
+      "description": "Entdecken Sie die acht Planeten unseres Sonnensystems: ihre Reihenfolge von der Sonne, Größen, Tageslängen, Jahre und wichtige Fakten.",
+      "intro": "Das Sonnensystem hat acht Planeten, die die Sonne umkreisen. Sie reichen von kleinen, felsigen Welten nahe der Sonne bis zu riesigen Gas- und Eisplaneten weit jenseits des Asteroidengürtels.",
+      "crumbs": [
+        {
+          "label": "Astronomie",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Planeten"
+        }
+      ],
+      "sections": [
+        {
+          "title": "1. Merkur",
+          "body": "Kleinster Planet; 88 Tage Umlaufzeit, 59 Tage Rotation. Die Temperaturen schwanken von −180 °C bis 430 °C."
+        },
+        {
+          "title": "2. Venus",
+          "body": "Ähnlich groß wie die Erde, aber mit dichter CO₂-Atmosphäre und einer Oberfläche von etwa 465 °C; rotiert langsam rückwärts."
+        },
+        {
+          "title": "3. Erde",
+          "body": "Unsere Heimatwelt; der einzige bekannte Planet mit flüssigem Oberflächenwasser und Leben. Ein Jahr = 365,25 Tage."
+        },
+        {
+          "title": "4. Mars",
+          "body": "Der rote Planet; ein Tag (Sol) dauert etwa 24 h 37 min, ein Jahr 687 Erdentage. Heimat des Olympus Mons, des höchsten Vulkans."
+        },
+        {
+          "title": "5. Jupiter",
+          "body": "Größter Planet, ein Gasriese mit einem 10-Stunden-Tag und einer 12-jährigen Umlaufbahn. Der Große Rote Fleck ist ein jahrhundertealter Sturm."
+        },
+        {
+          "title": "6. Saturn",
+          "body": "Berühmt für seine Ringe aus Eis und Gestein; weniger dicht als Wasser. Ein Jahr dauert etwa 29 Erdenjahre."
+        },
+        {
+          "title": "7. Uranus",
+          "body": "Ein Eisriese, der auf der Seite liegt (98°), was extreme Jahreszeiten verursacht. Ein Jahr dauert 84 Erdenjahre."
+        },
+        {
+          "title": "8. Neptun",
+          "body": "Der am weitesten entfernte Planet, ein Eisriese mit Überschallwinden; 1846 durch mathematische Berechnungen entdeckt, bevor er beobachtet wurde."
+        },
+        {
+          "title": "Zwergplaneten und mehr",
+          "body": "Pluto, Ceres, Eris, Haumea und Makemake werden als Zwergplaneten eingestuft. Der Asteroidengürtel liegt zwischen Mars und Jupiter, und der Kuipergürtel erstreckt sich jenseits von Neptun.",
+          "links": [
+            {
+              "label": "Heutiger Nachthimmel",
+              "href": "/astronomy/night-sky"
+            },
+            {
+              "label": "Meteorschauer",
+              "href": "/astronomy/meteor-showers"
+            },
+            {
+              "label": "Finsternis-Leitfaden",
+              "href": "/astronomy/eclipse"
+            }
+          ]
+        }
+      ]
+    },
+    "calendarDays": {
+      "title": "Wochentage",
+      "description": "Eine Übersicht über die sieben Wochentage, ihre Herkunft und gängige Abkürzungen im Englischen und in anderen Sprachen.",
+      "intro": "Die Sieben-Tage-Woche wird seit Tausenden von Jahren verwendet. Im gregorianischen Kalender läuft die Woche in einigen Ländern von Sonntag bis Samstag und in anderen von Montag bis Sonntag.",
+      "crumbs": [
+        {
+          "label": "Kalender",
+          "href": "/calendar"
+        },
+        {
+          "label": "Tage"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Sonntag",
+          "body": "Benannt nach der Sonne. In ISO 8601 ist der Sonntag der siebte und letzte Tag der Woche (Abkürzung: Sun)."
+        },
+        {
+          "title": "Montag",
+          "body": "Benannt nach dem Mond. ISO 8601 behandelt den Montag als ersten Tag der Woche (Abkürzung: Mon)."
+        },
+        {
+          "title": "Dienstag",
+          "body": "Benannt nach dem nordischen Gott Tyr (Abkürzung: Tue)."
+        },
+        {
+          "title": "Mittwoch",
+          "body": "Benannt nach Wodan/Odin (Abkürzung: Wed)."
+        },
+        {
+          "title": "Donnerstag",
+          "body": "Benannt nach Thor, dem Donnergott (Abkürzung: Thu)."
+        },
+        {
+          "title": "Freitag",
+          "body": "Benannt nach Frigg oder Freya (Abkürzung: Fri)."
+        },
+        {
+          "title": "Samstag",
+          "body": "Benannt nach dem römischen Gott Saturn (Abkürzung: Sat)."
+        },
+        {
+          "title": "Wochenbezogene Werkzeuge",
+          "links": [
+            {
+              "label": "Wochentagsrechner",
+              "href": "/date/weekday-calculator"
+            },
+            {
+              "label": "Kalenderwochen-Rechner",
+              "href": "/date/week-number"
+            },
+            {
+              "label": "Arbeitstage-Rechner",
+              "href": "/date/business-days"
+            },
+            {
+              "label": "Monatskalender",
+              "href": "/calendar/monthly"
+            }
+          ]
+        }
+      ]
+    },
+    "calendarFunHolidays": {
+      "title": "Kuriose Feiertage und Gedenktage",
+      "description": "Entdecken Sie kuriose und ungewöhnliche Feiertage und Gedenktage aus aller Welt, vom Tag der Pizza bis zum Pi-Tag und allem dazwischen.",
+      "intro": "Neben gesetzlichen Feiertagen feiern Gemeinschaften Hunderte von unterhaltsamen Gedenktagen. Diese kuriosen Feiertage sind meist keine arbeitsfreien Tage, aber eine spielerische Art, gemeinsame Interessen und schräge Traditionen zu würdigen.",
+      "crumbs": [
+        {
+          "label": "Kalender",
+          "href": "/calendar"
+        },
+        {
+          "label": "Kuriose Feiertage"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Bekannte kuriose Feiertage",
+          "bullets": [
+            "14. März – Pi-Tag (3/14), weltweit von Mathe-Fans gefeiert.",
+            "Freitag, der 13. – ein Tag, der in vielen Kulturen mit Aberglauben verbunden ist.",
+            "1. April – Aprilscherz, ein Tag der Streiche.",
+            "31. Oktober – Halloween, mit Wurzeln im keltischen Fest Samhain.",
+            "Letzter Freitag im November – Black Friday, ein wichtiger Einkaufstag in den USA."
+          ]
+        },
+        {
+          "title": "Essen- und Hobby-Gedenktage",
+          "bullets": [
+            "9. Februar – Nationaler Tag der Pizza (USA).",
+            "20. April – Nationaler Tag des Ananas-Upside-Down-Kuchens (USA).",
+            "8. August – Internationaler Katzentag.",
+            "23. September – Tag der Bisexualität.",
+            "10. Dezember – Internationaler Tag der Menschenrechte (ein offizieller UN-Gedenktag)."
+          ]
+        },
+        {
+          "title": "Offizielle Feiertage erkunden",
+          "body": "Für offizielle gesetzliche Feiertage nach Land und Jahr nutzen Sie die folgenden Feiertags-Tools.",
+          "links": [
+            {
+              "label": "Feiertags-Übersicht",
+              "href": "/holidays"
+            },
+            {
+              "label": "Feiertage heute",
+              "href": "/holidays/today"
+            },
+            {
+              "label": "Kommende Feiertage",
+              "href": "/holidays/upcoming"
+            },
+            {
+              "label": "Jahreskalender",
+              "href": "/calendar/2026"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesDst": {
+      "title": "Was ist die Sommerzeit? Vollständiger Leitfaden",
+      "description": "Die Sommerzeit (DST) ist die Praxis, die Uhren in den Sommermonaten um eine Stunde vorzustellen. Erfahren Sie, wie sie funktioniert, welche Länder sie nutzen und warum sie umstritten ist.",
+      "intro": "Alles, was Sie über die zweimal jährliche Zeitumstellung wissen müssen, welche Länder teilnehmen und die laufende Debatte über ihren Nutzen.",
+      "crumbs": [
+        {
+          "label": "Zeit",
+          "href": "/time"
+        },
+        {
+          "label": "Ratgeber",
+          "href": "/guides"
+        },
+        {
+          "label": "Was ist die Sommerzeit?"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Was ist die Sommerzeit?",
+          "body": "Die Sommerzeit (DST) ist die saisonale Praxis, die Uhren in den wärmeren Monaten um eine Stunde vorzustellen, damit das abendliche Tageslicht länger anhält. Die Uhren werden typischerweise im Frühling vorgestellt („spring forward“) und im Herbst zurückgestellt („fall back“). Der Hauptzweck ist eine bessere Nutzung des natürlichen Tageslichts. Befürworter argumentieren, sie spare Energie, reduziere Verkehrsunfälle und fördere Aktivitäten im Freien."
+        },
+        {
+          "title": "Welche Länder nutzen die Sommerzeit?",
+          "body": "Die Sommerzeit wird in etwa 70 Ländern weltweit beobachtet, vor allem in Europa und Nordamerika. Wichtige Regionen:",
+          "bullets": [
+            "Nordamerika: Vereinigte Staaten, Kanada, Mexiko (größtenteils)",
+            "Europa: alle EU-Länder, Vereinigtes Königreich, Schweiz, Norwegen, Ukraine",
+            "Südamerika: Chile, Paraguay, Teile Brasiliens",
+            "Ozeanien: Australien (einige Bundesstaaten), Neuseeland",
+            "Naher Osten: Iran, Israel, Libanon"
+          ]
+        },
+        {
+          "title": "Wann beginnt und endet die Sommerzeit?",
+          "body": "Die Termine variieren je nach Land und Hemisphäre:",
+          "bullets": [
+            "Nordhalbkugel (USA, Kanada, Europa): Die Sommerzeit beginnt meist im März und endet im November (USA) oder Oktober (Europa).",
+            "Südhalbkugel (Chile, Neuseeland): Sie beginnt meist im September/Oktober und endet im März/April.",
+            "Äquatornahe Länder: keine Sommerzeit."
+          ]
+        },
+        {
+          "title": "Die Kontroverse",
+          "body": "Die Sommerzeit wird seit Jahrzehnten diskutiert. Kritiker argumentieren, die Energieeinsparungen seien minimal oder nicht vorhanden, während die Zeitumstellungen den Schlaf stören, Gesundheitsrisiken erhöhen und im internationalen Geschäftsverkehr Verwirrung stiften. Mehrere Länder haben die Sommerzeit kürzlich abgeschafft oder dauerhaft eingeführt. Die EU stimmte 2019 für das Ende der verpflichtenden Sommerzeit (Umsetzung ausstehend), und mehrere US-Bundesstaaten haben Gesetze für eine dauerhafte Sommerzeit verabschiedet (bundesstaatliche Genehmigung ausstehend)."
+        },
+        {
+          "title": "Wie die Sommerzeit die Zeitumrechnung beeinflusst",
+          "body": "Die Sommerzeit ist ein entscheidender Faktor bei der Zeitumrechnung zwischen Zeitzonen. Unser Zeitzonenrechner berücksichtigt den DST-Status automatisch für alle unterstützten Städte, sodass Sie ohne manuelle Berechnung immer den richtigen Offset erhalten.",
+          "links": [
+            {
+              "label": "Zeitzonenrechner",
+              "href": "/time/timezone-converter"
+            }
+          ]
+        },
+        {
+          "title": "Verwandte Tools",
+          "links": [
+            {
+              "label": "Zeitzonenrechner",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Weltuhr",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "Alle Zeitzonen",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesLeapYear": {
+      "title": "Wie Schaltjahre funktionieren: Ein vollständiger Leitfaden",
+      "description": "Erfahren Sie, wie Schaltjahre funktionieren, warum es den 29. Februar gibt, die Regeln zur Bestimmung von Schaltjahren und die Geschichte der julianischen und gregorianischen Kalenderreformen.",
+      "intro": "Ein vollständiger Leitfaden, um zu verstehen, warum es den 29. Februar gibt, die Regeln hinter Schaltjahren und die faszinierende Geschichte der Kalenderreformen.",
+      "crumbs": [
+        {
+          "label": "Zeit",
+          "href": "/time"
+        },
+        {
+          "label": "Ratgeber",
+          "href": "/guides"
+        },
+        {
+          "label": "Schaltjahre"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Das Problem: der zusätzliche Vierteltag",
+          "body": "Die Erde umrundet die Sonne nicht in genau 365 Tagen. Ein Sonnenjahr dauert etwa 365,242 Tage — ungefähr 365 Tage, 5 Stunden, 48 Minuten und 45 Sekunden. Dieser zusätzliche Anteil von 0,242 Tagen (etwa ein Vierteltag) summiert sich mit der Zeit. Nach vier Jahren ergeben die zusätzlichen Vierteltage fast einen ganzen Tag."
+        },
+        {
+          "title": "Die Lösung: Schalttage",
+          "body": "Um unseren Kalender an den Jahreszeiten auszurichten, fügen wir alle vier Jahre einen zusätzlichen Tag hinzu — den 29. Februar. Dieser heißt Schalttag, und Jahre, die ihn enthalten, heißen Schaltjahre. Ohne Schaltjahre würde unser Kalender pro Jahrhundert um etwa 24 Tage driften."
+        },
+        {
+          "title": "Die 3 Regeln für Schaltjahre",
+          "body": "Ob ein Jahr ein Schaltjahr ist, bestimmen drei einfache Regeln:",
+          "bullets": [
+            "Regel 1: Ist das Jahr durch 4 teilbar, ist es ein Schaltjahr.",
+            "Regel 2: Ist das Jahr durch 100 teilbar, ist es kein Schaltjahr.",
+            "Regel 3: Ist das Jahr durch 400 teilbar, ist es ein Schaltjahr."
+          ]
+        },
+        {
+          "title": "Beispiele",
+          "body": "Das Jahr 2000 war ein Schaltjahr (durch 400 teilbar). Das Jahr 1900 war kein Schaltjahr (durch 100, aber nicht durch 400 teilbar). Das Jahr 2004 war ein Schaltjahr (durch 4, nicht durch 100 teilbar). Das Jahr 2100 wird kein Schaltjahr sein."
+        },
+        {
+          "title": "Die Geschichte der Schaltjahre",
+          "body": "Das Konzept der Schaltjahre geht auf das antike Rom zurück. Julius Cäsar führte 45 v. Chr. den julianischen Kalender ein, der alle vier Jahre einen Schalttag hinzufügte. Das korrigierte jedoch etwas zu stark — der julianische Kalender gewann etwa alle 128 Jahre einen zusätzlichen Tag. 1582 führte Papst Gregor XIII. den gregorianischen Kalender ein, der das System verfeinerte, indem er alle 400 Jahre drei Schalttage ausließ. Dieses System verwendet heute der Großteil der Welt."
+        },
+        {
+          "title": "Interessante Fakten",
+          "body": "Menschen, die am 29. Februar geboren sind, werden „Schaltkinder“ (leaplings) genannt. Weltweit gibt es etwa 5 Millionen von ihnen, und sie feiern ihren Geburtstag in Nicht-Schaltjahren meist am 28. Februar oder 1. März. Der gregorianische Kalender hat genau 97 Schaltjahre alle 400 Jahre (nicht 100)."
+        },
+        {
+          "title": "Verwandte Tools",
+          "links": [
+            {
+              "label": "Dauer-Rechner",
+              "href": "/date/duration-calculator"
+            },
+            {
+              "label": "Kalender",
+              "href": "/calendar"
+            },
+            {
+              "label": "Arbeitstage-Rechner",
+              "href": "/date/business-days"
+            },
+            {
+              "label": "Einheitenumrechner",
+              "href": "/converters/unit"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesTimezoneAnomalies": {
+      "title": "Ungewöhnliche Zeitzonen: Leitfaden zu 30- und 45-Minuten-Offsets",
+      "description": "Nicht alle Zeitzonen sind eine Stunde voneinander entfernt. Entdecken Sie ungewöhnliche Zeitzonen mit 30- und 45-Minuten-Offsets, darunter Indien, Nepal, Iran und mehr.",
+      "intro": "Erkunden Sie Zeitzonen, die die Ein-Stunden-Regel brechen, warum es sie gibt und die faszinierenden Geschichten hinter ihren ungewöhnlichen Offsets.",
+      "crumbs": [
+        {
+          "label": "Zeit",
+          "href": "/time"
+        },
+        {
+          "label": "Ratgeber",
+          "href": "/guides"
+        },
+        {
+          "label": "Ungewöhnliche Zeitzonen"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Warum ungewöhnliche Offsets existieren",
+          "body": "Die meisten Zeitzonen liegen genau eine Stunde auseinander und entsprechen 15-Grad-Längengradstreifen. Viele Länder weichen jedoch aus politischen, geografischen oder historischen Gründen davon ab. Einige wählen einen gebrochenen Offset, um Tageslicht besser an den Alltag anzupassen, andere, um Unabhängigkeit zu betonen. So entstehen 30- und 45-Minuten-Zeitzonen."
+        },
+        {
+          "title": "Zeitzonen mit 30-Minuten-Offset",
+          "body": "Mehrere Regionen nutzen einen 30-Minuten-Offset zu UTC:",
+          "bullets": [
+            "Indien (UTC+5:30) — das bevölkerungsreichste Land mit halbstündigem Offset",
+            "Iran (UTC+3:30) — ganzjährig im Iran",
+            "Myanmar (UTC+6:30) — früher Burma Time",
+            "Afghanistan (UTC+4:30) — eine von drei Zonen mit diesem Offset",
+            "Neufundland (UTC-3:30) — kanadische Provinz mit eigener Zeitzone",
+            "Venezuela (bis 2016 UTC-4:30, jetzt UTC-4)",
+            "Sri Lanka (UTC+5:30) — teilt den Offset mit Indien",
+            "Marquesas-Inseln (UTC-9:30) — Teil von Französisch-Polynesien"
+          ]
+        },
+        {
+          "title": "Zeitzonen mit 45-Minuten-Offset",
+          "body": "Nur drei Orte weltweit nutzen einen 45-Minuten-Offset:",
+          "bullets": [
+            "Nepal (UTC+5:45) — basiert auf der mittleren Ortszeit von Kathmandu",
+            "Chathaminseln (UTC+12:45) — Gebiet Neuseelands",
+            "Eucla (UTC+8:45) — abgelegene Region in Westaustralien"
+          ]
+        },
+        {
+          "title": "Warum Indien UTC+5:30 nutzt",
+          "body": "Vor der Unabhängigkeit hatte Indien mehrere Zeitzonen. Nach 1947 wählte es eine einzige Zeitzone mit 30-Minuten-Offset, um Sonnenauf- und -untergang über das große Land auszugleichen. Als Referenzlängengrad wurde Allahabad (heute Prayagraj) gewählt. Trotz Debatten bleibt UTC+5:30 bestehen."
+        },
+        {
+          "title": "Nepals einzigartiges UTC+5:45",
+          "body": "Nepal legte seine Zeitzone auf UTC+5:45 fest, basierend auf der mittleren Ortszeit der Hauptstadt Kathmandu. Die 15-Minuten-Abweichung zu Indien betont auch Nepals Unabhängigkeit. Nepal ist einer von nur drei Orten weltweit mit 45-Minuten-Offset."
+        },
+        {
+          "title": "Verwandte Tools",
+          "links": [
+            {
+              "label": "Zeitzonenrechner",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Weltuhr",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "Alle Zeitzonen",
+              "href": "/timezones"
+            },
+            {
+              "label": "Was ist die Sommerzeit?",
+              "href": "/guides/dst"
+            },
+            {
+              "label": "Wie viele Zeitzonen gibt es?",
+              "href": "/guides/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesTimezones": {
+      "title": "Wie viele Zeitzonen gibt es? Vollständiger Leitfaden",
+      "description": "Es gibt insgesamt 40 Zeitzonen, einschließlich gebrochener Zonen. Erfahren Sie, wie Zeitzonen funktionieren, warum manche Länder mehrere haben und welche Länder gebrochene Offsets nutzen.",
+      "intro": "Ein vollständiger Leitfaden zu den Zeitzonen der Welt, gebrochenen Offsets und warum Zeitmessung komplexer ist, als man denkt.",
+      "crumbs": [
+        {
+          "label": "Zeit",
+          "href": "/time"
+        },
+        {
+          "label": "Ratgeber",
+          "href": "/guides"
+        },
+        {
+          "label": "Wie viele Zeitzonen?"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Die kurze Antwort",
+          "body": "Insgesamt gibt es 40 Zeitzonen, wenn man alle gebrochenen Stunden-Offsets zählt, einschließlich der 24 primären Ein-Stunden-Zonen und 16 zusätzlicher Zonen mit 15-, 30- oder 45-Minuten-Offsets. Die Datumsgrenze sorgt für weitere Variationen."
+        },
+        {
+          "title": "Warum mehr als 24?",
+          "body": "Würden alle Länder dem ursprünglichen System einer Stunde pro Zone folgen, gäbe es genau 24 Zeitzonen. Mehrere Faktoren schaffen zusätzliche Zonen:",
+          "bullets": [
+            "Halbstunden-Zonen: Länder wie Indien (UTC+5:30), Iran (UTC+3:30) und Afghanistan (UTC+4:30) nutzen 30-Minuten-Offsets.",
+            "Viertelstunden-Zonen: Nepal (UTC+5:45), die Chathaminseln (UTC+12:45) und die Region Eucla in Australien (UTC+8:45) nutzen 45-Minuten-Offsets.",
+            "Sommerzeit (DST): Viele Länder stellen ihre Uhren im Sommer um eine Stunde vor und erzeugen temporäre zusätzliche Offsets.",
+            "Die Datumsgrenze: Sie verläuft im Zickzack, um Länder und Inselgruppen nicht zu durchschneiden, und erzeugt 12-Stunden-Unterschiede auf gegenüberliegenden Seiten."
+          ]
+        },
+        {
+          "title": "Länder mit den meisten Zeitzonen",
+          "body": "Einige Länder umfassen aufgrund ihrer Größe mehrere Zeitzonen:",
+          "bullets": [
+            "Frankreich: 13 Zeitzonen (inkl. Überseegebiete) — die meisten weltweit",
+            "Vereinigte Staaten: 11 Zeitzonen (inkl. Territorien)",
+            "Russland: 11 Zeitzonen",
+            "Vereinigtes Königreich: 9 Zeitzonen (inkl. Überseegebiete)",
+            "Australien: 5 Zeitzonen (inkl. Außengebiete)"
+          ]
+        },
+        {
+          "title": "Wie werden Zeitzonen gemessen?",
+          "body": "Zeitzonen werden durch ihren Offset zur koordinierten Weltzeit (UTC) definiert. UTC ersetzte 1972 GMT als weltweite Referenz. Jede Zeitzone ist typischerweise eine Stunde (15 Längengrade) breit, aber politische und geografische Grenzen führen oft zu Abweichungen."
+        },
+        {
+          "title": "Verwandte Tools",
+          "body": "Entdecken Sie unsere Zeit-Tools:",
+          "links": [
+            {
+              "label": "Zeitzonenrechner",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Weltuhr",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "Meeting-Planer",
+              "href": "/time/meeting-planner"
+            },
+            {
+              "label": "Alle Zeitzonen",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesUtcVsGmt": {
+      "title": "UTC vs. GMT: Was ist der Unterschied? Vollständiger Leitfaden",
+      "description": "UTC (Koordinierte Weltzeit) und GMT (Greenwich Mean Time) werden oft synonym verwendet, sind aber nicht dasselbe. Erfahren Sie die wichtigsten Unterschiede, die Geschichte und wann welche Norm verwendet wird.",
+      "intro": "Eine klare Erklärung, wie sich UTC und GMT unterscheiden, warum sie verwechselt werden und wann welche zu verwenden ist.",
+      "crumbs": [
+        {
+          "label": "Zeit",
+          "href": "/time"
+        },
+        {
+          "label": "Ratgeber",
+          "href": "/guides"
+        },
+        {
+          "label": "UTC vs. GMT"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Die kurze Antwort",
+          "body": "GMT ist eine Zeitzone, die im Vereinigten Königreich und einigen afrikanischen Ländern verwendet wird. UTC ist ein Zeitstandard — die Referenzuhr der Welt. Sie zeigen dieselbe aktuelle Zeit, aber GMT kann Sommerzeit-Offsets beobachten, während sich UTC nie ändert. In der Praxis sind UTC+0 und GMT zur Normalzeit identisch, dienen aber unterschiedlichen Zwecken."
+        },
+        {
+          "title": "Was ist GMT?",
+          "body": "Greenwich Mean Time ist die mittlere Sonnenzeit am Royal Observatory in Greenwich, London. Von 1884 bis 1972 diente sie als primärer Weltzeitstandard. Heute ist GMT eine Zeitzone im Vereinigten Königreich, Irland, Island, Portugal und mehreren westafrikanischen Ländern. Diese Länder können im Sommer auf GMT+1 wechseln."
+        },
+        {
+          "title": "Was ist UTC?",
+          "body": "Die koordinierte Weltzeit (UTC) wurde 1972 als präziserer Ersatz für GMT eingeführt. UTC basiert auf der Internationalen Atomzeit (TAI), die Atomuhren für extreme Genauigkeit nutzt. Um UTC innerhalb von 0,9 Sekunden zur astronomischen Zeit zu halten, werden gelegentlich Schaltsekunden eingefügt. Anders als GMT kennt UTC keine Sommerzeit — sie ist ein konstanter Referenzpunkt für Internet, Luftfahrt, Finanzen und Wissenschaft."
+        },
+        {
+          "title": "Wichtige Unterschiede",
+          "bullets": [
+            "Natur: GMT ist eine Zeitzone (kann Sommerzeit haben). UTC ist ein Zeitstandard (ändert sich nie).",
+            "Grundlage: GMT basiert auf astronomischen Beobachtungen. UTC basiert auf Atomuhren (TAI).",
+            "Verwendung: GMT ist die bürgerliche Zeit bestimmter Länder. UTC ist die universelle Referenz, von der alle Zeitzonen abgeleitet sind.",
+            "Präzision: UTC ist präziser durch Atomzeit und Schaltsekunden."
+          ]
+        },
+        {
+          "title": "Warum sie verwechselt werden",
+          "body": "Da UTC+0 und GMT (ohne Sommerzeit) dieselbe Uhrzeit anzeigen, werden die Begriffe oft synonym verwendet. Viele Computersysteme und Internetprotokolle nutzten historisch „GMT“, obwohl sie UTC meinten. Auch Luftfahrt und Rundfunk verwenden häufig „Zulu time“. Diese Verwechslung führt dazu, dass die meisten Menschen sie für identisch halten, obwohl sie es technisch nicht sind."
+        },
+        {
+          "title": "Verwandte Tools",
+          "links": [
+            {
+              "label": "Zeitzonenrechner",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Weltuhr",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "Alle Zeitzonen",
+              "href": "/timezones"
+            },
+            {
+              "label": "Wie viele Zeitzonen gibt es?",
+              "href": "/guides/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomySeasons": {
+      "title": "Jahreszeiten-Rechner",
+      "description": "Finden Sie die aktuelle Jahreszeit und die Daten der nächsten Tagundnachtgleiche oder Sonnenwende für jedes Jahr.",
+      "intro": "Finden Sie die astronomische Jahreszeit für ein beliebiges Datum und wann die nächste Tagundnachtgleiche oder Sonnenwende stattfindet (Nordhalbkugel, ungefähre UTC-Daten).",
+      "crumbs": [
+        {
+          "label": "Astronomie",
+          "href": "/astronomy"
+        }
+      ],
+      "sections": [],
+      "labels": {
+        "chooseDate": "Datum wählen",
+        "season": "Jahreszeit",
+        "nextEvent": "Nächstes astronomisches Ereignis",
+        "tableTitle": "Daten von Tagundnachtgleichen und Sonnenwenden",
+        "year": "Jahr",
+        "marchEquinox": "März-Tagundnachtgleiche",
+        "juneSolstice": "Juni-Sonnenwende",
+        "septemberEquinox": "September-Tagundnachtgleiche",
+        "decemberSolstice": "Dezember-Sonnenwende",
+        "note": "Die Daten sind ungefähre UTC-Angaben und können je nach Zeitzone um einen Tag abweichen.",
+        "day": "Tag",
+        "days": "Tage",
+        "inDays": "in {count} Tagen",
+        "empty": "-"
+      },
+      "eventNames": {
+        "marchEquinox": "März-Tagundnachtgleiche",
+        "juneSolstice": "Juni-Sonnenwende",
+        "septemberEquinox": "September-Tagundnachtgleiche",
+        "decemberSolstice": "Dezember-Sonnenwende"
+      },
+      "seasonNames": {
+        "winter": "Winter",
+        "spring": "Frühling",
+        "summer": "Sommer",
+        "autumn": "Herbst"
+      }
+    },
+    "timeCityIndex": {
+      "title": "Städte",
+      "description": "Städte nach Zeitzone durchsuchen",
+      "intro": "",
+      "crumbs": [],
+      "sections": []
+    }
+  }
+}

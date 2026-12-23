@@ -2,16 +2,20 @@
 
 import { useMemo } from "react";
 import { Link } from "@/i18n/navigation";
+import { useLocale, useTranslations } from "next-intl";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
 export function CalendarCard() {
+  const te = useTranslations("toolExtras");
+  const locale = useLocale();
   const now = new Date();
   const year = now.getFullYear();
   const month = now.getMonth();
   const first = new Date(year, month, 1).getDay();
   const daysInMonth = new Date(year, month + 1, 0).getDate();
-  const monthName = now.toLocaleString("default", { month: "long", year: "numeric" });
+  const monthName = now.toLocaleString(locale, { month: "long", year: "numeric" });
+  const dayNames = Array.from({ length: 7 }, (_, i) => new Intl.DateTimeFormat(locale, { weekday: "short" }).format(new Date(Date.UTC(2024, 0, 7 + i))));
 
   return (
     <Card className="mb-6">
@@ -21,7 +25,7 @@ export function CalendarCard() {
           <Button variant="link" size="sm" className="px-0 sm:px-3" asChild><Link href={`/calendar/${year}`}>Full calendar →</Link></Button>
         </div>
         <div className="grid grid-cols-7 gap-0 text-center text-xs">
-          {["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((d) => (
+          {dayNames.map((d) => (
             <div key={d} className="text-muted-foreground py-1 font-medium">{d}</div>
           ))}
           {Array.from({ length: first }).map((_, i) => (<div key={`pad-${i}`} />))}

@@ -5,7 +5,6 @@ import { generateAboutSection, generateFAQs } from "@/lib/seo-content";
 import { getNearbyCities } from "@/lib/nearby-cities";
 import { Link } from "@/i18n/navigation";
 import { Card, CardContent } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
 
 interface Props {
   city: City;
@@ -13,11 +12,29 @@ interface Props {
   tz?: Timezone;
   astronomy?: AstronomyData;
   holidays: HolidayData[];
+  faqHeading?: string;
+  locale?: string;
 }
 
-export function CitySEOContent({ city, country, tz, astronomy, holidays }: Props) {
-  const about = generateAboutSection(city, country, tz, astronomy);
-  const faqs = generateFAQs(city, country, tz, astronomy, holidays);
+const NEARBY_LABEL: Record<string, (name: string) => string> = {
+  en: (name) => `Cities Near ${name}`,
+  fr: (name) => `Villes près de ${name}`,
+  ar: (name) => `مدن قريبة من ${name}`,
+  es: (name) => `Ciudades cerca de ${name}`,
+  de: (name) => `Städte in der Nähe von ${name}`,
+  it: (name) => `Città vicino a ${name}`,
+  pt: (name) => `Cidades perto de ${name}`,
+  ja: (name) => `${name}付近の都市`,
+};
+
+function nearbyLabel(locale: string | undefined, name: string) {
+  const base = (locale || "en").toLowerCase().split("-")[0];
+  return (NEARBY_LABEL[base] || NEARBY_LABEL.en)(name);
+}
+
+export function CitySEOContent({ city, country, tz, astronomy, holidays, faqHeading = "Frequently Asked Questions", locale }: Props) {
+  const about = generateAboutSection(city, country, tz, astronomy, locale);
+  const faqs = generateFAQs(city, country, tz, astronomy, holidays, locale);
   const nearby = getNearbyCities(city.slug, 10);
 
   const jsonLd = {
@@ -26,8 +43,8 @@ export function CitySEOContent({ city, country, tz, astronomy, holidays }: Props
       {
         "@type": "WebPage",
         name: `${city.name}, ${country?.name || city.countryName}`,
-        description: `Information about ${city.name}, ${country?.name || city.countryName} including current local time, timezone, population, sunrise/sunset, and holidays.`,
-        url: `https://datetimefrom.com/en/cities/${city.slug}`,
+        description: about.paragraphs[0] || `${city.name}, ${country?.name || city.countryName}`,
+        url: `https://datetimefrom.com/${locale || "en"}/time/city/${city.slug}`,
       },
       {
         "@type": "FAQPage",
@@ -36,14 +53,6 @@ export function CitySEOContent({ city, country, tz, astronomy, holidays }: Props
           name: faq.question,
           acceptedAnswer: { "@type": "Answer", text: faq.answer },
         })),
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://datetimefrom.com" },
-          { "@type": "ListItem", position: 2, name: "Cities", item: "https://datetimefrom.com/en/cities" },
-          { "@type": "ListItem", position: 3, name: city.name, item: `https://datetimefrom.com/en/cities/${city.slug}` },
-        ],
       },
     ],
   };
@@ -65,7 +74,7 @@ export function CitySEOContent({ city, country, tz, astronomy, holidays }: Props
       {/* FAQ Section */}
       <Card className="mb-6">
         <CardContent className="p-4 sm:p-6">
-          <h2 className="text-lg font-semibold mb-4">Frequently Asked Questions</h2>
+          <h2 className="text-lg font-semibold mb-4">{faqHeading}</h2>
           <div className="space-y-4">
             {faqs.map((faq, i) => (
               <div key={i}>
@@ -81,7 +90,7 @@ export function CitySEOContent({ city, country, tz, astronomy, holidays }: Props
       {nearby.length > 0 && (
         <Card className="mb-6">
           <CardContent className="p-4 sm:p-6">
-            <h2 className="text-lg font-semibold mb-4">Cities Near {city.name}</h2>
+            <h2 className="text-lg font-semibold mb-4">{nearbyLabel(locale, city.name)}</h2>
             <div className="grid sm:grid-cols-2 gap-2">
               {nearby.map((n) => (
                 <Link

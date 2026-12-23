@@ -6,9 +6,10 @@ import StopwatchClient from "./client-page";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "toolExtras" });
   return {
-    title: "Stopwatch",
-    description: "Online stopwatch with lap times. Start, stop, reset, and record laps.",
+    title: t("stopwatchTitle"),
+    description: t("stopwatchDesc"),
     alternates: getAlternates(locale, "/timers/stopwatch"),
   };
 }
@@ -16,9 +17,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function StopwatchPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const common = await getTranslations({ locale, namespace: "common" });
+  const t = await getTranslations({ locale, namespace: "toolExtras" });
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: "Timers", href: "/timers" }, { label: "Stopwatch" }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: common("nav.timers"), href: "/timers" }, { label: t("stopwatchTitle") }]} />
       <StopwatchClient />
     </>
   );

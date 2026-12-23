@@ -78,11 +78,12 @@ export async function generateMetadata({
   params: Promise<{ locale: string; city: string; year: string }>;
 }): Promise<Metadata> {
   const { locale, city: slug, year } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   const city = getCityBySlug(slug);
   if (!city) return {};
   return {
-    title: `Sunrise & Sunset Times in ${city.name}, ${city.countryName} (${year})`,
-    description: `Daily sunrise and sunset times for ${city.name}, ${city.countryName} in ${year}. See today's exact sunrise and sunset, golden hour, twilight schedule, solar noon, and daylight length for every day of the year.`,
+    title: te("sunMetaTitle", { city: city.name, country: city.countryName, year: String(year) }),
+    description: te("sunMetaDesc", { city: city.name, country: city.countryName, year: String(year) }),
     keywords: [
       `sunrise time ${city.name}`,
       `sunset time ${city.name}`,
@@ -94,7 +95,7 @@ export async function generateMetadata({
   };
 }
 
-function DaylightChart({ days }: { days: DayData[] }) {
+function DaylightChart({ days, ariaLabel }: { days: DayData[]; ariaLabel: string }) {
   const W = 760;
   const H = 230;
   const PAD_L = 52;
@@ -137,7 +138,7 @@ function DaylightChart({ days }: { days: DayData[] }) {
   }
 
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" role="img" aria-label="Daylight duration throughout the year">
+    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" role="img" aria-label={ariaLabel}>
       <line
         x1={PAD_L}
         y1={y(12)}
@@ -186,9 +187,10 @@ function DaylightChart({ days }: { days: DayData[] }) {
 export default async function SunCityYearPage({
   params,
 }: {
-  params: Promise<{ city: string; year: string }>;
+  params: Promise<{ locale: string; city: string; year: string }>;
 }) {
-  const { city: slug, year: yearStr } = await params;
+  const { locale, city: slug, year: yearStr } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   const year = parseInt(yearStr);
   const city = getCityBySlug(slug);
   if (!city || !YEARS.includes(year)) notFound();
@@ -323,7 +325,7 @@ export default async function SunCityYearPage({
       <Card className="mb-8 border-primary/20 bg-primary/[0.03]">
         <CardContent className="p-4 sm:p-6">
           <div className="flex items-center justify-between mb-4">
-            <h2 className="text-lg font-semibold">Today in {city.name}</h2>
+            <h2 className="text-lg font-semibold">{te("todayInCity", { name: city.name })}</h2>
             <span className="text-sm text-muted-foreground">{todayLabel}</span>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 text-center">
@@ -370,9 +372,9 @@ export default async function SunCityYearPage({
           <Table>
             <TableHeader>
               <TableRow>
-                <TableHead>Phase</TableHead>
-                <TableHead>Morning Begins</TableHead>
-                <TableHead>Evening Ends</TableHead>
+                <TableHead>{te("phase")}</TableHead>
+                <TableHead>{te("morningBegins")}</TableHead>
+                <TableHead>{te("eveningEnds")}</TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
@@ -384,12 +386,12 @@ export default async function SunCityYearPage({
                 </TableRow>
               ))}
               <TableRow>
-                <TableCell className="font-medium">Golden hour</TableCell>
+                <TableCell className="font-medium">{te("goldenHour")}</TableCell>
                 <TableCell>{formatWindow(todayTwilight.golden.morning)}</TableCell>
                 <TableCell>{formatWindow(todayTwilight.golden.evening)}</TableCell>
               </TableRow>
               <TableRow>
-                <TableCell className="font-medium">Blue hour</TableCell>
+                <TableCell className="font-medium">{te("blueHour")}</TableCell>
                 <TableCell>{formatWindow(todayTwilight.blue.morning)}</TableCell>
                 <TableCell>{formatWindow(todayTwilight.blue.evening)}</TableCell>
               </TableRow>
@@ -401,11 +403,11 @@ export default async function SunCityYearPage({
       {/* Daylight chart */}
       <Card className="mb-8">
         <CardContent className="p-4 sm:p-6">
-          <h2 className="text-lg font-semibold mb-1">Daylight Duration in {city.name} Throughout {year}</h2>
+          <h2 className="text-lg font-semibold mb-1">{te("daylightDurationThroughout", { name: city.name, year: String(year) })}</h2>
           <p className="text-sm text-muted-foreground mb-4">
             Hours of daylight for every day of the year. Orange marker = longest day, blue marker = shortest.
           </p>
-          <DaylightChart days={days} />
+          <DaylightChart days={days} ariaLabel={te("daylightDurationThroughoutYear")} />
         </CardContent>
       </Card>
 
@@ -431,7 +433,7 @@ export default async function SunCityYearPage({
         </Card>
         <Card>
           <CardContent className="p-5 text-center">
-            <p className="text-xs text-muted-foreground mb-1">Average Day Length</p>
+            <p className="text-xs text-muted-foreground mb-1">{te("avgDayLength")}</p>
             <p className="text-lg font-bold">{formatDuration(avgDayLength)}</p>
             <p className="text-xs text-muted-foreground">over {days.length} days</p>
           </CardContent>
@@ -467,15 +469,15 @@ export default async function SunCityYearPage({
       {/* Monthly summary */}
       <Card className="mb-8">
         <CardContent className="p-4 sm:p-6">
-          <h2 className="text-lg font-semibold mb-4">Monthly Sun Summary for {city.name} ({year})</h2>
+          <h2 className="text-lg font-semibold mb-4">{te("monthlySunSummary", { name: city.name, year: String(year) })}</h2>
           <Table>
             <TableHeader>
               <TableRow>
-                <TableHead>Month</TableHead>
-                <TableHead>Avg. Sunrise</TableHead>
-                <TableHead>Avg. Sunset</TableHead>
-                <TableHead>Avg. Day Length</TableHead>
-                <TableHead>Change</TableHead>
+                <TableHead>{te("month")}</TableHead>
+                <TableHead>{te("avgSunrise")}</TableHead>
+                <TableHead>{te("avgSunset")}</TableHead>
+                <TableHead>{te("avgDayLength")}</TableHead>
+                <TableHead>{te("change")}</TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
@@ -506,7 +508,7 @@ export default async function SunCityYearPage({
       </Card>
 
       {/* Detailed tables */}
-      <h2 className="text-xl font-semibold mb-3">Full {year} Sunrise &amp; Sunset Calendar for {city.name}</h2>
+      <h2 className="text-xl font-semibold mb-3">{te("fullSunCalendar", { name: city.name, year: String(year) })}</h2>
       <Accordion type="multiple" className="w-full space-y-2 mb-10">
         {byMonth.map((monthDays, mi) => (
           <AccordionItem key={mi} value={`month-${mi}`} className="border rounded-xl px-0">
@@ -517,11 +519,11 @@ export default async function SunCityYearPage({
               <Table>
                 <TableHeader>
                   <TableRow>
-                    <TableHead>Date</TableHead>
-                    <TableHead>Sunrise</TableHead>
-                    <TableHead>Sunset</TableHead>
-                    <TableHead>Day Length</TableHead>
-                    <TableHead>Solar Noon</TableHead>
+                    <TableHead>{te("date")}</TableHead>
+                    <TableHead>{te("sunrise")}</TableHead>
+                    <TableHead>{te("sunset")}</TableHead>
+                    <TableHead>{te("dayLength")}</TableHead>
+                    <TableHead>{te("solarNoon")}</TableHead>
                   </TableRow>
                 </TableHeader>
                 <TableBody>
@@ -544,7 +546,7 @@ export default async function SunCityYearPage({
       </Accordion>
 
       {/* FAQ */}
-      <h2 className="text-xl font-semibold mb-3">Frequently Asked Questions</h2>
+      <h2 className="text-xl font-semibold mb-3">{te("faq")}</h2>
       <Accordion type="single" collapsible className="w-full space-y-2 mb-10">
         {faqs.map((f, i) => (
           <AccordionItem key={i} value={`faq-${i}`} className="border rounded-xl px-0">
@@ -556,7 +558,7 @@ export default async function SunCityYearPage({
 
       {/* Related cities */}
       <section className="mb-4">
-        <h2 className="text-xl font-semibold mb-1">Sunrise &amp; Sunset Near {city.name}</h2>
+        <h2 className="text-xl font-semibold mb-1">{te("sunriseSunsetNear", { name: city.name })}</h2>
         <p className="text-sm text-muted-foreground mb-4">
           Sunrise and sunset times for cities near {city.name}, plus the moon calendar:
         </p>

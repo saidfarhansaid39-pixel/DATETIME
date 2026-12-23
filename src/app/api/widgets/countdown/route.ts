@@ -34,6 +34,12 @@ export async function GET(req: NextRequest) {
   const target = req.nextUrl.searchParams.get("target");
   const labelRaw = req.nextUrl.searchParams.get("label") || "Countdown";
   const label = escapeHtml(labelRaw);
+  const daysLabel = escapeHtml(req.nextUrl.searchParams.get("daysLabel") || "Days");
+  const hoursLabel = escapeHtml(req.nextUrl.searchParams.get("hoursLabel") || "Hours");
+  const minsLabel = escapeHtml(req.nextUrl.searchParams.get("minsLabel") || "Mins");
+  const secsLabel = escapeHtml(req.nextUrl.searchParams.get("secsLabel") || "Secs");
+  const arrivedLabel = escapeHtml(req.nextUrl.searchParams.get("arrivedLabel") || "Time has arrived!");
+  const lang = escapeHtml((req.nextUrl.searchParams.get("lang") || "en").slice(0, 8));
 
   if (!target) {
     return new NextResponse("Missing target query param (format: YYYY-MM-DD)", { status: 400 });
@@ -43,7 +49,7 @@ export async function GET(req: NextRequest) {
   const labelForTitle = escapeHtml(labelRaw);
 
   const html = `<!DOCTYPE html>
-<html lang="en">
+<html lang="${lang}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -66,10 +72,10 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
 <div class="card">
 <div class="label">${label}</div>
 <div class="row" id="countdown">
-<div class="col"><div class="num" id="days">--</div><div class="txt">Days</div></div>
-<div class="col"><div class="num" id="hours">--</div><div class="txt">Hours</div></div>
-<div class="col"><div class="num" id="mins">--</div><div class="txt">Mins</div></div>
-<div class="col"><div class="num" id="secs">--</div><div class="txt">Secs</div></div>
+<div class="col"><div class="num" id="days">--</div><div class="txt">${daysLabel}</div></div>
+<div class="col"><div class="num" id="hours">--</div><div class="txt">${hoursLabel}</div></div>
+<div class="col"><div class="num" id="mins">--</div><div class="txt">${minsLabel}</div></div>
+<div class="col"><div class="num" id="secs">--</div><div class="txt">${secsLabel}</div></div>
 </div>
 <div class="footer"><a href="https://datetimefrom.com" target="_blank" rel="noopener">Powered by datetimefrom.com</a></div>
 </div>
@@ -81,7 +87,7 @@ function update(){
 var now=Date.now();
 var diff=target-now;
 if(diff<=0){
-document.getElementById('countdown').innerHTML='<div class="expired">Time has arrived!</div>';
+document.getElementById('countdown').innerHTML='<div class="expired">${arrivedLabel}</div>';
 return;
 }
 var s=Math.floor(diff/1000);

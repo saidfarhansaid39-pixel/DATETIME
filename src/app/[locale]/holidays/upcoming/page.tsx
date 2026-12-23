@@ -1,6 +1,6 @@
 import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
@@ -21,15 +21,17 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const t = await getTranslations({ locale, namespace: "holidays" });
   return {
     title: t("upcoming"),
-    description: "Browse upcoming public holidays and observances around the world.",
+    description: t("upcomingDesc"),
     keywords: ["upcoming holidays", "holidays this month", "next month holidays", "public holidays calendar", "observances coming up"],
     alternates: getAlternates(locale, "/holidays/upcoming"),
+    robots: getRobotsForLocalePath(locale, "/holidays/upcoming"),
   };
 }
 
 export default async function UpcomingHolidaysPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "holidays" });
+  const common = await getTranslations({ locale, namespace: "common" });
   const now = new Date();
   const upcoming = await getUpcomingHolidaysWorldwide(now, 60);
   const countryName = new Map(countries.map((c) => [c.code.toUpperCase(), c.name]));
@@ -48,15 +50,15 @@ export default async function UpcomingHolidaysPage({ params }: { params: Promise
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: "/holidays" }, { label: t("upcoming") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: "/holidays" }, { label: t("upcoming") }]} />
       <Breadcrumbs items={[{ label: t("title"), href: "/holidays" }, { label: t("upcoming") }]} className="mb-6" />
       <h1 className="text-3xl sm:text-4xl font-bold mb-2">{t("upcoming")}</h1>
-      <p className="text-lg text-muted-foreground mb-8">Public holidays and observances for the next 60 days (live from Nager.Date).</p>
+      <p className="text-lg text-muted-foreground mb-8">{t("next60Days")}</p>
 
       {items.length === 0 ? (
         <Card className="p-8 text-center">
-          <p className="text-muted-foreground">No upcoming holidays found.</p>
-          <Link href="/holidays" className="text-primary underline underline-offset-4 font-medium mt-2 inline-block">Browse all holidays →</Link>
+          <p className="text-muted-foreground">{t("noUpcomingHolidays")}</p>
+          <Link href="/holidays" className="text-primary underline underline-offset-4 font-medium mt-2 inline-block">{t("browseAll")}</Link>
         </Card>
       ) : (
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -75,7 +77,7 @@ export default async function UpcomingHolidaysPage({ params }: { params: Promise
                       {countryName.get(cc.toUpperCase()) || cc}
                     </Link>
                   ))}
-                  {h.countries.length > 6 && <span className="text-xs text-muted-foreground">+{h.countries.length - 6} more</span>}
+                  {h.countries.length > 6 && <span className="text-xs text-muted-foreground">+{h.countries.length - 6}</span>}
                 </div>
               </CardContent>
             </Card>

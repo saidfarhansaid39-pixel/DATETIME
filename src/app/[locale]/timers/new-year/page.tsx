@@ -2,17 +2,19 @@ import type { Metadata } from "next";
 import { getAlternates } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
+import { ToolContent } from "@/components/seo/tool-content";
 import NewYearClient from "./client-page";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "toolExtras" });
   return {
-    title: "New Year Countdown — Who Celebrates First",
-    description: "Live countdown to the next New Year around the world. See which time zones welcome January 1 first and how long until midnight in each zone.",
+    title: t("newYearTitle"),
+    description: t("newYearDesc"),
     keywords: ["new year countdown", "who celebrates new year first", "new year around the world", "kiritimati new year"],
     openGraph: {
-      title: "New Year Countdown — Who Celebrates First",
-      description: "Count down to midnight in time zones around the world and see who enters the New Year first.",
+      title: t("newYearTitle"),
+      description: t("newYearDesc"),
       type: "website",
     },
     alternates: getAlternates(locale, "/timers/new-year"),
@@ -22,14 +24,16 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function NewYearPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const common = await getTranslations({ locale, namespace: "common" });
+  const t = await getTranslations({ locale, namespace: "toolExtras" });
   return (
     <>
       <BreadcrumbJsonLd items={[
         { label: common("nav.home"), href: "/" },
-        { label: "Timers", href: "/timers" },
-        { label: "New Year Countdown" },
+        { label: common("nav.timers"), href: "/timers" },
+        { label: t("newYearTitle") },
       ]} />
       <NewYearClient />
+      <ToolContent locale={locale} ns="toolExtras" toolKey="newYear" />
     </>
   );
 }

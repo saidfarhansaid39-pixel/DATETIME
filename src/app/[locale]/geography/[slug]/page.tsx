@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { getAlternates } from "@/lib/seo-helpers";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
@@ -16,15 +17,17 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale, slug } = await params;
   const country = countries.find((c) => getCountrySlug(c) === slug);
   if (!country) return {};
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   return {
-    title: `${country.name} Geography`,
-    description: `Geographic information for ${country.name}, including region, subregion, languages, and capital city coordinates.`,
+    title: te("geographyTitle", { name: country.name }),
+    description: te("geographyDesc", { name: country.name }),
     alternates: getAlternates(locale, `/geography/${slug}`),
   };
 }
 
 export default async function GeographyPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
   const { locale, slug } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   const country = countries.find((c) => getCountrySlug(c) === slug);
   if (!country) notFound();
 
@@ -51,49 +54,49 @@ export default async function GeographyPage({ params }: { params: Promise<{ loca
       />
 
       <h1 className="text-3xl sm:text-4xl font-bold mb-2">{country.name} Geography</h1>
-      <p className="text-muted-foreground mb-6">Geographic facts and figures for {country.name}.</p>
+      <p className="text-muted-foreground mb-6">{te("geographicFacts", { name: country.name })}</p>
 
       <div className="flex flex-wrap gap-2 mb-8">
         <Button variant="outline" size="sm" asChild>
-          <Link href={`/countries/${slug}`}>Country Overview</Link>
+          <Link href={`/countries/${slug}`}>{te("countryOverview")}</Link>
         </Button>
         <Button variant="outline" size="sm" asChild>
-          <Link href={`/economy/${slug}`}>Economy</Link>
+          <Link href={`/economy/${slug}`}>{te("economy")}</Link>
         </Button>
         <Button variant="outline" size="sm" asChild>
-          <Link href={`/climate/${slug}`}>Climate</Link>
+          <Link href={`/climate/${slug}`}>{te("climate")}</Link>
         </Button>
       </div>
 
       <div className="grid md:grid-cols-2 gap-6 mb-8">
         <Card>
           <CardContent className="p-4 sm:p-6">
-            <h2 className="text-lg font-semibold mb-4">Key Facts</h2>
+            <h2 className="text-lg font-semibold mb-4">{te("keyFacts")}</h2>
             <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <tbody className="divide-y">
                 <tr>
-                  <td className="py-2 pr-4 text-muted-foreground">Region</td>
+                  <td className="py-2 pr-4 text-muted-foreground">{te("region")}</td>
                   <td className="py-2 font-medium">{country.region}</td>
                 </tr>
                 <tr>
-                  <td className="py-2 pr-4 text-muted-foreground">Subregion</td>
+                  <td className="py-2 pr-4 text-muted-foreground">{te("subregion")}</td>
                   <td className="py-2 font-medium">{country.subregion}</td>
                 </tr>
                 <tr>
-                  <td className="py-2 pr-4 text-muted-foreground">Capital</td>
+                  <td className="py-2 pr-4 text-muted-foreground">{te("capital")}</td>
                   <td className="py-2 font-medium">{country.capital}</td>
                 </tr>
                 <tr>
-                  <td className="py-2 pr-4 text-muted-foreground">Languages</td>
+                  <td className="py-2 pr-4 text-muted-foreground">{te("languages")}</td>
                   <td className="py-2 font-medium">{country.languages.join(", ")}</td>
                 </tr>
                 <tr>
-                  <td className="py-2 pr-4 text-muted-foreground">Native Name</td>
+                  <td className="py-2 pr-4 text-muted-foreground">{te("nativeName")}</td>
                   <td className="py-2 font-medium">{country.nativeName}</td>
                 </tr>
                 <tr>
-                  <td className="py-2 pr-4 text-muted-foreground">Country Code</td>
+                  <td className="py-2 pr-4 text-muted-foreground">{te("countryCode")}</td>
                   <td className="py-2 font-medium">{country.code}</td>
                 </tr>
               </tbody>
@@ -104,7 +107,7 @@ export default async function GeographyPage({ params }: { params: Promise<{ loca
 
         <Card>
           <CardContent className="p-4 sm:p-6">
-            <h2 className="text-lg font-semibold mb-4">Capital Coordinates</h2>
+            <h2 className="text-lg font-semibold mb-4">{te("capitalCoordinates")}</h2>
             {capitalCity ? (
               <div className="text-center">
                 <p className="mb-1 break-words text-2xl font-bold tabular-nums sm:text-3xl">
@@ -126,13 +129,13 @@ export default async function GeographyPage({ params }: { params: Promise<{ loca
         </Card>
       </div>
 
-      <h2 className="text-2xl font-semibold mb-4">Geographic Details</h2>
+      <h2 className="text-2xl font-semibold mb-4">{te("geographicDetails")}</h2>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
         {placeholderFields.map((field) => (
           <Card key={field} className="opacity-60">
             <CardContent className="p-4 sm:p-6 text-center">
               <p className="text-sm font-medium text-muted-foreground mb-1">{field}</p>
-              <p className="text-xs italic text-muted-foreground">Data not yet available</p>
+              <p className="text-xs italic text-muted-foreground">{te("dataNotYetAvailable")}</p>
             </CardContent>
           </Card>
         ))}

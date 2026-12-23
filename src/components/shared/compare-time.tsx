@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useMemo } from "react";
+import { useTranslations } from "next-intl";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { timezones } from "@/lib/data";
@@ -40,6 +41,7 @@ const COMMON_CITIES: CityOption[] = [
 ];
 
 export function CompareTime({ cityName, cityTimezone: tzName, citySlug }: Props) {
+  const te = useTranslations("toolExtras");
   const [search, setSearch] = useState("");
   const [selected, setSelected] = useState<CityOption | null>(null);
   const [timeLeft, setTimeLeft] = useState("");
@@ -94,14 +96,14 @@ export function CompareTime({ cityName, cityTimezone: tzName, citySlug }: Props)
   return (
     <Card className="mb-6">
       <CardContent className="p-4 sm:p-6">
-        <h2 className="text-lg font-semibold mb-2">Compare Time</h2>
+        <h2 className="text-lg font-semibold mb-2">{te("compareTime")}</h2>
         <p className="text-sm text-muted-foreground mb-4">
-          Compare the current time in {cityName} with another city.
+          {te("compareTimeDesc", { city: cityName })}
         </p>
 
         <Input
           type="text"
-          placeholder="Search for a city..."
+          placeholder={te("searchForCity")}
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           className="mb-3"
@@ -120,7 +122,7 @@ export function CompareTime({ cityName, cityTimezone: tzName, citySlug }: Props)
               </button>
             ))}
             {filtered.length === 0 && (
-              <p className="text-xs text-muted-foreground px-3 py-2">No cities found</p>
+              <p className="text-xs text-muted-foreground px-3 py-2">{te("noCitiesFound")}</p>
             )}
           </div>
         )}

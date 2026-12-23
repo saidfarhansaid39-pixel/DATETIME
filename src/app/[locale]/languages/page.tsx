@@ -14,12 +14,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "languages" });
   return {
-    title: `${t("title")}`,
-    description: "Explore world languages by speaker count, writing direction, and region.",
+    title: t("title"),
+    description: t("description"),
     keywords: ["world languages", "language list", "most spoken languages", "language speakers", "language direction"],
     openGraph: {
-      title: `${t("title")}`,
-      description: "Explore world languages by speaker count, writing direction, and region.",
+      title: t("title"),
+      description: t("description"),
       type: "website",
     },
     alternates: getAlternates(locale, "/languages"),
@@ -34,8 +34,8 @@ export default function LanguagesPage() {
   const langItemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "World Languages",
-    description: "Browse languages from around the world with speaker counts and writing directions.",
+    name: t("title"),
+    description: t("description"),
     numberOfItems: languages.length,
     itemListElement: sortedLangs.slice(0, 50).map((lang, i) => ({
       "@type": "ListItem",
@@ -51,7 +51,7 @@ export default function LanguagesPage() {
       <BreadcrumbJsonLd items={[{ label: commonT("nav.home"), href: "/" }, { label: commonT("nav.languages") }]} />
       <Breadcrumbs items={[{ label: commonT("nav.languages") }]} className="mb-6" />
       <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("title")}</h1>
-      <p className="text-lg text-muted-foreground mb-8">Explore languages from around the world</p>
+      <p className="text-lg text-muted-foreground mb-8">{t("description")}</p>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {languages.map((lang) => (
           <Link key={lang.code} href={`/languages/${lang.code}`}>

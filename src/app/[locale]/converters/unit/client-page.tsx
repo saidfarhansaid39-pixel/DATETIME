@@ -41,6 +41,7 @@ const categories: Record<string, { units: { label: string; toBase: (v: number) =
 export default function ConvertersUnitClient() {
   const t = useTranslations("converters");
   const commonT = useTranslations("common");
+  const te = useTranslations("toolExtras");
   const [category, setCategory] = useState("length");
   const [fromUnit, setFromUnit] = useState("Meters");
   const [toUnit, setToUnit] = useState("Feet");
@@ -55,23 +56,23 @@ export default function ConvertersUnitClient() {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
       <Breadcrumbs items={[{ label: commonT("nav.converters"), href: "/converters" }, { label: t("unit") }]} className="mb-6" />
-      <p className="text-lg text-muted-foreground mb-8">Convert between units of measurement</p>
+      <p className="text-lg text-muted-foreground mb-8">{t("unitDesc")}</p>
       <Card>
         <CardContent className="space-y-5 p-4 sm:space-y-6 sm:p-8">
           <div className="space-y-2">
-            <label className="text-sm font-medium">Category</label>
+            <label className="text-sm font-medium">{te("category")}</label>
             <Select value={category} onValueChange={setCategory}>
               <SelectTrigger><SelectValue /></SelectTrigger>
               <SelectContent>
                 {Object.keys(categories).map((c) => (
-                  <SelectItem key={c} value={c}>{c.charAt(0).toUpperCase() + c.slice(1)}</SelectItem>
+                  <SelectItem key={c} value={c}>{te(("cat_" + c) as any)}</SelectItem>
                 ))}
               </SelectContent>
             </Select>
           </div>
           <div className="grid items-end gap-3 sm:grid-cols-[1fr,auto,1fr] sm:gap-4">
             <div className="space-y-2">
-              <label className="text-sm font-medium">From</label>
+              <label className="text-sm font-medium">{t("from")}</label>
               <Input type="number" step="any" value={value} onChange={(e) => setValue(e.target.value)} />
             </div>
             <div className="space-y-0 sm:space-y-2">
@@ -86,7 +87,7 @@ export default function ConvertersUnitClient() {
               </Select>
             </div>
             <div className="space-y-2">
-              <label className="text-sm font-medium">To</label>
+              <label className="text-sm font-medium">{t("to")}</label>
               <Select value={toUnit} onValueChange={setToUnit}>
                 <SelectTrigger><SelectValue /></SelectTrigger>
                 <SelectContent>
@@ -98,7 +99,7 @@ export default function ConvertersUnitClient() {
             </div>
           </div>
           <div className="rounded-2xl bg-primary/5 border border-primary/10 p-4 text-center sm:p-6">
-            <p className="text-sm text-muted-foreground">Result</p>
+            <p className="text-sm text-muted-foreground">{te("result")}</p>
             <p className="break-words text-xl font-bold tabular-nums sm:text-3xl">{result.toFixed(6)} {toUnit}</p>
           </div>
         </CardContent>

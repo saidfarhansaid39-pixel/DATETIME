@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
+import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import { getAlternates } from "@/lib/seo-helpers";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
@@ -29,6 +30,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
   const { locale, slug } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   if (!slug) return {};
   let city = getCityBySlug(slug);
   if (!city) {
@@ -41,12 +43,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const cityTimezone = timezones.find((tz) => tz.name === city.timezone);
   const tzAbbr = cityTimezone?.abbreviation || "";
   return {
-    title: `Current Time in ${city.name}, ${countryName} | Local Time Now`,
-    description: `Current local time in ${city.name}, ${countryName}. Timezone: ${city.timezone} (${tzAbbr}), UTC offset: ${cityTimezone?.offset || ""}. Sunrise: ${(getAstronomyData(city.lat, city.lng)).sunrise}, Sunset: ${(getAstronomyData(city.lat, city.lng)).sunset}.`,
+    title: te("currentTimeMetaTitle", { city: city.name, country: countryName }),
+    description: te("currentTimeMetaDescShort", { city: city.name, country: countryName }),
     keywords: [`current time in ${city.name}`, `local time ${city.name}`, `${city.name} time now`, `${city.name} clock`, `${city.name} ${countryName} time`],
     openGraph: {
-      title: `Current Time in ${city.name}, ${countryName}`,
-      description: `Live local time, timezone info, and astronomy for ${city.name}, ${countryName}.`,
+      title: te("currentTimeMetaTitleShort", { city: city.name, country: countryName }),
+      description: te("currentTimeMetaDescShort", { city: city.name, country: countryName }),
     },
     alternates: getAlternates(locale, `/current-time-in/${slug}`, `/time/city/${slug}`),
   };
@@ -54,6 +56,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function CurrentTimeInCityPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
   const { locale, slug } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   if (!slug) notFound();
   let city = getCityBySlug(slug);
   if (!city) {
@@ -61,6 +64,13 @@ export default async function CurrentTimeInCityPage({ params }: { params: Promis
     city = getCityBySlug(extracted);
   }
   if (!city) notFound();
+
+  const commonT = await getTranslations("common");
+  const countryT = await getTranslations("countries");
+  const tzT = await getTranslations("timezones");
+  const extrasT = await getTranslations("toolExtras");
+  const weatherT = await getTranslations("weather");
+  const holidayT = await getTranslations("holidays");
 
   const country = countries.find((c) => c.code === city.countryCode);
   const countryName = country?.name || city.countryName;
@@ -84,18 +94,18 @@ export default async function CurrentTimeInCityPage({ params }: { params: Promis
         mainEntity: [
           {
             "@type": "Question",
-            name: `What is the current time in ${city.name}?`,
-            acceptedAnswer: { "@type": "Answer", text: `The current local time in ${city.name} is displayed live on this page. ${city.name} is in the ${city.timezone} timezone${cityTimezone ? ` (${cityTimezone.abbreviation}, UTC${cityTimezone.offset})` : ""}.` },
+            name: te("faqCurrentTimeQ", { city: city.name }),
+            acceptedAnswer: { "@type": "Answer", text: te("faqCurrentTimeA", { city: city.name, country: countryName, tz: city.timezone, abbr: cityTimezone?.abbreviation || city.timezone }) },
           },
           {
             "@type": "Question",
-            name: `What is the timezone of ${city.name}?`,
-            acceptedAnswer: { "@type": "Answer", text: `${city.name} uses ${city.timezone}${cityTimezone ? ` (${cityTimezone.abbreviation}) with a UTC offset of ${cityTimezone.offset}` : ""}.` },
+            name: te("faqTimezoneQ", { city: city.name }),
+            acceptedAnswer: { "@type": "Answer", text: te("faqTimezoneA", { city: city.name, tz: city.timezone, abbr: cityTimezone?.abbreviation || city.timezone, offset: cityTimezone?.offset || "" }) },
           },
           {
             "@type": "Question",
-            name: `What country is ${city.name} in?`,
-            acceptedAnswer: { "@type": "Answer", text: `${city.name} is in ${countryName}.` },
+            name: te("faqCountryQ", { city: city.name }),
+            acceptedAnswer: { "@type": "Answer", text: te("faqCountryA", { city: city.name, country: countryName }) },
           },
         ],
       },
@@ -114,8 +124,8 @@ export default async function CurrentTimeInCityPage({ params }: { params: Promis
       <JsonLd data={jsonLd as Record<string, unknown>} />
       <Breadcrumbs
         items={[
-          { label: "Time", href: "/time" },
-          { label: "World Clock", href: "/time/world-clock" },
+          { label: commonT("nav.time"), href: "/time" },
+          { label: commonT("time.worldClock"), href: "/time/world-clock" },
           { label: `${city.name} Time` },
         ]}
         className="mb-6"
@@ -124,7 +134,7 @@ export default async function CurrentTimeInCityPage({ params }: { params: Promis
       <div className="grid lg:grid-cols-[1fr,300px] gap-8">
         <div>
           <div className="flex items-center gap-3 mb-2">
-            <h1 className="text-3xl sm:text-4xl font-bold">Current Time in {city.name}</h1>
+            <h1 className="text-3xl sm:text-4xl font-bold">{te("timeIn", { name: city.name })}</h1>
             <Badge>{countryName}</Badge>
           </div>
           <p className="text-muted-foreground mb-6">
@@ -133,26 +143,26 @@ export default async function CurrentTimeInCityPage({ params }: { params: Promis
 
           <Card className="mb-6">
             <CardContent className="p-4 sm:p-8 text-center bg-gradient-to-br from-primary/5 to-transparent">
-              <p className="text-sm text-muted-foreground mb-1">Current Local Time in {city.name}</p>
+              <p className="text-sm text-muted-foreground mb-1">{te("currentLocalTimeIn", { name: city.name })}</p>
               <LiveMinuteClock timezone={city.timezone} />
             </CardContent>
           </Card>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Country</p><Link href={`/countries/${country ? getCountrySlug(country) : city.countryName.toLowerCase().replace(/\s+/g, "-")}`} className="font-semibold hover:text-primary">{countryName}</Link></CardContent></Card>
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Timezone</p><p className="font-semibold">{city.timezone.split("/").pop()?.replace(/_/g, " ")}</p><p className="text-xs text-muted-foreground mt-1">{cityTimezone?.abbreviation || ""} (UTC{cityTimezone?.offset || ""})</p></CardContent></Card>
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">UTC Offset</p><p className="font-semibold">{cityTimezone?.offset || "—"}</p></CardContent></Card>
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Population</p><p className="font-semibold">{city.population.toLocaleString()}</p></CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{extrasT("country")}</p><Link href={`/countries/${country ? getCountrySlug(country) : city.countryName.toLowerCase().replace(/\s+/g, "-")}`} className="font-semibold hover:text-primary">{countryName}</Link></CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{extrasT("timezone")}</p><p className="font-semibold">{city.timezone.split("/").pop()?.replace(/_/g, " ")}</p><p className="text-xs text-muted-foreground mt-1">{cityTimezone?.abbreviation || ""} (UTC{cityTimezone?.offset || ""})</p></CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{tzT("utcOffset")}</p><p className="font-semibold">{cityTimezone?.offset || "—"}</p></CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{te("population")}</p><p className="font-semibold">{city.population.toLocaleString()}</p></CardContent></Card>
           </div>
 
           <Card className="mb-6">
             <CardContent className="p-4">
-              <h2 className="text-sm font-semibold mb-3">Today in {city.name}</h2>
+              <h2 className="text-sm font-semibold mb-3">{te("todayIn", { name: city.name })}</h2>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
-                <div><span className="text-muted-foreground">Sunrise:</span> <span className="font-medium">{astronomy.sunrise}</span></div>
-                <div><span className="text-muted-foreground">Sunset:</span> <span className="font-medium">{astronomy.sunset}</span></div>
-                <div><span className="text-muted-foreground">Day Length:</span> <span className="font-medium">{astronomy.dayLength}</span></div>
-                <div><span className="text-muted-foreground">Moon:</span> <span className="font-medium">{astronomy.moonPhase} ({astronomy.moonIllumination}%)</span></div>
+                <div><span className="text-muted-foreground">{te("sunrise")}:</span> <span className="font-medium">{astronomy.sunrise}</span></div>
+                <div><span className="text-muted-foreground">{te("sunset")}:</span> <span className="font-medium">{astronomy.sunset}</span></div>
+                <div><span className="text-muted-foreground">{extrasT("dayLength")}:</span> <span className="font-medium">{astronomy.dayLength}</span></div>
+                <div><span className="text-muted-foreground">{te("moon")}:</span> <span className="font-medium">{astronomy.moonPhase} ({astronomy.moonIllumination}%)</span></div>
               </div>
             </CardContent>
           </Card>
@@ -161,8 +171,8 @@ export default async function CurrentTimeInCityPage({ params }: { params: Promis
             <Card className="mb-6">
               <CardContent className="p-4 sm:p-6">
                 <div className="flex items-center justify-between mb-4">
-                  <h2 className="text-lg font-semibold">Upcoming Holidays in {countryName}</h2>
-                  <Button variant="link" size="sm" asChild><Link href={`/holidays/${country?.code?.toLowerCase() || "us"}`}>All holidays →</Link></Button>
+                  <h2 className="text-lg font-semibold">{countryT("upcomingHolidaysIn")} {countryName}</h2>
+                  <Button variant="link" size="sm" asChild><Link href={`/holidays/${country?.code?.toLowerCase() || "us"}`}>{holidayT("browseAll")} →</Link></Button>
                 </div>
                 <div className="space-y-2">
                   {cityHolidays.map((h) => (
@@ -181,14 +191,14 @@ export default async function CurrentTimeInCityPage({ params }: { params: Promis
 
           <Card>
             <CardContent className="p-4 sm:p-6">
-              <h2 className="text-lg font-semibold mb-2">Timezone Details</h2>
+              <h2 className="text-lg font-semibold mb-2">{te("timezoneDetails")}</h2>
               <div className="grid sm:grid-cols-2 gap-3 text-sm">
-                <div><span className="text-muted-foreground">Full Name:</span> <span className="font-medium">{city.timezone}</span></div>
-                <div><span className="text-muted-foreground">Abbreviation:</span> <span className="font-medium">{cityTimezone?.abbreviation || "—"}</span></div>
-                <div><span className="text-muted-foreground">UTC Offset:</span> <span className="font-medium">{cityTimezone?.offset || "—"}</span></div>
-                <div><span className="text-muted-foreground">DST:</span> <span className="font-medium">{cityTimezone?.hasDST ? "Observed" : "Not observed"}</span></div>
-                <div><span className="text-muted-foreground">Coordinates:</span> <span className="font-medium">{city.lat >= 0 ? `${city.lat.toFixed(2)}°N` : `${Math.abs(city.lat).toFixed(2)}°S`}, {Math.abs(city.lng).toFixed(2)}°{city.lng >= 0 ? "E" : "W"}</span></div>
-                {city.elevation != null && <div><span className="text-muted-foreground">Elevation:</span> <span className="font-medium">{city.elevation}m</span></div>}
+                <div><span className="text-muted-foreground">{te("fullName")}:</span> <span className="font-medium">{city.timezone}</span></div>
+                <div><span className="text-muted-foreground">{tzT("abbreviation")}:</span> <span className="font-medium">{cityTimezone?.abbreviation || "—"}</span></div>
+                <div><span className="text-muted-foreground">{tzT("utcOffset")}:</span> <span className="font-medium">{cityTimezone?.offset || "—"}</span></div>
+                <div><span className="text-muted-foreground">{te("dstLabel")}:</span> <span className="font-medium">{cityTimezone?.hasDST ? te("dstObserved") : te("dstNotObserved")}</span></div>
+                <div><span className="text-muted-foreground">{te("coordinates")}:</span> <span className="font-medium">{city.lat >= 0 ? `${city.lat.toFixed(2)}°N` : `${Math.abs(city.lat).toFixed(2)}°S`}, {Math.abs(city.lng).toFixed(2)}°{city.lng >= 0 ? "E" : "W"}</span></div>
+                {city.elevation != null && <div><span className="text-muted-foreground">{te("elevation")}:</span> <span className="font-medium">{city.elevation}m</span></div>}
               </div>
             </CardContent>
           </Card>
@@ -197,22 +207,22 @@ export default async function CurrentTimeInCityPage({ params }: { params: Promis
         <div className="space-y-4">
           <Card>
             <CardContent className="p-5">
-              <h3 className="font-semibold mb-3">Explore</h3>
+              <h3 className="font-semibold mb-3">{te("explore")}</h3>
               <div className="space-y-2">
                 <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
-                  <Link href={`/what-time-is-it-in/${city.slug}`}>What Time in {city.name}?</Link>
+                  <Link href={`/what-time-is-it-in/${city.slug}`}>{te("whatTimeIn", { name: city.name })}</Link>
                 </Button>
                 <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
                   <Link href={`/time/city/${city.slug}`}>🕐 Full Time Page</Link>
                 </Button>
                 <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
-                  <Link href={`/weather/${city.slug}`}>🌤️ Weather</Link>
+                  <Link href={`/weather/${city.slug}`}>🌤️ {weatherT("title")}</Link>
                 </Button>
                 <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
                   <Link href={`/cities/${city.slug}`}>🏙️ City Details</Link>
                 </Button>
                 <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
-                  <Link href="/time/timezone-converter">🔄 Timezone Converter</Link>
+                  <Link href="/time/timezone-converter">🔄 {commonT("time.timezoneConverter")}</Link>
                 </Button>
               </div>
             </CardContent>
@@ -221,7 +231,7 @@ export default async function CurrentTimeInCityPage({ params }: { params: Promis
           {sameTzCities.length > 0 && (
             <Card>
               <CardContent className="p-5">
-                <h3 className="font-semibold mb-3">Same Timezone</h3>
+                <h3 className="font-semibold mb-3">{te("sameTimezone")}</h3>
                 <div className="space-y-2">
                   {sameTzCities.map((c) => (
                     <Link key={c.id} href={`/current-time-in/${c.id}`} className="block text-sm hover:text-primary transition-colors">

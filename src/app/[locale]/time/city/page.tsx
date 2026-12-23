@@ -1,15 +1,12 @@
 import { redirect } from "@/i18n/navigation";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { infoMetadata } from "@/components/shared/info-page";
+import { getLocalizedInfoConfig } from "@/lib/info-page-i18n";
 import MatrixNavigation from "@/components/mesh/MatrixNavigation";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return {
-    title: "Cities",
-    description: "Browse cities by timezone",
-    alternates: getAlternates(locale, "/time/city"),
-  };
+  return infoMetadata(locale, await getLocalizedInfoConfig(locale, "timeCityIndex", "/time/city"));
 }
 
 export default async function TimeCityIndex({ params }: { params: Promise<{ locale: string }> }) {

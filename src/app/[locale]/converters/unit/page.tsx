@@ -12,11 +12,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const t = await getTranslations({ locale, namespace: "converters" });
   return {
     title: `${t("unit")}`,
-    description: "Convert between units of measurement. Length, mass, volume, area, speed, and more.",
+    description: t("unitDesc"),
     keywords: ["unit converter", "measurement converter", "length converter", "weight converter", "metric converter"],
     openGraph: {
       title: `${t("unit")}`,
-      description: "Convert between units of measurement.",
+      description: t("unitDesc"),
       type: "website",
     },
     alternates: getAlternates(locale, "/converters/unit"),
@@ -26,11 +26,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function UnitConverterPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "converters" });
+  const common = await getTranslations({ locale, namespace: "common" });
 
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "Unit Converter",
+    name: t("unit"),
     url: `https://datetimefrom.com/${locale}/converters/unit`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
@@ -38,7 +39,7 @@ export default async function UnitConverterPage({ params }: { params: Promise<{ 
 
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: `/${locale}/converters` }, { label: t("unit") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: `/${locale}/converters` }, { label: t("unit") }]} />
       <JsonLd data={webAppSchema as Record<string, unknown>} />
       <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("unit")}</h1>
       <ConvertersUnitClient />

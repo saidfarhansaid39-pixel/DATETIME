@@ -1,120 +1,151 @@
-"use client";
+﻿"use client";
 
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
 import { ErrorBoundary } from "@/components/shared/error-boundary";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { cities } from "@/lib/data";
-import { useState, useEffect } from "react";
-import { Link } from "@/i18n/navigation";
-import { Search, Plus, X } from "lucide-react";
 import { Input } from "@/components/ui/input";
-import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
+import { cities } from "@/lib/data";
+import { Link } from "@/i18n/navigation";
+import { Search, Plus, X, ArrowUp, ArrowDown, Copy, Check, Share2, Sun, Moon, Clock } from "lucide-react";
+import { useState, useEffect, useMemo } from "react";
+import { useSearchParams } from "next/navigation";
+import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "@/components/charts/lazy-recharts";
+import { formatUtcOffset, getTimeZoneOffsetMinutes, isDSTActive, isDayTimeInZone, getTimeZoneParts } from "@/lib/time-utils";
+import { copyToClipboard } from "@/lib/share-state";
 
 const TOP_CITIES = [...cities].sort((a, b) => b.population - a.population).slice(0, 20).map((c) => c.slug);
-const ADDABLE_CITIES = [...cities].sort((a, b) => b.population - a.population).slice(0, 120);
+const ADDABLE_CITIES = Array.from(new Map([...cities].sort((a, b) => b.population - a.population).map((c) => [c.slug, c])).values()).slice(0, 160);
 const STORAGE_KEY = "uh_world_clock_cities";
+const PREF_KEY = "uh_world_clock_prefs";
+const CITY_BY_SLUG = new Map(cities.map((c) => [c.slug, c]));
 
-function getCurrentUtcOffset(timeZone: string): number {
-  const now = new Date();
-  const parts = new Intl.DateTimeFormat("en-US", {
-    timeZone,
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-    hour: "2-digit",
-    minute: "2-digit",
-    second: "2-digit",
-    hour12: false,
-  }).formatToParts(now);
-  const values: Record<string, number> = {};
-  for (const { type, value } of parts) {
-    if (type !== "literal") values[type] = parseInt(value, 10);
-  }
-  const localEpoch = Date.UTC(
-    values.year,
-    values.month - 1,
-    values.day,
-    values.hour,
-    values.minute,
-    values.second,
-  );
-  return Math.round(((localEpoch - now.getTime()) / 3_600_000) * 100) / 100;
+function parseCityList(raw: string | null): string[] {
+  if (!raw) return [];
+  return raw.split(",").map((s) => s.trim()).filter((s) => CITY_BY_SLUG.has(s));
 }
 
 export default function WorldClockClient() {
   const t = useTranslations("time");
   const commonT = useTranslations("common");
-  const [times, setTimes] = useState<Record<string, string>>({});
+  const x = useTranslations("toolExtras");
+  const locale = useLocale();
+  const searchParams = useSearchParams();
+  const [now, setNow] = useState<Date | null>(null);
   const [query, setQuery] = useState("");
   const [selectedSlugs, setSelectedSlugs] = useState<string[]>(TOP_CITIES);
   const [sort, setSort] = useState<"time" | "name" | "offset">("offset");
   const [showTimezone, setShowTimezone] = useState(true);
-  const [showDate, setShowDate] = useState(false);
+  const [showDate, setShowDate] = useState(true);
+  const [hour12, setHour12] = useState(false);
   const [toAdd, setToAdd] = useState(ADDABLE_CITIES[20]?.slug ?? "");
+  const [copied, setCopied] = useState(false);
+  const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
+    const urlCities = parseCityList(searchParams.get("cities") || searchParams.get("c"));
+    const urlHour = searchParams.get("h");
+    let nextHour12 = false;
+    let nextSlugs = TOP_CITIES;
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       if (raw) {
         const parsed = JSON.parse(raw) as string[];
-        if (Array.isArray(parsed) && parsed.length > 0) setSelectedSlugs(parsed);
+        if (Array.isArray(parsed) && parsed.length > 0) nextSlugs = parsed.filter((s) => CITY_BY_SLUG.has(s));
       }
-    } catch { /* ignore malformed storage */ }
+      const prefs = JSON.parse(localStorage.getItem(PREF_KEY) || "{}") as { hour12?: boolean; sort?: "time" | "name" | "offset"; showTimezone?: boolean; showDate?: boolean };
+      if (typeof prefs.hour12 === "boolean") nextHour12 = prefs.hour12;
+      if (prefs.sort) setSort(prefs.sort);
+      if (typeof prefs.showTimezone === "boolean") setShowTimezone(prefs.showTimezone);
+      if (typeof prefs.showDate === "boolean") setShowDate(prefs.showDate);
+    } catch { /* ignore */ }
+    if (urlCities.length > 0) nextSlugs = urlCities;
+    if (urlHour === "12") nextHour12 = true;
+    if (urlHour === "24") nextHour12 = false;
+    setSelectedSlugs(nextSlugs.length > 0 ? nextSlugs : TOP_CITIES);
+    setHour12(nextHour12);
+    setHydrated(true);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
-    const update = () => {
-      const newTimes: Record<string, string> = {};
-      cities.forEach((city) => {
-        newTimes[city.slug] = new Date().toLocaleTimeString("en-US", {
-          timeZone: city.timezone,
-          hour: "2-digit",
-          minute: "2-digit",
-          second: "2-digit",
-          hour12: true,
-        });
-      });
-      setTimes(newTimes);
-    };
-    update();
-    const interval = setInterval(update, 1000);
-    return () => clearInterval(interval);
+    setNow(new Date());
+    const id = setInterval(() => setNow(new Date()), 1000);
+    return () => clearInterval(id);
   }, []);
 
-  const save = (next: string[]) => {
-    setSelectedSlugs(next);
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(next)); } catch { /* storage unavailable */ }
-  };
+  useEffect(() => {
+    if (!hydrated) return;
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(selectedSlugs));
+      localStorage.setItem(PREF_KEY, JSON.stringify({ hour12, sort, showTimezone, showDate }));
+    } catch { /* ignore */ }
+  }, [selectedSlugs, hour12, sort, showTimezone, showDate, hydrated]);
+
+  const shareUrl = useMemo(() => {
+    if (!hydrated || typeof window === "undefined") return "";
+    const url = new URL(window.location.href);
+    url.search = "";
+    if (selectedSlugs.length > 0) url.searchParams.set("cities", selectedSlugs.join(","));
+    url.searchParams.set("h", hour12 ? "12" : "24");
+    return url.toString();
+  }, [selectedSlugs, hour12, hydrated]);
+
+  const save = (next: string[]) => setSelectedSlugs(next.filter((s) => CITY_BY_SLUG.has(s)));
+
   const addCity = () => {
     if (!toAdd || selectedSlugs.includes(toAdd)) return;
     save([...selectedSlugs, toAdd]);
   };
   const removeCity = (slug: string) => save(selectedSlugs.filter((s) => s !== slug));
+  const move = (slug: string, dir: -1 | 1) => {
+    const idx = selectedSlugs.indexOf(slug);
+    if (idx < 0) return;
+    const nextIdx = idx + dir;
+    if (nextIdx < 0 || nextIdx >= selectedSlugs.length) return;
+    const next = [...selectedSlugs];
+    [next[idx], next[nextIdx]] = [next[nextIdx], next[idx]];
+    save(next);
+  };
+
+  const copyLink = async () => {
+    const ok = await copyToClipboard(shareUrl);
+    if (ok) { setCopied(true); setTimeout(() => setCopied(false), 1500); }
+  };
 
   const base = query
     ? cities.filter((c) =>
         c.name.toLowerCase().includes(query.toLowerCase()) ||
-        c.countryName.toLowerCase().includes(query.toLowerCase()))
-    : cities.filter((c) => selectedSlugs.includes(c.slug));
+        c.countryName.toLowerCase().includes(query.toLowerCase()) ||
+        c.countryCode.toLowerCase().includes(query.toLowerCase()))
+    : selectedSlugs.map((s) => CITY_BY_SLUG.get(s)).filter(Boolean) as typeof cities;
 
-  const filtered = [...base].sort((a, b) => {
-    if (sort === "name") return a.name.localeCompare(b.name);
-    if (sort === "offset") return getCurrentUtcOffset(a.timezone) - getCurrentUtcOffset(b.timezone);
-    return (times[a.slug] ?? "").localeCompare(times[b.slug] ?? "");
+  const enriched = base.map((city) => {
+    if (!now) {
+      return { city, parts: { hour: 0, minute: 0, second: 0 }, offsetMinutes: 0, time: "--:--:--", date: "", dst: false, day: true };
+    }
+    const parts = getTimeZoneParts(now, city.timezone);
+    const offsetMinutes = getTimeZoneOffsetMinutes(now, city.timezone);
+    const time = new Intl.DateTimeFormat(locale, { timeZone: city.timezone, hour: "2-digit", minute: "2-digit", second: "2-digit", hour12 }).format(now);
+    const date = new Intl.DateTimeFormat(locale, { timeZone: city.timezone, weekday: "short", year: "numeric", month: "short", day: "numeric" }).format(now);
+    const dst = isDSTActive(now, city.timezone);
+    const day = isDayTimeInZone(now, city.timezone);
+    return { city, parts, offsetMinutes, time, date, dst, day };
   });
 
-  const dates: Record<string, string> = {};
-  filtered.forEach((c) => {
-    dates[c.slug] = new Intl.DateTimeFormat("en-US", {
-      timeZone: c.timezone, weekday: "short", month: "short", day: "numeric",
-    }).format(new Date());
+  const filtered = [...enriched].sort((a, b) => {
+    if (sort === "name") return a.city.name.localeCompare(b.city.name);
+    if (sort === "offset") return a.offsetMinutes - b.offsetMinutes || a.city.name.localeCompare(b.city.name);
+    // sort by local time: compare hour/min/sec in zone
+    const ka = a.parts.hour * 3600 + a.parts.minute * 60 + a.parts.second;
+    const kb = b.parts.hour * 3600 + b.parts.minute * 60 + b.parts.second;
+    return ka - kb || a.city.name.localeCompare(b.city.name);
   });
 
   const chartData = [...filtered]
-    .map((city) => ({ name: city.name, offset: getCurrentUtcOffset(city.timezone) }))
+    .map((r) => ({ name: r.city.name, offset: r.offsetMinutes / 60 }))
     .sort((a, b) => a.offset - b.offset);
 
   return (
@@ -127,35 +158,48 @@ export default function WorldClockClient() {
         ]}
         className="mb-6"
       />
-      <h1 className="text-3xl sm:text-4xl font-bold mb-2">{t("worldClock")}</h1>
-      <p className="text-lg text-muted-foreground mb-8">{t("worldClockDesc")}</p>
+      <div className="flex flex-wrap items-start justify-between gap-4 mb-2">
+        <div>
+          <h1 className="text-3xl sm:text-4xl font-bold mb-2">{t("worldClock")}</h1>
+          <p className="text-lg text-muted-foreground">{t("worldClockDesc")}</p>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <Button variant="outline" size="sm" onClick={() => setHour12((v) => !v)} aria-pressed={hour12}>
+            <Clock className="h-4 w-4 me-1" /> {hour12 ? "12h" : "24h"}
+          </Button>
+          <Button variant="outline" size="sm" onClick={copyLink} disabled={!hydrated || !shareUrl}>
+            {copied ? <Check className="h-4 w-4 me-1" /> : <Share2 className="h-4 w-4 me-1" />}
+            {copied ? (x("copied")) : (x("copyLink"))}
+          </Button>
+        </div>
+      </div>
 
-      <Card className="mb-6">
+      <Card className="mb-6 mt-6">
         <CardContent className="p-4 sm:p-5">
           <div className="flex flex-wrap items-end gap-3">
             <div className="relative flex-1 min-w-[200px]">
-              <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-              <Input type="search" placeholder="Search all cities..." value={query}
-                onChange={(e) => setQuery(e.target.value)} className="pl-10 rounded-xl" />
+              <Search className="absolute start-4 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+              <Input type="search" placeholder={x("worldSearchAll")} value={query}
+                onChange={(e) => setQuery(e.target.value)} className="ps-10 rounded-xl" />
             </div>
-            <label className="text-sm block">Sort by
+            <label className="text-sm block">{x("sortBy")}
               <select value={sort} onChange={(e) => setSort(e.target.value as "time" | "name" | "offset")}
                 className="mt-1.5 rounded-lg border border-border bg-background px-3 py-2 text-sm">
-                <option value="offset">UTC offset</option>
-                <option value="time">Local time</option>
-                <option value="name">City name</option>
+                <option value="offset">{x("utcOffset")}</option>
+                <option value="time">{x("localTime")}</option>
+                <option value="name">{x("cityName")}</option>
               </select>
             </label>
             <label className="flex items-center gap-2 text-sm pb-2">
-              <input type="checkbox" checked={showTimezone} onChange={(e) => setShowTimezone(e.target.checked)} /> Timezone
+              <input type="checkbox" checked={showTimezone} onChange={(e) => setShowTimezone(e.target.checked)} /> {x("timezone")}
             </label>
             <label className="flex items-center gap-2 text-sm pb-2">
-              <input type="checkbox" checked={showDate} onChange={(e) => setShowDate(e.target.checked)} /> Local date
+              <input type="checkbox" checked={showDate} onChange={(e) => setShowDate(e.target.checked)} /> {x("localDate")}
             </label>
           </div>
           {!query && (
             <div className="flex flex-wrap items-end gap-3 mt-4 pt-4 border-t border-border">
-              <label className="text-sm block flex-1 min-w-[200px]">Add a city to your clock
+              <label className="text-sm block flex-1 min-w-[200px]">{x("addCity")}
                 <select value={toAdd} onChange={(e) => setToAdd(e.target.value)}
                   className="mt-1.5 w-full rounded-lg border border-border bg-background px-3 py-2 text-sm">
                   {ADDABLE_CITIES.filter((c) => !selectedSlugs.includes(c.slug)).map((c) => (
@@ -163,9 +207,9 @@ export default function WorldClockClient() {
                   ))}
                 </select>
               </label>
-              <Button onClick={addCity} size="sm"><Plus className="h-4 w-4 mr-1" /> Add</Button>
-              <Button onClick={() => save(TOP_CITIES)} size="sm" variant="outline">Reset</Button>
-              <span className="text-xs text-muted-foreground pb-2">{selectedSlugs.length} cities saved in this browser</span>
+              <Button onClick={addCity} size="sm"><Plus className="h-4 w-4 me-1" /> {x("add")}</Button>
+              <Button onClick={() => save(TOP_CITIES)} size="sm" variant="outline">{x("reset")}</Button>
+              <span className="text-xs text-muted-foreground pb-2">{selectedSlugs.length} {x("savedCities")}</span>
             </div>
           )}
         </CardContent>
@@ -173,14 +217,14 @@ export default function WorldClockClient() {
 
       <Card className="mb-6">
         <CardContent className="p-4 sm:p-5">
-          <CardTitle className="text-lg mb-4">🌐 UTC Offset Comparison</CardTitle>
+          <CardTitle className="text-lg mb-4">{x("utcOffsetComparison")}</CardTitle>
           <div style={{ height: Math.max(256, chartData.length * 24) }}>
             <ResponsiveContainer width="100%" height="100%">
               <BarChart layout="vertical" data={chartData} margin={{ top: 5, right: 12, left: 4, bottom: 5 }}>
                 <CartesianGrid strokeDasharray="3 3" />
                 <XAxis type="number" tick={{ fontSize: 10 }} />
                 <YAxis type="category" dataKey="name" width={84} tick={{ fontSize: 10 }} tickFormatter={(v: string) => (v.length > 12 ? v.slice(0, 11) + "…" : v)} />
-                <Tooltip formatter={(value) => { const v = Number(value ?? 0); return [`UTC${v >= 0 ? "+" : ""}${v.toFixed(1)}`, "Offset"]; }} />
+                <Tooltip formatter={(value: unknown) => { const v = Number(value ?? 0); return [`UTC${v >= 0 ? "+" : ""}${v.toFixed(1)}`, "UTC"]; }} />
                 <Bar dataKey="offset" fill="#3b82f6" />
               </BarChart>
             </ResponsiveContainer>
@@ -189,33 +233,47 @@ export default function WorldClockClient() {
       </Card>
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-        {filtered.map((city) => (
+        {filtered.map(({ city, offsetMinutes, time, date, dst, day }, index) => (
           <Card key={city.slug} className="h-full hover:border-primary/20 hover:shadow-lg transition-all group">
             <CardContent className="p-5">
-              <div className="flex items-start justify-between mb-3">
-                <div>
+              <div className="flex items-start justify-between gap-2 mb-3">
+                <div className="min-w-0">
                   <Link href={`/time/city/${city.slug}`} className="font-semibold hover:text-primary transition-colors">
                     {city.name}
                   </Link>
                   <p className="text-xs text-muted-foreground mt-0.5">{city.countryName}</p>
                 </div>
-                {!query && (
-                  <Button size="icon" variant="ghost" className="h-6 w-6" onClick={() => removeCity(city.slug)} aria-label={`Remove ${city.name}`}>
-                    <X className="h-3.5 w-3.5" />
-                  </Button>
-                )}
+                <div className="flex items-center gap-1 shrink-0">
+                  <span className="text-muted-foreground" aria-label={day ? x("daytime") : x("nighttime")} title={day ? x("daytime") : x("nighttime")}>
+                    {day ? <Sun className="h-4 w-4 text-amber-500" /> : <Moon className="h-4 w-4 text-indigo-400" />}
+                  </span>
+                  {!query && (
+                    <>
+                      <Button size="icon" variant="ghost" className="h-7 w-7" onClick={() => move(city.slug, -1)} disabled={index === 0} aria-label={`${x("moveUp")} ${city.name}`}>
+                        <ArrowUp className="h-3.5 w-3.5" />
+                      </Button>
+                      <Button size="icon" variant="ghost" className="h-7 w-7" onClick={() => move(city.slug, 1)} disabled={index === filtered.length - 1} aria-label={`${x("moveDown")} ${city.name}`}>
+                        <ArrowDown className="h-3.5 w-3.5" />
+                      </Button>
+                      <Button size="icon" variant="ghost" className="h-7 w-7" onClick={() => removeCity(city.slug)} aria-label={`${x("remove")} ${city.name}`}>
+                        <X className="h-3.5 w-3.5" />
+                      </Button>
+                    </>
+                  )}
+                </div>
               </div>
-              <p className="text-2xl font-bold tabular-nums tracking-tight">{times[city.slug] || "--:--:--"}</p>
-              {showDate && <p className="text-xs text-muted-foreground mt-1">{dates[city.slug]}</p>}
+              <p className="text-2xl font-bold tabular-nums tracking-tight">{time}</p>
+              {showDate && <p className="text-xs text-muted-foreground mt-1">{date}</p>}
               <div className="flex flex-wrap items-center gap-2 mt-3">
-                <Badge variant="outline" className="text-xs">UTC{getCurrentUtcOffset(city.timezone) >= 0 ? "+" : ""}{getCurrentUtcOffset(city.timezone)}</Badge>
-                {showTimezone && <Badge variant="secondary" className="text-xs">{city.timezone.split("/").pop()?.replace(/_/g, " ")}</Badge>}
+                <Badge variant="outline" className="text-xs">{formatUtcOffset(offsetMinutes)}</Badge>
+                {dst && <Badge variant="secondary" className="text-xs">DST</Badge>}
+                {showTimezone && <Badge variant="secondary" className="text-xs">{city.timezone}</Badge>}
               </div>
             </CardContent>
           </Card>
         ))}
       </div>
-      {filtered.length === 0 && <p className="text-center text-muted-foreground py-12">No cities to show. Add one above or clear your search.</p>}
+      {filtered.length === 0 && <p className="text-center text-muted-foreground py-12">{x("noCities")}</p>}
     </div>
     </ErrorBoundary>
   );

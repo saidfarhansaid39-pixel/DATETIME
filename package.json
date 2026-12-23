@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "vitest run"
+    "test": "vitest run",
+    "i18n:translate": "tsx --env-file=.env scripts/translate-messages.ts"
   },
   "dependencies": {
     "@prisma/client": "^6.6.0",

@@ -2,7 +2,7 @@ import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { SearchBar } from "@/components/shared/search-bar";
 import { ToolCard } from "@/components/shared/tool-card";
 import { Button } from "@/components/ui/button";
@@ -13,6 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "home" });
   const common = await getTranslations({ locale, namespace: "common" });
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   return {
     title: `${common("siteName")} — ${t("heroTitle")}`,
     description: t("heroDescription"),
@@ -23,6 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       type: "website",
     },
     alternates: getAlternates(locale, ""),
+    robots: getRobotsForLocalePath(locale, ""),
   };
 }
 

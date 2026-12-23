@@ -22,15 +22,18 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   if (!region) return {};
 
   const country = countries.find((c) => c.code === region.countryCode);
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
+  const cname = country?.name || region.countryCode;
   return {
-    title: `${region.name}, ${country?.name || region.countryCode}`,
-    description: `Cities in ${region.name}, ${country?.name || region.countryCode}`,
+    title: te("regionTitle", { region: region.name, country: cname }),
+    description: te("citiesInRegion", { region: region.name, country: cname }),
     alternates: getAlternates(locale, `/regions/${param}`),
   };
 }
 
-export default async function RegionDetailPage({ params }: { params: Promise<{ code: string }> }) {
-  const { code: param } = await params;
+export default async function RegionDetailPage({ params }: { params: Promise<{ locale: string; code: string }> }) {
+  const { locale, code: param } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   const countryCode = param.substring(0, 2).toUpperCase();
   const regionCode = param.substring(3);
 
@@ -71,7 +74,7 @@ export default async function RegionDetailPage({ params }: { params: Promise<{ c
           <div className="mb-8">
             <h2 className="text-xl font-semibold mb-4">{t("cities")} {region.name}</h2>
             {region.cities.length === 0 ? (
-              <p className="text-muted-foreground">No cities found.</p>
+              <p className="text-muted-foreground">{te("noCitiesFound")}</p>
             ) : (
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {region.cities.map((city) => (

@@ -9,6 +9,7 @@ import { Input } from "@/components/ui/input";
 
 export default function CalculatorsMathClient() {
   const t = useTranslations("calculators");
+  const te = useTranslations("toolExtras");
   const commonT = useTranslations("common");
   const [value, setValue] = useState("100");
   const [percent, setPercent] = useState("15");
@@ -19,17 +20,17 @@ export default function CalculatorsMathClient() {
     <ErrorBoundary type="calculator">
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
       <Breadcrumbs items={[{ label: commonT("nav.calculators"), href: "/calculators" }, { label: t("math") }]} className="mb-6" />
-      <p className="text-lg text-muted-foreground mb-8">Percentage, fraction, and basic math tools</p>
+      <p className="text-lg text-muted-foreground mb-8">{t("mathDesc")}</p>
       <Card>
         <CardContent className="p-4 sm:p-8 space-y-6">
-          <h2 className="text-lg font-semibold">Percentage Calculator</h2>
+          <h2 className="text-lg font-semibold">{te("percentageCalculator")}</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="space-y-2">
-              <label className="text-sm font-medium">Value</label>
+              <label className="text-sm font-medium">{te("value")}</label>
               <Input type="number" step="any" value={value} onChange={(e) => setValue(e.target.value)} />
             </div>
             <div className="space-y-2">
-              <label className="text-sm font-medium">Percentage (%)</label>
+              <label className="text-sm font-medium">{te("percentage")}</label>
               <Input type="number" step="any" value={percent} onChange={(e) => setPercent(e.target.value)} />
             </div>
           </div>

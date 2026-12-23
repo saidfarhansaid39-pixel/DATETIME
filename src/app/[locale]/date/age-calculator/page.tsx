@@ -10,13 +10,14 @@ import DateAgeCalculatorClient from "./client-page";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "date" });
+  const common = await getTranslations({ locale, namespace: "common" });
   return {
     title: `${t("ageCalculator")}`,
-    description: "Calculate your exact age in years, months, days, hours, and minutes. Free online age calculator.",
+    description: t("ageCalculatorDesc"),
     keywords: ["age calculator", "how old am i", "calculate age", "birthday calculator", "age by date of birth"],
     openGraph: {
       title: `${t("ageCalculator")}`,
-      description: "Calculate your exact age in years, months, days, hours, and minutes.",
+      description: t("ageCalculatorDesc"),
       type: "website",
     },
     alternates: getAlternates(locale, "/date/age-calculator"),
@@ -26,11 +27,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function AgeCalculatorPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "date" });
+  const common = await getTranslations({ locale, namespace: "common" });
 
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "Age Calculator",
+    name: t("ageCalculator"),
     url: `https://datetimefrom.com/${locale}/date/age-calculator`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
@@ -38,7 +40,7 @@ export default async function AgeCalculatorPage({ params }: { params: Promise<{ 
 
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: `/${locale}/date` }, { label: t("ageCalculator") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: `/${locale}/date` }, { label: t("ageCalculator") }]} />
       <JsonLd data={webAppSchema as Record<string, unknown>} />
       <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("ageCalculator")}</h1>
       <DateAgeCalculatorClient />

@@ -142,11 +142,12 @@ export async function generateMetadata({
   params: Promise<{ locale: string; city: string; year: string }>;
 }): Promise<Metadata> {
   const { locale, city: slug, year } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   const city = getCityBySlug(slug);
   if (!city) return {};
   return {
-    title: `Moon Phases & Full Moon Calendar for ${city.name}, ${city.countryName} (${year})`,
-    description: `Tonight's moon phase in ${city.name}, plus the complete ${year} lunar calendar: exact new moon and full moon dates with traditional names, blue moons, moonrise and moonset times, and daily illumination percentages.`,
+    title: te("moonMetaTitle", { city: city.name, country: city.countryName, year: String(year) }),
+    description: te("moonMetaDesc", { city: city.name, year: String(year) }),
     keywords: [
       `moon phase today ${city.name}`,
       `full moon ${year}`,
@@ -161,9 +162,10 @@ export async function generateMetadata({
 export default async function MoonCityYearPage({
   params,
 }: {
-  params: Promise<{ city: string; year: string }>;
+  params: Promise<{ locale: string; city: string; year: string }>;
 }) {
-  const { city: slug, year: yearStr } = await params;
+  const { locale, city: slug, year: yearStr } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   const year = parseInt(yearStr);
   const city = getCityBySlug(slug);
   if (!city || !YEARS.includes(year)) notFound();
@@ -295,7 +297,7 @@ export default async function MoonCityYearPage({
             <div className="flex sm:flex-col gap-4 sm:text-end">
               {nextFull && (
                 <div>
-                  <p className="text-xs text-muted-foreground">Next Full Moon 🌕</p>
+                  <p className="text-xs text-muted-foreground">{te("nextFullMoon")} ??</p>
                   <p className="font-bold">{fmtDateUTC(nextFull.date)}</p>
                   {daysToFull !== null && (
                     <p className="text-xs text-muted-foreground">in {daysToFull} day{daysToFull === 1 ? "" : "s"}</p>
@@ -304,7 +306,7 @@ export default async function MoonCityYearPage({
               )}
               {nextNew && (
                 <div>
-                  <p className="text-xs text-muted-foreground">Next New Moon 🌑</p>
+                  <p className="text-xs text-muted-foreground">{te("nextNewMoon")} ??</p>
                   <p className="font-bold">{fmtDateUTC(nextNew.date)}</p>
                 </div>
               )}
@@ -316,16 +318,16 @@ export default async function MoonCityYearPage({
       {/* Major phases timeline */}
       <Card className="mb-8">
         <CardContent className="p-4 sm:p-6">
-          <h2 className="text-lg font-semibold mb-1">All Major Moon Phases in {year}</h2>
+          <h2 className="text-lg font-semibold mb-1">{te("allMajorMoonPhases", { year: String(year) })}</h2>
           <p className="text-sm text-muted-foreground mb-4">
             Exact dates for every new moon, first quarter, full moon, and last quarter — with traditional full moon names.
           </p>
           <Table>
             <TableHeader>
               <TableRow>
-                <TableHead>Date</TableHead>
-                <TableHead>Phase</TableHead>
-                <TableHead>Name</TableHead>
+                <TableHead>{te("date")}</TableHead>
+                <TableHead>{te("phase")}</TableHead>
+                <TableHead>{te("name")}</TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
@@ -358,7 +360,7 @@ export default async function MoonCityYearPage({
       <Card className="mb-8">
         <CardContent className="p-4 sm:p-6">
           <h2 className="text-lg font-semibold mb-1">Month-by-Month Lunar Cycle in {city.name} ({year})</h2>
-          <p className="text-sm text-muted-foreground mb-4">Each dot shows the moon&rsquo;s appearance every night — hover for details.</p>
+          <p className="text-sm text-muted-foreground mb-4">{te("moonAppearanceNote")}</p>
           <div className="space-y-3">
             {byMonth.map((monthDays, mi) => (
               <div key={mi} className="flex items-start gap-3">
@@ -383,7 +385,7 @@ export default async function MoonCityYearPage({
       </Card>
 
       {/* Detailed tables */}
-      <h2 className="text-xl font-semibold mb-3">Daily Moon Data for {city.name} ({year})</h2>
+      <h2 className="text-xl font-semibold mb-3">{te("dailyMoonData", { name: city.name, year: String(year) })}</h2>
       <Accordion type="multiple" className="w-full space-y-2 mb-10">
         {byMonth.map((monthDays, mi) => (
           <AccordionItem key={mi} value={`month-${mi}`} className="border rounded-xl px-0">
@@ -394,11 +396,11 @@ export default async function MoonCityYearPage({
               <Table>
                 <TableHeader>
                   <TableRow>
-                    <TableHead>Date</TableHead>
-                    <TableHead>Moon Phase</TableHead>
-                    <TableHead>Illumination</TableHead>
-                    <TableHead>Moonrise</TableHead>
-                    <TableHead>Moonset</TableHead>
+                    <TableHead>{te("date")}</TableHead>
+                    <TableHead>{te("moonPhase")}</TableHead>
+                    <TableHead>{te("illumination")}</TableHead>
+                    <TableHead>{te("moonrise")}</TableHead>
+                    <TableHead>{te("moonset")}</TableHead>
                   </TableRow>
                 </TableHeader>
                 <TableBody>
@@ -426,7 +428,7 @@ export default async function MoonCityYearPage({
       </Accordion>
 
       {/* FAQ */}
-      <h2 className="text-xl font-semibold mb-3">Frequently Asked Questions</h2>
+      <h2 className="text-xl font-semibold mb-3">{te("faq")}</h2>
       <Accordion type="single" collapsible className="w-full space-y-2 mb-10">
         {faqs.map((f, i) => (
           <AccordionItem key={i} value={`faq-${i}`} className="border rounded-xl px-0">
@@ -438,7 +440,7 @@ export default async function MoonCityYearPage({
 
       {/* Related cities */}
       <section className="mb-4">
-        <h2 className="text-xl font-semibold mb-1">Moon Phases Near {city.name}</h2>
+        <h2 className="text-xl font-semibold mb-1">{te("moonPhasesNear", { name: city.name })}</h2>
         <p className="text-sm text-muted-foreground mb-4">
           The lunar calendar is similar across the region — see also sunrise times nearby:
         </p>

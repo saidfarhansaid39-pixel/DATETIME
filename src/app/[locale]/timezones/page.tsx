@@ -10,9 +10,10 @@ import MatrixNavigation from "@/components/mesh/MatrixNavigation";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "timezones" });
   return {
-    title: "Timezones",
-    description: "Browse timezones by offset",
+    title: t("title"),
+    description: t("description"),
     alternates: getAlternates(locale, "/timezones"),
   };
 }
@@ -33,8 +34,8 @@ export default async function TimezonesIndexPage({ params }: { params: Promise<{
   const tzItemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Timezones of the World",
-    description: "Browse all timezones worldwide with UTC offsets, DST information, and abbreviations.",
+    name: t("title"),
+    description: t("description"),
     numberOfItems: timezones.length,
     itemListElement: sortedTz.slice(0, 50).map((tz, i) => ({
       "@type": "ListItem",
@@ -57,24 +58,24 @@ export default async function TimezonesIndexPage({ params }: { params: Promise<{
         <Link href="/timezones/abbreviations">
           <Card className="h-full hover:border-primary/20 hover:shadow-md transition-all">
             <CardContent className="p-4">
-              <CardTitle className="text-base mb-1">Time Zone Abbreviations</CardTitle>
-              <CardDescription>What UTC, GMT, EST, PST, CET and other codes mean.</CardDescription>
+              <CardTitle className="text-base mb-1">{t("abbreviationsTitle")}</CardTitle>
+              <CardDescription>{t("abbreviationsDesc")}</CardDescription>
             </CardContent>
           </Card>
         </Link>
         <Link href="/timezones/map">
           <Card className="h-full hover:border-primary/20 hover:shadow-md transition-all">
             <CardContent className="p-4">
-              <CardTitle className="text-base mb-1">World Time Zone Map</CardTitle>
-              <CardDescription>How UTC offsets and the date line divide the globe.</CardDescription>
+              <CardTitle className="text-base mb-1">{t("mapTitle")}</CardTitle>
+              <CardDescription>{t("mapDesc")}</CardDescription>
             </CardContent>
           </Card>
         </Link>
         <Link href="/time/dst-changes">
           <Card className="h-full hover:border-primary/20 hover:shadow-md transition-all">
             <CardContent className="p-4">
-              <CardTitle className="text-base mb-1">DST Changes Worldwide</CardTitle>
-              <CardDescription>When clocks move forward or back around the world.</CardDescription>
+              <CardTitle className="text-base mb-1">{t("dstChangesTitle")}</CardTitle>
+              <CardDescription>{t("dstChangesDesc")}</CardDescription>
             </CardContent>
           </Card>
         </Link>

@@ -18,7 +18,9 @@
       "tools": "الأدوات",
       "timers": "المؤقتات",
       "widgets": "الأدوات المدمجة",
-      "more": "المزيد"
+      "more": "المزيد",
+      "compare": "مقارنة",
+      "cities": "المدن"
     },
     "footer": {
       "description": "datetimefrom.com — أدوات عالمية المستوى للوقت والتواريخ والحسابات والمزيد.",
@@ -64,7 +66,18 @@
     "close": "إغلاق",
     "openMenu": "فتح القائمة",
     "closeMenu": "إغلاق القائمة",
-    "language": "اللغة"
+    "language": "اللغة",
+    "notFoundTitle": "الصفحة غير موجودة",
+    "notFoundDesc": "الصفحة التي تبحث عنها غير موجودة.",
+    "goHome": "العودة إلى الرئيسية",
+    "errorTitle": "حدث خطأ ما",
+    "errorDesc": "حدث خطأ غير متوقع أثناء تحميل هذه الصفحة.",
+    "tryAgain": "حاول مرة أخرى",
+    "oops": "عذرًا",
+    "toggleTheme": "تبديل المظهر",
+    "home": "الرئيسية",
+    "breadcrumb": "مسار التنقل",
+    "days": "Days"
   },
   "home": {
     "heroTitle": "منصة الأدوات الشاملة الخاصة بك",
@@ -168,7 +181,17 @@
     "toLabel": "إلى",
     "dateLabel": "التاريخ",
     "timeLabel": "الوقت",
-    "swapLabel": "تبديل المناطق الزمنية"
+    "swapLabel": "تبديل المناطق الزمنية",
+    "timeDifference": "فرق التوقيت",
+    "timeDifferenceDesc": "قارن الأوقات المحلية بين أي مدينتين.",
+    "personalWorldClock": "ساعة عالمية شخصية",
+    "personalWorldClockDesc": "احفظ مدنك المفضلة في ساعة شخصية.",
+    "eventAnnouncer": "معلن وقت الحدث",
+    "eventAnnouncerDesc": "اعرض وقت حدث في العديد من المدن دفعة واحدة.",
+    "dstChanges": "تغييرات التوقيت الصيفي حول العالم",
+    "dstChangesDesc": "اطّلع على موعد تقديم الساعات وتأخيرها.",
+    "utcTime": "توقيت UTC",
+    "utcTimeDesc": "التوقيت العالمي المنسق الحالي وطابع يونكس الزمني."
   },
   "date": {
     "title": "أدوات التاريخ",
@@ -249,7 +272,23 @@
     "businessDaysFAQ3Q": "لماذا تُستثنى عطلات نهاية الأسبوع من أيام العمل؟",
     "businessDaysFAQ3A": "عطلات نهاية الأسبوع (السبت والأحد) هي أيام غير عمل في معظم الدول. يتبع مفهوم أيام العمل اتفاقيات أسبوع العمل القياسية المستخدمة في المالية والعقود وإدارة المشاريع.",
     "businessDaysFAQ4Q": "هل يمكنني حساب أيام العمل لتواريخ مستقبلية؟",
-    "businessDaysFAQ4A": "نعم، تدعم الحاسبة أي نطاق تاريخ في الماضي أو الحاضر أو المستقبل. يمكنك التخطيط مسبقًا عن طريق حساب عدد أيام العمل المتبقية حتى موعد نهائي."
+    "businessDaysFAQ4A": "نعم، تدعم الحاسبة أي نطاق تاريخ في الماضي أو الحاضر أو المستقبل. يمكنك التخطيط مسبقًا عن طريق حساب عدد أيام العمل المتبقية حتى موعد نهائي.",
+    "dateCalculator": "حاسبة التاريخ",
+    "dateCalculatorDesc": "أضف أو اطرح أيامًا أو أسابيع أو أشهرًا أو سنوات من تاريخ.",
+    "weekdayCalculator": "حاسبة يوم الأسبوع",
+    "weekdayCalculatorDesc": "اعرف يوم الأسبوع لأي تاريخ.",
+    "weekNumber": "رقم الأسبوع",
+    "weekNumberDesc": "اعرف رقم أسبوع ISO لأي تاريخ.",
+    "timeDuration": "مدة الوقت",
+    "timeDurationDesc": "احسب الوقت بين لحظتين.",
+    "timeCalculator": "حاسبة الوقت",
+    "timeCalculatorDesc": "أضف أو اطرح ساعات ودقائق وثوانٍ.",
+    "doomsday": "حاسبة يوم القيامة",
+    "doomsdayDesc": "اعرف يوم الأسبوع لأي تاريخ باستخدام قاعدة يوم القيامة.",
+    "datePattern": "حاسبة أنماط التاريخ",
+    "datePatternDesc": "اعرض التاريخ بالعديد من التنسيقات الشائعة.",
+    "ageSeconds": "العمر بالثواني",
+    "ageSecondsDesc": "عمرك بالأيام والساعات والدقائق والثواني."
   },
   "calendar": {
     "title": "التقويم",
@@ -261,7 +300,19 @@
     "holidays": "العطلات",
     "holidaysDesc": "العطلات الوطنية والعامة في جميع أنحاء العالم",
     "events": "المناسبات",
-    "eventsDesc": "التواريخ والمناسبات الهامة"
+    "eventsDesc": "التواريخ والمناسبات الهامة",
+    "monthly": "تقويم شهري",
+    "monthlyDesc": "اعرض أي شهر من أي سنة.",
+    "printable": "تقويم قابل للطباعة",
+    "printableDesc": "أنشئ تقويم شهر أو سنة قابل للطباعة.",
+    "onThisDay": "في مثل هذا اليوم",
+    "onThisDayDesc": "أحداث تاريخية لأي تاريخ.",
+    "funHolidays": "أعياد ممتعة",
+    "funHolidaysDesc": "مناسبات غير معتادة من حول العالم.",
+    "months": "أشهر السنة",
+    "monthsDesc": "أطوال الأشهر وأصل أسمائها.",
+    "days": "أيام الأسبوع",
+    "daysDesc": "أسماء أيام الأسبوع واختصاراتها وأصولها."
   },
   "calculators": {
     "title": "الحاسبات",
@@ -463,7 +514,9 @@
     "convertCurrencies": "تحويل العملات",
     "rateComparison": "مقارنة الأسعار",
     "popularPairs": "الأزواج الشائعة",
-    "lastUpdated": "آخر تحديث"
+    "lastUpdated": "آخر تحديث",
+    "romanNumerals": "الأرقام الرومانية",
+    "romanNumeralsDesc": "حوّل بين الأرقام والأرقام الرومانية."
   },
   "astronomy": {
     "title": "علم الفلك – أوقات شروق وغروب الشمس ومراحل القمر والكسوف",
@@ -544,7 +597,24 @@
     "eclipseFAQ3Q": "هل يمكنني رؤية الكسوف من موقعي؟",
     "eclipseFAQ3A": "يشير التقويم إلى المناطق الجغرافية التي يمكنها رؤية كل كسوف. بالنسبة للخسوف القمري، تكون الرؤية أوسع، بينما يكون الكسوف الشمسي مرئيًا فقط على طول مسار ضيق على سطح الأرض.",
     "eclipseFAQ4Q": "كم مرة تحدث الكسوفات؟",
-    "eclipseFAQ4A": "يحدث الكسوف الشمسي 2-5 مرات في السنة، بينما يحدث الخسوف القمري 1-3 مرات في السنة. الكسوفات الشمسية الكلية في أي موقع معين نادرة — عادةً مرة كل بضع مئات من السنين."
+    "eclipseFAQ4A": "يحدث الكسوف الشمسي 2-5 مرات في السنة، بينما يحدث الخسوف القمري 1-3 مرات في السنة. الكسوفات الشمسية الكلية في أي موقع معين نادرة — عادةً مرة كل بضع مئات من السنين.",
+    "moonDistance": "حاسبة مسافة القمر",
+    "moonDistanceDesc": "كم يبعد القمر عن الأرض اليوم؟ اعرف الحضيض والأوج والطور.",
+    "seasons": "حاسبة الفصول",
+    "seasonsDesc": "اعرف الفصل الحالي والاعتدال أو الانقلاب القادم.",
+    "dayNightMap": "خريطة النهار والليل",
+    "dayNightMapDesc": "كيف تتحرك حدود النهار والليل حول الأرض.",
+    "nightSky": "سماء الليلة",
+    "nightSkyDesc": "الكواكب والنجوم المرئية بعد حلول الظلام.",
+    "meteorShowers": "زخات الشهب",
+    "meteorShowersDesc": "تقويم زخات الشهب السنوي ومواعيد الذروة.",
+    "planets": "دليل الكواكب",
+    "planetsDesc": "حقائق عن الكواكب الثمانية.",
+    "moonlightMap": "خريطة ضوء القمر العالمية",
+    "moonlightMapDesc": "كيف يضيء القمر الجانب الليلي من الأرض.",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "dayLength": "Day length"
   },
   "countries": {
     "title": "الدول",
@@ -586,7 +656,13 @@
     "offsetHours": "هذه المنطقة الزمنية {direction} UTC بـ {hours} ساعات.",
     "offsetMinutesStr": "هذه المنطقة الزمنية متأخرة بـ {minutes} دقائق عن UTC.",
     "dstMayApply": "قد ينطبق التوقيت الصيفي في المناطق التي تستخدم هذه المنطقة الزمنية خلال أشهر الصيف.",
-    "serverTime": "وقت الخادم"
+    "serverTime": "وقت الخادم",
+    "abbreviationsTitle": "اختصارات المناطق الزمنية",
+    "abbreviationsDesc": "ماذا تعني رموز UTC وGMT وEST وPST وCET وغيرها.",
+    "mapTitle": "خريطة المناطق الزمنية العالمية",
+    "mapDesc": "كيف تقسم إزاحات UTC وخط التاريخ العالم.",
+    "dstChangesTitle": "تغييرات التوقيت الصيفي حول العالم",
+    "dstChangesDesc": "متى تتقدم الساعات أو تتأخر حول العالم."
   },
   "tools": {
     "title": "جميع الأدوات",
@@ -618,7 +694,9 @@
     "uvIndex": "مؤشر الأشعة فوق البنفسجية",
     "wind": "الرياح",
     "liveNow": "مباشر الآن",
-    "updatedAt": "تم التحديث {time}"
+    "updatedAt": "تم التحديث {time}",
+    "forecastGuide": "دليل التوقعات",
+    "forecastGuideDesc": "بيانات لمدة أسبوعين وساعية وتاريخية ومناخية."
   },
   "cities": {
     "title": "المدن",
@@ -645,12 +723,24 @@
       "country": "الدولة",
       "overview": "نظرة عامة",
       "noDescription": "لا يوجد وصف متاح.",
-      "countries": "الدول"
+      "countries": "الدول",
+      "notFound": "العطلة غير موجودة",
+      "year": "السنة",
+      "date": "التاريخ",
+      "dayOfWeek": "يوم الأسبوع",
+      "alsoKnownAs": "تُعرف أيضًا باسم \"{name}\""
     },
     "yearly": "العطلات في {country} {year}",
     "browseCountries": "تصفح العطلات حسب الدولة",
     "today": "اليوم",
-    "upcoming": "القادمة"
+    "upcoming": "القادمة",
+    "todayDesc": "اطّلع على العطلات الرسمية المُحتفى بها اليوم حول العالم.",
+    "upcomingDesc": "تصفح العطلات الرسمية والمناسبات القادمة حول العالم.",
+    "noHolidaysToday": "لم يتم العثور على عطلات رسمية كبرى اليوم في الدول المتتبعة.",
+    "noUpcomingHolidays": "لم يتم العثور على عطلات قادمة.",
+    "browseAll": "تصفح كل العطلات",
+    "observedToday": "عطلات مُحتفى بها اليوم في الدول المتتبعة.",
+    "next60Days": "العطلات الرسمية والمناسبات خلال الأيام الستين القادمة (مباشر من Nager.Date)."
   },
   "regions": {
     "title": "المناطق",
@@ -673,5 +763,1766 @@
   "languages": {
     "title": "لغات العالم",
     "description": "استكشف لغات من جميع أنحاء العالم"
+  },
+  "toolExtras": {
+    "moonDistanceTitle": "حاسبة مسافة القمر",
+    "moonDistanceDesc": "اعرف مسافة القمر من الأرض الآن أو في أي تاريخ. اعرض الحضيض والأوج وطور القمر ورسمًا تقديريًا للمسافة.",
+    "moonDistanceIntro": "كم تبعد القمر عن الأرض؟ أدخل أي تاريخ ووقت (بالتوقيت العالمي) لعرض المسافة التقريبية وطور القمر وأقرب حضيض أو أوج.",
+    "date": "التاريخ",
+    "timeUtc": "الوقت (UTC)",
+    "now": "الآن",
+    "distanceFromEarth": "المسافة من الأرض",
+    "lightTravelTime": "زمن وصول الضوء",
+    "oneWay": "في اتجاه واحد",
+    "lunarPhase": "طور القمر",
+    "illuminated": "مضيء",
+    "orbitalPosition": "الموقع المداري",
+    "nearPerigee": "قرب الحضيض",
+    "nearApogee": "قرب الأوج",
+    "betweenExtremes": "بين الحدّين",
+    "distanceOver31Days": "المسافة خلال 31 يومًا",
+    "nearestPerigee": "أقرب حضيض (أقل مسافة)",
+    "nearestApogee": "أقرب أوج (أكبر مسافة)",
+    "aboutCalculation": "حول هذا الحساب",
+    "moonDistanceAbout": "يدور القمر حول الأرض في مدار إهليلجي، لذا تتغير المسافة باستمرار. تقدّر هذه الحاسبة المسافة باستخدام متوسط الشذوذ المداري، وتُظهر أقرب وأبعد نقطة في الدورة الحالية.",
+    "moonDistanceHowTo": [
+      "اختر تاريخًا ووقتًا بالتوقيت العالمي.",
+      "اقرأ المسافة بالكيلومترات والأميال.",
+      "تحقق من الطور وما إذا كان القمر قريبًا من الحضيض أو الأوج.",
+      "استخدم الرسم لرؤية تغير المسافة خلال شهر."
+    ],
+    "moonDistanceFeatures": [
+      "المسافة بالكيلومترات والأميال",
+      "زمن وصول الضوء",
+      "طور القمر والإضاءة",
+      "أقرب حضيض وأوج"
+    ],
+    "moonDistanceFAQ1Q": "كم تبعد القمر عن الأرض؟",
+    "moonDistanceFAQ1A": "متوسط المسافة حوالي 384,400 كيلومتر. تتراوح بين نحو 356,500 كيلومتر عند الحضيض و406,700 كيلومتر عند الأوج.",
+    "moonDistanceFAQ2Q": "هل هذا الحساب دقيق تمامًا؟",
+    "moonDistanceFAQ2A": "إنه تقريب مبسّط بدقة تصل إلى بضع مئات من الكيلومترات، وهو مناسب للتخطيط والتعلّم وليس للملاحة الفضائية.",
+    "moonDistanceFAQ3Q": "هل تؤثر مسافة القمر على المد والجزر؟",
+    "moonDistanceFAQ3A": "نعم. القمر هو المحرك الرئيسي لمدّ الأرض وجزرها. وعندما يكون أقرب في الحضيض، قد يزداد المدّ قليلًا، خصوصًا عندما يتوافق مع الشمس.",
+    "moonDistanceFAQ4Q": "هل يمكنني مشاركة رابط لتاريخ محدد؟",
+    "moonDistanceFAQ4A": "نعم. اختر التاريخ والوقت، ثم انسخ رابط الصفحة لمشاركة هذا الحساب بالضبط.",
+    "newYearTitle": "عدّاد السنة الجديدة — من يحتفل أولًا",
+    "newYearDesc": "عدّاد مباشر للسنة الجديدة حول العالم. اكتشف أي المناطق الزمنية تستقبل الأول من يناير أولًا وكم الوقت المتبقي قبل منتصف الليل.",
+    "newYearIntro": "عدّ المسافة حتى الأول من يناير في المناطق الزمنية حول العالم. تبدأ السنة الجديدة في UTC+14 وتنتقل غربًا — تمضي 26 ساعة كاملة قبل أن يحتفل UTC−12.",
+    "localNewYear": "السنة الجديدة القادمة في منطقتك",
+    "whoFirst": "من يحتفل أولًا؟",
+    "howTravels": "كيف تنتقل السنة الجديدة",
+    "days": "أيام",
+    "hrs": "ساعات",
+    "min": "دقائق",
+    "sec": "ثوانٍ",
+    "newYearAbout": "تصل السنة الجديدة إلى كل منطقة زمنية عند منتصف الليل المحلي. وبسبب دوران الأرض من الغرب إلى الشرق، تحتفل المناطق الأقرب شرقًا عند خط التاريخ الدولي أولًا.",
+    "newYearHowTo": [
+      "تحقق من العدّاد في منطقتك الزمنية.",
+      "قارن المناطق لمعرفة من يصل إلى منتصف الليل أولًا.",
+      "استخدم UTC+14 لمشاهدة أول المناطق المأهولة التي تحتفل."
+    ],
+    "newYearFeatures": [
+      "عدّاد محلي مباشر",
+      "عشرة مناطق زمنية مرتّبة",
+      "شارات الإزاحة UTC",
+      "روابط إلى أدلة المناطق الزمنية"
+    ],
+    "newYearFAQ1Q": "أين تبدأ السنة الجديدة أولًا؟",
+    "newYearFAQ1A": "تستخدم كيريتيماتي في كيريباتي التوقيت UTC+14، وهو أبكر توقيت مدني على الأرض، وعادةً ما تكون أول مكان مأهول يستقبل السنة الجديدة.",
+    "newYearFAQ2Q": "لماذا تفصل بين بعض الأماكن يوم كامل؟",
+    "newYearFAQ2A": "ينحني خط التاريخ الدولي حول الجزر والدول، مما قد يجعل جيرانًا يستخدمون إزاحات تختلف بـ26 ساعة.",
+    "newYearFAQ3Q": "ما الأماكن المأهولة التي تستخدم UTC+14؟",
+    "newYearFAQ3A": "تستخدم كيريتيماتي وبعض الجزر المجاورة في كيريباتي التوقيت UTC+14، وهو أبكر منطقة زمنية مدنية على الأرض.",
+    "newYearFAQ4Q": "هل يستخدم العدّاد وقتي المحلي؟",
+    "newYearFAQ4A": "نعم. يعكس العدّاد الرئيسي المنطقة الزمنية المحلية لمتصفحك، بينما تُظهر القائمة المرتّبة موعد منتصف الليل في كل منطقة.",
+    "personalEventsIntro": "تواريخ وأحداث مهمة — بالإضافة إلى أحداثك الخاصة المحفوظة في هذا المتصفح.",
+    "addYourOwn": "أضف حدثك الخاص",
+    "eventName": "اسم الحدث",
+    "type": "النوع",
+    "addEvent": "إضافة حدث",
+    "savedLocally": "حدثًا شخصيًا محفوظًا محليًا. تبقى الأحداث على هذا الجهاز.",
+    "yours": "خاصتك",
+    "delete": "حذف",
+    "personal": "شخصي",
+    "meeting": "اجتماع",
+    "birthday": "عيد ميلاد",
+    "appointment": "موعد",
+    "other": "أخرى",
+    "tzMapTitle": "خريطة المناطق الزمنية التفاعلية",
+    "tzMapDesc": "انقر على علامة مدينة لعرض وقتها المحلي وإزاحة UTC. تُظهر النطاقات الملونة إزاحات UTC القياسية؛ الحدود تقريبية وقد تتغير.",
+    "findCity": "ابحث عن مدينة...",
+    "noCity": "لا توجد مدينة مطابقة على الخريطة.",
+    "observesDst": "يستخدم التوقيت الصيفي",
+    "noDst": "بدون توقيت صيفي",
+    "fullCityInfo": "معلومات المدينة الكاملة",
+    "dayNightTitle": "خريطة النهار والليل التفاعلية",
+    "dayNightDesc": "شاهد أي أجزاء الأرض في ضوء النهار، أو اسحب شريط الوقت لمشاهدة خط الفصل يتحرك. الأصفر يعني النهار والأزرق الداكن يعني الليل.",
+    "dayNightLive": "مباشر",
+    "chooseTime": "اختر الوقت",
+    "daylight": "نهار",
+    "night": "ليل",
+    "dayLength": "طول النهار",
+    "sunriseApprox": "الشروق / الغروب (الوقت الشمسي المحلي)",
+    "solarDeclination": "الانحراف الشمسي",
+    "subsolarLongitude": "خط الطول الشمسي",
+    "worldSearchAll": "ابحث في كل المدن...",
+    "sortBy": "ترتيب حسب",
+    "utcOffset": "إزاحة UTC",
+    "localTime": "الوقت المحلي",
+    "cityName": "اسم المدينة",
+    "timezone": "المنطقة الزمنية",
+    "localDate": "التاريخ المحلي",
+    "addCity": "إضافة مدينة",
+    "reset": "إعادة ضبط",
+    "savedCities": "مدينة محفوظة في هذا المتصفح",
+    "remove": "إزالة",
+    "noCities": "لا توجد مدن لعرضها. أضف مدينة أو امسح البحث.",
+    "weather16Note": "التوقعات التي تتجاوز 7 أيام تقديرية وتقل موثوقيتها كلما بعدت.",
+    "embedTitle": "أدوات قابلة للتضمين",
+    "embedDesc": "أضف ساعة حية أو عدّادًا أو شارة طقس إلى موقعك. انسخ الرمز أدناه والصقه في أي صفحة HTML.",
+    "clockEmbed": "أداة الساعة الحية",
+    "countdownEmbed": "أداة العدّ التنازلي",
+    "weatherEmbed": "شارة الطقس",
+    "copy": "نسخ الرمز",
+    "copied": "تم النسخ!",
+    "apiDocsTitle": "واجهة برمجة مجانية للوقت والتاريخ",
+    "apiDocsDesc": "استخدم نقاط JSON العامة لدينا للعملات والأعياد والمناطق الزمنية والأحداث التاريخية. لا يتطلب الأمر حسابًا.",
+    "endpoint": "نقطة الوصول",
+    "example": "مثال",
+    "response": "الاستجابة",
+    "parameters": "المعاملات",
+    "noAuth": "لا يتطلب مصادقة",
+    "onThisDayTitle": "في مثل هذا اليوم",
+    "onThisDayDesc": "اكتشف الأحداث التاريخية التي وقعت في هذا اليوم، مع بيانات مباشرة من مصدر عام.",
+    "pickDate": "اختر تاريخًا (الشهر واليوم) لاستكشاف ما حدث في التاريخ.",
+    "today": "اليوم",
+    "loading": "جارٍ التحميل...",
+    "noEvents": "لم يتم العثور على أحداث لهذا التاريخ.",
+    "onThisDaySource": "مصدر البيانات: byabbe.se/on-this-day (Wikimedia). قد تكون تغطية بعض التواريخ محدودة.",
+    "weatherIn": "الطقس في",
+    "weatherDesc": "الظروف الجوية الحالية والتوقعات بالساعة و16 يومًا لـ",
+    "currencyDesc": "حوّل العملات بأسعار صرف مباشرة. محول عملات مجاني لجميع عملات العالم.",
+    "eventsDesc": "تواريخ وأحداث مهمة حول العالم. تصفح العطلات والمناسبات الخاصة.",
+    "widgetsTitle": "أدوات مجانية لموقعك",
+    "widgetsDesc": "أضف ساعة حية أو عدّادًا أو أداة طقس مجانية إلى موقعك باستخدام iframe بسيط.",
+    "add": "إضافة",
+    "copyLink": "نسخ الرابط",
+    "utcOffsetComparison": "مقارنة إزاحة UTC",
+    "daytime": "نهار",
+    "nighttime": "ليل",
+    "moveUp": "تحريك لأعلى",
+    "moveDown": "تحريك لأسفل",
+    "dstActive": "التوقيت الصيفي مفعل",
+    "shareWorldClock": "مشاركة هذه الساعة",
+    "meetingPlannerLead": "اعثر على أفضل وقت للاجتماع عبر المناطق الزمنية مع مراعاة ساعات العمل والتوقيت الصيفي.",
+    "meetingDate": "تاريخ الاجتماع",
+    "duration": "المدة",
+    "utcSlot": "الفترة المحددة بتوقيت UTC",
+    "workStart": "بداية العمل",
+    "workEnd": "نهاية العمل",
+    "workDays": "أيام العمل",
+    "addParticipant": "إضافة مشارك",
+    "bestTimes": "أفضل الأوقات",
+    "recommended": "موصى به",
+    "allWithinWorkingHours": "جميع المشاركين ضمن ساعات العمل.",
+    "noPerfectSlot": "لم يتم العثور على وقت مثالي",
+    "noPerfectSlotDesc": "اختر الفترة ذات أقل تعارضات أو عدّل ساعات العمل.",
+    "best": "الأفضل",
+    "meetingTimeline": "جدول زمني 24 ساعة",
+    "participant": "المشارك",
+    "workingHours": "ساعات العمل",
+    "inconvenient": "غير مناسب",
+    "outsideHours": "خارج الدوام",
+    "selectedSlotDetails": "تفاصيل الفترة المحددة",
+    "nonexistentTime": "هذا الوقت المحلي غير موجود بسبب تغيير التوقيت الصيفي.",
+    "ambiguousTime": "هذا الوقت المحلي غامض لأن الساعة تُرجع للوراء.",
+    "nonWorkingDay": "يوم غير عمل",
+    "printableCalendar": "تقويم قابل للطباعة",
+    "printableCalendarDesc": "Create a printable calendar with holidays, custom styles, and PDF/HTML export.",
+    "printSavePdf": "طباعة / حفظ PDF",
+    "downloadHtml": "تنزيل HTML",
+    "view": "العرض",
+    "yearly": "سنوي",
+    "monthly": "شهري",
+    "weekly": "أسبوعي",
+    "customRange": "نطاق مخصص",
+    "yearLabel": "السنة",
+    "monthLabel": "الشهر",
+    "weekOf": "أسبوع",
+    "startDate": "تاريخ البدء",
+    "endDate": "تاريخ الانتهاء",
+    "country": "الدولة",
+    "languageLabel": "اللغة / التنسيق",
+    "firstDayOfWeek": "أول يوم في الأسبوع",
+    "sunday": "الأحد",
+    "monday": "الاثنين",
+    "paperSize": "حجم الورق",
+    "orientation": "الاتجاه",
+    "portrait": "عمودي",
+    "landscape": "أفقي",
+    "design": "التصميم",
+    "minimal": "بسيط",
+    "professional": "احترافي",
+    "colorful": "ملون",
+    "weekNumbers": "أرقام الأسابيع",
+    "showHolidays": "العطلات الرسمية",
+    "holidaysSource": "مصدر العطلات",
+    "holidayYearNote": "يتم عرض التواريخ للسنة/السنوات المحددة.",
+    "holidayLoadError": "تعذر تحميل العطلات.",
+    "holidaysInMonth": "عطلات هذا الشهر",
+    "invalidRange": "يرجى تحديد نطاق تاريخ صالح (بحد أقصى 24 شهرًا).",
+    "excludePublicHolidays": "استبعاد العطلات الرسمية",
+    "holidaysLoaded": "عطلة تم تحميلها",
+    "weekendsOnly": "عطلات نهاية الأسبوع فقط (بدون تقويم عطلات)",
+    "countBusinessDays": "حساب أيام العمل",
+    "businessDaysResult": "أيام العمل",
+    "totalCalendarDays": "إجمالي أيام التقويم",
+    "weekendDays": "أيام عطلة نهاية الأسبوع",
+    "publicHolidaysExcluded": "العطلات الرسمية المستبعدة",
+    "businessDaysExplain": "يستخدم الحساب تقويم الدولة المحددة. بشكل افتراضي يتم استبعاد تاريخ البدء وتضمين تاريخ الانتهاء؛ ويتم استبعاد عطلات نهاية الأسبوع والعطلات الرسمية.",
+    "addBusinessDays": "إضافة أيام عمل",
+    "businessDaysToAdd": "أيام العمل المراد إضافتها",
+    "resultDate": "التاريخ الناتج",
+    "addBusinessDaysExplain": "يضيف أيام عمل إلى تاريخ البدء مع تخطي عطلات نهاية الأسبوع و(اختياريًا) العطلات الرسمية للدولة المحددة.",
+    "smartDateCalculator": "حاسبة التاريخ الذكية",
+    "smartDateCalculatorDesc": "احسب الفرق بين التواريخ، أو أضف/اطرح وقتًا، أو اعرف عمرك، أو احسب أيام العمل مع عطلات الدولة.",
+    "betweenDates": "بين تاريخين",
+    "addSubtract": "إضافة / طرح",
+    "ageCalculator": "حاسبة العمر",
+    "businessDaysMode": "أيام العمل",
+    "weeksAndDays": "أسابيع وأيام",
+    "monthsAndDays": "أشهر وأيام",
+    "yearsMonthsDays": "سنوات، أشهر، أيام",
+    "direction": "الاتجاه",
+    "forward": "للأمام",
+    "backward": "للخلف",
+    "betweenExplain": "أيام التقويم هي فرق الأيام المطلق. أيام العمل تستبعد عطلات نهاية الأسبوع و(اختياريًا) العطلات الرسمية للدولة المحددة. تاريخ البدء مستبعد وتاريخ الانتهاء مُضمّن.",
+    "startLabel": "البداية",
+    "endLabel": "النهاية",
+    "subtract": "طرح",
+    "daysLabel": "أيام",
+    "weeksLabel": "أسابيع",
+    "monthsLabel": "أشهر",
+    "yearsLabel": "سنوات",
+    "addExplain": "يضيف/يطرح السنوات ثم الأشهر ثم الأيام (مع مراعاة التقويم؛ يتم التعامل مع أطوال الأشهر والسنوات الكبيسة).",
+    "birthDate": "تاريخ الميلاد",
+    "asOfDate": "حتى تاريخ",
+    "age": "العمر",
+    "totalMonths": "إجمالي الأشهر",
+    "ageExplain": "يتم حساب العمر بالسنوات والأشهر والأيام التقويمية (مع مراعاة السنوات الكبيسة وأطوال الأشهر).",
+    "countdownTitle": "العد التنازلي لأي تاريخ",
+    "countdownLead": "أنشئ عدًا تنازليًا قابلاً للمشاركة للحدث مع دعم المنطقة الزمنية والسمات والمعاينة المباشرة.",
+    "createCountdown": "إنشاء عد تنازلي",
+    "editCountdown": "تعديل العد التنازلي",
+    "timezoneLabel": "المنطقة الزمنية للحدث",
+    "description": "الوصف (اختياري)",
+    "theme": "السمة",
+    "saveCountdown": "حفظ العد التنازلي",
+    "saveChanges": "حفظ التغييرات",
+    "newCountdown": "عد تنازلي جديد",
+    "countdownPreview": "معاينة العد التنازلي",
+    "eventArrived": "حان الوقت!",
+    "eventArrivedDesc": "وصل هذا العد التنازلي إلى الصفر.",
+    "hoursShort": "ساعات",
+    "minutesShort": "دقائق",
+    "secondsShort": "ثوانٍ",
+    "downloadImage": "تنزيل الصورة",
+    "savedCountdowns": "العدّادات التنازلية المحفوظة",
+    "noSavedCountdowns": "لا توجد عدّادات محفوظة بعد. أنشئ واحدًا ثم اضغط حفظ.",
+    "savedLocallyCountdowns": "يتم الحفظ محليًا في هذا المتصفح. روابط المشاركة تحتوي فقط على تفاصيل الحدث التي تختارها.",
+    "sharedView": "عرض عد تنازلي مشترك",
+    "countdownPrivacyNote": "يتم إنشاء روابط المشاركة من تفاصيل الحدث (بدون حساب، بدون بيانات مستخدم خاصة).",
+    "edit": "تعديل",
+    "time": "الوقت",
+    "stopwatchTitle": "ساعة إيقاف",
+    "stopwatchDesc": "ساعة إيقاف عبر الإنترنت مع أوقات اللفات. ابدأ وأوقف وأعد التعيين وسجل اللفات.",
+    "timerTitle": "مؤقت عبر الإنترنت",
+    "timerDesc": "اضبط مؤقت عد تنازلي عبر الإنترنت مع منبه. ساعات ودقائق وثوانٍ.",
+    "themedTimersTitle": "مؤقتات ذات سمات",
+    "themedTimersDesc": "مؤقتات للأنشطة الشائعة مثل الطبخ والتمارين والدراسة.",
+    "timersTitle": "المؤقتات والعد التنازلي",
+    "timersDesc": "أدوات ساعة الإيقاف والمؤقت والعد التنازلي عبر الإنترنت. تتبع الوقت وعدّ تنازليًا لأي تاريخ.",
+    "newYearCountdownTitle": "العد التنازلي للعام الجديد",
+    "newYearCountdownDesc": "شاهد من يحتفل بالعام الجديد أولاً، منطقة زمنية تلو الأخرى.",
+    "compareTitle": "قارن المدن والدول",
+    "compareDesc": "قارن المدن والدول جنبًا إلى جنب — الوقت والمنطقة الزمنية والسكان والمزيد.",
+    "compareCitiesTitle": "مقارنة المدن",
+    "compareCitiesDesc": "قارن الوقت المحلي الحالي والمنطقة الزمنية وإزاحة UTC والسكان والفلك بين مدينتين.",
+    "compareCountriesTitle": "قارن بين 0 و 1 {a} {b}",
+    "compareCountriesDesc": "قارن بين 0 و1 جنبًا إلى جنب: رأس المال، والسكان، والعملة، والمناطق الزمنية، واللغات، والمزيد. {a} {b}",
+    "browseCities": "تصفح المدن",
+    "browseCountries": "تصفح الدول",
+    "cityNotFound": "المدينة غير موجودة",
+    "weatherKeyword": "طقس {city}",
+    "forecastKeyword": "توقعات الطقس في {city}",
+    "temperatureKeyword": "درجة حرارة {city}",
+    "loadingCity": "جارٍ تحميل المدينة...",
+    "setLabel": "ضبط",
+    "pause": "إيقاف مؤقت",
+    "timerFinished": "انتهى المؤقت!",
+    "start": "ابدأ",
+    "stop": "إيقاف",
+    "lap": "لفة",
+    "laps": "لفات",
+    "themedCountdowns": "عدّادات تنازلية حسب المناسبة",
+    "themedCountdownsDesc": "العد التنازلي المباشر للتواريخ الشعبية في جميع أنحاء العالم.",
+    "createYourOwn": "أنشئ عدّادك",
+    "newYear": "رأس السنة",
+    "christmas": "عيد الميلاد",
+    "halloween": "هالوين",
+    "valentinesDay": "عيد الحب",
+    "independenceDayUS": "عيد الاستقلال (الولايات المتحدة)",
+    "aprilFoolsDay": "كذبة أبريل",
+    "aboutUtc": "حول UTC",
+    "timezoneAnomaliesLink": "شذوذات المناطق الزمنية",
+    "nyNoteKiritimati": "أول مكان مأهول لرؤية العام الجديد",
+    "nyNoteSamoa": "تخطيت يومًا في عام 2011",
+    "nyNoteAuckland": "صيف العام الجديد",
+    "nyNoteSydney": "صيف العام الجديد",
+    "nyNoteLondon": "UTC / GMT",
+    "nyNoteNewYork": "التوقيت الشرقي",
+    "nyNoteLosAngeles": "توقيت المحيط الهادئ",
+    "nyNoteHonolulu": "واحدة من آخر المدن الكبرى",
+    "myEvent": "مناسبتي",
+    "daysUpper": "أيام",
+    "hoursUpper": "ساعات",
+    "minutesUpper": "دقائق",
+    "secondsUpper": "ثوانٍ",
+    "slate": "Slate",
+    "ocean": "Ocean",
+    "sunset": "Sunset",
+    "forest": "Forest",
+    "rose": "Rose",
+    "copyCode": "نسخ الرمز",
+    "copiedCode": "تم النسخ!",
+    "embedGuide": "دليل الحاجيات القابلة للتضمين",
+    "apiDocsLink": "وثائق API مجانية",
+    "hoursLabel": "ساعات",
+    "minutesLabel": "دقائق",
+    "startTime": "وقت البدء",
+    "endTime": "وقت الانتهاء",
+    "result": "النتيجة",
+    "isoWeek": "أسبوع ISO",
+    "dateTimeOfBirth": "تاريخ ووقت الميلاد",
+    "totalSecondsLived": "إجمالي الثواني التي عشتها",
+    "firstCity": "المدينة الأولى",
+    "secondCity": "المدينة الثانية",
+    "sameTime": "نفس الوقت",
+    "ahead": "متقدم",
+    "behind": "متأخر",
+    "hour": "ساعة",
+    "minute": "دقيقة",
+    "loanAmount": "مبلغ القرض ($)",
+    "interestRate": "سعر الفائدة (%)",
+    "loanTermYears": "مدة القرض (سنوات)",
+    "monthlyPayment": "الدفع الشهري",
+    "totalPayment": "إجمالي الدفع",
+    "billAmount": "مبلغ الفاتورة ($)",
+    "tipPercentage": "نسبة البقشيش (٪)",
+    "tipAmount": "مبلغ النصيحة",
+    "total": "Total",
+    "metricKgCm": "متري (كجم/سم)",
+    "imperialLbIn": "إمبراطوري (رطل/بوصة)",
+    "weight": "Weight",
+    "height": "Height",
+    "yourBmi": "مؤشر كتلة الجسم الخاص بك",
+    "underweight": "Underweight",
+    "normal": "Normal",
+    "overweight": "Overweight",
+    "obese": "Obese",
+    "gradesCommaSeparated": "الدرجات (مفصولة بفواصل)",
+    "average": "Average",
+    "letterGrade": "درجة الرسالة",
+    "percentageCalculator": "حاسبة النسبة المئوية",
+    "value": "Value",
+    "percentage": "النسبة المئوية (%)",
+    "population": "عدد السكان",
+    "sunrise": "شروق الشمس",
+    "moon": "القمر",
+    "illumination": "إضاءة",
+    "moonrise": "طلوع القمر",
+    "moonset": "غروب القمر",
+    "solarNoon": "الظهر الشمسي",
+    "goldenHour": "الساعة الذهبية",
+    "updatedJustNow": "تم التحديث الآن",
+    "viewWeather": "عرض الطقس ←",
+    "fullDetails": "التفاصيل الكاملة ←",
+    "fullCityDetails": "تفاصيل المدينة كاملة ←",
+    "todaysSunriseSunset": "شروق وغروب شمس اليوم",
+    "upcomingHolidays": "العطلات القادمة",
+    "timezoneDetails": "تفاصيل المنطقة الزمنية",
+    "fullName": "الاسم الكامل",
+    "coordinates": "الإحداثيات",
+    "elevation": "الارتفاع",
+    "sameTimezone": "نفس المنطقة الزمنية",
+    "explore": "استكشف",
+    "quickActions": "إجراءات سريعة",
+    "detailedTimePage": "صفحة زمنية مفصلة",
+    "cityInformation": "معلومات المدينة",
+    "nearbyCities": "المدن القريبة",
+    "exploreMore": "اكتشف المزيد",
+    "dstObserved": "لاحظ التوقيت الصيفي",
+    "dstNotObserved": "لا التوقيت الصيفي",
+    "currentLocalTime": "التوقيت المحلي الحالي",
+    "distance": "المسافة",
+    "countryOverview": "نظرة عامة على البلد",
+    "geography": "Geography",
+    "climate": "Climate",
+    "economy": "Economy",
+    "currency": "العملة",
+    "officialCurrencyCode": "رمز العملة الرسمية",
+    "phoneCode": "رمز الهاتف",
+    "internationalDialingCode": "رمز الاتصال الدولي",
+    "keyFacts": "حقائق أساسية",
+    "region": "المنطقة",
+    "subregion": "Subregion",
+    "capital": "العاصمة",
+    "languages": "اللغات",
+    "nativeName": "الاسم الأصلي",
+    "countryCode": "رمز البلد",
+    "capitalCoordinates": "إحداثيات العاصمة",
+    "geographicDetails": "التفاصيل الجغرافية",
+    "dataNotYetAvailable": "البيانات غير متاحة بعد",
+    "noTimezoneDataAvailable": "لا تتوفر بيانات المنطقة الزمنية",
+    "geographicRange": "النطاق الجغرافي",
+    "latitudeRange": "نطاق العرض",
+    "longitudeRange": "نطاق خط الطول",
+    "coordinateDataNotYetAvailable": "بيانات الإحداثيات غير متوفرة بعد",
+    "faq": "الأسئلة المتداولة",
+    "nextFullMoon": "اكتمال القمر القادم",
+    "nextNewMoon": "القمر الجديد القادم",
+    "phase": "الطور",
+    "name": "الاسم",
+    "moonPhase": "مرحلة القمر",
+    "month": "الشهر",
+    "avgSunrise": "متوسط شروق الشمس",
+    "avgSunset": "متوسط غروب الشمس",
+    "avgDayLength": "متوسط طول اليوم",
+    "change": "Change",
+    "morningBegins": "يبدأ الصباح",
+    "eveningEnds": "ينتهي المساء",
+    "blueHour": "الساعة الزرقاء",
+    "noCitiesFound": "لم يتم العثور على مدن.",
+    "language": "اللغة",
+    "languageInfoAbout": "معلومات عن اللغة 0 {name}",
+    "approxSpeakers": "ما يقرب من 0 مليون متحدث في جميع أنحاء العالم. {count}",
+    "directionLabel": "الاتجاه",
+    "rightToLeft": "Right-to-Left",
+    "leftToRight": "Left-to-Right",
+    "languageInfoCode": "المعلومات اللغوية والحقائق الخاصة بالرمز: {code}.",
+    "holidayLegend": "أسطورة العطلة",
+    "countryDetails": "تفاصيل الدولة؟",
+    "timeDifference": "فارق التوقيت",
+    "sideBySideComparison": "جنبا إلى جنب المقارنة",
+    "category": "الفئة",
+    "viewTimePage": "عرض {name} صفحة الوقت",
+    "viewDetails": "عرض 0 التفاصيل {name}",
+    "comparisonTable": "جدول المقارنة",
+    "climateDataInfo": "بيانات المناخ ومعلومات المنطقة الزمنية لـ {name}.",
+    "currentLocalTimeIn": "التوقيت المحلي الحالي في {name}",
+    "todayIn": "اليوم في 0.000 {name}",
+    "whatTimeIn": "ما الوقت في 0؟ {name}",
+    "timeIn": "الوقت في 0 {name}",
+    "distanceBetween": "المسافة بين 0 و 1 {nameA} {nameB}",
+    "distanceInfo": "من 0 إلى 1: 2 كم (3 ميل)؟ وقت الرحلة، فارق التوقيت وأكثر من ذلك. {nameA} {nameB} {km} {mi}",
+    "km": "km",
+    "miles": "miles",
+    "flightTime": "وقت الرحلة",
+    "timeDiff": "فارق التوقيت",
+    "bearing": "Bearing",
+    "currentTimeIn": "الوقت الحالي في",
+    "straightLineDistance": "مسافة الخط المستقيم",
+    "from": "From",
+    "to": "To",
+    "timeInCity": "الوقت في 0؟ {name}",
+    "distanceDetails": "تفاصيل المسافة",
+    "kilometers": "Kilometers",
+    "milesLabel": "Miles",
+    "estimatedFlightTime": "وقت الرحلة المقدر",
+    "estimatedDrivingTime": "الوقت المقدر للقيادة",
+    "economicInfo": "المؤشرات الاقتصادية ومعلومات الاتصالات السلكية واللاسلكية لـ 0. {name}",
+    "aboutEconomy": "حول 0 الاقتصاد {name}",
+    "geographicFacts": "حقائق وأرقام جغرافية لـ 0. {name}",
+    "allMajorMoonPhases": "جميع مراحل القمر الرئيسية في {year}",
+    "moonAppearanceNote": "كل نقطة توضح ظهور القمر كل ليلة؟ قم بالتمرير للحصول على التفاصيل.",
+    "dailyMoonData": "بيانات القمر اليومية لـ {name}({year})",
+    "moonPhasesNear": "مراحل القمر بالقرب من 0 {name}",
+    "todayInCity": "اليوم في 0.000 {name}",
+    "daylightDurationThroughout": "مدة ضوء النهار في {name} طوال {year}",
+    "monthlySunSummary": "ملخص الشمس الشهري لـ 0 ( 1 ) {name} {year}",
+    "fullSunCalendar": "التقويم الكامل لشروق الشمس وغروبها لـ 1 {year} {name}",
+    "sunriseSunsetNear": "شروق الشمس وغروبها بالقرب من 0 {name}",
+    "viewFullCityDetails": "عرض تفاصيل المدينة كاملة؟",
+    "astronomyTodayIn": "علم الفلك اليوم في {name}",
+    "sameTimezoneCities": "مدن المنطقة الزمنية نفسها",
+    "countryDetailsArrow": "تفاصيل الدولة؟",
+    "yearlyCalendarFor": "التقويم السنوي لعام {year}. اعرض جميع الأشهر والأسابيع والأيام لعام {year}.",
+    "yearlyCalendarForShort": "التقويم السنوي لـ 0. {year}",
+    "printableCalendarTitle": "تقويم قابل للطباعة {year} - {name}",
+    "cityTimeWeatherMore": "{city}, {country}: الوقت والطقس والمزيد",
+    "climateTitle": "← 0 المناخ {name}",
+    "climateDesc": "معلومات المناخ والمنطقة الزمنية لـ {name}، بما في ذلك المناطق الزمنية والإحداثيات الجغرافية.",
+    "distanceMetaDesc": "احسب المسافة بين 0، 1، 2، 3. عرض بالكيلومترات والأميال، بالإضافة إلى وقت الرحلة المقدر. {a} {aCountry} {b} {bCountry}",
+    "economyTitle": "0 الاقتصاد {name}",
+    "economyDesc": "المؤشرات الاقتصادية لـ 0، بما في ذلك معلومات العملة والاتصالات السلكية واللاسلكية. {name}",
+    "geographyTitle": "0 الجغرافيا {name}",
+    "geographyDesc": "المعلومات الجغرافية لـ {name}، بما في ذلك المنطقة والمنطقة الفرعية واللغات وإحداثيات العاصمة.",
+    "holidaysIn": "العطل في 0 {name}",
+    "publicHolidaysFor": "العطل الرسمية لـ 0. {name}",
+    "publicHolidaysInCountry": "العطلات الرسمية والعطلات الرسمية والاحتفالات في {name}.",
+    "publicHolidaysInYear": "العطل الرسمية في 0111 {name} {year}",
+    "publicHolidaysInYearDesc": "0 العطلات الرسمية والاحتفالات في 1 لمدة 2. {count} {name} {year}",
+    "keyboardTitle": "لوحة مفاتيح {name} - أداة كتابة افتراضية مجانية عبر الإنترنت لـ {name}",
+    "keyboardTitleAlt": "{name} لوحة المفاتيح - اكتب {native} عبر الإنترنت",
+    "regionTitle": "{region}? {country}",
+    "citiesInRegion": "المدن في 0، 1 {region} {country}",
+    "timezoneTitle": "0 المنطقة الزمنية {name}",
+    "calendar": "Calendar",
+    "moonMetaTitle": "مراحل القمر وتقويم اكتمال القمر لـ {city}, {country} ({year})",
+    "moonMetaDesc": "مرحلة القمر الليلة في 0، بالإضافة إلى التقويم القمري الكامل 1: تواريخ القمر الجديد والقمر الكامل مع الأسماء التقليدية، والأقمار الزرقاء، وأوقات شروق وغروب القمر، والإضاءة اليومية. {city} {year}",
+    "sunMetaTitle": "أوقات الشروق والغروب في 0، 1 (2) {city} {country} {year}",
+    "sunMetaDesc": "أوقات شروق الشمس وغروبها يوميا لـ 0، 1، 2. شاهد شروق الشمس وغروبها بالضبط اليوم، والساعة الذهبية، وجدول الشفق، والظهيرة الشمسية، ومخطط طول اليوم. {city} {country} {year}",
+    "currentTimeMetaTitle": "الوقت الحالي في {city}, {country} | التوقيت المحلي الآن",
+    "currentTimeMetaDesc": "التوقيت المحلي الحالي في 0، 1. المنطقة الزمنية: 2  (  3 ), إزاحة UTC: 4 . الشروق : 5 , الغروب : 6 . ساعة حية مجانية. {city} {country} {tz} {abbr} {offset} {sunrise} {sunset}",
+    "currentTimeMetaTitleShort": "الوقت الحالي في 0، 1 {city} {country}",
+    "currentTimeMetaDescShort": "التوقيت المحلي المباشر ومعلومات المنطقة الزمنية وعلم الفلك لـ {city}, {country}.",
+    "whatTimeMetaTitle": "ما هو الوقت في 0، 1؟ | التوقيت المحلي الحالي {city} {country}",
+    "whatTimeMetaDesc": "تعرف على التوقيت المحلي الحالي في {city}, {country}. المنطقة الزمنية: -2 (-3)، عدد السكان: -4. الشروق : 5 , الغروب : 6 . {tz} {abbr} {pop} {sunrise} {sunset}",
+    "whatTimeMetaTitleShort": "ما هو الوقت في 0، 1؟ {city} {country}",
+    "whatTimeMetaDescShort": "التوقيت المحلي الحالي والمنطقة الزمنية وشروق الشمس/غروبها والطقس لـ {city}, {country}.",
+    "faqCurrentTimeQ": "ما هو الوقت الحالي في 0؟ {city}",
+    "faqCurrentTimeA": "يتم عرض الوقت المحلي الحالي في {city}، {country} في الوقت الفعلي على هذه الصفحة. تقع {city} ضمن المنطقة الزمنية {tz} ({abbr}).",
+    "faqTimezoneQ": "ما هي المنطقة الزمنية 0؟ {city}",
+    "faqTimezoneA": "يقع {city} في المنطقة الزمنية {tz}، والمختصرة بـ {abbr}، مع إزاحة UTC تبلغ 3. {offset}",
+    "faqCountryQ": "في أي بلد يوجد 0؟ {city}",
+    "faqCountryA": "0 يقع في 1. {city} {country}",
+    "faqWhatTimeQ": "ما هو الوقت 000 الآن؟ {city}",
+    "faqWhatTimeA": "يظهر الوقت المحلي الحالي في {city}، {country} على هذه الصفحة بساعة مباشرة تتحدث كل ثانية. تقع {city} ضمن المنطقة الزمنية {tz} ({abbr})، بإزاحة UTC مقدارها {offset}.",
+    "faqWhatTimezoneQ": "ما هي المنطقة الزمنية التي يستخدمها {city}؟",
+    "faqWhatTimezoneA": "يستخدم {city} المنطقة الزمنية {tz} ({abbr}), مع إزاحة UTC تبلغ 3. \"4\" {offset} {dst}",
+    "faqPopulationQ": "ما هو عدد السكان 0؟ {city}",
+    "faqPopulationA": "يبلغ عدد سكانها حوالي 1 نسمة، مما يجعلها واحدة من المدن البارزة في منطقة 2. {city} {pop} {country}",
+    "faqSunQ": "متى تشرق الشمس وتغرب في 0 اليوم؟ {city}",
+    "faqSunA": "شروق الشمس اليوم في الساعة 0001، وغروب الشمس في الساعة 100000. طول اليوم حوالي 3. {city} {sunrise} {sunset} {dayLength}",
+    "keyboardMetaTitle": "لوحة مفاتيح {name} - أداة كتابة افتراضية مجانية عبر الإنترنت لـ {name}",
+    "keyboardMetaTitleAlt": "{name} لوحة المفاتيح - اكتب {native} عبر الإنترنت",
+    "fullCalendar": "تقويم كامل؟",
+    "compareTime": "مقارنة الوقت",
+    "compareTimeDesc": "قارن الوقت الحالي في {city} مع مدينة أخرى.",
+    "searchForCity": "ابحث عن مدينة...",
+    "embedThisClock": "تضمين هذه الساعة",
+    "embedClockDesc": "اعرض الوقت الحالي بالرمز {city} على موقع الويب الخاص بك باستخدام هذه الأداة القابلة للتضمين.",
+    "copyEmbedCode": "انسخ رمز التضمين",
+    "shift": "Shift",
+    "sunriseSunsetDetails": "تفاصيل شروق الشمس وغروبها؟",
+    "dayNightMapAria": "خريطة العالم تظهر مناطق النهار والليل الحالية",
+    "timezoneMapAria": "خريطة المنطقة الزمنية العالمية مع علامات المدينة",
+    "jumpToToday": "انتقل إلى اليوم",
+    "browseAnyMonth": "تصفح في أي شهر. تم تسليط الضوء على اليوم.",
+    "weekday": "Weekday",
+    "doomsdayNote": "تواريخ يوم القيامة: 1/3 (1/4 في السنوات الكبيسة)، 2/28 (2/29)، 3/7، 4/4، 5/9، 6/6، 7/11، 8/8، 9/5، 10/10، 7/11، 12/12؟ كلها تقع في نفس يوم الأسبوع في سنة معينة.",
+    "dayOfWeek": "يوم من الأسبوع",
+    "unixTimestamp": "الطابع الزمني ليونكس",
+    "iso8601": "ISO 8601",
+    "scale": "Scale",
+    "celsius": "Celsius",
+    "fahrenheit": "Fahrenheit",
+    "kelvin": "Kelvin",
+    "trackLunarPhases": "تتبع مراحل القمر والتقويم القمري",
+    "illuminationCycle": "دورة إضاءة مدتها 29.5 يومًا",
+    "dayOfCycle": "يوم الدورة",
+    "illuminationPercent": "الإضاءة٪",
+    "dateAndTime": "التاريخ والوقت",
+    "citiesToAnnounce": "المدن التي سيتم الإعلان عنها",
+    "upToN": "(حتى 0) {n}",
+    "chooseValidDateTime": "اختر تاريخًا ووقتًا صالحًا لمشاهدة الإعلان.",
+    "searchCity": "ابحث عن مدينة...",
+    "noCitiesYet": "لا توجد مدن بعد. ابحث أعلاه لإضافة مدينة.",
+    "sunriseSunsetCalcDesc": "حساب شروق الشمس وغروبها وساعات النهار",
+    "precipitation": "Precipitation",
+    "cat_length": "Length",
+    "cat_weight": "Weight",
+    "cat_volume": "Volume",
+    "daylightDurationThroughoutYear": "مدة النهار طوال العام",
+    "widgetsIntro": "قم بتضمين أداة الساعة المباشرة أو العد التنازلي أو الطقس على أي موقع ويب باستخدام سطر واحد من HTML. تتم استضافة الأدوات بواسطة datetimefrom.com، لذلك لا يوجد شيء لتثبيته.",
+    "yourWebsiteAddress": "عنوان موقع الويب الخاص بك",
+    "optionalAbsoluteUrl": "اختياري؟ يستخدم لإنشاء عنوان URL للتضمين المطلق.",
+    "showsCurrentTimeInSelectedCity": "يظهر الوقت الحالي في المدينة المختارة.",
+    "countsDownToAnyDate": "العد التنازلي لأي تاريخ تختاره.",
+    "weatherWidget": "أداة الطقس",
+    "showsCurrentWeatherForSelectedCity": "يظهر الطقس الحالي للمدينة المختارة.",
+    "worldClockWidget": "أداة الساعة العالمية",
+    "compactClockNoCity": "ساعة مدمجة بدون ملصق المدينة.",
+    "clockPreview": "معاينة الساعة",
+    "weatherPreview": "معاينة الطقس",
+    "worldClock": "الساعة العالمية",
+    "countdown": "Countdown",
+    "eventLabel": "تسمية الحدث",
+    "embeddableWidgetsGuide": "دليل الحاجيات القابلة للتضمين؟",
+    "freeApiDocs": "وثائق API مجانية؟",
+    "enterPastDateTime": "أدخل تاريخًا ووقتًا صالحًا في الماضي.",
+    "loadingLiveHolidayData": "جارٍ تحميل بيانات العطلات المباشرة...",
+    "noHolidaysFound": "لم يتم العثور على أيام العطل.",
+    "eventNamePlaceholder": "على سبيل المثال حفلة عيد ميلاد",
+    "popular": "Popular:",
+    "dstLabel": "التوقيت الصيفي",
+    "standardOffset": "الإزاحة القياسية",
+    "greeting": "تحية",
+    "totalSpeakers": "إجمالي المتحدثين",
+    "countriesWhereSpoken": "الدول التي تُتحدث فيها",
+    "facts": "حقائق",
+    "script": "script",
+    "liveTimezoneData": "بيانات المنطقة الزمنية المباشرة",
+    "liveFromIana": "مباشر من بيانات المنطقة الزمنية IANA (دولي)",
+    "timeGeneral": "Time/General",
+    "weather": "الطقس",
+    "timeZone": "المنطقة الزمنية",
+    "sunAndMoon": "الشمس والقمر",
+    "timezones": "المناطق الزمنية",
+    "majorCitiesIn": "المدن الكبرى في 0 {country}",
+    "viewAllCount": "عرض الكل 0؟ {count}",
+    "populationDistribution": "توزيع السكان",
+    "totalPopulationOfTop": "إجمالي عدد سكان أفضل 0 مدن: 1 {count} {total}",
+    "moonIn": "القمر في 0 {city}",
+    "realTime": "Real-time",
+    "humidity": "Humidity",
+    "wind": "Wind",
+    "tools": "الأدوات",
+    "currencyExchange": "صرف العملات",
+    "amount": "المبلغ",
+    "updatedFromExchangeRateApi": "تم التحديث من موقع Exchange-api.com",
+    "quickLinks": "روابط سريعة",
+    "cities": "المدن",
+    "nearbyRegions": "مناطق قريبة",
+    "romanNumeralConverter": "محول الأرقام الرومانية",
+    "liveClock": "ساعة مباشرة",
+    "weatherInLondon": "الطقس في لندن",
+    "clockLabel": "ساعة",
+    "weatherLabel": "طقس",
+    "hours": "ساعات",
+    "mins": "دقائق",
+    "secs": "ثوانٍ",
+    "timeHasArrived": "حان الوقت!",
+    "weatherDataUnavailable": "بيانات الطقس غير متوفرة",
+    "timeDifferenceFrom": "فارق التوقيت من 0 {city}",
+    "businessDaysLead": "Calculate working days between dates, excluding weekends and public holidays.",
+    "moonAge": "Moon age",
+    "city": "City",
+    "compareCountriesCardTitle": "Compare Countries",
+    "compareCountriesCardDesc": "Compare two countries side by side: capital, population, currency, timezones, languages, and more."
+  },
+  "infoPages": {
+    "calendarMonths": {
+      "title": "أشهر السنة",
+      "description": "مرجع للأشهر الاثني عشر في التقويم الميلادي، وعدد أيام كل منها، وأصول أسمائها.",
+      "intro": "يقسّم التقويم الميلادي السنة إلى اثني عشر شهرًا تتراوح مدتها بين 28 و31 يومًا. تعرّف على كيفية حصول كل شهر على اسمه، وعدد الأيام التي يحتويها.",
+      "crumbs": [
+        {
+          "label": "التقويم",
+          "href": "/calendar"
+        },
+        {
+          "label": "الأشهر"
+        }
+      ],
+      "sections": [
+        {
+          "title": "يناير",
+          "body": "31 يومًا. سُمّي نسبةً إلى يانوس (Janus)، الإله الروماني للبدايات."
+        },
+        {
+          "title": "فبراير",
+          "body": "28 يومًا (29 في السنوات الكبيسة). هو أقصر شهر، ويُمدَّد كل أربع سنوات."
+        },
+        {
+          "title": "مارس",
+          "body": "31 يومًا. سُمّي نسبةً إلى مارس (Mars)، إله الحرب عند الرومان."
+        },
+        {
+          "title": "أبريل",
+          "body": "30 يومًا. يُرجّح أنه مشتق من الكلمة اللاتينية aperire بمعنى «يفتح»."
+        },
+        {
+          "title": "مايو",
+          "body": "31 يومًا. سُمّي نسبةً إلى مايا (Maia)، إلهة النمو عند الرومان."
+        },
+        {
+          "title": "يونيو",
+          "body": "30 يومًا. سُمّي نسبةً إلى جونو (Juno)، ملكة آلهة الرومان."
+        },
+        {
+          "title": "يوليو",
+          "body": "31 يومًا. سُمّي نسبةً إلى يوليوس قيصر."
+        },
+        {
+          "title": "أغسطس",
+          "body": "31 يومًا. سُمّي نسبةً إلى الإمبراطور أغسطس."
+        },
+        {
+          "title": "سبتمبر",
+          "body": "30 يومًا. من الكلمة اللاتينية septem بمعنى «سبعة»."
+        },
+        {
+          "title": "أكتوبر",
+          "body": "31 يومًا. من الكلمة اللاتينية octo بمعنى «ثمانية»."
+        },
+        {
+          "title": "نوفمبر",
+          "body": "30 يومًا. من الكلمة اللاتينية novem بمعنى «تسعة»."
+        },
+        {
+          "title": "ديسمبر",
+          "body": "31 يومًا. من الكلمة اللاتينية decem بمعنى «عشرة»."
+        }
+      ]
+    },
+    "timeDstChanges": {
+      "title": "تغييرات التوقيت الصيفي حول العالم",
+      "description": "تابع تغييرات التوقيت الصيفي حول العالم: متى تُقدَّم الساعات أو تُأخَّر، وأي الدول تطبّق التوقيت الصيفي، وكيف تتغيّر فروق التوقيت.",
+      "intro": "التوقيت الصيفي (DST) هو ممارسة تقديم الساعات خلال الأشهر الأكثر دفئًا للاستفادة على نحو أفضل من ضوء النهار المسائي. تطبّقه نحو 70 دولة، وتختلف قواعده من منطقة إلى أخرى.",
+      "crumbs": [
+        {
+          "label": "الوقت",
+          "href": "/time"
+        },
+        {
+          "label": "تغييرات التوقيت الصيفي"
+        }
+      ],
+      "sections": [
+        {
+          "title": "متى تتغيّر الساعات",
+          "bullets": [
+            "النصف الشمالي من الكرة الأرضية: تُقدَّم الساعات عادةً في مارس وتُؤخَّر في أكتوبر أو نوفمبر.",
+            "النصف الجنوبي من الكرة الأرضية: تُقدَّم الساعات عادةً في سبتمبر أو أكتوبر وتُؤخَّر في مارس أو أبريل.",
+            "في الاتحاد الأوروبي والمملكة المتحدة، يحدث التغيير في آخر أحد من مارس وأكتوبر.",
+            "في الولايات المتحدة، يبدأ التوقيت الصيفي في الأحد الثاني من مارس وينتهي في الأحد الأول من نوفمبر."
+          ]
+        },
+        {
+          "title": "المناطق التي لا تطبّق التوقيت الصيفي",
+          "body": "كثير من الدول القريبة من خط الاستواء تشهد تباينًا موسميًا ضئيلًا في ضوء النهار، لذا لا تستخدم التوقيت الصيفي. ويشمل ذلك معظم دول أفريقيا والهند والصين واليابان وجزءًا كبيرًا من أمريكا الجنوبية. كما ألغت بعض المناطق التوقيت الصيفي نهائيًا في السنوات الأخيرة، من بينها روسيا (2014) وتركيا (2016)."
+        },
+        {
+          "title": "كيف يؤثر التوقيت الصيفي على الوقت المحلي",
+          "body": "عند بدء التوقيت الصيفي، تقفز الساعات ساعةً واحدة إلى الأمام — عادةً يصبح 02:00 هو 03:00 — فيصبح طول اليوم 23 ساعة. وعند انتهائه، تُؤخَّر الساعات ساعةً واحدة، فيصبح اليوم 25 ساعة. وخلال هذه الانتقالات، تحدث بعض الأوقات المحلية مرتين أو لا تحدث إطلاقًا.",
+          "links": [
+            {
+              "label": "دليل التوقيت الصيفي",
+              "href": "/guides/dst"
+            },
+            {
+              "label": "محول المناطق الزمنية",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "فرق التوقيت",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "تصفح المناطق الزمنية",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "timezonesAbbreviations": {
+      "title": "اختصارات المناطق الزمنية",
+      "description": "استكشف الاختصارات الشائعة للمناطق الزمنية مثل UTC وGMT وEST وPST وCET وIST، وما تعنيه، وأين تُستخدم.",
+      "intro": "اختصارات المناطق الزمنية هي رموز قصيرة تُستخدم لتحديد المناطق الزمنية وحالات التوقيت الصيفي. تتشارك عدة مناطق في كثير من الاختصارات، لذا غالبًا ما يكون فارق UTC هو المعرّف الأكثر موثوقية.",
+      "crumbs": [
+        {
+          "label": "المناطق الزمنية",
+          "href": "/timezones"
+        },
+        {
+          "label": "الاختصارات"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المعايير الكونية والعالمية",
+          "body": "تُستخدم هذه الاختصارات في جميع أنحاء العالم كمراجع بدلًا من أن تنتمي إلى مدينة أو دولة بعينها.",
+          "bullets": [
+            "UTC — التوقيت العالمي المنسق، المعيار الزمني العالمي الحديث.",
+            "GMT — توقيت غرينيتش المتوسط، السلف التاريخي للتوقيت العالمي المنسق.",
+            "UT — الزمن الكوني، مقياس زمني فلكي يرتبط ارتباطًا وثيقًا بالتوقيت العالمي المنسق.",
+            "Z — توقيت «زولو»، التسمية العسكرية والجوية للتوقيت العالمي المنسق."
+          ]
+        },
+        {
+          "title": "أمريكا الشمالية",
+          "bullets": [
+            "EST / EDT — التوقيت القياسي/الصيفي الشرقي (UTC-5 / UTC-4).",
+            "CST / CDT — التوقيت القياسي/الصيفي الأوسط (UTC-6 / UTC-5).",
+            "MST / MDT — التوقيت القياسي/الصيفي الجبلي (UTC-7 / UTC-6).",
+            "PST / PDT — التوقيت القياسي/الصيفي الهادئ (UTC-8 / UTC-7).",
+            "AKST / AKDT — التوقيت القياسي/الصيفي في ألاسكا (UTC-9 / UTC-8).",
+            "HST — توقيت هاواي القياسي (UTC-10)، دون توقيت صيفي."
+          ]
+        },
+        {
+          "title": "أوروبا وأفريقيا وآسيا",
+          "bullets": [
+            "GMT / BST — المملكة المتحدة (UTC+0 / UTC+1 في الصيف).",
+            "CET / CEST — التوقيت الأوروبي الأوسط (UTC+1 / UTC+2).",
+            "EET / EEST — التوقيت الأوروبي الشرقي (UTC+2 / UTC+3).",
+            "MSK — توقيت موسكو القياسي (UTC+3)، دون توقيت صيفي.",
+            "IST — التوقيت القياسي للهند (UTC+5:30).",
+            "JST — التوقيت القياسي لليابان (UTC+9)، دون توقيت صيفي.",
+            "AEST / AEDT — التوقيت الأسترالي الشرقي (UTC+10 / UTC+11)."
+          ]
+        },
+        {
+          "title": "لماذا قد تكون الاختصارات غامضة",
+          "body": "قد يشير الاختصار نفسه إلى فروق زمنية مختلفة: فـ«IST» قد تعني التوقيت القياسي للهند أو أيرلندا أو إسرائيل. و«CST» قد تعني التوقيت القياسي الأوسط أو التوقيت القياسي للصين أو كوبا. تحقّق دائمًا من المدينة أو فارق UTC عندما تكون الدقة مهمة.",
+          "links": [
+            {
+              "label": "محول المناطق الزمنية",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "فرق التوقيت",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "جميع المناطق الزمنية",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "timezonesMap": {
+      "title": "خريطة المناطق الزمنية العالمية",
+      "description": "افهم خريطة المناطق الزمنية العالمية: كيف تقسّم فروق UTC الكرة الأرضية، ولماذا تنحني الحدود، وكيف يغيّرها التوقيت الصيفي موسميًا.",
+      "intro": "تُظهر خريطة المناطق الزمنية كيف ينقسم العالم إلى مناطق تشترك في التوقيت القياسي نفسه. ونادرًا ما تسير الحدود في خطوط مستقيمة، فهي تنحني حول الدول والولايات والجزر لأسباب سياسية وعملية.",
+      "crumbs": [
+        {
+          "label": "المناطق الزمنية",
+          "href": "/timezones"
+        },
+        {
+          "label": "الخريطة"
+        }
+      ],
+      "sections": [
+        {
+          "title": "كيف تقرأ خريطة المناطق الزمنية",
+          "body": "يمثّل كل نطاق فارقًا زمنيًا عن UTC، أي الفرق عن التوقيت العالمي المنسق. تتراوح الفروق بين UTC-12 وUTC+14. ويُعدّ خط التاريخ الدولي، القريب من خط الطول 180°، المكان الذي يتغيّر فيه تاريخ التقويم.",
+          "bullets": [
+            "تُظهر الألوان أو النطاقات الفروق القياسية، وعادةً ما تكون بالساعات كاملة أو بأنصاف الساعات.",
+            "تستخدم بعض المناطق فروقًا قدرها 30 أو 45 دقيقة، مثل الهند (UTC+5:30) ونيبال (UTC+5:45).",
+            "يُقدّم التوقيت الصيفي ساعات كثير من المناطق ساعةً واحدة خلال جزء من السنة.",
+            "يمكن للقرارات السياسية أن تغيّر الفروق والحدود مع إشعار بسيط."
+          ]
+        },
+        {
+          "title": "سمات بارزة للمناطق الزمنية",
+          "bullets": [
+            "يتعرّج خط التاريخ الدولي كي يبقى الدول الجزرية على اليوم نفسه.",
+            "تستخدم كيريباتي التوقيت UTC+14، وهو أبكر منطقة زمنية على الأرض.",
+            "تمتد الصين عبر خمس مناطق زمنية جغرافية لكنها تستخدم توقيتًا قياسيًا واحدًا (UTC+8).",
+            "تخطّت المنطقة الزمنية Pacific/Apia يومًا كاملًا عام 2011 عندما عبرت خط التاريخ."
+          ]
+        },
+        {
+          "title": "استكشف حسب المدينة أو الدولة",
+          "body": "استخدم الأدوات أدناه لمعرفة الفارق الحالي والوقت المحلي الدقيق لأي موقع، بدلًا من الاعتماد على خريطة ثابتة.",
+          "links": [
+            {
+              "label": "الساعة العالمية",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "الساعة العالمية الشخصية",
+              "href": "/time/personal-world-clock"
+            },
+            {
+              "label": "فرق التوقيت",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "محول المناطق الزمنية",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "تصفح جميع المناطق الزمنية",
+              "href": "/timezones"
+            },
+            {
+              "label": "خريطة النهار والليل",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "عدّ تنازلي للسنة الجديدة",
+              "href": "/timers/new-year"
+            }
+          ]
+        }
+      ]
+    },
+    "weatherForecast": {
+      "title": "دليل توقعات الطقس",
+      "description": "افهم توقعات الطقس: تنبؤات أسبوعين، وتوقعات بالساعة، وبيانات الطقس التاريخية، والمعدلات المناخية — وأين تجدها لأي مدينة.",
+      "intro": "تجيب بيانات الطقس عن أسئلة مختلفة بحسب المدى الزمني. فالتوقعات قصيرة المدى دقيقة للغاية، في حين تصف التوقعات طويلة المدى والمتوسطات المناخية الأنماط العامة بدلًا من الأحوال الدقيقة.",
+      "crumbs": [
+        {
+          "label": "الطقس",
+          "href": "/weather"
+        },
+        {
+          "label": "دليل التوقعات"
+        }
+      ],
+      "sections": [
+        {
+          "title": "توقعات أسبوعين",
+          "body": "يمكن لنماذج الطقس العددية الحديثة أن تقدّم تنبؤات مفيدة حتى نحو 14 يومًا قادمًا. وتتناقص الثقة بمرور الوقت: فالأيام الثلاثة إلى الخمسة الأولى موثوقة عمومًا، في حين يُنظر إلى الأيام من 8 إلى 14 على أنها اتجاهات تقريبية."
+        },
+        {
+          "title": "توقعات ساعة بساعة",
+          "body": "تُظهر التوقعات بالساعة درجة الحرارة واحتمال هطول الأمطار والرياح والرطوبة لكل ساعة. وهي مثالية لتخطيط الأنشطة الخارجية وأوقات التنقل، وهي أدق ما تكون خلال الـ24 إلى 48 ساعة القادمة."
+        },
+        {
+          "title": "الأسبوع الماضي والطقس التاريخي",
+          "body": "تأتي سجلات الطقس التاريخية من محطات الأرصاد ونماذج إعادة التحليل. وهي مفيدة لفهم الأحوال التي سادت في تاريخ معين، وإن كانت التغطية تختلف من منطقة إلى أخرى."
+        },
+        {
+          "title": "المعدلات المناخية",
+          "body": "المعدلات المناخية هي متوسطات ثلاثين عامًا لدرجة الحرارة وهطول الأمطار وغيرها من المقاييس. تصف ما هو معتاد في مكان وشهر معين، بدلًا من التنبؤ بما سيحدث في يوم بعينه.",
+          "links": [
+            {
+              "label": "مركز الطقس",
+              "href": "/weather"
+            },
+            {
+              "label": "طقس طوكيو",
+              "href": "/weather/tokyo"
+            },
+            {
+              "label": "طقس لندن",
+              "href": "/weather/london"
+            },
+            {
+              "label": "طقس نيويورك",
+              "href": "/weather/new-york"
+            },
+            {
+              "label": "المناخ حسب الدولة",
+              "href": "/countries"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyMoonlightMap": {
+      "title": "خريطة ضوء القمر العالمية",
+      "description": "تعرّف على كيفية إضاءة ضوء القمر للأرض: الجزء المضيء، ووقت شروق القمر وغروبه، ولماذا يُرى القمر في أوقات مختلفة كل ليلة.",
+      "intro": "كما تضيء الشمس نصف الأرض، يضيء القمر جزءًا من الجانب الليلي من كوكبنا. ويعتمد مقدار ضوء القمر الذي تراه على طور القمر، وموقعه فوق الأفق، وموقعك الجغرافي.",
+      "crumbs": [
+        {
+          "label": "الفلك",
+          "href": "/astronomy"
+        },
+        {
+          "label": "خريطة ضوء القمر"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الجزء المُضاء",
+          "body": "يصف طور القمر مقدار ما نراه من نصفه المضيء بشمس من الأرض: 0% عند المحاق، و50% عند التربيع الأول والأخير، و100% عند البدر. يُرى القمر المتزايد مساءً، أمّا القمر المتناقص فيشرق متأخرًا ويُرى بشكل أفضل قبل الفجر."
+        },
+        {
+          "title": "شروق القمر وغروبه",
+          "bullets": [
+            "يشرق القمر الجديد قريبًا من شروق الشمس ويغرب قريبًا من غروبها، لذا لا يُرى عادةً.",
+            "يشرق التربيع الأول قريبًا من الظهيرة ويغرب قريبًا من منتصف الليل.",
+            "يشرق البدر قريبًا من غروب الشمس ويغرب قريبًا من شروقها.",
+            "يشرق التربيع الأخير قريبًا من منتصف الليل ويغرب قريبًا من الظهيرة."
+          ]
+        },
+        {
+          "title": "إيجاد ضوء القمر لموقعك",
+          "body": "استخدم أداة طور القمر والجداول السنوية للقمر لمعرفة الجزء المضيء وأوقات شروق القمر لمدينة وتاريخ محددين.",
+          "links": [
+            {
+              "label": "طور القمر",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "القمر حسب المدينة والسنة",
+              "href": "/moon/london/2026"
+            },
+            {
+              "label": "خريطة النهار والليل",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "سماء الليلة",
+              "href": "/astronomy/night-sky"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyDayNightMap": {
+      "title": "خريطة النهار والليل العالمية",
+      "description": "تعرّف على كيفية عمل خريطة النهار والليل العالمية: خط الفاصل بين النهار والليل، ودوران الأرض، والفصول، ولماذا تختلف ساعات النهار باختلاف خط العرض.",
+      "intro": "في أي لحظة، يكون نحو نصف الأرض في ضوء النهار ونصفها في الظلام. ويتحرك الحد الفاصل بينهما — خط الفاصل — غربًا مع دوران الكوكب، مانحًا كل موقع شروق الشمس وغروبها.",
+      "crumbs": [
+        {
+          "label": "الفلك",
+          "href": "/astronomy"
+        },
+        {
+          "label": "خريطة النهار والليل"
+        }
+      ],
+      "sections": [
+        {
+          "title": "خط الفاصل بين النهار والليل",
+          "body": "الخط الفاصل هو الخط المتحرك الذي يفصل النهار عن الليل. وليس خطًا مستقيمًا على خريطة مسطّحة؛ فانحناؤه يتغيّر مع الفصل لأن محور الأرض مائل بنحو 23.4°.",
+          "bullets": [
+            "المواقع الواقعة شرق الخط الفاصل قد شهدت شروق الشمس بالفعل.",
+            "المواقع الواقعة غربه سترى شروق الشمس لاحقًا.",
+            "قرب القطبين، قد يبقى الخط الفاصل فوق الأفق أو تحتها لشهور."
+          ]
+        },
+        {
+          "title": "لماذا تختلف ساعات النهار",
+          "body": "يحصل خط الاستواء على نحو 12 ساعة من ضوء النهار على مدار السنة. وكلما ابتعدنا عنه، تراوحت ساعات النهار بين أيام صيفية طويلة وأيام شتوية قصيرة. وفوق الدائرتين القطبية الشمالية والجنوبية، قد لا تشرق الشمس أو تغرب لأيام أو شهور."
+        },
+        {
+          "title": "استكشف شروق الشمس وغروبها لمدينتك",
+          "links": [
+            {
+              "label": "شروق الشمس وغروبها",
+              "href": "/astronomy/sunrise-sunset"
+            },
+            {
+              "label": "الشمس حسب المدينة والسنة",
+              "href": "/sun/london/2026"
+            },
+            {
+              "label": "أطوار القمر",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "بُعد القمر",
+              "href": "/astronomy/moon-distance"
+            },
+            {
+              "label": "حاسبة الفصول",
+              "href": "/astronomy/seasons"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyMeteorShowers": {
+      "title": "تقويم زخات الشهب",
+      "description": "تقويم سنوي لأبرز زخات الشهب، ومواعيد ذروتها، والمذنبات التي تنشأ منها، وعدد الشهب المتوقعة في الساعة.",
+      "intro": "تحدث زخات الشهب عندما تمرّ الأرض عبر مخلفات تركتها المذنبات أو الكويكبات. وتتكرر في الوقت نفسه كل عام، ولكل زخّة «نقطة أشعة» — وهي النقطة في السماء التي يبدو أن الشهب تنبعث منها.",
+      "crumbs": [
+        {
+          "label": "الفلك",
+          "href": "/astronomy"
+        },
+        {
+          "label": "زخات الشهب"
+        }
+      ],
+      "sections": [
+        {
+          "title": "أبرز زخات الشهب السنوية",
+          "bullets": [
+            "الرباعيات — ذروتها نحو 3–4 يناير، حتى 80–100 شهاب/ساعة.",
+            "البرشاويات — ذروتها نحو 12–13 أغسطس، حتى 60–100 شهاب/ساعة؛ من مخلفات مذنب سويفت–تاتل.",
+            "الجباريات — ذروتها نحو 21–22 أكتوبر، نحو 20 شهاب/ساعة؛ من مخلفات مذنب هالي.",
+            "الأسديات — ذروتها نحو 17–18 نوفمبر، بمعدلات متغيرة؛ من مخلفات مذنب تمبل–تاتل.",
+            "التوأمانيات — ذروتها نحو 13–14 ديسمبر، حتى 120 شهاب/ساعة؛ وهي من أكثر الزخات ثباتًا."
+          ]
+        },
+        {
+          "title": "كيف تشاهد زخة الشهب",
+          "body": "اختر مكانًا مظلمًا بعيدًا عن أضواء المدينة، وامنح عينيك 20 دقيقة على الأقل للتكيّف، ثم انظر نحو كوكبة نقطة الأشعة. أفضل أوقات المشاهدة عادةً هي الساعات بعد منتصف الليل، حين يكون جانبك من الأرض متجهًا نحو تيار المخلفات."
+        },
+        {
+          "title": "مزيد من موارد الفلك",
+          "links": [
+            {
+              "label": "سماء الليلة",
+              "href": "/astronomy/night-sky"
+            },
+            {
+              "label": "طور القمر",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "دليل الكسوف",
+              "href": "/astronomy/eclipse"
+            },
+            {
+              "label": "حاسبة الفصول",
+              "href": "/astronomy/seasons"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyNightSky": {
+      "title": "سماء الليلة — الكواكب والنجوم",
+      "description": "دليل لمراقبة النجوم: ما الكواكب والنجوم المرئية الليلة، وكيف تجدها، وكيف يؤثر ضوء القمر على الرؤية.",
+      "intro": "تتغيّر سماء الليل كل مساء مع دوران الأرض حول الشمس. فالكواكب تتحرك مقابل خلفية النجوم، والقمر يمرّ بأطواره، وكوكبات مختلفة تظهر مع تبدّل الفصول.",
+      "crumbs": [
+        {
+          "label": "الفلك",
+          "href": "/astronomy"
+        },
+        {
+          "label": "سماء الليل"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الكواكب المرئية بالعين المجردة",
+          "bullets": [
+            "يظهر عطارد والزهرة قريبين من الشمس، بعد غروبها بقليل أو قبل شروقها.",
+            "للمريخ لون محمرّ واضح، وقد يظل ساطعًا لأسابيع متواصلة.",
+            "المشتري عادةً هو ثاني ألمع كوكب بعد الزهرة، ويُرى خلال جزء كبير من السنة.",
+            "يبدو زحل نقطة صفراء ثابتة؛ وتكشف تلسكوب صغير حلقاته."
+          ]
+        },
+        {
+          "title": "كيف تجد طريقك في السماء",
+          "body": "ابدأ بتحديد الدب الأكبر، الذي يشير إلى نجم القطب (النجم الشمالي) في النصف الشمالي من الكرة الأرضية. أمّا في النصف الجنوبي فاستخدم الصليب الجنوبي. ومن هناك، يمكن لخرائط النجوم وتطبيقات الفلك أن تحدّد ما هو فوق رأسك في موقعك ووقتك."
+        },
+        {
+          "title": "متى تُراقب",
+          "body": "أفضل المشاهد تكون في الليالي الصافية الخالية من القمر والبعيدة عن تلوث المدن الضوئي. يوفّر الهلال المتناقص أو المحاق أشدّ السماء ظلمةً، في حين يُخفي البدر النجوم الخافتة.",
+          "links": [
+            {
+              "label": "طور القمر",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "خريطة النهار والليل",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "زخات الشهب",
+              "href": "/astronomy/meteor-showers"
+            },
+            {
+              "label": "دليل الكواكب",
+              "href": "/astronomy/planets"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyPlanets": {
+      "title": "كواكب المجموعة الشمسية",
+      "description": "استكشف الكواكب الثمانية في مجموعتنا الشمسية: ترتيبها من الشمس، وأحجامها، وطول يومها وسنتها، وأبرز المعلومات عنها.",
+      "intro": "تضم المجموعة الشمسية ثمانية كواكب تدور حول الشمس. تتراوح بين عوالم صخرية صغيرة قريبة من الشمس وعمالقة غازية وجليدية بعيدة وراء حزام الكويكبات.",
+      "crumbs": [
+        {
+          "label": "الفلك",
+          "href": "/astronomy"
+        },
+        {
+          "label": "الكواكب"
+        }
+      ],
+      "sections": [
+        {
+          "title": "1. عطارد",
+          "body": "أصغر كوكب؛ سنته 88 يومًا ودورانه 59 يومًا. تتراوح درجات حرارته بين −180°م و430°م."
+        },
+        {
+          "title": "2. الزهرة",
+          "body": "قريبة من حجم الأرض لكن بجوّ كثيف من ثاني أكسيد الكربون (CO₂) وسطح تبلغ حرارته نحو 465°م؛ وتدور ببطء في اتجاه معاكس."
+        },
+        {
+          "title": "3. الأرض",
+          "body": "عالمنا الذي نعيش عليه؛ الكوكب الوحيد المعروف بوجود ماء سائل على سطحه وحياة. السنة = 365.25 يومًا."
+        },
+        {
+          "title": "4. المريخ",
+          "body": "الكوكب الأحمر؛ يومه (سول) نحو 24 ساعة و37 دقيقة، وسنته 687 يومًا أرضيًا. يضم جبل أوليمبوس مونس، أعلى بركان في النظام الشمسي."
+        },
+        {
+          "title": "5. المشتري",
+          "body": "أكبر كوكب، عملاق غازي يومه 10 ساعات ودورته 12 سنة. البقعة الحمراء الكبرى عاصفة مستمرة منذ قرون."
+        },
+        {
+          "title": "6. زحل",
+          "body": "مشهور بحلقاته المصنوعة من الجليد والصخور؛ كثافته أقل من كثافة الماء. تستمر سنته نحو 29 سنة أرضية."
+        },
+        {
+          "title": "7. أورانوس",
+          "body": "عملاق جليدي مائل على جنبه (98°)، مما يسبّب فصولًا متطرفة. تستمر سنته 84 سنة أرضية."
+        },
+        {
+          "title": "8. نبتون",
+          "body": "أبعد كوكب، عملاق جليدي برياح تفوق سرعة الصوت؛ اكتُشف عام 1846 عبر الحسابات الرياضية قبل أن يُرصد."
+        },
+        {
+          "title": "الكواكب القزمة والمزيد",
+          "body": "يُصنَّف بلوتو وسيريس وإيريس وهاوميا وماكيماكي ككواكب قزمة. ويقع حزام الكويكبات بين المريخ والمشتري، ويمتد حزام كايبر إلى ما وراء نبتون.",
+          "links": [
+            {
+              "label": "سماء الليلة",
+              "href": "/astronomy/night-sky"
+            },
+            {
+              "label": "زخات الشهب",
+              "href": "/astronomy/meteor-showers"
+            },
+            {
+              "label": "دليل الكسوف",
+              "href": "/astronomy/eclipse"
+            }
+          ]
+        }
+      ]
+    },
+    "calendarDays": {
+      "title": "أيام الأسبوع",
+      "description": "مرجع لأيام الأسبوع السبعة وأصولها والاختصارات الشائعة لها بالإنجليزية وغيرها من اللغات.",
+      "intro": "يُستخدم الأسبوع المكوّن من سبعة أيام منذ آلاف السنين. وفي التقويم الميلادي، يبدأ الأسبوع من الأحد وينتهي بالسبت في بعض الدول، ويبدأ من الاثنين وينتهي بالأحد في أخرى.",
+      "crumbs": [
+        {
+          "label": "التقويم",
+          "href": "/calendar"
+        },
+        {
+          "label": "الأيام"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الأحد",
+          "body": "سُمّي نسبةً إلى الشمس. في معيار ISO 8601، الأحد هو اليوم السابع والأخير من الأسبوع (الاختصار: Sun)."
+        },
+        {
+          "title": "الاثنين",
+          "body": "سُمّي نسبةً إلى القمر. يعتبر معيار ISO 8601 الاثنين أول يوم في الأسبوع (الاختصار: Mon)."
+        },
+        {
+          "title": "الثلاثاء",
+          "body": "سُمّي نسبةً إلى الإله الإسكندنافي تير (Týr) (الاختصار: Tue)."
+        },
+        {
+          "title": "الأربعاء",
+          "body": "سُمّي نسبةً إلى وودن/أودين (الاختصار: Wed)."
+        },
+        {
+          "title": "الخميس",
+          "body": "سُمّي نسبةً إلى ثور، إله الرعد (الاختصار: Thu)."
+        },
+        {
+          "title": "الجمعة",
+          "body": "سُمّي نسبةً إلى فريغا أو فريا (الاختصار: Fri)."
+        },
+        {
+          "title": "السبت",
+          "body": "سُمّي نسبةً إلى الإله الروماني زحل (Saturn) (الاختصار: Sat)."
+        },
+        {
+          "title": "أدوات مرتبطة بالأسبوع",
+          "links": [
+            {
+              "label": "حاسبة يوم الأسبوع",
+              "href": "/date/weekday-calculator"
+            },
+            {
+              "label": "حاسبة رقم الأسبوع",
+              "href": "/date/week-number"
+            },
+            {
+              "label": "حاسبة أيام العمل",
+              "href": "/date/business-days"
+            },
+            {
+              "label": "التقويم الشهري",
+              "href": "/calendar/monthly"
+            }
+          ]
+        }
+      ]
+    },
+    "calendarFunHolidays": {
+      "title": "الأعياد والمناسبات الممتعة",
+      "description": "اكتشف الأعياد والمناسبات الممتعة وغير المعتادة من حول العالم، من اليوم الوطني للبيتزا إلى يوم باي (π) وكل ما بينهما.",
+      "intro": "إلى جانب العطلات الرسمية، يحتفي الناس بمئات المناسبات الخفيفة. وهذه الأعياد الممتعة لا تُعدّ عادةً أيام عطلة من العمل، لكنها طريقة مرحة للاحتفاء بالاهتمامات المشتركة والتقاليد الغريبة.",
+      "crumbs": [
+        {
+          "label": "التقويم",
+          "href": "/calendar"
+        },
+        {
+          "label": "الأعياد الممتعة"
+        }
+      ],
+      "sections": [
+        {
+          "title": "أعياد ممتعة معروفة",
+          "bullets": [
+            "14 مارس — يوم باي (π) (3/14)، يحتفل به عشاق الرياضيات في جميع أنحاء العالم.",
+            "الجمعة الثالثة عشرة — يوم يرتبط بالخرافة في ثقافات كثيرة.",
+            "1 أبريل — يوم كذبة أبريل، يوم للمزاح والألعاب العملية.",
+            "31 أكتوبر — الهالوين، بجذور في مهرجان سامهاين السلتي.",
+            "آخر جمعة في نوفمبر — الجمعة السوداء، يوم تسوّق كبير في الولايات المتحدة."
+          ]
+        },
+        {
+          "title": "مناسبات الطعام والهوايات",
+          "bullets": [
+            "9 فبراير — اليوم الوطني للبيتزا (الولايات المتحدة).",
+            "20 أبريل — اليوم الوطني لكعكة الأناناس المقلوبة (الولايات المتحدة).",
+            "8 أغسطس — اليوم العالمي للقطط.",
+            "23 سبتمبر — يوم الاحتفاء بالازدواجية الجنسية.",
+            "10 ديسمبر — اليوم العالمي لحقوق الإنسان (مناسبة رسمية تابعة للأمم المتحدة)."
+          ]
+        },
+        {
+          "title": "استكشف العطلات الرسمية",
+          "body": "للاطلاع على العطلات الرسمية حسب الدولة والسنة، استخدم أدوات العطلات أدناه.",
+          "links": [
+            {
+              "label": "مركز العطلات",
+              "href": "/holidays"
+            },
+            {
+              "label": "عطلات اليوم",
+              "href": "/holidays/today"
+            },
+            {
+              "label": "العطلات القادمة",
+              "href": "/holidays/upcoming"
+            },
+            {
+              "label": "التقويم السنوي",
+              "href": "/calendar/2026"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesDst": {
+      "title": "ما هو التوقيت الصيفي؟ الدليل الكامل",
+      "description": "التوقيت الصيفي (DST) هو ممارسة تقديم الساعات ساعةً واحدة خلال أشهر الصيف. تعرّف على كيفية عمله، وأي الدول تستخدمه، ولماذا لا يزال موضع جدل.",
+      "intro": "كل ما تحتاج معرفته عن ممارسة تغيير الساعات مرتين في السنة، والدول التي تطبّقها، والجدل المستمر حول فائدتها.",
+      "crumbs": [
+        {
+          "label": "الوقت",
+          "href": "/time"
+        },
+        {
+          "label": "الأدلة",
+          "href": "/guides"
+        },
+        {
+          "label": "ما هو التوقيت الصيفي؟"
+        }
+      ],
+      "sections": [
+        {
+          "title": "ما هو التوقيت الصيفي؟",
+          "body": "التوقيت الصيفي (DST) ممارسة موسمية تتمثل في تقديم الساعات ساعةً واحدة خلال الأشهر الأكثر دفئًا كي يستمر ضوء النهار المسائي فترة أطول. تُقدَّم الساعات عادةً في الربيع (ما يُعرف بـ«spring forward» أي التقدم إلى الأمام) وتُؤخَّر في الخريف (ما يُعرف بـ«fall back» أي العودة إلى الوراء). الهدف الأساسي هو الاستفادة بشكل أفضل من ضوء النهار الطبيعي خلال أيام الصيف الطويلة. ويؤكد المؤيدون أنه يوفّر الطاقة ويقلّل حوادث المرور ويشجّع الأنشطة الخارجية."
+        },
+        {
+          "title": "أي الدول تستخدم التوقيت الصيفي؟",
+          "body": "يُطبَّق التوقيت الصيفي في نحو 70 دولة حول العالم، معظمها في أوروبا وأمريكا الشمالية. ومن المناطق البارزة:",
+          "bullets": [
+            "أمريكا الشمالية: الولايات المتحدة وكندا والمكسيك (معظم البلاد)",
+            "أوروبا: جميع دول الاتحاد الأوروبي والمملكة المتحدة وسويسرا والنرويج وأوكرانيا",
+            "أمريكا الجنوبية: تشيلي وباراغواي وأجزاء من البرازيل",
+            "أوقيانوسيا: أستراليا (بعض الولايات) ونيوزيلندا",
+            "الشرق الأوسط: إيران وإسرائيل ولبنان"
+          ],
+          "links": []
+        },
+        {
+          "title": "متى يبدأ التوقيت الصيفي وينتهي؟",
+          "body": "تختلف المواعيد بحسب الدولة ونصف الكرة الأرضية:",
+          "bullets": [
+            "النصف الشمالي (الولايات المتحدة وكندا وأوروبا): يبدأ التوقيت الصيفي عادةً في مارس وينتهي في نوفمبر (الولايات المتحدة) أو أكتوبر (أوروبا).",
+            "النصف الجنوبي (تشيلي ونيوزيلندا): يبدأ التوقيت الصيفي عادةً في سبتمبر/أكتوبر وينتهي في مارس/أبريل.",
+            "الدول الواقعة قرب خط الاستواء: لا تطبّق التوقيت الصيفي."
+          ]
+        },
+        {
+          "title": "الجدل حوله",
+          "body": "كان التوقيت الصيفي موضع نقاش لعقود. يرى المعارضون أن الوفر في الطاقة ضئيل أو معدوم، في حين تؤدي تغييرات الساعات إلى إرباك أنماط النوم وزيادة المخاطر الصحية والتباس في الأعمال الدولية. واتجهت عدة دول ومناطق في الآونة الأخيرة إلى إلغاء التوقيت الصيفي أو جعله دائمًا. وصوّت الاتحاد الأوروبي عام 2019 على إنهاء العمل الإلزامي بالتوقيت الصيفي (بانتظار التنفيذ)، وأصدرت عدة ولايات أمريكية قوانين لاعتماد توقيت صيفي دائم (بانتظار الموافقة الفيدرالية)."
+        },
+        {
+          "title": "كيف يؤثر التوقيت الصيفي على تحويل الوقت",
+          "body": "يُعدّ التوقيت الصيفي عاملاً حاسمًا عند تحويل الوقت بين المناطق. يراعي محول المناطق الزمنية لدينا حالة التوقيت الصيفي تلقائيًا في جميع المدن المدعومة، فتحصل دائمًا على الفارق الزمني الصحيح دون حسابات يدوية.",
+          "links": [
+            {
+              "label": "محول المناطق الزمنية",
+              "href": "/time/timezone-converter"
+            }
+          ]
+        },
+        {
+          "title": "أدوات ذات صلة",
+          "links": [
+            {
+              "label": "محول المناطق الزمنية",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "الساعة العالمية",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "جميع المناطق الزمنية",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesLeapYear": {
+      "title": "كيف تعمل السنوات الكبيسة: دليل كامل",
+      "description": "تعرّف على كيفية عمل السنوات الكبيسة، وسبب وجود اليوم الكبيس (29 فبراير)، والقواعد لتحديد السنوات الكبيسة، وتاريخ إصلاحي التقويم اليولياني والميلادي.",
+      "intro": "دليل شامل لفهم سبب وجود 29 فبراير، والقواعد الكامنة وراء السنوات الكبيسة، والتاريخ المثير لإصلاحات التقويم.",
+      "crumbs": [
+        {
+          "label": "الوقت",
+          "href": "/time"
+        },
+        {
+          "label": "الأدلة",
+          "href": "/guides"
+        },
+        {
+          "label": "السنوات الكبيسة"
+        }
+      ],
+      "sections": [
+        {
+          "title": "المشكلة: ربع اليوم الإضافي",
+          "body": "لا تدور الأرض حول الشمس في 365 يومًا بالضبط. يبلغ طول السنة الشمسية الكاملة نحو 365.242 يومًا، أي قرابة 365 يومًا و5 ساعات و48 دقيقة و45 ثانية. ويتراكم هذا الفرق البالغ 0.242 يوم (نحو ربع يوم) بمرور الوقت. وبعد أربع سنوات، تتراكم أرباع الأيام لتشكّل تقريبًا يومًا كاملًا."
+        },
+        {
+          "title": "الحل: الأيام الكبيسة",
+          "body": "ولإبقاء تقويمنا متوافقًا مع الفصول، نضيف يومًا إضافيًا — هو 29 فبراير — كل أربع سنوات. يُسمّى هذا اليوم اليوم الكبيس، وتُسمّى السنوات التي تتضمنه السنوات الكبيسة. لولا السنوات الكبيسة، لانحرف تقويمنا نحو 24 يومًا كل قرن، مما قد يؤدي في النهاية إلى حلول الربيع في الأشهر التي نعدّها شتوية."
+        },
+        {
+          "title": "القواعد الثلاث للسنوات الكبيسة",
+          "body": "يتم تحديد ما إذا كانت السنة كبيسة وفق ثلاث قواعد بسيطة:",
+          "bullets": [
+            "القاعدة 1: إذا كانت السنة قابلة للقسمة على 4 فهي سنة كبيسة.",
+            "القاعدة 2: إذا كانت السنة قابلة للقسمة على 100 فهي ليست سنة كبيسة.",
+            "القاعدة 3: إذا كانت السنة قابلة للقسمة على 400 فهي سنة كبيسة."
+          ],
+          "links": []
+        },
+        {
+          "title": "أمثلة",
+          "body": "كانت سنة 2000 كبيسة (قابلة للقسمة على 400). ولم تكن سنة 1900 كبيسة (قابلة للقسمة على 100 لكن ليس على 400). وكانت سنة 2004 كبيسة (قابلة للقسمة على 4 لكن ليس على 100). ولن تكون سنة 2100 كبيسة."
+        },
+        {
+          "title": "تاريخ السنوات الكبيسة",
+          "body": "يعود مفهوم السنوات الكبيسة إلى روما القديمة. أدخل يوليوس قيصر التقويم اليولياني عام 45 قبل الميلاد، فأضاف يومًا كبيسًا كل أربع سنوات. لكن ذلك كان تصحيحًا مفرطًا قليلًا — فالتقويم اليولياني كان يكتسب يومًا إضافيًا تقريبًا كل 128 سنة. وفي عام 1582، أدخل البابا غريغوري الثالث عشر التقويم الميلادي، الذي حسّن النظام بحذف ثلاثة أيام كبيسة كل 400 سنة (قاعدة القرن). وهذا هو نظام التقويم الذي يستخدمه معظم العالم اليوم."
+        },
+        {
+          "title": "معلومات طريقة",
+          "body": "يُسمّى المولودون في 29 فبراير «أبناء السنة الكبيسة» (leaplings). يوجد نحو 5 ملايين منهم حول العالم، ويحتفلون بعيد ميلادهم عادةً في 28 فبراير أو 1 مارس في السنوات غير الكبيسة. ويحتوي التقويم الميلادي على 97 سنة كبيسة بالضبط كل 400 سنة (لا 100، كما قد يوحي بالأمر قاعدة بسيطة تقول «كل 4 سنوات»)."
+        },
+        {
+          "title": "أدوات ذات صلة",
+          "links": [
+            {
+              "label": "حاسبة المدة",
+              "href": "/date/duration-calculator"
+            },
+            {
+              "label": "التقويم",
+              "href": "/calendar"
+            },
+            {
+              "label": "حاسبة أيام العمل",
+              "href": "/date/business-days"
+            },
+            {
+              "label": "محول الوحدات",
+              "href": "/converters/unit"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesTimezoneAnomalies": {
+      "title": "المناطق الزمنية غير المعتادة: دليل الفروق بنصف الساعة و45 دقيقة",
+      "description": "ليست جميع المناطق الزمنية تفصل بينها ساعة كاملة. اكتشف المناطق الزمنية غير المعتادة حول العالم ذات الفروق البالغة 30 دقيقة و45 دقيقة، بما فيها الهند ونيبال وإيران وغيرها.",
+      "intro": "استكشف المناطق الزمنية في العالم التي تخرج عن قاعدة الساعة الواحدة، وسبب وجودها، والقصص المثيرة وراء فروقها غير المعتادة.",
+      "crumbs": [
+        {
+          "label": "الوقت",
+          "href": "/time"
+        },
+        {
+          "label": "الأدلة",
+          "href": "/guides"
+        },
+        {
+          "label": "المناطق الزمنية غير المعتادة"
+        }
+      ],
+      "sections": [
+        {
+          "title": "لماذا توجد فروق غير معتادة",
+          "body": "تفصل بين معظم المناطق الزمنية ساعة واحدة بالضبط، بما يقابل قطاعات من خطوط الطول بعرض 15 درجة. ومع ذلك، تنحرف دول وأقاليم كثيرة عن هذا النظام لأسباب سياسية وجغرافية وتاريخية. فبعض الدول تختار فارقًا كسريًا كي توائم ضوء النهار مع جداول الحياة اليومية، في حين تفعل دول أخرى ذلك للتأكيد على استقلالها عن جيرانها أو عن القوى الاستعمارية السابقة. وتُنشئ هذه الفروق الكسرية المناطق الزمنية ذات الـ30 والـ45 دقيقة التي تبرز في أي خريطة للعالم."
+        },
+        {
+          "title": "مناطق الفارق البالغ 30 دقيقة",
+          "body": "تستخدم عدة مناطق حول العالم فارقًا قدره 30 دقيقة عن UTC:",
+          "bullets": [
+            "الهند (UTC+5:30) — أكثر الدول سكانًا بفارق نصف الساعة",
+            "إيران (UTC+3:30) — يُطبَّق على مدار السنة",
+            "ميانمار (UTC+6:30) — كان يُعرف سابقًا بتوقيت بورما",
+            "أفغانستان (UTC+4:30) — إحدى ثلاث مناطق بهذا الفارق",
+            "نيوفاوندلاند (UTC-3:30) — مقاطعة كندية بمنطقة زمنية خاصة بها",
+            "فنزويلا (كانت UTC-4:30 حتى 2016، والآن UTC-4)",
+            "سريلانكا (UTC+5:30) — تشترك في الفارق نفسه مع الهند",
+            "جزر ماركيساس (UTC-9:30) — جزء من بولينيزيا الفرنسية"
+          ]
+        },
+        {
+          "title": "مناطق الفارق البالغ 45 دقيقة",
+          "body": "لا تستخدم ثلاثة أماكن فقط في العالم فارقًا قدره 45 دقيقة، مما يجعلها فريدة حقًا:",
+          "bullets": [
+            "نيبال (UTC+5:45) — مبني على التوقيت الشمسي المحلي لمدينة كاتماندو",
+            "جزر تشاتام (UTC+12:45) — إقليم تابع لنيوزيلندا",
+            "أوكلاه (UTC+8:45) — منطقة نائية في غرب أستراليا"
+          ]
+        },
+        {
+          "title": "لماذا تستخدم الهند التوقيت UTC+5:30",
+          "body": "قبل الاستقلال، كانت للهند عدة مناطق زمنية، منها توقيت بومباي وتوقيت كلكتا. وبعد نيل الاستقلال عام 1947، اختارت الهند منطقة زمنية واحدة بفارق 30 دقيقة كي توازن بين أوقات شروق الشمس وغروبها عبر امتداد البلاد الشاسع من الشرق إلى الغرب. واختيرت مدينة الله أباد (الآن براياغراج) كخط طول مرجعي. ورغم النقاشات المستمرة حول تقسيم البلاد إلى منطقتين زمنيتين، ما زال الفارق الموحّد UTC+5:30 معمولًا به حتى اليوم."
+        },
+        {
+          "title": "الفارق الفريد لنيبال UTC+5:45",
+          "body": "حدّدت نيبال منطقتها الزمنية على UTC+5:45 استنادًا إلى التوقيت الشمسي المحلي لعاصمتها كاتماندو، وتحديدًا كما قيس عند سلسلة جبال غوريشانكار. وهذا الانحراف البالغ 15 دقيقة عن توقيت الهند يؤكد أيضًا استقلال نيبال عن جارتها القوية. ونيبال واحدة من ثلاثة أماكن فقط على الأرض تستخدم فارقًا قدره 45 دقيقة، مما يجعلها حالة استثنائية لافتة في ضبط الوقت العالمي."
+        },
+        {
+          "title": "أدوات ذات صلة",
+          "links": [
+            {
+              "label": "محول المناطق الزمنية",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "الساعة العالمية",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "جميع المناطق الزمنية",
+              "href": "/timezones"
+            },
+            {
+              "label": "ما هو التوقيت الصيفي؟",
+              "href": "/guides/dst"
+            },
+            {
+              "label": "كم عدد المناطق الزمنية؟",
+              "href": "/guides/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesTimezones": {
+      "title": "كم عدد المناطق الزمنية؟ الدليل الكامل",
+      "description": "يوجد إجمالًا 40 منطقة زمنية، بما فيها المناطق ذات الفروق الكسرية. تعرّف على كيفية عمل المناطق الزمنية، ولماذا تمتلك بعض الدول عدة مناطق، وأي الدول تستخدم فروقًا كسرية.",
+      "intro": "دليل شامل لفهم مناطق العالم الزمنية والفروق الكسرية، ولماذا ضبط الوقت أعقد مما تظن.",
+      "crumbs": [
+        {
+          "label": "الوقت",
+          "href": "/time"
+        },
+        {
+          "label": "الأدلة",
+          "href": "/guides"
+        },
+        {
+          "label": "كم عدد المناطق الزمنية؟"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الإجابة المختصرة",
+          "body": "يوجد 40 منطقة زمنية إجمالًا عند حساب جميع الفروق ذات الأجزاء من الساعة، منها 24 منطقة أساسية بفارق ساعة كاملة و16 منطقة إضافية بفروق 15 أو 30 أو 45 دقيقة. ويُنتج خط التاريخ الدولي مزيدًا من الاختلافات."
+        },
+        {
+          "title": "لماذا أكثر من 24؟",
+          "body": "لو اتبعت كل دولة النظام الأصلي القائم على ساعة لكل منطقة، لكانت هناك 24 منطقة زمنية بالضبط. ومع ذلك، تُنشئ عدة عوامل مناطق إضافية:",
+          "bullets": [
+            "مناطق نصف الساعة: تستخدم دول مثل الهند (UTC+5:30) وإيران (UTC+3:30) وأفغانستان (UTC+4:30) فروقًا قدرها 30 دقيقة.",
+            "مناطق الربع ساعة: تستخدم نيبال (UTC+5:45) وجزر تشاتام التابعة لنيوزيلندا (UTC+12:45) ومنطقة أوكلاه الأسترالية (UTC+8:45) فروقًا قدرها 45 دقيقة.",
+            "التوقيت الصيفي (DST): تقدّم عدة دول ساعاتها ساعةً واحدة في الصيف، مما يُنشئ فروقًا زمنية إضافية مؤقتة.",
+            "خط التاريخ الدولي: يتعرّج هذا الخط لتجنّب شقّ الدول ومجموعات الجزر، مما يُنتج فروقًا قدرها 12 ساعة على جانبيه."
+          ]
+        },
+        {
+          "title": "الدول التي تملك أكبر عدد من المناطق الزمنية",
+          "body": "تمتد بعض الدول عبر عدة مناطق زمنية بسبب مساحتها الجغرافية الكبيرة:",
+          "bullets": [
+            "فرنسا: 13 منطقة زمنية (بما فيها الأقاليم الخارجية) — الأكثر بين جميع الدول",
+            "الولايات المتحدة: 11 منطقة زمنية (بما فيها الأقاليم)",
+            "روسيا: 11 منطقة زمنية",
+            "المملكة المتحدة: 9 مناطق زمنية (بما فيها الأقاليم الخارجية)",
+            "أستراليا: 5 مناطق زمنية (بما فيها الأقاليم الخارجية)"
+          ]
+        },
+        {
+          "title": "كيف تُقاس المناطق الزمنية؟",
+          "body": "تُعرَّف المناطق الزمنية بفارقها عن التوقيت العالمي المنسق (UTC)، المعيار الزمني العالمي. حلّ UTC محل توقيت غرينيتش المتوسط (GMT) كمرجع زمني عالمي عام 1972. يبلغ عرض كل منطقة زمنية عادةً ساعة واحدة (15 درجة من خط الطول)، لكن الحدود السياسية والجغرافية كثيرًا ما تسبب انحرافات."
+        },
+        {
+          "title": "أدوات ذات صلة",
+          "body": "استكشف أدوات الوقت لدينا للعمل مع المناطق الزمنية:",
+          "links": [
+            {
+              "label": "محول المناطق الزمنية",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "الساعة العالمية",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "مخطط الاجتماعات",
+              "href": "/time/meeting-planner"
+            },
+            {
+              "label": "جميع المناطق الزمنية",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesUtcVsGmt": {
+      "title": "UTC مقابل GMT: ما الفرق؟ الدليل الكامل",
+      "description": "كثيرًا ما يُستخدم التوقيت العالمي المنسق (UTC) وتوقيت غرينيتش المتوسط (GMT) بالتبادل، لكنهما ليسا نفس الشيء. تعرّف على أهم الفروق والتاريخ ومتى تستخدم كلّ معيار.",
+      "intro": "شرح واضح لكيفية اختلاف التوقيت العالمي المنسق عن توقيت غرينيتش المتوسط، وسبب خلط الناس بينهما، ومتى تستخدم كلًّا منهما.",
+      "crumbs": [
+        {
+          "label": "الوقت",
+          "href": "/time"
+        },
+        {
+          "label": "الأدلة",
+          "href": "/guides"
+        },
+        {
+          "label": "UTC مقابل GMT"
+        }
+      ],
+      "sections": [
+        {
+          "title": "الإجابة المختصرة",
+          "body": "GMT منطقة زمنية تُستخدم في المملكة المتحدة وبعض الدول الأفريقية. أمّا UTC فهو معيار زمني — ساعة مرجعية للعالم. يعرضان الوقت الحالي نفسه، لكن GMT قد يخضع لتعديلات التوقيت الصيفي، في حين لا يتغيّر UTC أبدًا. عمليًا، يتطابق UTC+0 مع GMT خلال التوقيت القياسي، لكنهما يخدمان أغراضًا مختلفة."
+        },
+        {
+          "title": "ما هو GMT؟",
+          "body": "توقيت غرينيتش المتوسط هو متوسط الزمن الشمسي في المرصد الملكي بغرينيتش في لندن. ومنذ عام 1884 حتى 1972، كان المعيار الزمني الرئيسي للعالم، واستخدمه الملاحون والفلكيون في جميع أنحاء العالم. واليوم، GMT منطقة زمنية تستخدمها المملكة المتحدة وأيرلندا وأيسلندا والبرتغال وعدة دول في غرب أفريقيا من بينها غانا والسنغال. وقد تتحول هذه الدول إلى GMT+1 خلال أشهر الصيف تطبيقًا للتوقيت الصيفي."
+        },
+        {
+          "title": "ما هو UTC؟",
+          "body": "أُدخل التوقيت العالمي المنسق عام 1972 بديلًا أدق عن GMT. يستند UTC إلى الزمن الذري الدولي (TAI)، الذي يستخدم ساعات ذرية لدقة فائقة. ولإبقاء UTC ضمن 0.9 ثانية من الزمن الفلكي، تُضاف ثوانٍ كبيسة من حين لآخر. وعلى خلاف GMT، لا يطبّق UTC التوقيت الصيفي أبدًا — فهو مرجع ثابت تستخدمه الإنترنت والطيران والقطاع المالي والأوساط العلمية حول العالم."
+        },
+        {
+          "title": "أهم الفروق",
+          "bullets": [
+            "الطبيعة: GMT منطقة زمنية (قد تطبّق التوقيت الصيفي). UTC معيار زمني (لا يتغيّر أبدًا).",
+            "الأساس: يستند GMT إلى الرصد الفلكي (الزمن الشمسي في غرينيتش). ويستند UTC إلى الساعات الذرية (TAI).",
+            "الاستخدام: يُستخدم GMT في دول بعينها كوقتها المدني. أمّا UTC فهو المرجع الكوني الذي تُعرَّف جميع المناطق الزمنية بالنسبة إليه.",
+            "الدقة: UTC أدق، إذ يستخدم الزمن الذري مع تعديلات عرضية بالثواني الكبيسة."
+          ]
+        },
+        {
+          "title": "لماذا يخلط الناس بينهما",
+          "body": "لأن UTC+0 وGMT (دون التوقيت الصيفي) يعرضان الوقت نفسه على الساعة، كثيرًا ما يُستخدمان بالتبادل في الحديث اليومي. كما استخدمت أنظمة حاسوبية وبروتوكولات إنترنت كثيرة — بما فيها ترويسات البريد الإلكتروني وترويسات التاريخ في HTTP — مصطلح «GMT» تاريخيًا وهي تعني UTC في الحقيقة. وتستخدم صناعتا الطيران والإذاعة أيضًا توقيت «زولو» (الرمز العسكري لـUTC) بشكل متكرر. ويعني هذا الخلط الواسع أن معظم الناس يعاملونهما كشيء واحد، رغم أنهما تقنيًا ليسا كذلك."
+        },
+        {
+          "title": "أدوات ذات صلة",
+          "links": [
+            {
+              "label": "محول المناطق الزمنية",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "الساعة العالمية",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "جميع المناطق الزمنية",
+              "href": "/timezones"
+            },
+            {
+              "label": "كم عدد المناطق الزمنية؟",
+              "href": "/guides/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomySeasons": {
+      "title": "حاسبة الفصول",
+      "description": "اعرف الفصل الحالي ومواعيد الاعتدال أو الانقلاب القادم لأي سنة.",
+      "intro": "اعرف الفصل الفلكي لأي تاريخ وموعد الاعتدال أو الانقلاب التالي (النصف الشمالي من الكرة الأرضية، بتوقيت UTC تقريبي).",
+      "crumbs": [
+        {
+          "label": "الفلك",
+          "href": "/astronomy"
+        }
+      ],
+      "sections": [],
+      "labels": {
+        "chooseDate": "اختر تاريخًا",
+        "season": "الفصل",
+        "nextEvent": "الحدث الفلكي القادم",
+        "tableTitle": "مواعيد الاعتدالات والانقلابات",
+        "year": "السنة",
+        "marchEquinox": "الاعتدال الربيعي (مارس)",
+        "juneSolstice": "الانقلاب الصيفي (يونيو)",
+        "septemberEquinox": "الاعتدال الخريفي (سبتمبر)",
+        "decemberSolstice": "الانقلاب الشتوي (ديسمبر)",
+        "note": "المواعيد تقريبية بتوقيت UTC وقد تختلف بيوم واحد بحسب منطقتك الزمنية.",
+        "day": "يوم",
+        "days": "أيام",
+        "inDays": "خلال {count} يومًا",
+        "empty": "-"
+      },
+      "eventNames": {
+        "marchEquinox": "الاعتدال الربيعي (مارس)",
+        "juneSolstice": "الانقلاب الصيفي (يونيو)",
+        "septemberEquinox": "الاعتدال الخريفي (سبتمبر)",
+        "decemberSolstice": "الانقلاب الشتوي (ديسمبر)"
+      },
+      "seasonNames": {
+        "winter": "الشتاء",
+        "spring": "الربيع",
+        "summer": "الصيف",
+        "autumn": "الخريف"
+      }
+    },
+    "timeCityIndex": {
+      "title": "المدن",
+      "description": "تصفح المدن حسب المنطقة الزمنية",
+      "intro": "",
+      "crumbs": [],
+      "sections": []
+    }
   }
 }

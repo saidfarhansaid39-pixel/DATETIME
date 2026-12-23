@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
 import { Card, CardContent, CardTitle } from "@/components/ui/card";
@@ -32,13 +32,14 @@ export async function infoMetadata(locale: string, config: InfoPageConfig): Prom
       type: "website",
     },
     alternates: getAlternates(locale, config.path),
+    robots: getRobotsForLocalePath(locale, config.path),
   };
 }
 
-export function InfoPage({ config }: { config: InfoPageConfig }) {
+export function InfoPage({ config, homeLabel = "Home" }: { config: InfoPageConfig; homeLabel?: string }) {
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, ...config.crumbs]} />
+      <BreadcrumbJsonLd items={[{ label: homeLabel, href: "/" }, ...config.crumbs]} />
       <Breadcrumbs items={config.crumbs} className="mb-6" />
       <h1 className="text-3xl sm:text-4xl font-bold mb-4">{config.title}</h1>
       <p className="text-lg text-muted-foreground mb-10 max-w-2xl">{config.intro}</p>

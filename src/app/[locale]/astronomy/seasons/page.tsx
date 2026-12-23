@@ -1,7 +1,30 @@
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
+import { infoMetadata } from "@/components/shared/info-page";
+import { getLocalizedInfoConfig } from "@/lib/info-page-i18n";
 import Client from "./client-page";
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> { const { locale } = await params; return { title: "Seasons Calculator", description: "Find the current season and the dates of the next equinox or solstice for any year.", alternates: getAlternates(locale, "/astronomy/seasons") }; }
-export default async function Page({ params }: { params: Promise<{ locale: string }> }) { const { locale } = await params; const common = await getTranslations({ locale, namespace: "common" }); return (<><BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: common("nav.astronomy"), href: "/astronomy" }, { label: "Seasons" }]} /><Client /></>); }
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  return infoMetadata(locale, await getLocalizedInfoConfig(locale, "astronomySeasons", "/astronomy/seasons"));
+}
+
+export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  const common = await getTranslations({ locale, namespace: "common" });
+  const config = await getLocalizedInfoConfig(locale, "astronomySeasons", "/astronomy/seasons") as any;
+  return (
+    <>
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, ...config.crumbs, { label: config.title }]} />
+      <Client
+        crumbs={config.crumbs}
+        title={config.title}
+        intro={config.intro}
+        labels={config.labels}
+        eventNames={config.eventNames}
+        seasonNames={config.seasonNames}
+      />
+    </>
+  );
+}

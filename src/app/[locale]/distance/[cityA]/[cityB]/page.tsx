@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { getAlternates } from "@/lib/seo-helpers";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
@@ -44,6 +45,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function DistancePage({ params }: { params: Promise<{ locale: string; cityA: string; cityB: string }> }) {
   const { locale, cityA: cityASlug, cityB: cityBSlug } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
+  const commonT = await getTranslations({ locale, namespace: "common" });
 
   const cityA = getCityBySlug(cityASlug);
   const cityB = getCityBySlug(cityBSlug);
@@ -84,16 +87,16 @@ export default async function DistancePage({ params }: { params: Promise<{ local
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
       <JsonLd data={jsonLd as Record<string, unknown>} />
-      <Breadcrumbs items={[{ label: "Cities", href: "/cities" }, { label: "Distance" }, { label: `${cityA.name} to ${cityB.name}` }]} className="mb-6" />
+      <Breadcrumbs items={[{ label: commonT("nav.cities"), href: "/cities" }, { label: te("distance") }, { label: `${cityA.name} to ${cityB.name}` }]} className="mb-6" />
 
-      <h1 className="text-3xl sm:text-4xl font-bold mb-2">Distance Between {cityA.name} and {cityB.name}</h1>
+      <h1 className="text-3xl sm:text-4xl font-bold mb-2">{te("distanceBetween", { nameA: cityA.name, nameB: cityB.name })}</h1>
       <p className="text-muted-foreground mb-6">
         Calculate the straight line distance between {cityA.name}, {cityA.countryName} and {cityB.name}, {cityB.countryName}.
       </p>
 
       <Card className="mb-6">
         <CardContent className="p-4 sm:p-6 text-center">
-          <p className="text-sm text-muted-foreground mb-1">Straight Line Distance</p>
+          <p className="text-sm text-muted-foreground mb-1">{te("straightLineDistance")}</p>
           <p className="text-4xl sm:text-5xl font-bold text-primary mb-2">{distKm.toLocaleString()} km</p>
           <p className="text-lg text-muted-foreground mb-4">{distMi.toLocaleString()} miles</p>
           <div className="flex flex-wrap justify-center gap-3">
@@ -115,54 +118,54 @@ export default async function DistancePage({ params }: { params: Promise<{ local
       <div className="grid md:grid-cols-2 gap-6 mb-6">
         <Card>
           <CardContent className="p-4 sm:p-6 text-center bg-gradient-to-br from-primary/5 to-transparent">
-            <p className="text-xs text-muted-foreground mb-1">From</p>
+            <p className="text-xs text-muted-foreground mb-1">{te("from")}</p>
             <h2 className="text-xl font-bold mb-1">
               <Link href={`/time/city/${cityA.slug}`} className="hover:underline">{cityA.name}</Link>
             </h2>
             <p className="text-sm text-muted-foreground mb-3">{cityA.countryName}</p>
             <p className="text-xs text-muted-foreground">Coordinates: {cityA.lat.toFixed(2)}, {cityA.lng.toFixed(2)}</p>
-            <Link href={`/time/city/${cityA.slug}`} className="text-xs text-primary hover:underline mt-2 inline-block">Time in {cityA.name} →</Link>
+            <Link href={`/time/city/${cityA.slug}`} className="text-xs text-primary hover:underline mt-2 inline-block">{te("timeInCity", { name: cityA.name })}</Link>
           </CardContent>
         </Card>
         <Card>
           <CardContent className="p-4 sm:p-6 text-center bg-gradient-to-br from-primary/5 to-transparent">
-            <p className="text-xs text-muted-foreground mb-1">To</p>
+            <p className="text-xs text-muted-foreground mb-1">{te("to")}</p>
             <h2 className="text-xl font-bold mb-1">
               <Link href={`/time/city/${cityB.slug}`} className="hover:underline">{cityB.name}</Link>
             </h2>
             <p className="text-sm text-muted-foreground mb-3">{cityB.countryName}</p>
             <p className="text-xs text-muted-foreground">Coordinates: {cityB.lat.toFixed(2)}, {cityB.lng.toFixed(2)}</p>
-            <Link href={`/time/city/${cityB.slug}`} className="text-xs text-primary hover:underline mt-2 inline-block">Time in {cityB.name} →</Link>
+            <Link href={`/time/city/${cityB.slug}`} className="text-xs text-primary hover:underline mt-2 inline-block">{te("timeInCity", { name: cityB.name })}</Link>
           </CardContent>
         </Card>
       </div>
 
       <Card className="mb-6">
         <CardContent className="p-4 sm:p-6">
-          <h2 className="text-lg font-semibold mb-4">Distance Details</h2>
+          <h2 className="text-lg font-semibold mb-4">{te("distanceDetails")}</h2>
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
                 <tr className="border-b">
-                  <th className="text-left py-2 pr-4 font-medium">Category</th>
-                  <th className="text-left py-2 font-medium">Value</th>
+                  <th className="text-left py-2 pr-4 font-medium">{te("category")}</th>
+                  <th className="text-left py-2 font-medium">{te("value")}</th>
                 </tr>
               </thead>
               <tbody className="divide-y">
                 <tr>
-                  <td className="py-2 pr-4 text-muted-foreground">Kilometers</td>
+                  <td className="py-2 pr-4 text-muted-foreground">{te("kilometers")}</td>
                   <td className="py-2 font-semibold">{distKm.toLocaleString()} km</td>
                 </tr>
                 <tr>
-                  <td className="py-2 pr-4 text-muted-foreground">Miles</td>
+                  <td className="py-2 pr-4 text-muted-foreground">{te("milesLabel")}</td>
                   <td className="py-2 font-semibold">{distMi.toLocaleString()} mi</td>
                 </tr>
                 <tr>
-                  <td className="py-2 pr-4 text-muted-foreground">Estimated Flight Time</td>
+                  <td className="py-2 pr-4 text-muted-foreground">{te("estimatedFlightTime")}</td>
                   <td className="py-2">{formatDuration(flightHours)} at ~900 km/h</td>
                 </tr>
                 <tr>
-                  <td className="py-2 pr-4 text-muted-foreground">Estimated Driving Time</td>
+                  <td className="py-2 pr-4 text-muted-foreground">{te("estimatedDrivingTime")}</td>
                   <td className="py-2">{formatDuration(driveHours)} at ~80 km/h average</td>
                 </tr>
                 <tr>

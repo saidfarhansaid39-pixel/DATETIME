@@ -45,22 +45,17 @@ export async function generateMetadata({
   params: Promise<{ locale: string; slug: string }>;
 }): Promise<Metadata> {
   const { locale, slug } = await params;
+  const hp = await getTranslations({ locale, namespace: "holidays.holidayPage" });
   const def = getHolidayDefinitionBySlug(slug);
-  if (!def) return { title: "Holiday Not Found" };
+  if (!def) return { title: hp("notFound") };
 
   const countryCodeList = Array.from(
     new Set(getAllDefinitions().filter((d) => d.slug === slug).map((d) => d.countryCode))
   );
-  const countryNames = countryCodeList
-    .map((code) => {
-      const c = countries.find((co) => co.code === code);
-      return c?.name ?? code;
-    })
-    .join(", ");
 
   return {
-    title: `${def.name} — Dates, Traditions & Countries`,
-    description: `${def.description} Celebrated in ${countryNames}. ${def.localName !== def.name ? `Also known as "${def.localName}".` : ""}`,
+    title: hp("title", { name: def.name }),
+    description: hp("description", { name: def.name, count: countryCodeList.length }),
     alternates: getAlternates(locale, `/holiday/${slug}`),
   };
 }
@@ -68,10 +63,11 @@ export async function generateMetadata({
 export default async function HolidayDetailPage({
   params,
 }: {
-  params: Promise<{ slug: string }>;
+  params: Promise<{ locale: string; slug: string }>;
 }) {
-  const { slug } = await params;
+  const { locale, slug } = await params;
   const commonT = await getTranslations("common");
+  const hp = await getTranslations({ locale, namespace: "holidays.holidayPage" });
 
   const def = getHolidayDefinitionBySlug(slug);
   if (!def) notFound();
@@ -124,15 +120,15 @@ export default async function HolidayDetailPage({
             {def.type}
           </Badge>
         </div>
-        {def.localName !== def.name && (
-          <p className="text-lg text-muted-foreground mb-2">{def.localName}</p>
+        {def.localName && def.localName !== def.name && (
+          <p className="text-lg text-muted-foreground mb-2">{hp("alsoKnownAs", { name: def.localName })}</p>
         )}
-        <p className="text-base text-muted-foreground">{def.description}</p>
+        <p className="text-base text-muted-foreground">{def.description || hp("noDescription")}</p>
       </div>
 
       <Card className="mb-8">
         <CardHeader>
-          <CardTitle>Celebrated in</CardTitle>
+          <CardTitle>{hp("celebratedIn")}</CardTitle>
         </CardHeader>
         <CardContent>
           <div className="flex flex-wrap gap-2">
@@ -152,15 +148,15 @@ export default async function HolidayDetailPage({
 
       <Card>
         <CardHeader>
-          <CardTitle>Dates</CardTitle>
+          <CardTitle>{hp("dates")}</CardTitle>
         </CardHeader>
         <CardContent>
           <Table>
             <TableHeader>
               <TableRow>
-                <TableHead>Year</TableHead>
-                <TableHead>Date</TableHead>
-                <TableHead>Day of Week</TableHead>
+                <TableHead>{hp("year")}</TableHead>
+                <TableHead>{hp("date")}</TableHead>
+                <TableHead>{hp("dayOfWeek")}</TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
@@ -172,13 +168,13 @@ export default async function HolidayDetailPage({
                       {dateObj.getFullYear()}
                     </TableCell>
                     <TableCell>
-                      {dateObj.toLocaleDateString("en-US", {
+                      {dateObj.toLocaleDateString(locale, {
                         month: "long",
                         day: "numeric",
                       })}
                     </TableCell>
                     <TableCell>
-                      {dateObj.toLocaleDateString("en-US", { weekday: "long" })}
+                      {dateObj.toLocaleDateString(locale, { weekday: "long" })}
                     </TableCell>
                   </TableRow>
                 );

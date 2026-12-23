@@ -32,6 +32,7 @@ export default function TimezonesSlugClient() {
   const locale = useLocale();
   const slug = params.slug as string;
   const t = useTranslations("timezones");
+  const te = useTranslations("toolExtras");
   const commonT = useTranslations("common");
   const [currentTime, setCurrentTime] = useState("");
   const [liveTzInfo, setLiveTzInfo] = useState<{ abbreviation: string; dst: boolean; utcOffset: string; rawOffset: number; datetime: string } | null>(null);
@@ -158,15 +159,15 @@ export default function TimezonesSlugClient() {
           {liveTzInfo && (
             <Card className="mb-8">
               <CardContent className="p-4 sm:p-6">
-                <h2 className="text-lg font-semibold mb-2">Live Timezone Data</h2>
+                <h2 className="text-lg font-semibold mb-2">{te("liveTimezoneData")}</h2>
                 <div className="space-y-1 text-sm text-muted-foreground">
-                  <p><span className="font-medium">Abbreviation:</span> {liveTzInfo.abbreviation}</p>
-                  <p><span className="font-medium">DST Active:</span> {liveTzInfo.dst ? "Yes" : "No"}</p>
-                  <p><span className="font-medium">UTC Offset:</span> {liveTzInfo.utcOffset}</p>
-                  <p><span className="font-medium">Standard Offset:</span> UTC{liveTzInfo.rawOffset >= 0 ? "+" : ""}{(liveTzInfo.rawOffset / 3600).toFixed(1)}h</p>
+                  <p><span className="font-medium">{t("abbreviation")}:</span> {liveTzInfo.abbreviation}</p>
+                  <p><span className="font-medium">{te("dstActive")}:</span> {liveTzInfo.dst ? t("yes") : t("no")}</p>
+                  <p><span className="font-medium">{t("utcOffset")}:</span> {liveTzInfo.utcOffset}</p>
+                  <p><span className="font-medium">{te("standardOffset")}:</span> UTC{liveTzInfo.rawOffset >= 0 ? "+" : ""}{(liveTzInfo.rawOffset / 3600).toFixed(1)}h</p>
                   <p><span className="font-medium">{t("serverTime")}:</span> {new Date(liveTzInfo.datetime).toLocaleString(locale, { timeZone: timezone.name })}</p>
                 </div>
-                <p className="text-xs text-muted-foreground mt-2">Live from IANA timezone data (Intl)</p>
+                <p className="text-xs text-muted-foreground mt-2">{te("liveFromIana")}</p>
               </CardContent>
             </Card>
           )}

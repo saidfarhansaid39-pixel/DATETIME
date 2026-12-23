@@ -1,4 +1,3 @@
-import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import type { Metadata } from "next";
 import { getAlternates } from "@/lib/seo-helpers";
@@ -29,17 +28,17 @@ export default function DatePage() {
   const commonT = useTranslations("common");
   const cat = commonT("nav.date");
   const tools: ToolCardData[] = [
-    { id: "duration-calculator", title: t("durationCalculator"), description: t("durationCalculatorDesc"), icon: "📅", href: "/date/duration-calculator", category: cat },
+    { id: "duration-calculator", title: t("durationCalculator"), description: t("durationCalculatorDesc"), icon: "📏", href: "/date/duration-calculator", category: cat },
     { id: "age-calculator", title: t("ageCalculator"), description: t("ageCalculatorDesc"), icon: "🎂", href: "/date/age-calculator", category: cat },
     { id: "business-days", title: t("businessDays"), description: t("businessDaysDesc"), icon: "💼", href: "/date/business-days", category: cat },
-    { id: "date-calculator", title: "Date Calculator", description: "Add or subtract days, weeks, months, or years.", icon: "📆", href: "/date/date-calculator", category: cat },
-    { id: "weekday-calculator", title: "Weekday Calculator", description: "Find the weekday of any date.", icon: "🗓️", href: "/date/weekday-calculator", category: cat },
-    { id: "week-number", title: "Week Number", description: "Find the ISO week number of any date.", icon: "🔢", href: "/date/week-number", category: cat },
-    { id: "time-duration", title: "Time Duration", description: "Calculate the time between two moments.", icon: "⏱️", href: "/date/time-duration", category: cat },
-    { id: "time-calculator", title: "Time Calculator", description: "Add or subtract hours, minutes, and seconds.", icon: "🕒", href: "/date/time-calculator", category: cat },
-    { id: "doomsday", title: "Doomsday Calculator", description: "Find any date's weekday with the Doomsday rule.", icon: "📆", href: "/date/doomsday", category: cat },
-    { id: "date-pattern", title: "Date Pattern Calculator", description: "See a date in many common formats.", icon: "🗓️", href: "/date/date-pattern", category: cat },
-    { id: "age-seconds", title: "Age in Seconds", description: "Your age in days, hours, minutes and seconds.", icon: "⏳", href: "/date/age-seconds", category: cat },
+    { id: "date-calculator", title: t("dateCalculator"), description: t("dateCalculatorDesc"), icon: "📅", href: "/date/date-calculator", category: cat },
+    { id: "weekday-calculator", title: t("weekdayCalculator"), description: t("weekdayCalculatorDesc"), icon: "🗓️", href: "/date/weekday-calculator", category: cat },
+    { id: "week-number", title: t("weekNumber"), description: t("weekNumberDesc"), icon: "#️⃣", href: "/date/week-number", category: cat },
+    { id: "time-duration", title: t("timeDuration"), description: t("timeDurationDesc"), icon: "⏱️", href: "/date/time-duration", category: cat },
+    { id: "time-calculator", title: t("timeCalculator"), description: t("timeCalculatorDesc"), icon: "🕐", href: "/date/time-calculator", category: cat },
+    { id: "doomsday", title: t("doomsday"), description: t("doomsdayDesc"), icon: "🧮", href: "/date/doomsday", category: cat },
+    { id: "date-pattern", title: t("datePattern"), description: t("datePatternDesc"), icon: "🔢", href: "/date/date-pattern", category: cat },
+    { id: "age-seconds", title: t("ageSeconds"), description: t("ageSecondsDesc"), icon: "⏳", href: "/date/age-seconds", category: cat },
   ];
 
   return (

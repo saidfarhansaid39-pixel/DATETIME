@@ -1,6 +1,6 @@
-import { Link } from "@/i18n/navigation";
+﻿import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
@@ -11,21 +11,22 @@ import { countries } from "@/lib/data";
 
 export const revalidate = 3600;
 
-
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "holidays" });
   return {
     title: t("today"),
-    description: "See public holidays being observed today around the world.",
+    description: t("todayDesc"),
     keywords: ["holidays today", "today's holidays", "what holiday is today", "holidays on this date", "observances today"],
     alternates: getAlternates(locale, "/holidays/today"),
+    robots: getRobotsForLocalePath(locale, "/holidays/today"),
   };
 }
 
 export default async function HolidaysTodayPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "holidays" });
+  const common = await getTranslations({ locale, namespace: "common" });
   const now = new Date();
   const todayHolidays = await getTodayHolidaysWorldwide(now);
   const todayLabel = new Intl.DateTimeFormat(locale, { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(now);
@@ -45,13 +46,13 @@ export default async function HolidaysTodayPage({ params }: { params: Promise<{ 
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: "/holidays" }, { label: t("today") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: "/holidays" }, { label: t("today") }]} />
       <Breadcrumbs items={[{ label: t("title"), href: "/holidays" }, { label: t("today") }]} className="mb-6" />
-      <h1 className="text-3xl sm:text-4xl font-bold mb-2">{t("today")} — {todayLabel}</h1>
+      <h1 className="text-3xl sm:text-4xl font-bold mb-2">{t("today")} â€” {todayLabel}</h1>
       <p className="text-lg text-muted-foreground mb-8">
         {items.length > 0
-          ? `${items.length} holiday${items.length > 1 ? "s" : ""} observed today across tracked countries.`
-          : "No major public holidays found for today in tracked countries."}
+          ? `${items.length} ${t("observedToday")}`
+          : t("noHolidaysToday")}
       </p>
 
       {items.length > 0 ? (
@@ -64,14 +65,14 @@ export default async function HolidaysTodayPage({ params }: { params: Promise<{ 
                 <div className="flex flex-wrap gap-1.5 mb-3">
                   <Badge variant="secondary" className="text-xs">{h.type}</Badge>
                 </div>
-                <p className="text-xs text-muted-foreground mb-2">Observed in {h.countries.length} countr{h.countries.length === 1 ? "y" : "ies"}</p>
+                <p className="text-xs text-muted-foreground mb-2">{h.countries.length} {h.countries.length === 1 ? "country" : "countries"}</p>
                 <div className="flex flex-wrap gap-1.5">
                   {h.countries.slice(0, 8).map((cc) => (
                     <Link key={cc} href={`/holidays/${cc.toLowerCase()}`} className="text-xs underline underline-offset-2 hover:text-primary">
                       {countryName.get(cc.toUpperCase()) || cc}
                     </Link>
                   ))}
-                  {h.countries.length > 8 && <span className="text-xs text-muted-foreground">+{h.countries.length - 8} more</span>}
+                  {h.countries.length > 8 && <span className="text-xs text-muted-foreground">+{h.countries.length - 8}</span>}
                 </div>
               </CardContent>
             </Card>
@@ -79,10 +80,11 @@ export default async function HolidaysTodayPage({ params }: { params: Promise<{ 
         </div>
       ) : (
         <Card className="p-8 text-center">
-          <p className="text-muted-foreground">No major public holidays found for today.</p>
-          <Link href="/holidays" className="text-primary underline underline-offset-4 font-medium mt-2 inline-block">Browse all holidays →</Link>
+          <p className="text-muted-foreground">{t("noHolidaysToday")}</p>
+          <Link href="/holidays" className="text-primary underline underline-offset-4 font-medium mt-2 inline-block">{t("browseAll")}</Link>
         </Card>
       )}
     </div>
   );
 }
+

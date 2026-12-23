@@ -1,22 +1,22 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { getAlternates } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/components/shared/json-ld";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
-import MatrixNavigation from "@/components/mesh/MatrixNavigation";
+import { ToolContent } from "@/components/seo/tool-content";
 import CalendarEventsClient from "./client-page";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "calendar" });
+  const x = await getTranslations({ locale, namespace: "toolExtras" });
   return {
     title: `${t("events")}`,
-    description: "Important dates and events worldwide. Browse holidays, observances, and special occasions.",
-    keywords: ["calendar events", "important dates", "world events", "special occasions", "observances"],
+    description: x("eventsDesc"),
+    keywords: ["world events", "important dates", "international holidays", "observances", "calendar events"],
     openGraph: {
       title: `${t("events")}`,
-      description: "Important dates and events worldwide.",
-      type: "website",
+      description: x("eventsDesc"),
     },
     alternates: getAlternates(locale, "/calendar/events"),
   };
@@ -25,29 +25,27 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function EventsPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "calendar" });
+  const common = await getTranslations({ locale, namespace: "common" });
+  const x = await getTranslations({ locale, namespace: "toolExtras" });
 
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "Calendar Events",
+    name: t("events"),
+    description: x("eventsDesc"),
     url: `https://datetimefrom.com/${locale}/calendar/events`,
-    applicationCategory: "UtilityApplication",
-    operatingSystem: "All",
+    applicationCategory: "ReferenceApplication",
+    operatingSystem: "Web",
+    inLanguage: locale,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
   };
 
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: `/${locale}/calendar` }, { label: t("events") }]} />
-      <JsonLd data={webAppSchema as Record<string, unknown>} />
-      <h1 className="sr-only">{t("events")}</h1>
+      <JsonLd data={webAppSchema} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: common("nav.calendar"), href: "/calendar" }, { label: t("events") }]} />
       <CalendarEventsClient />
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
-        <MatrixNavigation
-          locale={locale}
-          tool="calendar-events"
-          currentPath={`/${locale}/calendar/events`}
-        />
-      </div>
+      <ToolContent locale={locale} ns="calendar" toolKey="events" />
     </>
   );
 }

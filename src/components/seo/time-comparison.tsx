@@ -14,9 +14,14 @@ interface Props {
   cityName: string;
   cityTimezone: string;
   citySlug: string;
+  title?: string;
+  diffFromLabel?: string;
+  sameTimeLabel?: string;
+  aheadLabel?: string;
+  behindLabel?: string;
 }
 
-export function TimeComparison({ cityName, cityTimezone: tzName, citySlug }: Props) {
+export function TimeComparison({ cityName, cityTimezone: tzName, citySlug, title = "Compare Time", diffFromLabel = "Time difference from {city}", sameTimeLabel = "Same time", aheadLabel = "Ahead", behindLabel = "Behind" }: Props) {
   const localTz = timezones.find((tz) => tz.name === tzName);
   if (!localTz) return null;
 
@@ -26,12 +31,12 @@ export function TimeComparison({ cityName, cityTimezone: tzName, citySlug }: Pro
     const diffHours = diffMinutes / 60;
     let label: string;
     if (diffHours === 0) {
-      label = "Same time";
+      label = sameTimeLabel;
     } else {
       const abs = Math.abs(diffHours);
       const hr = Math.floor(abs);
       const min = Math.round((abs - hr) * 60);
-      const prefix = diffHours > 0 ? "Ahead" : "Behind";
+      const prefix = diffHours > 0 ? aheadLabel : behindLabel;
       label = min > 0 ? `${prefix}: ${hr}h ${min}m` : `${prefix}: ${hr}h`;
     }
     return { ...mc, label, tzAbbr: tz?.abbreviation || "" };
@@ -40,9 +45,9 @@ export function TimeComparison({ cityName, cityTimezone: tzName, citySlug }: Pro
   return (
     <Card>
       <CardContent className="p-5">
-        <h3 className="font-semibold mb-3">Compare Time</h3>
+        <h3 className="font-semibold mb-3">{title}</h3>
         <p className="text-xs text-muted-foreground mb-3">
-          Time difference from {cityName}
+          {diffFromLabel.replace("{city}", cityName)}
         </p>
         <div className="space-y-2">
           {comparisons.map((mc) => (
@@ -57,7 +62,7 @@ export function TimeComparison({ cityName, cityTimezone: tzName, citySlug }: Pro
                   <span className="text-xs text-muted-foreground">({mc.tzAbbr})</span>
                 )}
               </div>
-              <span className={`text-xs font-medium ${mc.label === "Same time" ? "text-muted-foreground" : ""}`}>
+              <span className={`text-xs font-medium ${mc.label === sameTimeLabel ? "text-muted-foreground" : ""}`}>
                 {mc.label}
               </span>
             </Link>

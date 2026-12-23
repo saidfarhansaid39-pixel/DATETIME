@@ -6,11 +6,13 @@ import TimerClient from "./client-page";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  return { title: "Online Timer", description: "Set an online countdown timer with alarm. Hours, minutes, and seconds.", alternates: getAlternates(locale, "/timers/timer") };
+  const t = await getTranslations({ locale, namespace: "toolExtras" });
+  return { title: t("timerTitle"), description: t("timerDesc"), alternates: getAlternates(locale, "/timers/timer") };
 }
 
 export default async function TimerPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const common = await getTranslations({ locale, namespace: "common" });
-  return (<><BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: "Timers", href: "/timers" }, { label: "Timer" }]} /><TimerClient /></>);
+  const t = await getTranslations({ locale, namespace: "toolExtras" });
+  return (<><BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: common("nav.timers"), href: "/timers" }, { label: t("timerTitle") }]} /><TimerClient /></>);
 }

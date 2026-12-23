@@ -9,6 +9,12 @@ export async function GET(req: NextRequest) {
   if (!country) return NextResponse.json({ error: "Missing country param" }, { status: 400 });
 
   const year = yearStr ? parseInt(yearStr, 10) : new Date().getFullYear();
+  if (!Number.isInteger(year) || year < 1900 || year > 2200) {
+    return NextResponse.json({ error: "Invalid year param" }, { status: 400 });
+  }
+  if (!/^[A-Za-z]{2}$/.test(country)) {
+    return NextResponse.json({ error: "Invalid country param" }, { status: 400 });
+  }
   const data = await getHolidaysForCountry(country.toUpperCase(), year);
   return NextResponse.json({ country, year, holidays: data });
 }

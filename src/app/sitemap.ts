@@ -1,8 +1,9 @@
-import type { MetadataRoute } from "next";
+﻿import type { MetadataRoute } from "next";
 import { countries, cities, languages, timezones, getCountrySlug, getTimezoneSlug } from "@/lib/data";
 import { getStaticCitySlugs } from "@/lib/cities-server";
 import { getAllHolidaySlugs } from "@/lib/holiday-engine";
-import { locales } from "@/i18n/request";
+import { locales } from "@/i18n/locale-registry";
+import { isIndexableLocalePath } from "@/i18n/pilot-policy";
 
 const BASE_URL = "https://datetimefrom.com";
 const STABLE_DATE = new Date();
@@ -10,6 +11,10 @@ const CHUNK_SIZE = 45000;
 
 function localeUrl(locale: string, path: string): string {
   return `${BASE_URL}/${locale}${path}`;
+}
+
+function shouldIncludeInSitemap(locale: string, path: string): boolean {
+  return isIndexableLocalePath(locale, path);
 }
 
 async function buildEntries(): Promise<MetadataRoute.Sitemap> {
@@ -61,6 +66,8 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
     { path: "/timers/themed", priority: 0.6 },
     { path: "/timers/new-year", priority: 0.7 },
     { path: "/widgets", priority: 0.6 },
+    { path: "/widgets/embed", priority: 0.6 },
+    { path: "/api-docs", priority: 0.7 },
     { path: "/countries", priority: 0.8 },
     { path: "/cities", priority: 0.8 },
     { path: "/timezones", priority: 0.8 },
@@ -100,6 +107,7 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
 
   for (const locale of locales) {
     for (const sp of staticPaths) {
+      if (!shouldIncludeInSitemap(locale, sp.path)) continue;
       entries.push({
         url: localeUrl(locale, sp.path),
         lastModified: STABLE_DATE,
@@ -109,8 +117,10 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
     }
 
     for (const slug of topCities) {
+      const p = `/time/city/${slug}`;
+      if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
-        url: localeUrl(locale, `/time/city/${slug}`),
+        url: localeUrl(locale, p),
         lastModified: STABLE_DATE,
         changeFrequency: "hourly" as const,
         priority: 0.7,
@@ -118,8 +128,10 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
     }
 
     for (const country of countries) {
+      const p = `/countries/${getCountrySlug(country)}`;
+      if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
-        url: localeUrl(locale, `/countries/${getCountrySlug(country)}`),
+        url: localeUrl(locale, p),
         lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.6,
@@ -127,8 +139,10 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
     }
 
     for (const country of countries) {
+      const p = `/holidays/${country.code.toLowerCase()}`;
+      if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
-        url: localeUrl(locale, `/holidays/${country.code.toLowerCase()}`),
+        url: localeUrl(locale, p),
         lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.5,
@@ -136,8 +150,10 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
     }
 
     for (const tz of timezones) {
+      const p = `/timezones/${getTimezoneSlug(tz)}`;
+      if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
-        url: localeUrl(locale, `/timezones/${getTimezoneSlug(tz)}`),
+        url: localeUrl(locale, p),
         lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.5,
@@ -145,15 +161,18 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
     }
 
     for (const lang of languages) {
+      const p = `/languages/${lang.code}`;
+      if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
-        url: localeUrl(locale, `/languages/${lang.code}`),
+        url: localeUrl(locale, p),
         lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.5,
       });
 
-      entries.push({
-        url: localeUrl(locale, `/keyboards/${lang.code}`),
+      const kp = `/keyboards/${lang.code}`;
+      if (shouldIncludeInSitemap(locale, kp)) entries.push({
+        url: localeUrl(locale, kp),
         lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.4,
@@ -161,8 +180,10 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
     }
 
     for (const year of [2025, 2026, 2027, 2028]) {
+      const p = `/calendar/${year}`;
+      if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
-        url: localeUrl(locale, `/calendar/${year}`),
+        url: localeUrl(locale, p),
         lastModified: STABLE_DATE,
         changeFrequency: "yearly" as const,
         priority: 0.5,
@@ -171,8 +192,10 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
 
     for (const country of countries) {
       for (const year of [2026, 2027, 2028, 2029, 2030]) {
+        const p = `/holidays/${country.code.toLowerCase()}/${year}`;
+        if (!shouldIncludeInSitemap(locale, p)) continue;
         entries.push({
-          url: localeUrl(locale, `/holidays/${country.code.toLowerCase()}/${year}`),
+          url: localeUrl(locale, p),
           lastModified: STABLE_DATE,
           changeFrequency: "yearly" as const,
           priority: 0.5,
@@ -201,16 +224,20 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
 
   for (const locale of locales) {
     for (const pair of cityPairs) {
+      const p = `/compare/cities/${pair.a}-vs-${pair.b}`;
+      if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
-        url: localeUrl(locale, `/compare/cities/${pair.a}-vs-${pair.b}`),
+        url: localeUrl(locale, p),
         lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.4,
       });
     }
     for (const [a, b] of countryPairs) {
+      const p = `/compare/countries/${a}-vs-${b}`;
+      if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
-        url: localeUrl(locale, `/compare/countries/${a}-vs-${b}`),
+        url: localeUrl(locale, p),
         lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.4,
@@ -221,8 +248,10 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
   const holidaySlugs = getAllHolidaySlugs();
   for (const locale of locales) {
     for (const slug of holidaySlugs) {
+      const p = `/holiday/${slug}`;
+      if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
-        url: localeUrl(locale, `/holiday/${slug}`),
+        url: localeUrl(locale, p),
         lastModified: STABLE_DATE,
         changeFrequency: "monthly" as const,
         priority: 0.5,
@@ -235,24 +264,30 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
   const sunMoonYears = [2025, 2026, 2027];
   for (const locale of locales) {
     for (const slug of topSeoCities) {
-      entries.push({ url: localeUrl(locale, `/weather/${slug}`), lastModified: STABLE_DATE, changeFrequency: "hourly" as const, priority: 0.6 });
-      entries.push({ url: localeUrl(locale, `/current-time-in/${slug}`), lastModified: STABLE_DATE, changeFrequency: "hourly" as const, priority: 0.6 });
-      entries.push({ url: localeUrl(locale, `/what-time-is-it-in/${slug}`), lastModified: STABLE_DATE, changeFrequency: "hourly" as const, priority: 0.5 });
+      const wp = `/weather/${slug}`;
+      if (shouldIncludeInSitemap(locale, wp)) entries.push({ url: localeUrl(locale, wp), lastModified: STABLE_DATE, changeFrequency: "hourly" as const, priority: 0.6 });
+      const cp = `/current-time-in/${slug}`;
+      if (shouldIncludeInSitemap(locale, cp)) entries.push({ url: localeUrl(locale, cp), lastModified: STABLE_DATE, changeFrequency: "hourly" as const, priority: 0.6 });
+      const qp = `/what-time-is-it-in/${slug}`;
+      if (shouldIncludeInSitemap(locale, qp)) entries.push({ url: localeUrl(locale, qp), lastModified: STABLE_DATE, changeFrequency: "hourly" as const, priority: 0.5 });
     }
     for (const slug of sunMoonCities) {
       for (const year of sunMoonYears) {
-        entries.push({ url: localeUrl(locale, `/sun/${slug}/${year}`), lastModified: STABLE_DATE, changeFrequency: "yearly" as const, priority: 0.4 });
-        entries.push({ url: localeUrl(locale, `/moon/${slug}/${year}`), lastModified: STABLE_DATE, changeFrequency: "yearly" as const, priority: 0.4 });
+        const sp = `/sun/${slug}/${year}`;
+        if (shouldIncludeInSitemap(locale, sp)) entries.push({ url: localeUrl(locale, sp), lastModified: STABLE_DATE, changeFrequency: "yearly" as const, priority: 0.4 });
+        const mp = `/moon/${slug}/${year}`;
+        if (shouldIncludeInSitemap(locale, mp)) entries.push({ url: localeUrl(locale, mp), lastModified: STABLE_DATE, changeFrequency: "yearly" as const, priority: 0.4 });
       }
     }
     for (const country of countries) {
       const slug = getCountrySlug(country);
-      entries.push({ url: localeUrl(locale, `/climate/${slug}`), lastModified: STABLE_DATE, changeFrequency: "monthly" as const, priority: 0.4 });
-      entries.push({ url: localeUrl(locale, `/geography/${slug}`), lastModified: STABLE_DATE, changeFrequency: "monthly" as const, priority: 0.4 });
-      entries.push({ url: localeUrl(locale, `/economy/${slug}`), lastModified: STABLE_DATE, changeFrequency: "monthly" as const, priority: 0.4 });
+      for (const p of [`/climate/${slug}`, `/geography/${slug}`, `/economy/${slug}`]) {
+        if (shouldIncludeInSitemap(locale, p)) entries.push({ url: localeUrl(locale, p), lastModified: STABLE_DATE, changeFrequency: "monthly" as const, priority: 0.4 });
+      }
     }
     for (const pair of cityPairs) {
-      entries.push({ url: localeUrl(locale, `/distance/${pair.a}/${pair.b}`), lastModified: STABLE_DATE, changeFrequency: "monthly" as const, priority: 0.4 });
+      const p = `/distance/${pair.a}/${pair.b}`;
+      if (shouldIncludeInSitemap(locale, p)) entries.push({ url: localeUrl(locale, p), lastModified: STABLE_DATE, changeFrequency: "monthly" as const, priority: 0.4 });
     }
   }
 
@@ -262,6 +297,7 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
 let cachedEntries: Promise<MetadataRoute.Sitemap> | null = null;
 
 function getEntries(): Promise<MetadataRoute.Sitemap> {
+  if (process.env.NODE_ENV === 'development') return buildEntries();
   if (!cachedEntries) cachedEntries = buildEntries();
   return cachedEntries;
 }
@@ -280,3 +316,5 @@ export default async function sitemap(props: {
   const entries = await getEntries();
   return entries.slice(id * CHUNK_SIZE, (id + 1) * CHUNK_SIZE);
 }
+
+

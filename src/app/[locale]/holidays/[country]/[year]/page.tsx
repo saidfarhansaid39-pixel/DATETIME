@@ -47,9 +47,11 @@ export async function generateMetadata({
   const holidays = country
     ? getHolidaysForCountry(country.code, parseInt(year))
     : [];
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
+  const cname = country?.name ?? countryCode;
   return {
-    title: `Public Holidays in ${country?.name ?? countryCode} ${year}`,
-    description: `${holidays.length} public holidays and observances in ${country?.name ?? countryCode} for ${year}.`,
+    title: te("publicHolidaysInYear", { name: cname, year: String(year) }),
+    description: te("publicHolidaysInYearDesc", { count: String(holidays.length), name: cname, year: String(year) }),
     alternates: getAlternates(locale, `/holidays/${countryCode}/${year}`),
   };
 }

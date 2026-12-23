@@ -40,11 +40,15 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ city
   }
 
   const cityName = escapeHtml(city.name);
+  const humidityLabel = escapeHtml(req.nextUrl.searchParams.get("humidityLabel") || "Humidity");
+  const windLabel = escapeHtml(req.nextUrl.searchParams.get("windLabel") || "Wind");
+  const unavailableLabel = escapeHtml(req.nextUrl.searchParams.get("unavailableLabel") || "Weather data unavailable");
+  const lang = escapeHtml((req.nextUrl.searchParams.get("lang") || "en").slice(0, 8));
 
-  const weather = await getWeatherForCity(slug, city.name);
+  const weather = await getWeatherForCity(slug, `${city.name},${city.countryCode}`);
   if (!weather) {
     const html = `<!DOCTYPE html>
-<html lang="en">
+<html lang="${lang}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -62,7 +66,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
 <body>
 <div class="card">
 <div class="city">${cityName}</div>
-<div class="unavailable">Weather data unavailable</div>
+<div class="unavailable">${unavailableLabel}</div>
 <div class="footer"><a href="https://timeanddate.org" target="_blank" rel="noopener">Powered by datetimefrom.com</a></div>
 </div>
 </body>
@@ -76,7 +80,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
   }
 
   const html = `<!DOCTYPE html>
-<html lang="en">
+<html lang="${lang}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -103,8 +107,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
 <div class="temp">${weather.tempC}&deg;C</div>
 <div class="condition">${escapeHtml(weather.condition)}</div>
 <div class="details">
-<div>Humidity<span>${weather.humidity}%</span></div>
-<div>Wind<span>${weather.windKph} km/h</span></div>
+<div>${humidityLabel}<span>${weather.humidity}%</span></div>
+<div>${windLabel}<span>${weather.windKph} km/h</span></div>
 </div>
 <div class="footer"><a href="https://timeanddate.org" target="_blank" rel="noopener">Powered by datetimefrom.com</a></div>
 </div>

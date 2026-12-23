@@ -23,11 +23,14 @@ export async function ToolContent({ locale, ns, toolKey }: ToolContentProps) {
   let features: string[];
   try {
     aboutText = t(aboutKey);
-    howToSteps = t.raw(howToKey) as string[];
-    features = t.raw(featuresKey) as string[];
+    const rawHow = t.raw(howToKey);
+    const rawFeatures = t.raw(featuresKey);
+    howToSteps = Array.isArray(rawHow) ? rawHow.filter((v): v is string => typeof v === "string") : [];
+    features = Array.isArray(rawFeatures) ? rawFeatures.filter((v): v is string => typeof v === "string") : [];
   } catch {
     return null;
   }
+  if (!aboutText || typeof aboutText !== "string") return null;
 
   const faqItems: { question: string; answer: string }[] = [];
   for (let i = 1; i <= 4; i++) {
@@ -51,7 +54,7 @@ export async function ToolContent({ locale, ns, toolKey }: ToolContentProps) {
     })),
   } : null;
 
-  const howToSchema = howToSteps.length > 0 ? {
+  const howToSchema = Array.isArray(howToSteps) && howToSteps.length > 0 ? {
     "@context": "https://schema.org",
     "@type": "HowTo",
     name: commonT("toolContent.headingHowTo"),
@@ -82,7 +85,7 @@ export async function ToolContent({ locale, ns, toolKey }: ToolContentProps) {
         <div>
           <h2 className="text-2xl font-bold mb-3">{commonT("toolContent.headingHowTo")}</h2>
           <ol className="list-decimal list-inside space-y-2 text-muted-foreground">
-            {howToSteps.map((step, i) => (
+            {(Array.isArray(howToSteps) ? howToSteps : []).map((step, i) => (
               <li key={i} className="leading-relaxed">{step}</li>
             ))}
           </ol>
@@ -90,7 +93,7 @@ export async function ToolContent({ locale, ns, toolKey }: ToolContentProps) {
         <div>
           <h2 className="text-2xl font-bold mb-3">{commonT("toolContent.headingFeatures")}</h2>
           <ul className="list-disc list-inside space-y-2 text-muted-foreground">
-            {features.map((feat, i) => (
+            {(Array.isArray(features) ? features : []).map((feat, i) => (
               <li key={i} className="leading-relaxed">{feat}</li>
             ))}
           </ul>

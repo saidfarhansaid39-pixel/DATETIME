@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { Button } from "@/components/ui/button";
+import { useTranslations } from "next-intl";
 import { Delete, Space, ArrowUp, Eraser } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -24,6 +25,7 @@ export function VirtualKeyboard({
   onShift,
   isShiftPressed,
 }: VirtualKeyboardProps) {
+  const te = useTranslations("toolExtras");
   // Get all unique row numbers present in the keyMap
   const rowNumbers = Array.from(new Set(
     Object.keys(keyMap)
@@ -72,7 +74,7 @@ export function VirtualKeyboard({
           onClick={onShift}
         >
           <ArrowUp className={cn("h-4 w-4", isShiftPressed && "fill-current")} />
-          <span className="ml-2">Shift</span>
+          <span className="ml-2">{te("shift")}</span>
         </Button>
 
         <Button variant="outline" size="sm" className="h-10 px-4" onClick={onBackspace}>

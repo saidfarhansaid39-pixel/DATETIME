@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
+import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -26,6 +27,7 @@ export const revalidate = 86400;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
   const { locale, slug } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   if (!slug) return {};
   const city = getCityBySlug(slug);
   if (!city) return {};
@@ -38,6 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     keywords: [`time in ${city.name}`, `${city.name} current time`, `${city.name} timezone`, `${city.name} ${countryName} time`, `${cityTimezone?.abbreviation || city.timezone} time`],
     openGraph: { title: `Time in ${city.name}, ${countryName}`, description: desc },
     alternates: getAlternates(locale, `/time/city/${slug}`),
+    robots: getRobotsForLocalePath(locale, `/time/city/${slug}`),
   };
 }
 
@@ -51,16 +54,33 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
   }
   if (!city) notFound();
 
+  const commonT = await getTranslations("common");
+  const countryT = await getTranslations("countries");
+  const tzT = await getTranslations("timezones");
+  const extrasT = await getTranslations("toolExtras");
+  const te = extrasT;
+  const astroT = await getTranslations("astronomy");
+  const weatherT = await getTranslations("weather");
+  const holidayT = await getTranslations("holidays");
+
   const country = countries.find((c) => c.code === city.countryCode);
   const cityHolidays = getHolidaysByCountry(city.countryCode).slice(0, 6);
   const astronomy = getAstronomyData(city.lat, city.lng);
   const cityTimezone = timezones.find((tz) => tz.name === city.timezone);
 
-  const sameTzCities = cityTimezone ? await prisma.city.findMany({
-    where: { timezone: cityTimezone.name, NOT: { id: city.slug } },
-    orderBy: { population: "desc" },
-    take: 6,
-  }) : [];
+  let sameTzCities: Array<{ id: string; name: string; countryCode: string; population: number }> = [];
+  if (cityTimezone) {
+    try {
+      sameTzCities = await prisma.city.findMany({
+        where: { timezone: cityTimezone.name, NOT: { id: city.slug } },
+        orderBy: { population: "desc" },
+        take: 6,
+        select: { id: true, name: true, countryCode: true, population: true },
+      });
+    } catch {
+      sameTzCities = [];
+    }
+  }
 
   let weather: Awaited<ReturnType<typeof getWeatherForCity>> | null = null;
   let exchangeRate: Awaited<ReturnType<typeof getExchangeRate>> | null = null;
@@ -74,7 +94,7 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
       {
         "@type": "Place",
         name: city.name,
-        description: `Current local time in ${city.name}, ${city.countryName}. Timezone: ${city.timezone}.`,
+        description: te("currentLocalTimeIn", { name: `${city.name}, ${city.countryName}` }) + `. ${te("timezone")}: ${city.timezone}.`,
         address: { "@type": "PostalAddress", addressLocality: city.name, addressCountry: city.countryName },
         geo: { "@type": "GeoCoordinates", latitude: city.lat, longitude: city.lng },
         containedInPlace: { "@type": "Country", name: city.countryName },
@@ -100,8 +120,8 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
       <JsonLd data={cityPlaceSchema as Record<string, unknown>} />
       <Breadcrumbs
         items={[
-          { label: "Time", href: "/time" },
-          { label: "World Clock", href: "/time/world-clock" },
+          { label: commonT("nav.time"), href: "/time" },
+          { label: commonT("time.worldClock"), href: "/time/world-clock" },
           { label: city.name },
         ]}
         className="mb-6"
@@ -110,42 +130,42 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
       <div className="grid lg:grid-cols-[1fr,300px] gap-8">
         <div>
           <div className="flex items-center gap-3 mb-6">
-            <h1 className="text-3xl sm:text-4xl font-bold">Time in {city.name}</h1>
+            <h1 className="text-3xl sm:text-4xl font-bold">{te("timeIn", { name: city.name })}</h1>
             <Badge>{city.countryName}</Badge>
           </div>
 
           <Card className="mb-6">
             <CardContent className="p-4 sm:p-8 text-center bg-gradient-to-br from-primary/5 to-transparent">
-              <p className="text-sm text-muted-foreground mb-1">Current Local Time in {city.name}</p>
+              <p className="text-sm text-muted-foreground mb-1">{te("currentLocalTimeIn", { name: city.name })}</p>
               <LiveClock timezone={city.timezone} />
               <p className="text-xs text-muted-foreground mt-2">{city.timezone}</p>
             </CardContent>
           </Card>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Country</p><Link href={`/countries/${country ? getCountrySlug(country) : city.countryName.toLowerCase().replace(/\s+/g, "-")}`} className="font-semibold hover:text-primary">{city.countryName}</Link></CardContent></Card>
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Timezone</p><Link href={`/timezones/${getTimezoneSlug(cityTimezone || { name: city.timezone })}`} className="font-semibold hover:text-primary">{city.timezone.split("/").pop()?.replace("_", " ")}</Link>{cityTimezone && <p className="text-xs text-muted-foreground mt-1">{cityTimezone.hasDST ? `DST: Yes (${cityTimezone.dstAbbreviation || ""} ${cityTimezone.dstOffset || ""})` : "DST: No"}</p>}</CardContent></Card>
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">UTC Offset</p><p className="font-semibold">{cityTimezone?.offset || "—"}</p></CardContent></Card>
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Population</p><p className="font-semibold">{city.population.toLocaleString()} <span className="text-xs text-muted-foreground font-normal">— {getPopulationTier(city.population).label}</span></p></CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{extrasT("country")}</p><Link href={`/countries/${country ? getCountrySlug(country) : city.countryName.toLowerCase().replace(/\s+/g, "-")}`} className="font-semibold hover:text-primary">{city.countryName}</Link></CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{extrasT("timezone")}</p><Link href={`/timezones/${getTimezoneSlug(cityTimezone || { name: city.timezone })}`} className="font-semibold hover:text-primary">{city.timezone.split("/").pop()?.replace("_", " ")}</Link>{cityTimezone && <p className="text-xs text-muted-foreground mt-1">{cityTimezone.hasDST ? `DST: ${tzT("yes")} (${cityTimezone.dstAbbreviation || ""} ${cityTimezone.dstOffset || ""})` : `DST: ${tzT("no")}`}</p>}</CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{tzT("utcOffset")}</p><p className="font-semibold">{cityTimezone?.offset || "—"}</p></CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{te("population")}</p><p className="font-semibold">{city.population.toLocaleString()} <span className="text-xs text-muted-foreground font-normal">— {getPopulationTier(city.population).label}</span></p></CardContent></Card>
           </div>
 
           <Card className="mb-6">
             <CardContent className="p-4 sm:p-6">
               <div className="flex items-center justify-between mb-4">
-                <h2 className="text-lg font-semibold">Today&apos;s Sunrise & Sunset</h2>
-                <Button variant="link" size="sm" asChild><Link href={`/astronomy/sunrise-sunset`}>Full details →</Link></Button>
+                <h2 className="text-lg font-semibold">{te("todaysSunriseSunset")}</h2>
+                <Button variant="link" size="sm" asChild><Link href={`/astronomy/sunrise-sunset`}>{te("fullDetails")}</Link></Button>
               </div>
               <div className="grid grid-cols-3 sm:grid-cols-5 gap-3">
-                <div className="text-center p-3 rounded-xl bg-amber-50 dark:bg-amber-950/20"><p className="text-xs text-muted-foreground">Sunrise</p><p className="font-bold text-sm">🌅 {astronomy.sunrise}</p></div>
-                <div className="text-center p-3 rounded-xl bg-indigo-50 dark:bg-indigo-950/20"><p className="text-xs text-muted-foreground">Sunset</p><p className="font-bold text-sm">🌇 {astronomy.sunset}</p></div>
-                <div className="text-center p-3 rounded-xl bg-muted/50"><p className="text-xs text-muted-foreground">Day Length</p><p className="font-bold text-sm">{astronomy.dayLength}</p></div>
-                <div className="text-center p-3 rounded-xl bg-muted/50"><p className="text-xs text-muted-foreground">Moon Phase</p><p className="font-bold text-sm">{astronomy.moonIcon} {astronomy.moonPhase}</p></div>
-                <div className="text-center p-3 rounded-xl bg-muted/50"><p className="text-xs text-muted-foreground">Illumination</p><p className="font-bold text-sm">{astronomy.moonIllumination}%</p></div>
+                <div className="text-center p-3 rounded-xl bg-amber-50 dark:bg-amber-950/20"><p className="text-xs text-muted-foreground">{te("sunrise")}</p><p className="font-bold text-sm">🌅 {astronomy.sunrise}</p></div>
+                <div className="text-center p-3 rounded-xl bg-indigo-50 dark:bg-indigo-950/20"><p className="text-xs text-muted-foreground">{te("sunset")}</p><p className="font-bold text-sm">🌇 {astronomy.sunset}</p></div>
+                <div className="text-center p-3 rounded-xl bg-muted/50"><p className="text-xs text-muted-foreground">{extrasT("dayLength")}</p><p className="font-bold text-sm">{astronomy.dayLength}</p></div>
+                <div className="text-center p-3 rounded-xl bg-muted/50"><p className="text-xs text-muted-foreground">{astroT("moonPhase")}</p><p className="font-bold text-sm">{astronomy.moonIcon} {astronomy.moonPhase}</p></div>
+                <div className="text-center p-3 rounded-xl bg-muted/50"><p className="text-xs text-muted-foreground">{te("illumination")}</p><p className="font-bold text-sm">{astronomy.moonIllumination}%</p></div>
               </div>
               <div className="flex justify-center gap-4 mt-3 text-xs text-muted-foreground">
                 <span>Moonrise: {astronomy.moonrise}</span>
                 <span>Moonset: {astronomy.moonset}</span>
-                <span>Solar Noon: {astronomy.solarNoon}</span>
+                <span>{te("solarNoon")}: {astronomy.solarNoon}</span>
               </div>
             </CardContent>
           </Card>
@@ -154,8 +174,8 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
             <Card className="mb-6">
               <CardContent className="p-4 sm:p-6">
                 <div className="flex items-center justify-between mb-4">
-                  <h2 className="text-lg font-semibold">🌤️ Weather in {weather.location || city.name}</h2>
-                  <span className="text-xs text-muted-foreground">Updated just now</span>
+                  <h2 className="text-lg font-semibold">🌤️ {weatherT("inCity", { city: weather.location || city.name })}</h2>
+                  <span className="text-xs text-muted-foreground">{te("updatedJustNow")}</span>
                 </div>
                 <div className="flex items-center gap-4">
                   <img src={weather.icon.startsWith("//") ? `https:${weather.icon}` : weather.icon} alt={weather.condition} className="w-16 h-16" />
@@ -164,8 +184,8 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
                     <p className="text-sm text-muted-foreground">{weather.condition}</p>
                   </div>
                   <div className="ml-auto text-right text-sm text-muted-foreground">
-                    <p>Humidity: {weather.humidity}%</p>
-                    <p>Wind: {weather.windKph} km/h</p>
+                    <p>{weatherT("humidity")}: {weather.humidity}%</p>
+                    <p>{weatherT("wind")}: {weather.windKph} km/h</p>
                   </div>
                 </div>
               </CardContent>
@@ -175,11 +195,11 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
               <CardContent className="p-4 sm:p-6">
                 <div className="flex items-center justify-between">
                   <div>
-                    <h2 className="text-lg font-semibold">🌤️ Weather in {city.name}</h2>
-                    <p className="text-sm text-muted-foreground mt-1">Current conditions, forecast, and more</p>
+                    <h2 className="text-lg font-semibold">🌤️ {weatherT("inCity", { city: city.name })}</h2>
+                    <p className="text-sm text-muted-foreground mt-1">{te("weatherDesc").replace("{city}", city.name).replace("{country}", city.countryName)}</p>
                   </div>
                   <Button asChild>
-                    <Link href={`/weather/${city.slug}`}>View Weather →</Link>
+                    <Link href={`/weather/${city.slug}`}>{te("viewWeather")}</Link>
                   </Button>
                 </div>
               </CardContent>
@@ -188,14 +208,14 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
 
           <CalendarCard />
 
-          <CitySEOContent city={city} country={country} tz={cityTimezone} astronomy={astronomy} holidays={cityHolidays} />
+          <CitySEOContent city={city} country={country} tz={cityTimezone} astronomy={astronomy} holidays={cityHolidays} faqHeading={te("faq")} locale={locale} />
 
           {cityHolidays.length > 0 && (
             <Card className="mb-6">
               <CardContent className="p-4 sm:p-6">
                 <div className="flex items-center justify-between mb-4">
-                  <h2 className="text-lg font-semibold">Upcoming Holidays</h2>
-                  <Button variant="link" size="sm" asChild><Link href={`/holidays/${country?.code?.toLowerCase() || "us"}`}>All holidays →</Link></Button>
+                  <h2 className="text-lg font-semibold">{te("upcomingHolidays")}</h2>
+                  <Button variant="link" size="sm" asChild><Link href={`/holidays/${country?.code?.toLowerCase() || "us"}`}>{holidayT("browseAll")} →</Link></Button>
                 </div>
                 <div className="space-y-2">
                   {cityHolidays.map((h) => (
@@ -224,13 +244,13 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
 
           <Card>
             <CardContent className="p-4 sm:p-6">
-              <h2 className="text-lg font-semibold mb-2">Timezone Details</h2>
+              <h2 className="text-lg font-semibold mb-2">{te("timezoneDetails")}</h2>
               <div className="grid sm:grid-cols-2 gap-3 text-sm">
-                <div><span className="text-muted-foreground">Full Name:</span> <span className="font-medium">{city.timezone}</span></div>
-                <div><span className="text-muted-foreground">Abbreviation:</span> <span className="font-medium">{cityTimezone?.abbreviation || "—"}</span></div>
-                <div><span className="text-muted-foreground">UTC Offset:</span> <span className="font-medium">{cityTimezone?.offset || "—"}</span></div>
-                <div><span className="text-muted-foreground">Coordinates:</span> <span className="font-medium">{city.lat >= 0 ? `${city.lat.toFixed(2)}°N` : `${Math.abs(city.lat).toFixed(2)}°S`}, {Math.abs(city.lng).toFixed(2)}°{city.lng >= 0 ? "E" : "W"}</span></div>
-                {city.elevation != null && <div><span className="text-muted-foreground">Elevation:</span> <span className="font-medium">{city.elevation}m</span></div>}
+                <div><span className="text-muted-foreground">{te("fullName")}:</span> <span className="font-medium">{city.timezone}</span></div>
+                <div><span className="text-muted-foreground">{tzT("abbreviation")}:</span> <span className="font-medium">{cityTimezone?.abbreviation || "—"}</span></div>
+                <div><span className="text-muted-foreground">{tzT("utcOffset")}:</span> <span className="font-medium">{cityTimezone?.offset || "—"}</span></div>
+                <div><span className="text-muted-foreground">{te("coordinates")}:</span> <span className="font-medium">{city.lat >= 0 ? `${city.lat.toFixed(2)}°N` : `${Math.abs(city.lat).toFixed(2)}°S`}, {Math.abs(city.lng).toFixed(2)}°{city.lng >= 0 ? "E" : "W"}</span></div>
+                {city.elevation != null && <div><span className="text-muted-foreground">{te("elevation")}:</span> <span className="font-medium">{city.elevation}m</span></div>}
               </div>
             </CardContent>
           </Card>
@@ -239,22 +259,22 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
         <div className="space-y-4">
           <Card>
             <CardContent className="p-5">
-              <h3 className="font-semibold mb-3">Tools</h3>
+              <h3 className="font-semibold mb-3">{commonT("nav.tools")}</h3>
               <div className="space-y-2">
                 <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
                   <Link href={`/cities/${city.slug}`}>🏙️ City Details</Link>
                 </Button>
                 <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
-                  <Link href={`/weather/${city.slug}`}>🌤️ Weather</Link>
+                  <Link href={`/weather/${city.slug}`}>🌤️ {weatherT("title")}</Link>
                 </Button>
                 <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
-                  <Link href="/time/timezone-converter">🔄 Timezone Converter</Link>
+                  <Link href="/time/timezone-converter">🔄 {commonT("time.timezoneConverter")}</Link>
                 </Button>
                 <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
-                  <Link href="/time/meeting-planner">🤝 Meeting Planner</Link>
+                  <Link href="/time/meeting-planner">🤝 {commonT("time.meetingPlanner")}</Link>
                 </Button>
                 <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
-                  <Link href="/astronomy/moon-phase">🌙 Moon Phase</Link>
+                  <Link href="/astronomy/moon-phase">🌙 {astroT("moonPhase")}</Link>
                 </Button>
               </div>
             </CardContent>
@@ -263,7 +283,7 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
           {sameTzCities.length > 0 && (
             <Card>
               <CardContent className="p-5">
-                <h3 className="font-semibold mb-3">Same Timezone</h3>
+                <h3 className="font-semibold mb-3">{te("sameTimezone")}</h3>
                 <div className="space-y-2">
                    {sameTzCities.map((c) => (
                      <Link key={c.id} href={`/time/city/${c.id}`} className="block text-sm hover:text-primary transition-colors">
@@ -280,7 +300,7 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
             <Card>
               <CardContent className="p-5">
                 <h3 className="font-semibold mb-3">{country.flag} {country.name}</h3>
-                <p className="text-sm text-muted-foreground">Capital: {country.capital}</p>
+                <p className="text-sm text-muted-foreground">{countryT("capital")}: {country.capital}</p>
                 {exchangeRate && (
                   <div className="mt-3 pt-3 border-t">
                     <p className="text-xs text-muted-foreground mb-1">USD → {exchangeRate.target}</p>
@@ -294,13 +314,13 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
                   </div>
                 )}
                 <Button variant="link" size="sm" className="px-0 mt-1" asChild>
-                  <Link href={`/countries/${getCountrySlug(country)}`}>Country details →</Link>
+                  <Link href={`/countries/${getCountrySlug(country)}`}>{te("countryDetailsArrow")}</Link>
                 </Button>
               </CardContent>
             </Card>
           )}
 
-          <TimeComparison cityName={city.name} cityTimezone={city.timezone} citySlug={city.slug} />
+          <TimeComparison cityName={city.name} cityTimezone={city.timezone} citySlug={city.slug} title={te("compareTime")} diffFromLabel={te.raw("timeDifferenceFrom") as string} sameTimeLabel={te("sameTime")} aheadLabel={te("ahead")} behindLabel={te("behind")} />
         </div>
       </div>
       <MatrixNavigation

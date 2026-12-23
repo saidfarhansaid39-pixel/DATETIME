@@ -11,6 +11,7 @@ import { differenceInYears, differenceInMonths, differenceInDays, parse } from "
 export default function DateAgeCalculatorClient() {
   const t = useTranslations("date");
   const commonT = useTranslations("common");
+  const te = useTranslations("toolExtras");
   const [birthDate, setBirthDate] = useState("1990-01-01");
 
   const birth = parse(birthDate, "yyyy-MM-dd", new Date());
@@ -35,7 +36,7 @@ export default function DateAgeCalculatorClient() {
       <Card className="max-w-xl">
         <CardContent className="space-y-5 p-4 sm:space-y-6 sm:p-8">
           <div className="space-y-2">
-            <label className="text-sm font-medium">Date of Birth</label>
+            <label className="text-sm font-medium">{te("birthDate")}</label>
             <Input
               type="date"
               value={birthDate}
@@ -47,17 +48,17 @@ export default function DateAgeCalculatorClient() {
           <div className="grid grid-cols-3 gap-2 sm:gap-3">
             <div className="min-w-0 rounded-2xl bg-primary/5 border border-primary/10 p-3 text-center sm:p-5">
               <p className="text-2xl font-bold tabular-nums sm:text-4xl">{years}</p>
-              <p className="mt-1 text-xs text-muted-foreground sm:text-sm">Years</p>
+              <p className="mt-1 text-xs text-muted-foreground sm:text-sm">{te("yearsLabel")}</p>
             </div>
             <div className="min-w-0 rounded-2xl bg-primary/5 border border-primary/10 p-3 text-center sm:p-5">
               <p className="text-2xl font-bold tabular-nums sm:text-4xl">{months % 12}</p>
-              <p className="mt-1 text-xs text-muted-foreground sm:text-sm">Months</p>
+              <p className="mt-1 text-xs text-muted-foreground sm:text-sm">{te("monthsLabel")}</p>
             </div>
             <div className="min-w-0 rounded-2xl bg-primary/5 border border-primary/10 p-3 text-center sm:p-5">
               <p className="text-2xl font-bold tabular-nums sm:text-4xl">
                 {differenceInDays(today, new Date(today.getFullYear(), today.getMonth(), birth.getDate()))}
               </p>
-              <p className="mt-1 text-xs text-muted-foreground sm:text-sm">Days</p>
+              <p className="mt-1 text-xs text-muted-foreground sm:text-sm">{te("daysLabel")}</p>
             </div>
           </div>
 

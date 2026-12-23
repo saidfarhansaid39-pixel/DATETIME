@@ -10,13 +10,14 @@ import DateBusinessDaysClient from "./client-page";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "date" });
+  const x = await getTranslations({ locale, namespace: "toolExtras" });
   return {
     title: `${t("businessDays")}`,
-    description: "Calculate working days, business days, and weekdays between two dates. Exclude weekends and holidays.",
+    description: x("businessDaysLead"),
     keywords: ["business days calculator", "working days", "weekdays calculator", "business day counter", "work days between dates"],
     openGraph: {
       title: `${t("businessDays")}`,
-      description: "Calculate working days between two dates.",
+      description: x("businessDaysLead"),
       type: "website",
     },
     alternates: getAlternates(locale, "/date/business-days"),
@@ -26,11 +27,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function BusinessDaysPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "date" });
+  const common = await getTranslations({ locale, namespace: "common" });
 
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "Business Days Calculator",
+    name: t("businessDays"),
     url: `https://datetimefrom.com/${locale}/date/business-days`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
@@ -38,7 +40,7 @@ export default async function BusinessDaysPage({ params }: { params: Promise<{ l
 
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: `/${locale}/date` }, { label: t("businessDays") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: "/date" }, { label: t("businessDays") }]} />
       <JsonLd data={webAppSchema as Record<string, unknown>} />
       <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("businessDays")}</h1>
       <DateBusinessDaysClient />
@@ -47,7 +49,7 @@ export default async function BusinessDaysPage({ params }: { params: Promise<{ l
         <MatrixNavigation
           locale={locale}
           tool="business-days"
-          currentPath={`/${locale}/date/business-days`}
+          currentPath="/date/business-days"
         />
       </div>
     </>

@@ -9,9 +9,10 @@ import { Timer, Hourglass, AlarmClock } from "lucide-react";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "toolExtras" });
   return {
-    title: "Timers & Countdowns",
-    description: "Online stopwatch, timer, and countdown tools. Track time, set alarms, and count down to any date.",
+    title: t("timersTitle"),
+    description: t("timersDesc"),
     alternates: getAlternates(locale, "/timers"),
   };
 }
@@ -19,19 +20,20 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function TimersPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const common = await getTranslations({ locale, namespace: "common" });
+  const t = await getTranslations({ locale, namespace: "toolExtras" });
   const items = [
-    { href: "/timers/stopwatch", title: "Stopwatch", desc: "Measure elapsed time with laps.", icon: Timer },
-    { href: "/timers/timer", title: "Timer", desc: "Set a countdown timer with an alarm.", icon: Hourglass },
-    { href: "/timers/countdown", title: "Countdown to Any Date", desc: "Create a countdown to any future date and time.", icon: AlarmClock },
-    { href: "/timers/themed", title: "Themed Countdowns", desc: "Countdowns to New Year, Christmas and more.", icon: AlarmClock },
-    { href: "/timers/new-year", title: "New Year Countdown", desc: "See who celebrates the New Year first, time zone by time zone.", icon: AlarmClock },
+    { href: "/timers/stopwatch", title: t("stopwatchTitle"), desc: t("stopwatchDesc"), icon: Timer },
+    { href: "/timers/timer", title: t("timerTitle"), desc: t("timerDesc"), icon: Hourglass },
+    { href: "/timers/countdown", title: t("countdownTitle"), desc: t("countdownLead"), icon: AlarmClock },
+    { href: "/timers/themed", title: t("themedTimersTitle"), desc: t("themedTimersDesc"), icon: AlarmClock },
+    { href: "/timers/new-year", title: t("newYearCountdownTitle"), desc: t("newYearCountdownDesc"), icon: AlarmClock },
   ];
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: "Timers" }]} />
-      <Breadcrumbs items={[{ label: "Timers" }]} className="mb-6" />
-      <h1 className="text-3xl sm:text-4xl font-bold mb-3">Timers & Countdowns</h1>
-      <p className="text-lg text-muted-foreground mb-8">Track time with a stopwatch, timer, or custom countdown.</p>
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: common("nav.timers") }]} />
+      <Breadcrumbs items={[{ label: common("nav.timers") }]} className="mb-6" />
+      <h1 className="text-3xl sm:text-4xl font-bold mb-3">{t("timersTitle")}</h1>
+      <p className="text-lg text-muted-foreground mb-8">{t("timersDesc")}</p>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {items.map((item) => {
           const Icon = item.icon;

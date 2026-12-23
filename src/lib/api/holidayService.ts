@@ -20,62 +20,70 @@ function toSlug(name: string): string {
 }
 
 export async function getHolidaysForCountry(countryCode: string, year: number): Promise<NagerHoliday[]> {
-  const cacheKey = `${countryCode}-${year}`;
+  if (!/^\d{4}$/.test(String(year)) || year < 1900 || year > 2200) return [];
 
-  const cached = await prisma.holiday.findMany({
-    where: { countryCode, recurrenceRule: `nager:${year}` },
-  });
+  try {
+    const cached = await prisma.holiday.findMany({
+      where: { countryCode, recurrenceRule: `nager:${year}` },
+    });
 
-  if (cached.length > 0) {
-    const ageMs = Date.now() - (cached[0]?.updatedAt?.getTime() ?? 0);
-    if (ageMs < CACHE_TTL_MS) {
-      return cached.map((h) => ({
-        date: h.dateFixed || "",
-        localName: h.localName || h.name,
-        name: h.name,
-        countryCode: h.countryCode,
-        fixed: true,
-        global: true,
-        counties: null,
-        launchYear: null,
-        types: [h.type],
-      }));
+    if (cached.length > 0) {
+      const ageMs = Date.now() - (cached[0]?.updatedAt?.getTime() ?? 0);
+      if (ageMs < CACHE_TTL_MS) {
+        return cached.map((h) => ({
+          date: h.dateFixed || "",
+          localName: h.localName || h.name,
+          name: h.name,
+          countryCode: h.countryCode,
+          fixed: true,
+          global: true,
+          counties: null,
+          launchYear: null,
+          types: [h.type],
+        }));
+      }
     }
+  } catch {
+    // Database unavailable — fall through to live upstream data.
   }
 
   try {
     const url = `${NAGER_API}/PublicHolidays/${year}/${countryCode}`;
-    const res = await fetch(url, { next: { revalidate: 86400 } });
+    const res = await fetch(url, { next: { revalidate: 86400 }, signal: AbortSignal.timeout(10000) });
     if (!res.ok) return [];
 
     const data: NagerHoliday[] = await res.json();
     if (!Array.isArray(data)) return [];
 
-    const now = new Date();
-    for (const h of data) {
-      await prisma.holiday.upsert({
-        where: { slug: `${toSlug(h.name)}-${countryCode.toLowerCase()}-${year}` },
-        update: {
-          name: h.name,
-          localName: h.localName,
-          countryCode,
-          type: h.types[0] || "Public",
-          dateFixed: h.date,
-          recurrenceRule: `nager:${year}`,
-          source: "nager",
-          updatedAt: now,
-        },
-        create: {
-          slug: `${toSlug(h.name)}-${countryCode.toLowerCase()}-${year}`,
-          name: h.name,
-          localName: h.localName,
-          countryCode,
-          type: h.types[0] || "Public",
-          dateFixed: h.date,
-          recurrenceRule: `nager:${year}`,
-          source: "nager",
-        },
-      });
+    try {
+      const now = new Date();
+      for (const h of data) {
+        await prisma.holiday.upsert({
+          where: { slug: `${toSlug(h.name)}-${countryCode.toLowerCase()}-${year}` },
+          update: {
+            name: h.name,
+            localName: h.localName,
+            countryCode,
+            type: h.types[0] || "Public",
+            dateFixed: h.date,
+            recurrenceRule: `nager:${year}`,
+            source: "nager",
+            updatedAt: now,
+          },
+          create: {
+            slug: `${toSlug(h.name)}-${countryCode.toLowerCase()}-${year}`,
+            name: h.name,
+            localName: h.localName,
+            countryCode,
+            type: h.types[0] || "Public",
+            dateFixed: h.date,
+            recurrenceRule: `nager:${year}`,
+            source: "nager",
+          },
+        });
+      }
+    } catch {
+      // Cache write is best-effort; upstream data is still usable.
     }
 
     return data;

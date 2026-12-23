@@ -12,11 +12,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const t = await getTranslations({ locale, namespace: "date" });
   return {
     title: `${t("durationCalculator")}`,
-    description: "Calculate the exact duration between two dates. Find years, months, days, hours between dates.",
+    description: t("durationCalculatorDesc"),
     keywords: ["date duration calculator", "days between dates", "date difference", "time between dates", "date calculator"],
     openGraph: {
       title: `${t("durationCalculator")}`,
-      description: "Calculate the exact duration between two dates.",
+      description: t("durationCalculatorDesc"),
       type: "website",
     },
     alternates: getAlternates(locale, "/date/duration-calculator"),
@@ -26,11 +26,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function DurationCalculatorPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "date" });
+  const common = await getTranslations({ locale, namespace: "common" });
 
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "Date Duration Calculator",
+    name: t("durationCalculator"),
     url: `https://datetimefrom.com/${locale}/date/duration-calculator`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
@@ -38,7 +39,7 @@ export default async function DurationCalculatorPage({ params }: { params: Promi
 
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: `/${locale}/date` }, { label: t("durationCalculator") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: `/${locale}/date` }, { label: t("durationCalculator") }]} />
       <JsonLd data={webAppSchema as Record<string, unknown>} />
       <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("durationCalculator")}</h1>
       <DateDurationCalculatorClient />

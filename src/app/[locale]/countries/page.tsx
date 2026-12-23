@@ -6,35 +6,38 @@ import { Card, CardContent, CardTitle, CardDescription } from "@/components/ui/c
 import { countries } from "@/lib/data";
 import { JsonLd } from "@/components/shared/json-ld";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import MatrixNavigation from "@/components/mesh/MatrixNavigation";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "countries" });
   return {
-    title: "Countries",
-    description: "Browse all countries by region with time, holiday, and timezone information.",
+    title: t("title"),
+    description: t("description"),
     keywords: ["world countries", "countries by region", "country information", "countries timezone", "world nations"],
     openGraph: {
-      title: "Countries",
-      description: "Browse all countries by region with time, holiday, and timezone information.",
+      title: t("title"),
+      description: t("description"),
       type: "website",
     },
     alternates: getAlternates(locale, "/countries"),
+    robots: getRobotsForLocalePath(locale, "/countries"),
   };
 }
 
 export default async function CountriesIndexPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "countries" });
+  const common = await getTranslations({ locale, namespace: "common" });
   const regions = [...new Set(countries.map((c) => c.region))].sort();
 
   const sortedCountries = [...countries].sort((a, b) => b.name.localeCompare(a.name));
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Countries of the World",
-    description: "Browse all countries worldwide with current time, holidays, and timezone information.",
+    name: t("title"),
+    description: t("description"),
     numberOfItems: countries.length,
     itemListElement: sortedCountries.slice(0, 50).map((c, i) => ({
       "@type": "ListItem",
@@ -47,7 +50,7 @@ export default async function CountriesIndexPage({ params }: { params: Promise<{
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
       <JsonLd data={itemListSchema as Record<string, unknown>} />
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title") }]} />
       <Breadcrumbs items={[{ label: t("title") }]} className="mb-6" />
       <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("title")}</h1>
       <p className="text-lg text-muted-foreground mb-8">

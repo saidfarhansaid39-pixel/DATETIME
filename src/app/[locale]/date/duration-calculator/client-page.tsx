@@ -12,6 +12,7 @@ import { differenceInDays, differenceInMonths, differenceInYears, addDays, parse
 export default function DateDurationCalculatorClient() {
   const t = useTranslations("date");
   const commonT = useTranslations("common");
+  const te = useTranslations("toolExtras");
   const [startDate, setStartDate] = useState("2024-01-01");
   const [endDate, setEndDate] = useState(new Date().toISOString().split("T")[0]);
 
@@ -41,11 +42,11 @@ export default function DateDurationCalculatorClient() {
         <CardContent className="space-y-5 p-4 sm:space-y-6 sm:p-8">
           <div className="grid sm:grid-cols-2 gap-4">
             <div className="space-y-2">
-              <label className="text-sm font-medium">Start Date</label>
+              <label className="text-sm font-medium">{te("startDate")}</label>
               <Input type="date" value={startDate} onChange={(e) => setStartDate(e.target.value)} />
             </div>
             <div className="space-y-2">
-              <label className="text-sm font-medium">End Date</label>
+              <label className="text-sm font-medium">{te("endDate")}</label>
               <Input type="date" value={endDate} onChange={(e) => setEndDate(e.target.value)} />
             </div>
           </div>
@@ -54,27 +55,27 @@ export default function DateDurationCalculatorClient() {
             <div className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2 sm:grid-cols-3">
               <div className="min-w-0 rounded-xl bg-primary/5 border border-primary/10 p-3 text-center sm:p-4">
                 <p className="break-words text-xl font-bold tabular-nums sm:text-2xl">{years}</p>
-                <p className="text-xs text-muted-foreground">Years</p>
+                <p className="text-xs text-muted-foreground">{te("yearsLabel")}</p>
               </div>
               <div className="min-w-0 rounded-xl bg-primary/5 border border-primary/10 p-3 text-center sm:p-4">
                 <p className="break-words text-xl font-bold tabular-nums sm:text-2xl">{months}</p>
-                <p className="text-xs text-muted-foreground">Months</p>
+                <p className="text-xs text-muted-foreground">{te("monthsLabel")}</p>
               </div>
               <div className="min-w-0 rounded-xl bg-primary/5 border border-primary/10 p-3 text-center sm:p-4">
                 <p className="break-words text-xl font-bold tabular-nums sm:text-2xl">{days}</p>
-                <p className="text-xs text-muted-foreground">Days</p>
+                <p className="text-xs text-muted-foreground">{commonT("days")}</p>
               </div>
               <div className="min-w-0 rounded-xl bg-muted p-3 text-center sm:p-4">
                 <p className="break-words text-xl font-bold tabular-nums sm:text-2xl">{weeks}</p>
-                <p className="text-xs text-muted-foreground">Weeks</p>
+                <p className="text-xs text-muted-foreground">{te("weeksLabel")}</p>
               </div>
               <div className="min-w-0 rounded-xl bg-muted p-3 text-center sm:p-4">
                 <p className="break-words text-xl font-bold tabular-nums sm:text-2xl">{hours.toLocaleString()}</p>
-                <p className="text-xs text-muted-foreground">Hours</p>
+                <p className="text-xs text-muted-foreground">{te("hoursLabel")}</p>
               </div>
               <div className="min-w-0 rounded-xl bg-muted p-3 text-center sm:p-4">
                 <p className="break-words text-xl font-bold tabular-nums sm:text-2xl">{minutes.toLocaleString()}</p>
-                <p className="text-xs text-muted-foreground">Minutes</p>
+                <p className="text-xs text-muted-foreground">{te("minutesLabel")}</p>
               </div>
             </div>
           )}

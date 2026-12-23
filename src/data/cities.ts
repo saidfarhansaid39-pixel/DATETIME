@@ -160,7 +160,7 @@ export const cities: City[] = [
   { slug: "luanda", name: "Luanda", countryCode: "AO", countryName: "Angola", timezone: "Africa/Luanda", lat: -8.8399, lng: 13.2894, population: 8279000 },
   { slug: "yaounde", name: "Yaoundé", countryCode: "CM", countryName: "Cameroon", timezone: "Africa/Douala", lat: 3.8480, lng: 11.5021, population: 2440462 },
   { slug: "abidjan", name: "Abidjan", countryCode: "CI", countryName: "Ivory Coast", timezone: "Africa/Abidjan", lat: 5.3599, lng: -4.0078, population: 4981000 },
-  { slug: "dakar", name: "Dakar", countryCode: "SN", countryName: "Senegal", timezone: "Africa/Dakar", lat: 14.7167, lng: -17.4677, population: 1146053 },
+
   { slug: "bamako", name: "Bamako", countryCode: "ML", countryName: "Mali", timezone: "Africa/Bamako", lat: 12.6392, lng: -8.0029, population: 2809323 },
   { slug: "kigali", name: "Kigali", countryCode: "RW", countryName: "Rwanda", timezone: "Africa/Kigali", lat: -1.9441, lng: 30.0619, population: 1156663 },
   { slug: "dar-es-salaam", name: "Dar es Salaam", countryCode: "TZ", countryName: "Tanzania", timezone: "Africa/Dar_es_Salaam", lat: -6.7924, lng: 39.2083, population: 5360000 },

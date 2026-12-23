@@ -1,0 +1,2557 @@
+{
+  "common": {
+    "siteName": "datetimefrom.com",
+    "tagline": "世界水準の時刻・日付・変換ツール",
+    "search": "検索",
+    "nav": {
+      "home": "ホーム",
+      "time": "時刻",
+      "date": "日付",
+      "calendar": "カレンダー",
+      "calculators": "計算機",
+      "converters": "変換",
+      "holidays": "祝日",
+      "astronomy": "天文",
+      "weather": "天気",
+      "languages": "言語",
+      "keyboards": "キーボード",
+      "tools": "Tools",
+      "timers": "タイマー",
+      "widgets": "ウィジェット",
+      "more": "その他",
+      "countries": "国",
+      "cities": "Cities",
+      "timezones": "タイムゾーン",
+      "compare": "Compare",
+      "guides": "ガイド",
+      "apiDocs": "APIドキュメント"
+    },
+    "footer": {
+      "description": "datetimefrom.com — 時間、日付、計算などのための世界クラスのユーティリティ。",
+      "tools": "Tools",
+      "resources": "Resources",
+      "legal": "Legal",
+      "privacy": "プライバシー",
+      "terms": "利用規約",
+      "contact": "お問い合わせ",
+      "rights": "無断転載を禁じます。",
+      "about": "概要",
+      "copyright": "© 2026 datetimefrom.com. All rights reserved."
+    },
+    "time": {
+      "worldClock": "世界時計",
+      "timezoneConverter": "タイムゾーンコンバータ",
+      "meetingPlanner": "ミーティングプランナー"
+    },
+    "date": {
+      "durationCalculator": "日付期間計算ツール",
+      "ageCalculator": "年齢計算機",
+      "businessDays": "営業日計算ツール"
+    },
+    "converters": {
+      "unit": "単位換算器",
+      "currency": "通貨換算ツール",
+      "temperature": "温度変換器"
+    },
+    "subCategories": {
+      "finance": "Finance",
+      "health": "Health",
+      "math": "Math",
+      "education": "Education"
+    },
+    "quickLinks": "クイックリンク",
+    "toolContent": {
+      "headingAbout": "About",
+      "headingHowTo": "使用方法",
+      "headingFeatures": "主な特長",
+      "faqHeading": "よくある質問",
+      "relatedHeading": "関連ツール"
+    },
+    "searchRecent": "Recent",
+    "searchNoResults": "\"{query}\" に一致する結果はありません",
+    "close": "閉じる",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "language": "Language",
+    "home": "Home",
+    "searchPlaceholder": "都市、国、タイムゾーン、ツールを検索...",
+    "darkMode": "ダークモード",
+    "lightMode": "ライトモード",
+    "menu": "メニュー",
+    "loading": "読み込み中...",
+    "error": "問題が発生しました",
+    "retry": "再試行",
+    "backToHome": "ホームに戻る",
+    "viewAll": "すべて表示",
+    "learnMore": "詳しく見る",
+    "getStarted": "始める",
+    "popular": "人気",
+    "trending": "トレンド",
+    "new": "新着",
+    "related": "関連ツール",
+    "share": "共有",
+    "copy": "コピー",
+    "copied": "コピーしました！",
+    "notFoundTitle": "ページが見つかりません",
+    "notFoundDesc": "お探しのページは存在しません。",
+    "goHome": "家に帰る",
+    "errorTitle": "何か問題が発生しました",
+    "errorDesc": "このページの読み込み中に予期しないエラーが発生しました。",
+    "tryAgain": "もう一度試してください",
+    "oops": "Oops",
+    "toggleTheme": "テーマの切り替え",
+    "breadcrumb": "Breadcrumb",
+    "days": "Days"
+  },
+  "home": {
+    "heroTitle": "時刻・日付・変換のための世界最高のツール",
+    "heroDescription": "時刻、日付、天気、祝日、変換のための世界水準ツール — 日本と世界のために。",
+    "popularTools": "人気のツール",
+    "trendingCalculators": "人気の計算機",
+    "exploreCountries": "国を探す",
+    "exploreLanguages": "言語を探す",
+    "exploreCities": "都市を探す",
+    "viewAll": "すべて表示",
+    "guidesTitle": "ガイドとリソース",
+    "guidesDescription": "役立つガイドでタイムゾーンや夏時間などについて学びましょう。",
+    "guideTimezonesTitle": "タイムゾーンはいくつありますか?",
+    "guideTimezonesDesc": "タイム ゾーンが 24 を超える理由と、タイム ゾーンが最も多い国はどこかをご覧ください。",
+    "guideDstTitle": "夏時間とは何ですか?",
+    "guideDstDesc": "DST がどのように機能するのか、どの国が DST を実施しているのか、そしてなぜそれが物議を醸しているのかを学びましょう。",
+    "guideHolidaysTitle": "今日の休日",
+    "guideHolidaysDesc": "今日、世界中でどのような祝日が祝われているかを確認してください。"
+  },
+  "time": {
+    "title": "時刻ツール",
+    "description": "世界時計、タイムゾーンコンバーター、会議プランナーなど。",
+    "introTitle": "当社の時間ツールを使用する理由",
+    "introContent": "当社の時間ツールは、世界中でつながりを保つのに役立ちます。別の都市の現在時刻を確認したり、タイムゾーンを変換したり、海外の同僚との会議をスケジュールしたりする必要がある場合でも、当社の時間ユーティリティ スイートは正確なリアルタイム情報を提供します。すべてのツールは無料で、応答性が高く、あらゆるデバイスで動作します。",
+    "worldClock": "世界時計",
+    "worldClockDesc": "世界の都市の現在時刻",
+    "timezoneConverter": "タイムゾーン変換",
+    "timezoneConverterDesc": "タイムゾーン間で時刻を変換",
+    "meetingPlanner": "会議プランナー",
+    "meetingPlannerDesc": "タイムゾーンを越えた会議に最適な時間を見つける",
+    "worldClockAbout": "世界時計は、世界中のすべてのタイムゾーンの都市の現在の現地時間を表示します。東京、ロンドン、ニューヨーク、シドニーのいずれの時刻を確認する必要がある場合でも、当社のツールは、UTC オフセットや夏時間ステータスを含む正確なリアルタイム情報を提供します。どこにいても正確な時刻を知ることで、世界中とつながり続けます。",
+    "worldClockHowTo": [
+      "Search for any city using the search bar or browse by region.",
+      "View current local time with seconds, date, and timezone info.",
+      "Check DST status and UTC offset for each city.",
+      "Click a city for detailed time information and additional data.",
+      "Bookmark frequently viewed cities for quick access."
+    ],
+    "worldClockFeatures": [
+      "Real-time local time display with automatic updates",
+      "Searchable database of thousands of cities worldwide",
+      "DST-aware: automatically adjusts for daylight saving changes",
+      "12-hour and 24-hour format support",
+      "Works on desktop, tablet, and mobile devices"
+    ],
+    "worldClockFAQ1Q": "世界時計とは何ですか?",
+    "worldClockFAQ1A": "世界時計は、世界中のさまざまなタイムゾーンの都市の現在の現地時間を表示します。当社の世界時計は、日付、時刻、UTC オフセット、夏時間のステータスを一目で確認できる、何千もの都市のリアルタイム情報を提供します。",
+    "worldClockFAQ2Q": "世界時計は夏時間を考慮しますか?",
+    "worldClockFAQ2A": "はい、世界時計は夏時間の変更を自動的に考慮します。各地域の DST の開始日と終了日を追跡し、それに応じて表示時刻を調整して、常に正しい現地時刻を確認できるようにします。",
+    "worldClockFAQ3Q": "世界時計はどのくらい正確ですか?",
+    "worldClockFAQ3A": "世界時計は秒単位のリアルタイム精度を提供します。時刻はシステムの時刻ソースと同期され、タイム ゾーン ルールや DST 移行の変更を反映して自動的に更新されます。",
+    "worldClockFAQ4Q": "一度に複数の都市を見ることはできますか?",
+    "worldClockFAQ4A": "はい、複数の都市を検索してカスタム リストに追加できます。これにより、複数の場所の現在時刻を同時に表示できるため、異なる地域の時刻を簡単に比較できます。",
+    "timezoneConverterAbout": "タイムゾーン コンバーターは、世界中の異なるタイムゾーン間の時間を瞬時に変換します。国際電話のスケジュール設定、旅行の計画、遠隔地チームとの調整に最適なこのツールは、タイムゾーンの混乱を解消します。ソースとターゲットのタイムゾーンを選択するだけで、DST 調整が自動的に適用された正確な変換結果が得られます。",
+    "timezoneConverterHowTo": [
+      "Select your source timezone from the dropdown or search by city.",
+      "Enter the date and time you want to convert.",
+      "Choose the target timezone for conversion.",
+      "View the converted result with DST adjustments included.",
+      "Add multiple time zones to compare times side by side."
+    ],
+    "timezoneConverterFeatures": [
+      "Accurate time conversion between any two time zones",
+      "DST-aware: automatically adjusts for daylight saving time",
+      "Search by city name, country, or timezone abbreviation",
+      "Compare multiple time zones simultaneously",
+      "Instant results with no page reload needed"
+    ],
+    "timezoneConverterFAQ1Q": "タイムゾーンコンバーターとは何ですか?",
+    "timezoneConverterFAQ1A": "タイムゾーンコンバータを使用すると、特定の時刻をあるタイムゾーンから別のタイムゾーンに変換できます。当社のツールは、UTC オフセットと夏時間調整を考慮して、ターゲットのタイムゾーンにおける同等の時間を即座に計算します。",
+    "timezoneConverterFAQ2Q": "タイムゾーンコンバーターは DST を処理しますか?",
+    "timezoneConverterFAQ2A": "絶対に。当社のコンバーターは、日付と特定の地域の DST ルールに基づいて夏時間調整を自動的に適用し、年間を通じて正確な変換を保証します。",
+    "timezoneConverterFAQ3Q": "複数のタイムゾーンを一度に比較できますか?",
+    "timezoneConverterFAQ3A": "はい、複数のターゲット タイムゾーンを追加して、単一のソース時間を複数のゾーン間で同時に比較できます。これは、分散したチーム全体を調整する場合に特に役立ちます。",
+    "timezoneConverterFAQ4Q": "タイムゾーンコンバーターは正確ですか?",
+    "timezoneConverterFAQ4A": "はい、当社のコンバーターは、最新のタイムゾーン データベースと DST ルールを使用して、正確な変換を提供します。結果は、季節変動を含む実際のオフセットを反映しています。",
+    "meetingPlannerAbout": "Meeting Planner は、重複する営業時間を見つけて、複数のタイムゾーンにまたがる会議をスケジュールするのに役立ちます。このツールは、リモート チーム、国際電話会議、ウェビナーに最適で、さまざまな場所にいる参加者が全員参加可能であることを示します。都市またはタイムゾーンを選択すると、最適な会議時間がすぐにわかります。",
+    "meetingPlannerHowTo": [
+      "Add meeting participants by selecting their city or timezone.",
+      "View the interactive grid showing working hours across time zones.",
+      "Identify overlapping business hours when everyone is available.",
+      "Click any time slot to select and share it with your team.",
+      "Generate a shareable link for team coordination."
+    ],
+    "meetingPlannerFeatures": [
+      "Find overlapping hours across any number of time zones",
+      "Visual time grid for quick availability comparison",
+      "Supports all major time zones and world cities",
+      "DST-aware: automatically adjusts for seasonal changes",
+      "Shareable meeting time links for team coordination"
+    ],
+    "meetingPlannerFAQ1Q": "ミーティングプランナーとは何ですか?",
+    "meetingPlannerFAQ1A": "会議プランナーは、参加者が異なるタイムゾーンにいる場合に会議に最適な時間を見つけるのに役立ちます。すべての参加者の勤務時間をグリッド上で視覚化し、重複する空き時間を明らかにします。",
+    "meetingPlannerFAQ2Q": "会議プランナーはどのようにして重複を見つけますか?",
+    "meetingPlannerFAQ2A": "プランナーは、各参加者の現地の営業時間を示す色分けされた時間グリッドを作成します。すべてまたはほとんどの参加者が同時に参加できる時間帯が強調表示されるため、最適な会議時間を簡単に選択できます。",
+    "meetingPlannerFAQ3Q": "会議時間を保存または共有できますか?",
+    "meetingPlannerFAQ3A": "はい、選択した会議時間に対して共有可能なリンクを生成できます。このリンクにはタイムゾーン情報が保持されるため、受信者は自分の現地時間で会議時間を確認できます。",
+    "meetingPlannerFAQ4Q": "ミーティングプランナーは勤務時間を扱いますか?",
+    "meetingPlannerFAQ4A": "はい、各参加者の勤務スケジュールに合わせて営業時間をカスタマイズできます。プランナーはこれらのカスタム時間を使用して、会議に最適な重複ウィンドウを見つけます。",
+    "fromLabel": "From",
+    "toLabel": "To",
+    "dateLabel": "Date",
+    "timeLabel": "Time",
+    "swapLabel": "タイムゾーンを交換する",
+    "subtitle": "世界時計、タイムゾーン変換など",
+    "utc": "UTC時刻",
+    "utcDesc": "現在の協定世界時",
+    "timeDifference": "時差",
+    "timeDifferenceDesc": "2つの都市の現地時刻を比較。",
+    "personalWorldClock": "マイワールドクロック",
+    "personalWorldClockDesc": "お気に入りの都市を保存して自分だけの時計に。",
+    "eventAnnouncer": "イベント時刻アナウンサー",
+    "eventAnnouncerDesc": "イベント時刻を複数の都市で一度に表示。",
+    "dstChanges": "世界の夏時間変更",
+    "dstChangesDesc": "時計が進む・戻るタイミングを確認。",
+    "utcTime": "UTC時刻",
+    "utcTimeDesc": "現在の協定世界時とUnixタイムスタンプ。"
+  },
+  "date": {
+    "title": "日付ツール",
+    "description": "日付の期間、年齢計算、営業日など。",
+    "introTitle": "正確な計画と計算",
+    "introContent": "当社の日付ツールを使用すると、日付間の時間を測定し、正確な年齢を計算し、プロジェクト計画の営業日を決定することが簡単に行えます。マイルストーンを追跡している場合でも、契約を準備している場合でも、単に興味がある場合でも、これらの計算ツールは正確な結果を瞬時に提供します。",
+    "durationCalculator": "日付期間計算ツール",
+    "durationCalculatorDesc": "日付間の正確な期間を計算する",
+    "ageCalculator": "年齢計算機",
+    "ageCalculatorDesc": "正確な年齢を年、月、日で計算します",
+    "businessDays": "営業日計算ツール",
+    "businessDaysDesc": "日付間の営業日を計算する",
+    "durationCalculatorAbout": "日付期間計算ツールは、任意の 2 つの日付の間の時間を正確に計算します。プロジェクトのタイムラインを追跡したり、イベントまでカウントダウンしたり、年齢を日数で計算したりする場合でも、このツールは結果を年、月、日、時間、分、秒で表示します。計画、歴史分析、好奇心に最適です。",
+    "durationCalculatorHowTo": [
+      "Select the start date using the date picker.",
+      "Select the end date you want to measure to.",
+      "Click Calculate to see the exact duration between the two dates.",
+      "View results broken down by years, months, days, hours, minutes, and seconds.",
+      "Use the preset options for common date ranges."
+    ],
+    "durationCalculatorFeatures": [
+      "Precise calculation down to the second",
+      "Results displayed in multiple time units",
+      "Intuitive date picker interface",
+      "Preset date ranges for common calculations",
+      "Works with past, present, and future dates"
+    ],
+    "durationCalculatorFAQ1Q": "デート期間とは何ですか?",
+    "durationCalculatorFAQ1A": "日付の期間は、2 つの日付の間の時間であり、年、月、日、時、分、秒で測定されます。私たちの計算機は、一度に複数の単位で間隔の正確な内訳を提供します。",
+    "durationCalculatorFAQ2Q": "異なる単位で期間を計算できますか?",
+    "durationCalculatorFAQ2A": "はい、計算機は自動的に期間を年、月、週、日、時、分、秒で同時に表示し、期間の全体像を把握します。",
+    "durationCalculatorFAQ3Q": "期間には開始日と終了日の両方が含まれますか?",
+    "durationCalculatorFAQ3A": "デフォルトでは、計算機は 2 つの日付間の正確な経過時間を測定します。特定のニーズに応じて、終了日を含めるか除外するかを選択できます。",
+    "durationCalculatorFAQ4Q": "過去の日付を使用できますか?",
+    "durationCalculatorFAQ4A": "絶対に。この計算機は過去、現在、未来のあらゆる日付を扱うことができるため、歴史的な出来事からの時間を数えたり、将来の計画を立てたりするのに役立ちます。",
+    "ageCalculatorAbout": "年齢計算ツールは、生年月日に基づいて正確な年齢を年、月、日、時、分、秒で計算します。次の誕生日までの日数、誕生日の曜日、年齢に関する楽しい事実も表示されます。自分の正確な年齢を知りたい人のための、迅速かつ正確なツールです。",
+    "ageCalculatorHowTo": [
+      "Enter your date of birth using the date picker.",
+      "Optionally set a reference date (defaults to today).",
+      "Click Calculate to compute your exact age.",
+      "View your age in years, months, days, hours, and minutes.",
+      "Check how many days until your next birthday."
+    ],
+    "ageCalculatorFeatures": [
+      "Calculates age down to the second",
+      "Shows days until next birthday",
+      "Displays birth day of the week",
+      "Custom reference date support",
+      "Instant results as you type"
+    ],
+    "ageCalculatorFAQ1Q": "年齢の計算はどのように行われますか?",
+    "ageCalculatorFAQ1A": "年齢計算ツールは、基準日 (通常は今日) から生年月日を引くことによって、正確な年齢を計算します。あなたが生きてきた正確な年数、月数、日数、時間数、分数を計算します。",
+    "ageCalculatorFAQ2Q": "年齢計算ではどのような単位が表示されますか?",
+    "ageCalculatorFAQ2A": "計算機には、年齢が年、月、日、時、分、秒で表示されます。次の誕生日までの日数と何曜日に生まれたかも表示されます。",
+    "ageCalculatorFAQ3Q": "特定の日付までの年齢を計算できますか?",
+    "ageCalculatorFAQ3A": "はい、今日の日付を使用する代わりに、カスタムの基準日を設定できます。これは、将来の日付で何歳になるか、または過去の日付で何歳になるかを計算するのに役立ちます。",
+    "ageCalculatorFAQ4Q": "年齢計算には閏年が含まれますか?",
+    "ageCalculatorFAQ4A": "はい、うるう年は計算に完全に考慮されます。このアルゴリズムは、2 月 29 日の誕生日とうるう年の追加日を正しく処理して、正確な結果を保証します。",
+    "businessDaysAbout": "営業日計算ツールは、週末を除き、必要に応じて休日を除いた、2 つの日付の間の営業日数をカウントします。プロジェクト計画、契約スケジュール、出荷見積り、人事計算に不可欠です。期限までにあと何営業日残っているかをすぐに確認できます。",
+    "businessDaysHowTo": [
+      "Select the start date for your calculation.",
+      "Select the end date.",
+      "Optionally select a country to exclude its public holidays.",
+      "Click Calculate to see the number of business days.",
+      "View the result alongside total calendar days for comparison."
+    ],
+    "businessDaysFeatures": [
+      "Excludes weekends automatically",
+      "Optional holiday exclusion by country",
+      "Shows both business and total calendar days",
+      "Supports any date range from past to future",
+      "Useful for project deadlines and contract timelines"
+    ],
+    "businessDaysFAQ1Q": "営業日とは何ですか?",
+    "businessDaysFAQ1A": "営業日は通常、週末と祝日を除く月曜日から金曜日までの平日です。当社の計算機はデフォルトで土曜日と日曜日を除外しており、リストされている休日を削除することもできます。",
+    "businessDaysFAQ2Q": "休日を計算から除外することはできますか?",
+    "businessDaysFAQ2A": "はい、国を選択できます。その国の祝日は営業日のカウントから除外されます。これは、特定の地域でのプロジェクトの期限や契約のスケジュールに役立ちます。",
+    "businessDaysFAQ3Q": "週末が営業日から除外されるのはなぜですか?",
+    "businessDaysFAQ3A": "ほとんどの国では伝統的に週末 (土曜日と日曜日) が非稼働日です。営業日の概念は、財務、契約、プロジェクト管理で使用される標準的な週労働日の慣例に従います。",
+    "businessDaysFAQ4Q": "将来の日付の営業日を計算できますか?",
+    "businessDaysFAQ4A": "はい、計算機は過去、現在、未来のあらゆる日付範囲をサポートしています。締め切りまでの残り営業日を計算して、事前に計画を立てることができます。",
+    "dateCalculator": "日付計算",
+    "dateCalculatorDesc": "日付に日・週・月・年を加算または減算。",
+    "weekdayCalculator": "曜日計算",
+    "weekdayCalculatorDesc": "任意の日付の曜日を調べます。",
+    "weekNumber": "週番号",
+    "weekNumberDesc": "任意の日付のISO週番号を確認。",
+    "timeDuration": "時間の長さ",
+    "timeDurationDesc": "2つの時刻の間の時間を計算。",
+    "timeCalculator": "時間計算",
+    "timeCalculatorDesc": "時・分・秒を加算または減算。",
+    "doomsday": "ドゥームズデー計算",
+    "doomsdayDesc": "ドゥームズデー法則で任意の日付の曜日を求めます。",
+    "datePattern": "日付パターン計算",
+    "datePatternDesc": "日付をさまざまな一般的な形式で表示。",
+    "ageSeconds": "秒単位の年齢",
+    "ageSecondsDesc": "日・時間・分・秒で表示する年齢。"
+  },
+  "calendar": {
+    "title": "カレンダー",
+    "description": "年間カレンダー、祝日、イベント。",
+    "introTitle": "完全なカレンダー リソース",
+    "introContent": "年間カレンダーを参照し、世界中の祝日を確認し、重要なイベントを追跡します。当社のカレンダー ツールは、鮮明な印刷可能なカレンダー ビューと各国の包括的な休日データを提供することで、事前の計画を立てるのに役立ちます。",
+    "yearlyCalendar": "年間カレンダー",
+    "yearlyCalendarDesc": "年間の完全なカレンダーを表示する",
+    "holidays": "Holidays",
+    "holidaysDesc": "世界中の祝日と祝日",
+    "events": "Events",
+    "eventsDesc": "重要な日付とイベント",
+    "subtitle": "カレンダー、イベント、重要な日付",
+    "onThisDay": "今日は何の日",
+    "monthly": "月間カレンダー",
+    "monthlyDesc": "任意の年月の月間カレンダーを表示。",
+    "printable": "印刷用カレンダー",
+    "printableDesc": "印刷可能な月間・年間カレンダーを作成。",
+    "onThisDayDesc": "任意の日の歴史的出来事。",
+    "funHolidays": "ユニークな記念日",
+    "funHolidaysDesc": "世界のユニークな記念日。",
+    "months": "月の名前",
+    "monthsDesc": "各月の日数と名前の由来。",
+    "days": "曜日",
+    "daysDesc": "曜日の名前・略称・由来。"
+  },
+  "calculators": {
+    "title": "Calculators",
+    "description": "財務、数学、健康、教育の計算機。",
+    "introTitle": "自信を持って計算してください",
+    "introContent": "金融や健康から数学や教育に至るまで、当社の電卓は幅広いニーズをカバーします。各計算ツールは、明確な結果と決定をサポートする役立つ情報を提供します。プライバシーのため、計算はすべてブラウザーで実行されます。",
+    "finance": "財務計算機",
+    "financeDesc": "ローン、住宅ローン、チップ、投資の計算ツール",
+    "math": "数学電卓",
+    "mathDesc": "パーセンテージ、分数、代数、幾何学ツール",
+    "health": "健康計算機",
+    "healthDesc": "BMI、BMR、カロリー、フィットネス計算機",
+    "education": "教育電卓",
+    "educationDesc": "成績、GPA、学習計画ツール",
+    "loanCalculator": "ローン計算機",
+    "loanCalculatorDesc": "毎月のローン返済額を計算する",
+    "bmiCalculator": "BMI計算機",
+    "bmiCalculatorDesc": "BMI を計算する",
+    "tipCalculator": "チップ計算機",
+    "tipCalculatorDesc": "レストランのチップの金額を計算する",
+    "gradeCalculator": "グレード計算機",
+    "gradeCalculatorDesc": "最終成績を計算する",
+    "financeAbout": "当社の財務計算ツールは、個人およびビジネスの財務を簡単に管理するのに役立ちます。ローン支払いの計算からチップの分割や投資の予測まで、これらのツールは正確な財務見積もりを提供します。大きな買い物を計画している場合でも、予算を立てている場合でも、レストランの請求を割り勘する場合でも、ニーズに合った適切な計算ツールを見つけてください。",
+    "financeHowTo": [
+      "Select a finance tool from the available calculators.",
+      "Enter the required financial values such as loan amount or interest rate.",
+      "Adjust parameters like term length or payment frequency.",
+      "View the calculated results with detailed breakdowns.",
+      "Use the results to make informed financial decisions."
+    ],
+    "financeFeatures": [
+      "Loan calculator with amortization schedules",
+      "Tip calculator for easy bill splitting",
+      "Mortgage payment estimates",
+      "Investment return projections",
+      "Instant results with clear financial summaries"
+    ],
+    "financeFAQ1Q": "どのような金融電卓が利用可能ですか?",
+    "financeFAQ1A": "当社のスイートには、ローン計算ツール、住宅ローン支払い見積りツール、食事用のチップ計算ツール、投資収益予測ツール、財務計画用の通貨換算ツールが含まれています。各ツールは特定の経済的ニーズに対応します。",
+    "financeFAQ2Q": "財務計算は正確ですか?",
+    "financeFAQ2A": "はい、すべての計算には標準的な財務計算式 (ローンの償却スケジュールや標準的な利息複利など) が使用され、個人の計画に適した正確な見積もりが生成されます。",
+    "financeFAQ3Q": "私の財務データは非公開ですか?",
+    "financeFAQ3A": "絶対に。すべての計算は完全にブラウザ内で実行され、データはどのサーバーにも送信されません。ローン額、収入額、その他の財務情報がデバイスから流出することはありません。",
+    "financeFAQ4Q": "計算結果を保存できますか?",
+    "financeFAQ4A": "結果は画面に明確に表示され、印刷またはスクリーンショットを撮ることができます。ブラウザ内という性質上、サーバー側のストレージは必要ありませんが、結果を自分で簡単に記録できます。",
+    "healthAbout": "Health Calculator は、重要な健康指標を追跡して理解するのに役立ちます。体格指数 (BMI)、基礎代謝率 (BMR)、必要カロリーなどを計算します。これらのツールは、体重のモニタリング、食事の計画、フィットネス目標の設定など、健康とフィットネスへの取り組みをサポートするための迅速な洞察を提供します。",
+    "healthHowTo": [
+      "Choose a health calculator from the available options.",
+      "Enter your personal data such as height, weight, and age.",
+      "View your calculated health metric instantly.",
+      "Review the interpretation and category of your result.",
+      "Use the information to guide your health and fitness decisions."
+    ],
+    "healthFeatures": [
+      "BMI calculator with weight category classification",
+      "BMR calculator for calorie intake planning",
+      "Fitness and activity level assessments",
+      "Instant results with clear health categories",
+      "Privacy-focused: all calculations done in your browser"
+    ],
+    "healthFAQ1Q": "BMIとは何ですか?",
+    "healthFAQ1A": "BMI (Body Mass Index) は、身長と体重に基づいた体脂肪の尺度です。体重（キログラム）を身長（メートル）の二乗で割って計算されます。その結果、低体重、標準、過体重、肥満などのカテゴリに分類されます。",
+    "healthFAQ2Q": "BMRとは何ですか?",
+    "healthFAQ2A": "BMR (基礎代謝率) は、呼吸、循環、細胞生成などの基本的な機能を維持するために体が安静時に必要とするカロリー数です。毎日のカロリー摂取量と食事の目標を計画するためのベースラインを提供します。",
+    "healthFAQ3Q": "健康状態の計算結果は正確ですか?",
+    "healthFAQ3A": "健康計算ツールは、広く受け入れられている計算式に基づいて推定値を提供します。 BMI と BMR の計算には標準的な医学式が使用されますが、結果は個人によって異なる場合があります。医学的なアドバイスについては、必ず医療専門家にご相談ください。",
+    "healthFAQ4Q": "私の健康データは非公開ですか?",
+    "healthFAQ4A": "はい、すべての計算はブラウザ内で行われます。あなたの身長、体重、年齢、その他の個人データはいかなるサーバーにも送信または保存されることはなく、完全なプライバシーが保証されます。",
+    "mathAbout": "数学電卓は、基本的な算術から高度な代数まで、幅広い数学演算を処理します。パーセント計算、分数演算、ジオメトリ ソルバー、代数式が必要な場合でも、これらのツールは正確な結果を迅速に提供します。学生、教師、専門家に最適です。",
+    "mathHowTo": [
+      "Select the math calculator that matches your need.",
+      "Enter your numerical values in the input fields.",
+      "Click Calculate to compute the result.",
+      "Review the step-by-step solution when available.",
+      "Use the result for your homework, work, or projects."
+    ],
+    "mathFeatures": [
+      "Percentage, fraction, and decimal calculators",
+      "Algebraic expression solver",
+      "Geometry and trigonometry tools",
+      "Step-by-step solutions for learning",
+      "Covers K-12 and college-level math"
+    ],
+    "mathFAQ1Q": "どのような種類の数学がサポートされていますか?",
+    "mathFAQ1A": "当社の数学電卓は、パーセンテージ、分数、小数、代数 (式の解決)、幾何学 (面積、周長、体積)、および基本的な三角法をカバーします。幼稚園から高校までの数学から大学レベルの数学までに適したツールがあります。",
+    "mathFAQ2Q": "計算機には段階的な解決策が表示されますか?",
+    "mathFAQ2A": "はい、当社の数学電卓の多くは、解法プロセスを段階的に詳細に説明しています。これは、生徒が最終結果だけでなく、答えの背後にある方法論を学ぶのに役立ちます。",
+    "mathFAQ3Q": "モバイルで数学電卓を使用できますか?",
+    "mathFAQ3A": "はい、すべての電卓は完全に応答性が高く、スマートフォンやタブレットでシームレスに動作します。インターフェイスは、すべての機能を維持しながら、小さな画面に適応します。",
+    "mathFAQ4Q": "数学電卓は無料ですか?",
+    "mathFAQ4A": "はい、すべての数学電卓は完全に無料で、広告、登録、使用制限はありません。これらは、学生、教師、専門家にとっても同様にアクセスできるように設計されています。",
+    "educationAbout": "Education Calculator は、学生と教師が学業上の計算を管理するのに役立ちます。最終成績、GPA、加重平均などを計算します。あなたが生徒の成績を追跡している場合でも、教師がクラスの成績を計算している場合でも、これらのツールを使用すると学業成績の計算が簡素化されます。",
+    "educationHowTo": [
+      "Select the calculator you need from the available options.",
+      "Enter your grades or scores as prompted.",
+      "Specify weightings if applicable.",
+      "View your calculated GPA or final grade.",
+      "Adjust inputs to explore different scenarios."
+    ],
+    "educationFeatures": [
+      "Final grade calculator with weighted score support",
+      "GPA calculator for semester and cumulative averages",
+      "Grade percentage converter",
+      "Multiple grading scale support",
+      "Quick and easy to use for students and teachers"
+    ],
+    "educationFAQ1Q": "GPAとは何ですか?",
+    "educationFAQ1A": "GPA (Grade Point Average) は、学生の学業成績を数値化したものです。標準化された尺度 (通常は 0.0 ～ 4.0) で成績を平均し、コース全体の学力の全体的な尺度を提供します。",
+    "educationFAQ2Q": "加重成績はどのように計算されますか?",
+    "educationFAQ2A": "加重成績では、各課題または試験のスコアにその重み (最終成績の割合) が乗算されます。すべての重み付けされたスコアの合計が最終的な成績となります。私たちの計算機は、カスタムの重みを使用して任意の数の割り当てを処理します。",
+    "educationFAQ3Q": "複数の学期を追跡できますか?",
+    "educationFAQ3A": "はい、GPA 計算ツールは複数の学期またはタームの追加をサポートしています。個々の学期の GPA と、入力されたすべての学期の平均の累積 GPA を計算します。",
+    "educationFAQ4Q": "学歴計算ツールは無料ですか?",
+    "educationFAQ4A": "はい、学歴計算ツールはすべて完全に無料です。学生と教師は、登録、料金、制限なしでそれらを使用できます。"
+  },
+  "converters": {
+    "title": "変換ツール",
+    "description": "単位、通貨、温度などのコンバーター。",
+    "introTitle": "何でも瞬時に変換",
+    "introContent": "当社のコンバーターは、単位、通貨、温度を正確に処理します。海外の測定値を使用して料理をしている場合でも、海外旅行を計画している場合でも、科学データを使用している場合でも、数秒で正確な変換が得られます。",
+    "unit": "単位換算器",
+    "unitDesc": "測定単位間の変換",
+    "currency": "通貨換算",
+    "currencyDesc": "最新の為替レートで換算",
+    "temperature": "温度変換器",
+    "temperatureDesc": "温度スケール間の変換",
+    "unitAbout": "単位コンバータは、長さ、質量、体積、面積、速度、温度などを含む複数の測定カテゴリにわたる変換を処理します。キロメートルをマイルに変換する必要がある場合でも、キログラムをポンドに変換する必要がある場合でも、リットルからガロンを変換する必要がある場合でも、このツールはすべての一般的な単位タイプについて迅速かつ正確な結果を提供します。",
+    "unitHowTo": [
+      "Select the measurement category from the tabs (length, mass, volume, etc.).",
+      "Choose the source unit you want to convert from.",
+      "Enter the value you wish to convert.",
+      "Select the target unit to see the converted result instantly.",
+      "Swap the source and target units with a single click."
+    ],
+    "unitFeatures": [
+      "Supports 10+ measurement categories",
+      "Hundreds of unit options across all categories",
+      "Real-time conversion as you type",
+      "Swap button for quick inverse conversion",
+      "High precision results with appropriate decimal places"
+    ],
+    "unitFAQ1Q": "どの単位がサポートされていますか?",
+    "unitFAQ1A": "当社の単位コンバータは、長さ、質量、体積、面積、速度、温度、時間、圧力、エネルギー、電力などを含む 10 を超える測定カテゴリをサポートしており、数百もの個別の単位オプションが用意されています。",
+    "unitFAQ2Q": "変換の精度はどの程度ですか?",
+    "unitFAQ2A": "換算には、国際標準に基づいた正確な換算係数が使用されます。結果は適切な小数点以下の桁数で表示されます。通常、単位の種類に応じて 6 ～ 10 の有効数字が表示されます。",
+    "unitFAQ3Q": "異なる測定システム間で変換できますか?",
+    "unitFAQ3A": "はい、コンバーターはメートル法、ヤード・ポンド法、および米国慣用法間の変換をシームレスに処理します。たとえば、キロメートルをマイルに変換したり、摂氏を華氏に変換したり、リットルをガロンに変換したりできます。",
+    "unitFAQ4Q": "一般的な変換用のプリセット値はありますか?",
+    "unitFAQ4A": "はい、多くの単位カテゴリには、マイルからキロメートル、またはポンドからキログラムなどの一般的な変換ペアのクイック プリセット ボタンが含まれており、頻繁に計算する時間を節約できます。",
+    "currencyAbout": "Currency Converter は、世界のすべての主要通貨のライブ為替レートを提供します。海外旅行を計画している場合でも、国境を越えた取引を管理している場合でも、外国為替市場を監視している場合でも、このツールは最新の換算レートを提供します。 USD、EUR、GBP、JPY、その他数十の通貨間で瞬時に両替できます。",
+    "currencyHowTo": [
+      "Select the source currency from the dropdown.",
+      "Enter the amount you want to convert.",
+      "Choose the target currency to see the converted amount.",
+      "View the live exchange rate used for the conversion.",
+      "Swap currencies with one click for reverse conversion."
+    ],
+    "currencyFeatures": [
+      "Live exchange rates updated regularly",
+      "Supports 150+ world currencies",
+      "Real-time conversion as you type",
+      "Swap button for quick inverse conversion",
+      "Useful for travel, business, and forex tracking"
+    ],
+    "currencyFAQ1Q": "為替レートはどのくらいの頻度で更新されますか?",
+    "currencyFAQ1A": "為替レートは、信頼できる財務データ ソースから 1 日を通じて定期的に更新されます。正確な頻度はデータプロバイダーによって異なり、ほとんどの主要通貨は数分ごとに更新されます。",
+    "currencyFAQ2Q": "どの通貨がサポートされていますか?",
+    "currencyFAQ2A": "当社の通貨コンバーターは、USD、EUR、GBP、JPY、CNY、AUD、CAD、CHF などのすべての主要取引ペアや多くの新興市場通貨を含む 150 以上の世界通貨をサポートしています。",
+    "currencyFAQ3Q": "通貨換算ツールは無料で使用できますか?",
+    "currencyFAQ3A": "はい、通貨コンバーターは完全に無料で、使用制限や登録は必要ありません。すべての変換は料金なしですぐに利用できます。",
+    "currencyFAQ4Q": "通貨換算はどの程度正確ですか?",
+    "currencyFAQ4A": "換算には、主要な金融機関が使用するのと同じレートであるライブ中間市場為替レートが使用されます。実際の銀行レートまたは送金レートには、追加手数料またはスプレッドが含まれる場合があることに注意してください。",
+    "temperatureAbout": "温度コンバーターは、摂氏、華氏、ケルビン、およびその他の温度スケールを瞬時に変換します。天気予報をチェックする必要がある場合でも、調理温度を変換する必要がある場合でも、科学的測定を使用する必要がある場合でも、このツールはすべての一般的な温度単位を正確に変換します。",
+    "temperatureHowTo": [
+      "Select the source temperature scale.",
+      "Enter the temperature value to convert.",
+      "Choose the target temperature scale.",
+      "View the converted result instantly.",
+      "Swap scales with one click for reverse conversion."
+    ],
+    "temperatureFeatures": [
+      "Supports Celsius, Fahrenheit, Kelvin, and more",
+      "Instant conversion as you type",
+      "Swap button for quick inverse conversion",
+      "High precision results",
+      "Ideal for cooking, weather, and science use"
+    ],
+    "temperatureFAQ1Q": "どのような温度スケールがサポートされていますか?",
+    "temperatureFAQ1A": "このコンバータは、摂氏、華氏、ケルビン、ランキン、レオミュール、デリスルのスケールをサポートしています。任意の 2 つのスケール間で完全な精度で変換できます。",
+    "temperatureFAQ2Q": "温度換算はどのように計算されますか?",
+    "temperatureFAQ2A": "変換には標準の変換式が使用されます。たとえば、摂氏を華氏に変換するには、9/5 を掛けて 32 を加算します。摂氏をケルビンに変換するには、273.15 を加算します。",
+    "temperatureFAQ3Q": "入手可能な数式リファレンスはありますか?",
+    "temperatureFAQ3A": "はい、このツールには各計算に使用される変換式が表示されるため、結果がどのように導き出されたかを理解し、基礎となる数学を学ぶことができます。",
+    "temperatureFAQ4Q": "すべての温度スケールを一度に比較できますか?",
+    "temperatureFAQ4A": "はい、サポートされているすべてのスケールで表された同じ温度値を同時に示す比較表を並べて表示し、完全な概要を把握できます。",
+    "amount": "Amount",
+    "from": "From",
+    "to": "To",
+    "convertCurrencies": "通貨を換算する",
+    "rateComparison": "料金比較",
+    "popularPairs": "人気のペア",
+    "lastUpdated": "最終更新日",
+    "subtitle": "単位、通貨、温度など",
+    "romanNumerals": "ローマ数字",
+    "romanNumeralsDesc": "数字とローマ数字を変換。"
+  },
+  "astronomy": {
+    "title": "天文学 – 日の出と日の入りの時間、月の満ち欠けと日食",
+    "description": "世界中のすべての都市の日の出と日の入りの時間、ゴールデンアワー、トワイライトスケジュール、毎日の月相、満月カレンダー、今後の日食。",
+    "introTitle": "空を探検してみよう",
+    "introContent": "日の出と日の入りの時刻を確認し、月の満ち欠けを追跡し、今後の日食に関する最新情報を入手します。当社の天文学ツールは、世界中のあらゆる場所の正確な天体データを提供し、星空観察者、写真家、アウトドア愛好家に最適です。",
+    "sunriseSunset": "日の出と日の入り",
+    "sunriseSunsetDesc": "日の出、日の入り、日照時間を計算する",
+    "moonPhase": "ムーンフェイズ",
+    "moonPhaseDesc": "月の満ち欠けと月のカレンダーを追跡する",
+    "eclipse": "日食カレンダー",
+    "eclipseDesc": "今後の日食と月食",
+    "sunriseSunsetAbout": "日の出と日の入りの計算ツールは、世界中のあらゆる場所の正確な毎日の太陽時間を提供します。写真撮影や屋外アクティビティを計画している場合でも、単に日照時間に興味がある場合でも、このツールは、任意の日付と場所の日の出、日の入り、正午、夕暮れの時間、および日の長さを計算します。",
+    "sunriseSunsetHowTo": [
+      "Enter a city name or select one from the list.",
+      "Choose the date you want solar times for.",
+      "View the calculated sunrise and sunset times.",
+      "Check civil, nautical, and astronomical twilight times.",
+      "See the total daylight duration for the selected date."
+    ],
+    "sunriseSunsetFeatures": [
+      "Precise sunrise and sunset times for any location",
+      "Includes civil, nautical, and astronomical twilight",
+      "Day length calculation with seasonal comparisons",
+      "Search by city name or coordinates",
+      "Useful for photographers, travelers, and outdoor planners"
+    ],
+    "sunriseSunsetFAQ1Q": "日の出と日の入りの時間はどのように計算されますか?",
+    "sunriseSunsetFAQ1A": "時刻は、地球の自転、軌道位置、大気の屈折、観測者の緯度、経度、高度を考慮した天文アルゴリズムを使用して計算されます。これらの計算により、数分以内の正確な時間が得られます。",
+    "sunriseSunsetFAQ2Q": "黄昏とは何ですか？",
+    "sunriseSunsetFAQ2A": "トワイライトとは、日の出前と日没後の空が部分的に明るくなる時間帯です。民間トワイライト (最も明るく、空が見える)、航海トワイライト (地平線が見える)、および天文トワイライト (天体観測に十分な暗さ) の 3 つのタイプがあります。",
+    "sunriseSunsetFAQ3Q": "場所は日の出と日の入りの時間にどのように影響しますか?",
+    "sunriseSunsetFAQ3A": "位置によって、地平線に対する太陽の角度が決まります。緯度は日の長さと太陽の昇り沈む速さに影響を与えますが、経度は絶対的な時計時間を決定します。標高によっても時間がわずかに変化する可能性があります。",
+    "sunriseSunsetFAQ4Q": "日の出と日の入りの時間が毎日変わるのはなぜですか?",
+    "sunriseSunsetFAQ4A": "地球の地軸の傾きと楕円軌道により、太陽の見かけの位置が変化するため、時刻は毎日変化します。その結果、年間を通じて日の長さが変化し、夏には日が長くなり、冬には日が短くなります。",
+    "moonPhaseAbout": "Moon Phase Calendar は現在の月相を追跡し、あらゆる場所に完全な月齢カレンダーを提供します。新月から満月、そしてその間のあらゆるものまで、このツールは月の明るさ、月の出と月の入りの時間、そして今後の位相の変化を表示します。天文学者、庭師、月の愛好家に最適です。",
+    "moonPhaseHowTo": [
+      "Select a city to view local moon phase information.",
+      "Browse the lunar calendar to see phase changes throughout the month.",
+      "Check current moon illumination percentage.",
+      "View moonrise and moonset times for your location.",
+      "Look ahead to upcoming full moons and new moons."
+    ],
+    "moonPhaseFeatures": [
+      "Current moon phase with illumination percentage",
+      "Complete monthly lunar calendar view",
+      "Moonrise and moonset times for any location",
+      "Upcoming full moon and new moon dates",
+      "Suitable for astronomy, gardening, and planning"
+    ],
+    "moonPhaseFAQ1Q": "ムーンフェイズはいくつありますか?",
+    "moonPhaseFAQ1A": "8 つの主要な月相があります。新月、上弦の月、上弦、上弦の月、満月、下弦の月、下弦、下弦の三日月です。これらは約 29.5 日ごとに周期します。",
+    "moonPhaseFAQ2Q": "次の満月はいつですか?",
+    "moonPhaseFAQ2A": "計算機は、現在の日付と場所に基づいて次の満月の日時を表示します。また、今後の満月と新月の完全なカレンダーも提供します。",
+    "moonPhaseFAQ3Q": "ムーンイルミネーションとは何ですか？",
+    "moonPhaseFAQ3A": "月の照度は、地球から見て太陽に照らされる月の目に見える表面の割合です。新月の 0% から満月の 100% までの範囲で、月の周期を通じて徐々に変化します。",
+    "moonPhaseFAQ4Q": "将来の月の満ち欠けを見ることはできますか?",
+    "moonPhaseFAQ4A": "はい、旧暦の将来の月をスクロールして、任意の日付の月の満ち欠け、照度の割合、月の出/月の入りの予測時刻を確認できます。",
+    "eclipseAbout": "日食カレンダーには、今後の日食と月食が日付、種類、視程情報とともに表示されます。日食の観察を計画している天文愛好家であっても、次の天体イベントの準備をしている写真家であっても、このツールは必要なすべての重要な日食データを提供します。",
+    "eclipseHowTo": [
+      "Browse the list of upcoming solar and lunar eclipses.",
+      "Click on any eclipse to see detailed information.",
+      "Check visibility regions to see if the eclipse is viewable from your location.",
+      "View eclipse type (total, partial, annular, penumbral).",
+      "Plan your observation with date and time information."
+    ],
+    "eclipseFeatures": [
+      "List of upcoming solar and lunar eclipses",
+      "Eclipse type classification with descriptions",
+      "Visibility information by geographic region",
+      "Dates and times for each eclipse event",
+      "Essential for astronomy planning and education"
+    ],
+    "eclipseFAQ1Q": "日食にはどのような種類がありますか?",
+    "eclipseFAQ1A": "日食には日食（皆既食、部分食、金環食）と月食（皆既食、部分食、半影食）があります。日食は月が太陽を遮ると発生しますが、月食は地球が月に届く太陽光を遮ると発生します。",
+    "eclipseFAQ2Q": "次の日食はいつですか?",
+    "eclipseFAQ2A": "日食カレンダーには、今後起こるすべての日食と月食がその日付、種類、一般的な可視領域とともにリストされているため、お住まいの地域から見える次のイベントを見つけることができます。",
+    "eclipseFAQ3Q": "私のいる場所から日食を見ることはできますか?",
+    "eclipseFAQ3A": "カレンダーには、各日食を観察できる地理的地域が示されています。月食の場合は視界が広くなりますが、日食は地表の狭い経路に沿ってのみ見えます。",
+    "eclipseFAQ4Q": "日食はどのくらいの頻度で起こりますか?",
+    "eclipseFAQ4A": "日食は年に2～5回、月食は年に1～3回発生します。特定の場所で皆既日食が起こることはまれで、通常は数百年に 1 回です。",
+    "moonDistance": "月距離計算機",
+    "moonDistanceDesc": "今日の月までの距離は？近地点・遠地点・月相を確認。",
+    "seasons": "季節計算機",
+    "seasonsDesc": "現在の季節と次の分点・至点を確認。",
+    "dayNightMap": "昼夜マップ",
+    "dayNightMapDesc": "地球上の昼夜境界の動きを確認。",
+    "nightSky": "今夜の空",
+    "nightSkyDesc": "日没後に見える惑星と星。",
+    "meteorShowers": "流星群",
+    "meteorShowersDesc": "年間流星群カレンダーと極大日。",
+    "planets": "惑星ガイド",
+    "planetsDesc": "8つの惑星についての豆知識。",
+    "moonlightMap": "月明かり世界地図",
+    "moonlightMapDesc": "月が地球の夜側を照らす様子。",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "dayLength": "Day length"
+  },
+  "countries": {
+    "title": "Countries",
+    "description": "すべての国とそのタイムゾーン、休日、都市を参照します。",
+    "searchPlaceholder": "国を検索...",
+    "capital": "Capital",
+    "region": "Region",
+    "currency": "Currency",
+    "phoneCode": "電話番号",
+    "timezones": "Timezones",
+    "languages": "Languages",
+    "cities": "Cities",
+    "holidays": "Holidays",
+    "currentLocalTime": "現在の現地時間 (首都)",
+    "majorCitiesIn": "の主要都市",
+    "upcomingHolidaysIn": "今後の休日",
+    "nearbyRegions": "近隣地域",
+    "holidaysIn": "の祝日"
+  },
+  "timezones": {
+    "title": "Timezones",
+    "description": "UTC オフセットと DST 情報を含むすべての IANA タイムゾーンを参照します。",
+    "searchPlaceholder": "タイムゾーンを検索...",
+    "dstInfo": "夏時間情報",
+    "utcOffset": "UTC オフセット",
+    "abbreviation": "Abbreviation",
+    "offsetMinutes": "オフセット (分)",
+    "currentTime": "現在の時刻",
+    "citiesInTimezone": "このタイムゾーンの都市",
+    "countriesUsing": "このタイムゾーンを使用している国",
+    "relatedTimezones": "関連するタイムゾーン",
+    "dstObserved": "夏時間実施",
+    "currentOffset": "電流オフセット",
+    "dstOffset": "夏時間オフセット",
+    "yes": "Yes",
+    "no": "No",
+    "aheadOf": "先に",
+    "behind": "behind",
+    "offsetHours": "このタイムゾーンは {direction} UTC から {hours} 時間です。",
+    "offsetMinutesStr": "このタイムゾーンは UTC から {minutes} 分オフセットされます。",
+    "dstMayApply": "夏の間、このタイムゾーンを使用する地域では DST が適用される場合があります。",
+    "serverTime": "サーバー時間",
+    "abbreviationsTitle": "タイムゾーンの略語",
+    "abbreviationsDesc": "UTC、GMT、EST、PST、CETなどの略語の意味。",
+    "mapTitle": "世界タイムゾーンマップ",
+    "mapDesc": "UTCオフセットと日付変更線が世界をどう分けるか。",
+    "dstChangesTitle": "世界の夏時間変更",
+    "dstChangesDesc": "世界で時計が進む・戻るタイミング。"
+  },
+  "tools": {
+    "title": "すべてのツール",
+    "description": "利用可能なすべてのツールとユーティリティを参照します。",
+    "introTitle": "必要なツールを見つける",
+    "introContent": "カテゴリ別に整理されたユーティリティ ツールの完全なコレクションをご覧ください。タイムコンバーターから健康計算機まで、すべてのツールは高速、正確、そして使いやすいように設計されています。すべてのツールは完全に無料で、登録は必要ありません。",
+    "searchPlaceholder": "検索ツール...",
+    "allTools": "すべてのツール",
+    "favorites": "Favorites",
+    "noResults": "検索に一致するツールはありません。"
+  },
+  "weather": {
+    "title": "天気",
+    "description": "世界中の都市の天気情報、予報、気象データ。",
+    "introTitle": "世界中の気象情報",
+    "introContent": "世界中の都市の現在の気象状況、予報、気象データにアクセスします。当社の気象ツールは、一日、旅行、アクティビティの計画に役立つ信頼できる情報を提供します。",
+    "nav": {
+      "weather": "Weather"
+    },
+    "topCitiesSubtitle": "世界の主要都市の天気",
+    "inCity": "{city}の天気",
+    "feelsLike": "体感温度は{temp}℃",
+    "loadError": "気象データの読み込みに失敗しました",
+    "humidityPrecip": "湿度と降水量",
+    "forecast7": "7日間の予報",
+    "forecast3": "3日間の予報",
+    "humidity": "Humidity",
+    "humidityPct": "湿度%",
+    "uvIndex": "紫外線指数",
+    "wind": "Wind",
+    "liveNow": "今を生きる",
+    "updatedAt": "{time}を更新しました",
+    "subtitle": "世界の都市の現在の天気と予報",
+    "forecastGuide": "予報ガイド",
+    "forecastGuideDesc": "2週間・時間別・過去・気候データ。"
+  },
+  "cities": {
+    "title": "Cities",
+    "description": "時刻、天気、天文情報を利用して世界中の都市を閲覧します。",
+    "searchPlaceholder": "都市を検索...",
+    "noResults": "都市が見つかりません",
+    "loading": "Loading",
+    "cities": "cities",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page",
+    "of": "of"
+  },
+  "holidays": {
+    "title": "祝日",
+    "description": "世界中の祝日や行事をご覧ください。",
+    "selectCountry": "国を選択してください",
+    "holidayPage": {
+      "title": "{name} — 日付と伝統",
+      "description": "{name} は {count} の国で祝われます。 2026 年から 2030 年の日付を参照してください。",
+      "celebratedIn": "で祝われました",
+      "dates": "Dates",
+      "type": "Type",
+      "country": "Country",
+      "overview": "Overview",
+      "noDescription": "説明はありません。",
+      "countries": "Countries",
+      "notFound": "祝日が見つかりません",
+      "year": "年",
+      "date": "日付",
+      "dayOfWeek": "曜日",
+      "alsoKnownAs": "別名: \"{name}\""
+    },
+    "yearly": "{country} {year}の祝日",
+    "browseCountries": "国別に祝日を参照",
+    "today": "Today",
+    "upcoming": "Upcoming",
+    "subtitle": "日本と世界の祝日・記念日。",
+    "todayDesc": "今日世界で祝われている祝日を確認しましょう。",
+    "upcomingDesc": "世界の今後の祝日・記念日を確認しましょう。",
+    "noHolidaysToday": "追跡対象の国では本日の主要な祝日は見つかりませんでした。",
+    "noUpcomingHolidays": "今後の祝日は見つかりませんでした。",
+    "browseAll": "すべての祝日を見る",
+    "observedToday": "追跡対象国で本日祝われる祝日。",
+    "next60Days": "今後60日間の祝日・記念日（Nager.Dateから取得）。"
+  },
+  "regions": {
+    "title": "Regions",
+    "description": "世界中のすべての地域とその都市を参照してください。",
+    "cities": "の都市",
+    "country": "Country",
+    "backToRegions": "地域に戻る"
+  },
+  "keyboards": {
+    "title": "仮想キーボード",
+    "description": "仮想キーボードを使用してさまざまな言語を入力します。"
+  },
+  "matrix": {
+    "label": "関連するツールとリージョン",
+    "toolsInRegion": "この地域で利用可能なツール",
+    "regionsUsingTool": "このツールを使用する地域",
+    "nearbyCities": "近隣の都市",
+    "neighboringCountries": "近隣諸国"
+  },
+  "languages": {
+    "title": "世界の言語",
+    "description": "世界中の言語を探索する"
+  },
+  "toolExtras": {
+    "moonDistanceTitle": "月の距離計算機",
+    "moonDistanceDesc": "現在または任意の日付で月が地球からどのくらい離れているかを調べます。近地点、遠地点、月相、およびおおよその距離のグラフを参照してください。",
+    "moonDistanceIntro": "月は地球からどれくらい離れていますか?任意の日付と時刻 (UTC) を入力すると、おおよその距離、月相、最も近い近地点と遠地点が表示されます。",
+    "date": "Date",
+    "timeUtc": "時間 (UTC)",
+    "now": "現在",
+    "distanceFromEarth": "地球からの距離",
+    "lightTravelTime": "軽い移動時間",
+    "oneWay": "一方通行",
+    "lunarPhase": "月相",
+    "illuminated": "illuminated",
+    "orbitalPosition": "軌道位置",
+    "nearPerigee": "近地点付近",
+    "nearApogee": "遠地点付近",
+    "betweenExtremes": "両極端の間",
+    "distanceOver31Days": "31日間の距離",
+    "nearestPerigee": "最近接地点（最近接）",
+    "nearestApogee": "最近遠地点（最も遠い）",
+    "aboutCalculation": "この計算について",
+    "moonDistanceAbout": "月は地球の周りを楕円軌道で周回しているため、月との距離は連続的に変化します。この計算機は、月の平均異常からの距離を推定し、現在の周期で最も近い点と最も遠い点を示します。",
+    "moonDistanceHowTo": [
+      "Pick a date and time in UTC.",
+      "Read the distance in kilometres and miles.",
+      "Check the phase and whether the Moon is near perigee or apogee.",
+      "Use the chart to see how the distance changes over a month."
+    ],
+    "moonDistanceFeatures": [
+      "Distance in km and miles",
+      "Light travel time",
+      "Lunar phase and illumination",
+      "Nearest perigee and apogee"
+    ],
+    "moonDistanceFAQ1Q": "月は地球からどれくらい離れていますか?",
+    "moonDistanceFAQ1A": "平均距離は約384,400kmです。その範囲は近地点で約 356,500 km から遠地点で 406,700 km です。",
+    "moonDistanceFAQ2Q": "この計算は正確ですか?",
+    "moonDistanceFAQ2A": "これは簡略化された近似値であり、精度は数百キロメートル以内です。宇宙船のナビゲーションではなく、計画と学習に適しています。",
+    "moonDistanceFAQ3Q": "月の距離は潮汐に影響しますか?",
+    "moonDistanceFAQ3A": "はい。月は地球の潮の満ち引き​​の主な推進者です。近地点に近づくと、特に太陽と月が一直線に並ぶとき、干満差が若干大きくなることがあります。",
+    "moonDistanceFAQ4Q": "特定の日付にリンクできますか?",
+    "moonDistanceFAQ4A": "はい。日付と時刻のコントロールを使用して時刻を選択し、ページの URL をコピーしてその正確な計算を共有します。",
+    "newYearTitle": "新年のカウントダウン — 誰が最初に祝うか",
+    "newYearDesc": "来年の新年へのカウントダウンを世界中でライブ配信します。どのタイム ゾーンが最初に 1 月 1 日を迎えるか、各ゾーンで午前 0 時までの期間を確認します。",
+    "newYearIntro": "世界中のタイムゾーンで次の 1 月 1 日までカウントダウンします。新年はまず UTC+14 で始まり、西に向かって進みます。UTC-12 になるまで丸 26 時間が経過します。",
+    "localNewYear": "あなたの地域の次の新年",
+    "whoFirst": "誰が最初に祝いますか？",
+    "howTravels": "新年の過ごし方",
+    "days": "?",
+    "hrs": "時間",
+    "min": "分",
+    "sec": "秒",
+    "newYearAbout": "新年は各タイムゾーンで現地の午前 0 時に到着します。地球は西から東に自転しているため、日付変更線の最も早い標準時が最初に祝われます。",
+    "newYearHowTo": [
+      "Check the countdown for your local time zone.",
+      "Compare zones to see who reaches midnight first.",
+      "Use the UTC+14 entry to see the first inhabited places to celebrate."
+    ],
+    "newYearFeatures": [
+      "Live local countdown",
+      "Ten major time zones ranked",
+      "UTC offset badges",
+      "Links to time zone guides"
+    ],
+    "newYearFAQ1Q": "新年はどこで最初に始まりますか？",
+    "newYearFAQ1A": "キリバスのキリティマティは、地球上で最も早い常用時間である UTC+14 を採用しており、通常、人が住む場所としては最初に新年を迎える場所です。",
+    "newYearFAQ2Q": "場所によっては 1 日違うのはなぜですか?",
+    "newYearFAQ2A": "日付変更線は島や国の周りで曲がっているため、近隣諸国は最大 26 時間離れたオフセットを使用できます。",
+    "newYearFAQ3Q": "UTC+14 を使用しているのはどの場所ですか?",
+    "newYearFAQ3A": "キリティマティとキリバスの近隣のいくつかの島では、地球上で最も早い常用時間帯である UTC+14 が使用されています。",
+    "newYearFAQ4Q": "カウントダウンには現地時間を使用しますか?",
+    "newYearFAQ4A": "はい。メインのカウントダウンはブラウザーのローカル タイム ゾーンを反映し、ランク付けされたリストには、リストされた各ゾーンで午前 0 時がいつ到着するかが表示されます。",
+    "personalEventsIntro": "重要な日付とイベント - 加えて、このブラウザーに保存された独自のイベント。",
+    "addYourOwn": "独自のイベントを追加する",
+    "eventName": "イベント名",
+    "type": "Type",
+    "addEvent": "イベントを追加",
+    "savedLocally": "個人的なイベントはローカルに保存されます。イベントはこのデバイスに残ります。",
+    "yours": "yours",
+    "delete": "Delete",
+    "personal": "Personal",
+    "meeting": "Meeting",
+    "birthday": "Birthday",
+    "appointment": "Appointment",
+    "other": "Other",
+    "tzMapTitle": "インタラクティブなタイムゾーンマップ",
+    "tzMapDesc": "都市マーカーをクリックすると、現在の現地時間と UTC オフセットが表示されます。色付きのバンドは標準の UTC オフセットを示します。境界線はおおよそのものであり、政治的国境によって境界線が変わる可能性があります。",
+    "findCity": "都市を検索...",
+    "noCity": "地図上に一致する都市がありません。",
+    "observesDst": "夏時間の順守",
+    "noDst": "夏時間なし",
+    "fullCityInfo": "都市時間の完全な情報",
+    "dayNightTitle": "インタラクティブな昼夜マップ",
+    "dayNightDesc": "現在、地球のどの部分が日光に当たっているかを確認したり、タイム スライダーをドラッグしてターミネーターの動きを観察したりできます。黄色は日光を示します。濃い青は夜を表します。",
+    "dayNightLive": "Live",
+    "chooseTime": "時間を選択してください",
+    "daylight": "Daylight",
+    "night": "Night",
+    "dayLength": "日の長さ",
+    "sunriseApprox": "日の出/日の入り (現地太陽時間)",
+    "solarDeclination": "太陽偏角",
+    "subsolarLongitude": "亜太陽経度",
+    "worldSearchAll": "すべての都市を検索...",
+    "sortBy": "並べ替え順",
+    "utcOffset": "UTC オフセット",
+    "localTime": "現地時間",
+    "cityName": "都市名",
+    "timezone": "Timezone",
+    "localDate": "現地の日付",
+    "addCity": "都市を追加",
+    "reset": "Reset",
+    "savedCities": "このブラウザに保存されている都市",
+    "remove": "Remove",
+    "noCities": "表示する都市がありません。上に 1 つ追加するか、検索をクリアしてください。",
+    "weather16Note": "7 日を超える予測は指標であり、距離が離れるほど信頼性が低くなります。",
+    "embedTitle": "埋め込み可能なウィジェット",
+    "embedDesc": "ライブ時計、カウントダウン、または天気バッジをサイトに追加します。以下のスニペットをコピーして、任意の HTML ページに貼り付けます。",
+    "clockEmbed": "ライブ時計ウィジェット",
+    "countdownEmbed": "カウントダウンウィジェット",
+    "weatherEmbed": "天気バッジウィジェット",
+    "copy": "スニペットをコピー",
+    "copied": "Copied!",
+    "apiDocsTitle": "自由な時間と日付の API",
+    "apiDocsDesc": "為替レート、休日、タイムゾーン情報、および過去のイベントについては、パブリック JSON エンドポイントを使用します。無料のエンドポイントにはアカウントは必要ありません。",
+    "endpoint": "Endpoint",
+    "example": "Example",
+    "response": "Response",
+    "parameters": "Parameters",
+    "noAuth": "認証は必要ありません",
+    "onThisDayTitle": "今日は何の日（歴史）",
+    "onThisDayDesc": "この日に起きた歴史的な出来事を確認できます。",
+    "pickDate": "日付（月と日）を選んで歴史を調べましょう。",
+    "today": "Today",
+    "loading": "読み込み中...",
+    "noEvents": "この日のイベントは見つかりませんでした。",
+    "onThisDaySource": "データソース: byabbe.se/on-this-day (Wikimedia)。一部の日付では、対象範囲が制限される場合があります。",
+    "weatherIn": "天気：",
+    "weatherDesc": "現在の天気、1時間ごとの見通し、16日間予報：",
+    "currencyDesc": "最新の為替レートで通貨を換算。JPY・USD・EURなどに対応する無料通貨換算ツール。",
+    "eventsDesc": "世界中の重要な日付とイベント。休日、行事、特別な行事を閲覧します。",
+    "widgetsTitle": "あなたのサイト用の無料ウィジェット",
+    "widgetsDesc": "シンプルな iframe 埋め込みを使用して、無料のライブ時計、カウントダウン、または天気ウィジェットを Web サイトに追加します。",
+    "add": "追加",
+    "copyLink": "リンクをコピー",
+    "utcOffsetComparison": "UTCオフセット比較",
+    "daytime": "昼",
+    "nighttime": "夜",
+    "moveUp": "上へ移動",
+    "moveDown": "下へ移動",
+    "dstActive": "夏時間有効",
+    "shareWorldClock": "この時計を共有",
+    "meetingPlannerLead": "勤務時間と夏時間を考慮して、タイムゾーン間の最適な会議時間を見つけます。",
+    "meetingDate": "会議日",
+    "duration": "所要時間",
+    "utcSlot": "選択中のUTC時間帯",
+    "workStart": "勤務開始",
+    "workEnd": "勤務終了",
+    "workDays": "勤務日",
+    "addParticipant": "参加者を追加",
+    "bestTimes": "最適な時間",
+    "recommended": "おすすめ",
+    "allWithinWorkingHours": "全員が勤務時間内です。",
+    "noPerfectSlot": "最適な時間帯が見つかりません",
+    "noPerfectSlotDesc": "競合が最も少ない時間帯を選ぶか、勤務時間を調整してください。",
+    "best": "最適",
+    "meetingTimeline": "24時間タイムライン",
+    "participant": "参加者",
+    "workingHours": "勤務時間",
+    "inconvenient": "不便",
+    "outsideHours": "時間外",
+    "selectedSlotDetails": "選択した時間帯の詳細",
+    "nonexistentTime": "夏時間の切り替えにより、この現地時刻は存在しません。",
+    "ambiguousTime": "時計が戻るため、この現地時刻はあいまいです。",
+    "nonWorkingDay": "非勤務日",
+    "printableCalendar": "印刷用カレンダー",
+    "printableCalendarDesc": "Create a printable calendar with holidays, custom styles, and PDF/HTML export.",
+    "printSavePdf": "印刷 / PDF保存",
+    "downloadHtml": "HTMLをダウンロード",
+    "view": "表示",
+    "yearly": "年",
+    "monthly": "月",
+    "weekly": "週",
+    "customRange": "期間指定",
+    "yearLabel": "年",
+    "monthLabel": "月",
+    "weekOf": "週の開始",
+    "startDate": "開始日",
+    "endDate": "終了日",
+    "country": "国",
+    "languageLabel": "言語 / 形式",
+    "firstDayOfWeek": "週の開始曜日",
+    "sunday": "日曜日",
+    "monday": "月曜日",
+    "paperSize": "用紙サイズ",
+    "orientation": "向き",
+    "portrait": "縦",
+    "landscape": "横",
+    "design": "デザイン",
+    "minimal": "ミニマル",
+    "professional": "プロフェッショナル",
+    "colorful": "カラフル",
+    "weekNumbers": "週番号",
+    "showHolidays": "祝日",
+    "holidaysSource": "祝日データ出典",
+    "holidayYearNote": "選択した年の祝日を表示しています。",
+    "holidayLoadError": "祝日を読み込めませんでした。",
+    "holidaysInMonth": "今月の祝日",
+    "invalidRange": "有効な期間を選択してください（最大24か月）。",
+    "excludePublicHolidays": "祝日を除外",
+    "holidaysLoaded": "件の祝日を読み込み",
+    "weekendsOnly": "週末のみ（祝日カレンダーなし）",
+    "countBusinessDays": "営業日を数える",
+    "businessDaysResult": "営業日数",
+    "totalCalendarDays": "暦日数合計",
+    "weekendDays": "週末日数",
+    "publicHolidaysExcluded": "除外された祝日",
+    "businessDaysExplain": "選択した国のカレンダーを使用します。既定では開始日は含まず終了日を含み、週末と祝日を除外します。",
+    "addBusinessDays": "営業日を加算",
+    "businessDaysToAdd": "加算する営業日数",
+    "resultDate": "結果の日付",
+    "addBusinessDaysExplain": "開始日に営業日を加算し、週末と（任意で）選択した国の祝日をスキップします。",
+    "smartDateCalculator": "スマート日付計算機",
+    "smartDateCalculatorDesc": "日付の差、加算・減算、年齢、国の祝日を考慮した営業日数を計算できます。",
+    "betweenDates": "日付の差",
+    "addSubtract": "加算 / 減算",
+    "ageCalculator": "年齢計算",
+    "businessDaysMode": "営業日",
+    "weeksAndDays": "週と日",
+    "monthsAndDays": "月と日",
+    "yearsMonthsDays": "年・月・日",
+    "direction": "方向",
+    "forward": "未来方向",
+    "backward": "過去方向",
+    "betweenExplain": "暦日数は絶対日数差です。営業日は週末と（任意で）選択国の祝日を除外します。開始日は除外、終了日は含みます。",
+    "startLabel": "開始",
+    "endLabel": "終了",
+    "subtract": "減算",
+    "daysLabel": "日",
+    "weeksLabel": "週",
+    "monthsLabel": "月",
+    "yearsLabel": "年",
+    "addExplain": "年→月→日の順に加算/減算します（暦に基づき、月の日数やうるう年を考慮）。",
+    "birthDate": "生年月日",
+    "asOfDate": "基準日",
+    "age": "年齢",
+    "totalMonths": "合計月数",
+    "ageExplain": "年齢は暦上の年・月・日で計算します（うるう年や月の日数を考慮）。",
+    "countdownTitle": "任意の日付へのカウントダウン",
+    "countdownLead": "タイムゾーン対応・テーマ・ライブプレビュー付きの共有可能なカウントダウンを作成。",
+    "createCountdown": "カウントダウンを作成",
+    "editCountdown": "カウントダウンを編集",
+    "timezoneLabel": "イベントのタイムゾーン",
+    "description": "説明（任意）",
+    "theme": "テーマ",
+    "saveCountdown": "カウントダウンを保存",
+    "saveChanges": "変更を保存",
+    "newCountdown": "新しいカウントダウン",
+    "countdownPreview": "カウントダウンプレビュー",
+    "eventArrived": "時間になりました！",
+    "eventArrivedDesc": "このカウントダウンはゼロになりました。",
+    "hoursShort": "時間",
+    "minutesShort": "分",
+    "secondsShort": "秒",
+    "downloadImage": "画像をダウンロード",
+    "savedCountdowns": "保存したカウントダウン",
+    "noSavedCountdowns": "保存済みのカウントダウンはありません。作成して保存をクリックしてください。",
+    "savedLocallyCountdowns": "このブラウザにローカル保存されます。共有リンクには選択したイベント情報のみが含まれます。",
+    "sharedView": "共有カウントダウン表示",
+    "countdownPrivacyNote": "共有リンクはイベント情報から生成されます（アカウント不要・個人データなし）。",
+    "edit": "編集",
+    "time": "時刻",
+    "stopwatchTitle": "ストップウォッチ",
+    "stopwatchDesc": "ラップタイム付きオンラインストップウォッチ。開始・停止・リセット・ラップ記録。",
+    "timerTitle": "オンラインタイマー",
+    "timerDesc": "アラーム付きオンラインカウントダウンタイマー。時・分・秒を設定。",
+    "themedTimersTitle": "テーマ別タイマー",
+    "themedTimersDesc": "料理・運動・勉強などの一般的な活動向けタイマー。",
+    "timersTitle": "タイマーとカウントダウン",
+    "timersDesc": "オンラインのストップウォッチ・タイマー・カウントダウンツール。時間を計測し、任意の日付までカウントダウン。",
+    "newYearCountdownTitle": "新年カウントダウン",
+    "newYearCountdownDesc": "どのタイムゾーンが最初に新年を迎えるかを確認。",
+    "compareTitle": "都市と国を比較",
+    "compareDesc": "都市と国を並べて比較 — 時間、タイムゾーン、人口など。",
+    "compareCitiesTitle": "都市を比較",
+    "compareCitiesDesc": "2つの都市の現地時刻・タイムゾーン・UTCオフセット・人口・天文を比較。",
+    "compareCountriesTitle": "{a} と {b} を比較",
+    "compareCountriesDesc": "資本、人口、通貨、タイムゾーン、言語など、{a} と {b} を並べて比較します。",
+    "browseCities": "都市を探す",
+    "browseCountries": "国を探す",
+    "cityNotFound": "都市が見つかりません",
+    "weatherKeyword": "{city} 天気",
+    "forecastKeyword": "{city} 天気予報",
+    "temperatureKeyword": "{city} 気温",
+    "loadingCity": "都市を読み込み中...",
+    "setLabel": "Set",
+    "pause": "Pause",
+    "timerFinished": "タイマー終了！",
+    "start": "Start",
+    "stop": "Stop",
+    "lap": "Lap",
+    "laps": "Laps",
+    "themedCountdowns": "テーマ別カウントダウン",
+    "themedCountdownsDesc": "世界中の人気の日程をライブでカウントダウンします。",
+    "createYourOwn": "自分で作成する",
+    "newYear": "新年",
+    "christmas": "Christmas",
+    "halloween": "Halloween",
+    "valentinesDay": "バレンタインデー",
+    "independenceDayUS": "独立記念日（米国）",
+    "aprilFoolsDay": "エイプリルフール",
+    "aboutUtc": "UTCについて",
+    "timezoneAnomaliesLink": "タイムゾーンの異常",
+    "nyNoteKiritimati": "人の住む場所で最初に新年を迎える場所",
+    "nyNoteSamoa": "2011 年に 1 日スキップしました",
+    "nyNoteAuckland": "夏正月",
+    "nyNoteSydney": "夏正月",
+    "nyNoteLondon": "UTC / GMT",
+    "nyNoteNewYork": "東部時間",
+    "nyNoteLosAngeles": "太平洋時間",
+    "nyNoteHonolulu": "最後の主要都市の一つ",
+    "myEvent": "私のイベント",
+    "daysUpper": "?",
+    "hoursUpper": "HOURS",
+    "minutesUpper": "?",
+    "secondsUpper": "?",
+    "slate": "Slate",
+    "ocean": "Ocean",
+    "sunset": "Sunset",
+    "forest": "Forest",
+    "rose": "Rose",
+    "copyCode": "コードをコピーする",
+    "copiedCode": "Copied!",
+    "embedGuide": "埋め込み可能なウィジェットのガイド",
+    "apiDocsLink": "無料の API ドキュメント",
+    "hoursLabel": "Hours",
+    "minutesLabel": "?",
+    "startTime": "開始時間",
+    "endTime": "終了時刻",
+    "result": "Result",
+    "isoWeek": "ISO?",
+    "dateTimeOfBirth": "生年月日と時刻",
+    "totalSecondsLived": "生存時間の合計秒数",
+    "firstCity": "最初の都市",
+    "secondCity": "第二の都市",
+    "sameTime": "同じ時間",
+    "ahead": "Ahead",
+    "behind": "Behind",
+    "hour": "hour",
+    "minute": "?",
+    "loanAmount": "融資額 ($)",
+    "interestRate": "金利 (%)",
+    "loanTermYears": "融資期間（年）",
+    "monthlyPayment": "月々のお支払い",
+    "totalPayment": "お支払い総額",
+    "billAmount": "請求金額 ($)",
+    "tipPercentage": "チップの割合 (%)",
+    "tipAmount": "チップの金額",
+    "total": "Total",
+    "metricKgCm": "メートル法 (kg/cm)",
+    "imperialLbIn": "インペリアル (ポンド/インチ)",
+    "weight": "Weight",
+    "height": "Height",
+    "yourBmi": "あなたのBMI",
+    "underweight": "Underweight",
+    "normal": "Normal",
+    "overweight": "Overweight",
+    "obese": "Obese",
+    "gradesCommaSeparated": "グレード (カンマ区切り)",
+    "average": "Average",
+    "letterGrade": "レターグレード",
+    "percentageCalculator": "パーセンテージ計算機",
+    "value": "?",
+    "percentage": "パーセンテージ (%)",
+    "population": "Population",
+    "sunrise": "Sunrise",
+    "moon": "?",
+    "illumination": "illumination",
+    "moonrise": "Moonrise",
+    "moonset": "Moonset",
+    "solarNoon": "太陽の正午",
+    "goldenHour": "ゴールデンアワー",
+    "updatedJustNow": "たった今更新されました",
+    "viewWeather": "天気を見る？",
+    "fullDetails": "詳細は？",
+    "fullCityDetails": "都市の完全な詳細?",
+    "todaysSunriseSunset": "今日の日の出と日の入り",
+    "upcomingHolidays": "今後の休日",
+    "timezoneDetails": "タイムゾーンの詳細",
+    "fullName": "フルネーム",
+    "coordinates": "Coordinates",
+    "elevation": "Elevation",
+    "sameTimezone": "同じタイムゾーン",
+    "explore": "Explore",
+    "quickActions": "クイックアクション",
+    "detailedTimePage": "詳細時間ページ",
+    "cityInformation": "市の情報",
+    "nearbyCities": "近隣の都市",
+    "exploreMore": "もっと詳しく見る",
+    "dstObserved": "夏時間実施",
+    "dstNotObserved": "夏時間なし",
+    "currentLocalTime": "現在の現地時間",
+    "distance": "Distance",
+    "countryOverview": "国の概要",
+    "geography": "Geography",
+    "climate": "Climate",
+    "economy": "Economy",
+    "currency": "Currency",
+    "officialCurrencyCode": "公式通貨コード",
+    "phoneCode": "電話番号",
+    "internationalDialingCode": "国際電話番号",
+    "keyFacts": "重要な事実",
+    "region": "Region",
+    "subregion": "Subregion",
+    "capital": "Capital",
+    "languages": "Languages",
+    "nativeName": "ネイティブネーム",
+    "countryCode": "国コード",
+    "capitalCoordinates": "首都座標",
+    "geographicDetails": "地理的詳細",
+    "dataNotYetAvailable": "データはまだ利用できません",
+    "noTimezoneDataAvailable": "利用可能なタイムゾーン データがありません",
+    "geographicRange": "地理的範囲",
+    "latitudeRange": "緯度範囲",
+    "longitudeRange": "経度範囲",
+    "coordinateDataNotYetAvailable": "座標データはまだ入手できません",
+    "faq": "よくある質問",
+    "nextFullMoon": "次の満月",
+    "nextNewMoon": "次の新月",
+    "phase": "Phase",
+    "name": "Name",
+    "moonPhase": "ムーンフェイズ",
+    "month": "?",
+    "avgSunrise": "平均日の出",
+    "avgSunset": "平均日没",
+    "avgDayLength": "平均日の長さ",
+    "change": "Change",
+    "morningBegins": "朝の始まり",
+    "eveningEnds": "夕方の終わり",
+    "blueHour": "ブルーアワー",
+    "noCitiesFound": "都市が見つかりませんでした。",
+    "language": "Language",
+    "languageInfoAbout": "{name} 言語に関する情報。",
+    "approxSpeakers": "世界中で約 0 万人のスピーカーがいます。 {count}",
+    "directionLabel": "Direction",
+    "rightToLeft": "Right-to-Left",
+    "leftToRight": "Left-to-Right",
+    "languageInfoCode": "コードの言語情報と事実: {code}。",
+    "holidayLegend": "ホリデーレジェンド",
+    "countryDetails": "国の詳細?",
+    "timeDifference": "時差",
+    "sideBySideComparison": "並べて比較",
+    "category": "Category",
+    "viewTimePage": "{name} 時間ページを表示",
+    "viewDetails": "{name} 詳細を表示",
+    "comparisonTable": "比較表",
+    "climateDataInfo": "{name}の気候データとタイムゾーン情報。",
+    "currentLocalTimeIn": "現在の現地時間 ({name})",
+    "todayIn": "今日は{name}",
+    "whatTimeIn": "{name}の何時?",
+    "timeIn": "{name}の時間",
+    "distanceBetween": "{nameA}と{nameB}の間の距離",
+    "distanceInfo": "{nameA} ～ {nameB}: {km} km ({mi} マイル) ?飛行時間、時差など。",
+    "km": "km",
+    "miles": "miles",
+    "flightTime": "飛行時間",
+    "timeDiff": "時差",
+    "bearing": "Bearing",
+    "currentTimeIn": "現在の時刻",
+    "straightLineDistance": "直線距離",
+    "from": "From",
+    "to": "To",
+    "timeInCity": "{name}の時間 ?",
+    "distanceDetails": "距離の詳細",
+    "kilometers": "Kilometers",
+    "milesLabel": "Miles",
+    "estimatedFlightTime": "推定飛行時間",
+    "estimatedDrivingTime": "推定運転時間",
+    "economicInfo": "{name}の経済指標と通信情報。",
+    "aboutEconomy": "{name}経済について",
+    "geographicFacts": "{name} の地理的事実と数値。",
+    "allMajorMoonPhases": "すべての主要なムーンフェイズは {year} で表示されます",
+    "moonAppearanceNote": "それぞれの点は毎晩の月の様子を表していますか？カーソルを合わせると詳細が表示されます。",
+    "dailyMoonData": "{name} ({year}) の毎日の月のデータ",
+    "moonPhasesNear": "月相は {name} に近い",
+    "todayInCity": "今日は{name}",
+    "daylightDurationThroughout": "{year}を通して{name}での日照時間",
+    "monthlySunSummary": "{name} ({year}) の月ごとの太陽の概要",
+    "fullSunCalendar": "{name} の完全な {year} 日の出と日の入りカレンダー",
+    "sunriseSunsetNear": "日の出と日の入り {name}付近",
+    "viewFullCityDetails": "都市の詳細をすべて表示しますか?",
+    "astronomyTodayIn": "今日の天文学 {name}",
+    "sameTimezoneCities": "同じタイムゾーンの都市",
+    "countryDetailsArrow": "国の詳細?",
+    "yearlyCalendarFor": "{year}の年間カレンダー。 {year} のすべての月、週、日を表示します。",
+    "yearlyCalendarForShort": "{year}の年間カレンダー。",
+    "printableCalendarTitle": "印刷可能なカレンダー {year} - {name}",
+    "cityTimeWeatherMore": "{city}、{country}: 時間、天気など",
+    "climateTitle": "{name} 気候",
+    "climateDesc": "{name} の気候とタイムゾーン情報 (タイムゾーンと地理座標を含む)。",
+    "distanceMetaDesc": "{a}、{aCountry}と{b}、{bCountry}の間の距離を計算します。キロメートルとマイル、および推定飛行時間を表示します。",
+    "economyTitle": "{name} エコノミー",
+    "economyDesc": "{name}の経済指標（通貨および電気通信情報を含む）。",
+    "geographyTitle": "{name} 地理",
+    "geographyDesc": "{name} の地理情報 (地域、サブ地域、言語、首都の座標など)。",
+    "holidaysIn": "{name}の祝日",
+    "publicHolidaysFor": "{name}の祝日。",
+    "publicHolidaysInCountry": "{name} の祝日、銀行休業日、行事。",
+    "publicHolidaysInYear": "{name} {year}の祝日",
+    "publicHolidaysInYearDesc": "{count} {name} の {year} の祝日と行事。",
+    "keyboardTitle": "{name} キーボード - 無料のオンライン仮想 {name} タイピング ツール",
+    "keyboardTitleAlt": "{name} キーボード - オンラインで {native} を入力",
+    "regionTitle": "{region}?{country}",
+    "citiesInRegion": "{region}、{country}の都市",
+    "timezoneTitle": "{name} タイムゾーン",
+    "calendar": "Calendar",
+    "moonMetaTitle": "{city}、{country} ({year}) のムーンフェイズと満月カレンダー",
+    "moonMetaDesc": "今夜のムーンフェイズ ({city}) に加え、完全な {year} 旧暦: 伝統的な名前が付いた正確な新月と満月の日付、ブルームーン、月の出と月の入りの時刻、毎日の照明。",
+    "sunMetaTitle": "{city}、{country} ({year})の日の出と日の入りの時間",
+    "sunMetaDesc": "{city}、{country}、{year}の毎日の日の出と日の入りの時刻。今日の正確な日の出と日の入り、ゴールデンアワー、夕暮れのスケジュール、太陽の正午、および日の長さのグラフを確認します。",
+    "currentTimeMetaTitle": "{city}、{country}の現在時刻 |現在の現地時間",
+    "currentTimeMetaDesc": "現在の現地時間 {city}、{country}。タイムゾーン: {tz} ({abbr})、UTC オフセット: {offset}。日の出: {sunrise}、日没: {sunset}。無料のライブ時計。",
+    "currentTimeMetaTitleShort": "現在時刻 ({city}、{country})",
+    "currentTimeMetaDescShort": "{city}、{country}の現地時間、タイムゾーン情報、天文学をライブで配信します。",
+    "whatTimeMetaTitle": "{city}、{country}は何時ですか? |現在の現地時間",
+    "whatTimeMetaDesc": "現在の現地時間を {city}、{country} で確認します。タイムゾーン: {tz} ({abbr})、人口: {pop}。日の出: {sunrise}、日没: {sunset}。",
+    "whatTimeMetaTitleShort": "{city}、{country}は何時ですか?",
+    "whatTimeMetaDescShort": "現在の現地時間、タイムゾーン、日の出/日の入り、および {city}、{country} の天気。",
+    "faqCurrentTimeQ": "{city}の現在時刻は何ですか?",
+    "faqCurrentTimeA": "このページには、現在の現地時間が {city}、{country} でリアルタイムに表示されます。 {city} は {tz} タイムゾーン ({abbr}) に属します。",
+    "faqTimezoneQ": "{city}のタイムゾーンは何ですか?",
+    "faqTimezoneA": "{city} は {tz} タイムゾーン ({abbr} と省略されます) に属し、UTC オフセットは {offset} です。",
+    "faqCountryQ": "{city} はどこの国にありますか?",
+    "faqCountryA": "{city} は {country} にあります。",
+    "faqWhatTimeQ": "{city}は今何時ですか?",
+    "faqWhatTimeA": "このページには、現在の現地時刻 ({city}、{country}) が 1 秒ごとに更新されるライブ時計とともに表示されます。 {city} は {tz} タイムゾーン ({abbr})、UTC オフセット {offset} にあります。",
+    "faqWhatTimezoneQ": "{city} はどのタイムゾーンを使用しますか?",
+    "faqWhatTimezoneA": "{city} は {tz} タイムゾーン ({abbr}) を使用し、UTC オフセットは {offset} です。 {dst}",
+    "faqPopulationQ": "{city}の人口は何ですか?",
+    "faqPopulationA": "{city} の人口は約 {pop} 人で、{country} の中でも注目すべき都市の 1 つです。",
+    "faqSunQ": "今日は太陽が昇り、日が {city} に沈むのはいつですか?",
+    "faqSunA": "{city}での今日の日の出は{sunrise}、日の入りは{sunset}です。日の長さは約{dayLength}です。",
+    "keyboardMetaTitle": "{name} キーボード - 無料のオンライン仮想 {name} タイピング ツール",
+    "keyboardMetaTitleAlt": "{name} キーボード - オンラインで {native} を入力",
+    "fullCalendar": "フルカレンダー？",
+    "compareTime": "時間を比較する",
+    "compareTimeDesc": "{city} の現在時刻を他の都市と比較します。",
+    "searchForCity": "都市を検索...",
+    "embedThisClock": "この時計を埋め込む",
+    "embedClockDesc": "この埋め込み可能なウィジェットを使用して、Web サイト上の現在の時刻を {city} で表示します。",
+    "copyEmbedCode": "埋め込みコードをコピー",
+    "shift": "Shift",
+    "sunriseSunsetDetails": "日の出と日の入りの詳細?",
+    "dayNightMapAria": "現在の昼と夜の地域を示す世界地図",
+    "timezoneMapAria": "都市マーカー付きのワールドタイムゾーンマップ",
+    "jumpToToday": "今日にジャンプ",
+    "browseAnyMonth": "どの月でも閲覧できます。今日はハイライトされています。",
+    "weekday": "Weekday",
+    "doomsdayNote": "終末日: 1/3 (閏年は 1/4)、2/28 (2/29)、3/7、4/4、5/9、6/6、7/11、8/8、9/5、10/10、11/7、12/12 ?すべてが特定の年の同じ平日に該当します。",
+    "dayOfWeek": "曜日",
+    "unixTimestamp": "Unix タイムスタンプ",
+    "iso8601": "ISO 8601",
+    "scale": "Scale",
+    "celsius": "Celsius",
+    "fahrenheit": "Fahrenheit",
+    "kelvin": "Kelvin",
+    "trackLunarPhases": "月の満ち欠けと月のカレンダーを追跡する",
+    "illuminationCycle": "29.5日の照明サイクル",
+    "dayOfCycle": "サイクルの日",
+    "illuminationPercent": "照度%",
+    "dateAndTime": "日付と時刻",
+    "citiesToAnnounce": "発表する都市",
+    "upToN": "({n}まで)",
+    "chooseValidDateTime": "お知らせを表示するには、有効な日付と時刻を選択してください。",
+    "searchCity": "都市を検索...",
+    "noCitiesYet": "まだ都市はありません。上で検索して追加してください。",
+    "sunriseSunsetCalcDesc": "日の出、日の入り、日照時間を計算する",
+    "precipitation": "Precipitation",
+    "cat_length": "Length",
+    "cat_weight": "Weight",
+    "cat_volume": "Volume",
+    "daylightDurationThroughoutYear": "年間を通しての日照時間",
+    "widgetsIntro": "1 行の HTML を使用して、ライブ時計、カウントダウン、天気予報のウィジェットを Web サイトに埋め込みます。ウィジェットは datetimefrom.com によってホストされているため、インストールするものは何もありません。",
+    "yourWebsiteAddress": "ウェブサイトのアドレス",
+    "optionalAbsoluteUrl": "オプション?絶対埋め込み URL を生成するために使用されます。",
+    "showsCurrentTimeInSelectedCity": "選択した都市の現在時刻を表示します。",
+    "countsDownToAnyDate": "選択した日付までカウントダウンします。",
+    "weatherWidget": "天気ウィジェット",
+    "showsCurrentWeatherForSelectedCity": "選択した都市の現在の天気を表示します。",
+    "worldClockWidget": "世界時計ウィジェット",
+    "compactClockNoCity": "都市ラベルのないコンパクトな時計。",
+    "clockPreview": "時計のプレビュー",
+    "weatherPreview": "天気予報",
+    "worldClock": "世界時計",
+    "countdown": "Countdown",
+    "eventLabel": "イベントラベル",
+    "embeddableWidgetsGuide": "埋め込み可能なウィジェットのガイド ?",
+    "freeApiDocs": "無料の API ドキュメント ?",
+    "enterPastDateTime": "過去の有効な日付と時刻を入力してください。",
+    "loadingLiveHolidayData": "ライブ休日データをロードしています...",
+    "noHolidaysFound": "休日が見つかりませんでした。",
+    "eventNamePlaceholder": "例えば誕生日パーティー",
+    "popular": "Popular:",
+    "dstLabel": "DST",
+    "standardOffset": "標準オフセット",
+    "greeting": "Greeting",
+    "totalSpeakers": "合計スピーカー数",
+    "countriesWhereSpoken": "話されている国",
+    "facts": "Facts",
+    "script": "script",
+    "liveTimezoneData": "ライブタイムゾーンデータ",
+    "liveFromIana": "IANA タイムゾーン データからのライブ (国際)",
+    "timeGeneral": "Time/General",
+    "weather": "Weather",
+    "timeZone": "タイムゾーン",
+    "sunAndMoon": "サン&ムーン",
+    "timezones": "Timezones",
+    "majorCitiesIn": "{country}の主要都市",
+    "viewAllCount": "すべて表示 {count} ?",
+    "populationDistribution": "人口分布",
+    "totalPopulationOfTop": "上位 {count} 都市の総人口: {total}",
+    "moonIn": "{city}の月",
+    "realTime": "Real-time",
+    "humidity": "Humidity",
+    "wind": "?",
+    "tools": "Tools",
+    "currencyExchange": "外貨両替",
+    "amount": "Amount",
+    "updatedFromExchangeRateApi": "Exchangerate-api.com から更新",
+    "quickLinks": "クイックリンク",
+    "cities": "Cities",
+    "nearbyRegions": "近隣地域",
+    "romanNumeralConverter": "ローマ数字コンバータ",
+    "liveClock": "ライブクロック",
+    "weatherInLondon": "ロンドンの天気",
+    "clockLabel": "clock",
+    "weatherLabel": "weather",
+    "hours": "Hours",
+    "mins": "?",
+    "secs": "?",
+    "timeHasArrived": "時が来た！",
+    "weatherDataUnavailable": "気象データが利用できない",
+    "timeDifferenceFrom": "{city}からの時差",
+    "businessDaysLead": "Calculate working days between dates, excluding weekends and public holidays.",
+    "moonAge": "Moon age",
+    "city": "City",
+    "compareCountriesCardTitle": "Compare Countries",
+    "compareCountriesCardDesc": "Compare two countries side by side: capital, population, currency, timezones, languages, and more."
+  },
+  "infoPages": {
+    "calendarMonths": {
+      "title": "1年の月",
+      "description": "グレゴリオ暦の12か月、その日数、名前の由来についてのリファレンスです。",
+      "intro": "グレゴリオ暦では、1年を28日から31日までの12か月に分けています。各月の名前の由来と日数をご紹介します。",
+      "crumbs": [
+        {
+          "label": "カレンダー",
+          "href": "/calendar"
+        },
+        {
+          "label": "月"
+        }
+      ],
+      "sections": [
+        {
+          "title": "1月",
+          "body": "31日。始まりをつかさどるローマ神ヤヌスにちなんで名付けられました。"
+        },
+        {
+          "title": "2月",
+          "body": "28日（うるう年は29日）。最も短い月で、4年ごとに1日延びます。"
+        },
+        {
+          "title": "3月",
+          "body": "31日。ローマの戦いの神マルスにちなんで名付けられました。"
+        },
+        {
+          "title": "4月",
+          "body": "30日。ラテン語の aperire（「開く」）に由来するとも言われます。"
+        },
+        {
+          "title": "5月",
+          "body": "31日。成長のローマ女神マイアにちなんで名付けられました。"
+        },
+        {
+          "title": "6月",
+          "body": "30日。ローマ神々の女王ユノにちなんで名付けられました。"
+        },
+        {
+          "title": "7月",
+          "body": "31日。ユリウス・カエサルにちなんで名付けられました。"
+        },
+        {
+          "title": "8月",
+          "body": "31日。アウグストゥス皇帝にちなんで名付けられました。"
+        },
+        {
+          "title": "9月",
+          "body": "30日。ラテン語の septem（「7」）に由来します。"
+        },
+        {
+          "title": "10月",
+          "body": "31日。ラテン語の octo（「8」）に由来します。"
+        },
+        {
+          "title": "11月",
+          "body": "30日。ラテン語の novem（「9」）に由来します。"
+        },
+        {
+          "title": "12月",
+          "body": "31日。ラテン語の decem（「10」）に由来します。"
+        }
+      ]
+    },
+    "timeDstChanges": {
+      "title": "世界の夏時間（DST）の変更",
+      "description": "世界の夏時間（DST）の変更を追跡：時計が進む・戻る時期、DSTを採用している国、オフセットの変化について。",
+      "intro": "夏時間（DST）は、暖かい時期に時計を1時間進めて夕方の daylight を有効に活用する仕組みです。およそ70か国が採用しており、ルールは地域によって異なります。",
+      "crumbs": [
+        {
+          "label": "時間",
+          "href": "/time"
+        },
+        {
+          "label": "DSTの変更"
+        }
+      ],
+      "sections": [
+        {
+          "title": "時計が変わる時期",
+          "bullets": [
+            "北半球：通常3月に時計を進め、10月または11月に戻します。",
+            "南半球：通常9月または10月に時計を進め、3月または4月に戻します。",
+            "EUと英国では、3月と10月の最終日曜日に変更が行われます。",
+            "米国では、DSTは3月の第2日曜日に始まり、11月の第1日曜日に終わります。"
+          ]
+        },
+        {
+          "title": "DSTを採用していない地域",
+          "body": "赤道付近の多くの国々は日照時間の季節変動が小さいため、DSTを採用していません。これにはアフリカの大部分、インド、中国、日本、南米の多くが含まれます。近年ではロシア（2014年）やトルコ（2016年）など、一部の地域がDSTを恒久的に廃止しました。"
+        },
+        {
+          "title": "DSTが現地時刻に与える影響",
+          "body": "DSTが始まると時計は1時間進みます（通常は02:00が03:00になります）。そのためその日は23時間になります。終了時には時計が1時間戻り、その日は25時間になります。これらの切り替え時には、同じ現地時刻が2回発生したり、まったく発生しなかったりすることがあります。",
+          "links": [
+            {
+              "label": "DSTガイド",
+              "href": "/guides/dst"
+            },
+            {
+              "label": "タイムゾーン変換",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "時差",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "タイムゾーン一覧",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "timezonesAbbreviations": {
+      "title": "タイムゾーンの略称",
+      "description": "UTC、GMT、EST、PST、CET、IST などの一般的なタイムゾーン略称、その意味、使用されている地域を確認できます。",
+      "intro": "タイムゾーンの略称は、タイムゾーンや夏時間の状態を識別するための短いコードです。同じ略称が複数の地域で使われることがあるため、正確さが必要な場合はUTCオフセットが最も信頼できる識別子になります。",
+      "crumbs": [
+        {
+          "label": "タイムゾーン",
+          "href": "/timezones"
+        },
+        {
+          "label": "略称"
+        }
+      ],
+      "sections": [
+        {
+          "title": "世界共通の基準",
+          "body": "これらの略称は、特定の都市や国に属するものではなく、世界中で基準点として使用されます。",
+          "bullets": [
+            "UTC — 協定世界時。現代の世界的な時刻標準です。",
+            "GMT — グリニッジ標準時。UTCの歴史的な前身です。",
+            "UT — 世界時。UTCと密接に関連する天文時刻系です。",
+            "Z — 「Zulu（ズールー）」時間。UTCの軍事・航空用の呼称です。"
+          ]
+        },
+        {
+          "title": "北米",
+          "bullets": [
+            "EST / EDT — 東部標準時 / 東部夏時間（UTC-5 / UTC-4）。",
+            "CST / CDT — 中部標準時 / 中部夏時間（UTC-6 / UTC-5）。",
+            "MST / MDT — 山岳部標準時 / 山岳部夏時間（UTC-7 / UTC-6）。",
+            "PST / PDT — 太平洋標準時 / 太平洋夏時間（UTC-8 / UTC-7）。",
+            "AKST / AKDT — アラスカ標準時 / アラスカ夏時間（UTC-9 / UTC-8）。",
+            "HST — ハワイ標準時（UTC-10）、夏時間なし。"
+          ]
+        },
+        {
+          "title": "ヨーロッパ、アフリカ、アジア",
+          "bullets": [
+            "GMT / BST — 英国（UTC+0 / 夏はUTC+1）。",
+            "CET / CEST — 中央ヨーロッパ時間（UTC+1 / UTC+2）。",
+            "EET / EEST — 東ヨーロッパ時間（UTC+2 / UTC+3）。",
+            "MSK — モスクワ標準時（UTC+3）、夏時間なし。",
+            "IST — インド標準時（UTC+5:30）。",
+            "JST — 日本標準時（UTC+9）、夏時間なし。",
+            "AEST / AEDT — オーストラリア東部時間（UTC+10 / UTC+11）。"
+          ]
+        },
+        {
+          "title": "略称があいまいになる理由",
+          "body": "同じ略称が異なるオフセットを指すことがあります。「IST」はインド標準時、アイルランド標準時、イスラエル標準時を意味する場合があります。「CST」は中部標準時、中国標準時、キューバ標準時を指すことがあります。正確さが重要な場合は、必ず都市名またはUTCオフセットを確認してください。",
+          "links": [
+            {
+              "label": "タイムゾーン変換",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "時差",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "すべてのタイムゾーン",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "timezonesMap": {
+      "title": "世界タイムゾーンマップ",
+      "description": "世界タイムゾーンマップを理解しましょう：UTCオフセットが地球をどう分割するか、境界線が曲がる理由、夏時間による季節的な変化について。",
+      "intro": "タイムゾーンマップは、同じ標準時を共有する地域ごとに世界がどのように分かれているかを示します。境界線は直線になることはほとんどなく、政治的・実務的な理由から国や州、島の形に沿って曲がっています。",
+      "crumbs": [
+        {
+          "label": "タイムゾーン",
+          "href": "/timezones"
+        },
+        {
+          "label": "マップ"
+        }
+      ],
+      "sections": [
+        {
+          "title": "タイムゾーンマップの読み方",
+          "body": "各帯はUTCオフセット（協定世界時との差）を表します。オフセットはUTC-12からUTC+14まであります。経度180°付近にある国際日付変更線は、カレンダーの日付が変わる場所です。",
+          "bullets": [
+            "色や帯は標準オフセットを示し、通常は1時間または30分単位です。",
+            "インド（UTC+5:30）やネパール（UTC+5:45）など、30分や45分のオフセットを使う地域もあります。",
+            "夏時間により、多くの地域で年の一部の期間に1時間進みます。",
+            "政治的な決定により、オフセットや境界が予告なく変わることがあります。"
+          ]
+        },
+        {
+          "title": "注目すべきタイムゾーンの特徴",
+          "bullets": [
+            "国際日付変更線は、島国が同じ日付になるようにジグザグに引かれています。",
+            "キリバスはUTC+14を使用しており、地球上で最も進んだタイムゾーンです。",
+            "中国は地理的に5つのタイムゾーンにまたがりますが、標準時は1つ（UTC+8）のみを使用しています。",
+            "太平洋/アピアのタイムゾーンは、2011年に日付変更線をまたいだ際に1日丸ごとスキップしました。"
+          ]
+        },
+        {
+          "title": "都市や国から調べる",
+          "body": "静的な地図に頼るのではなく、以下のツールを使って、任意の場所の正確な現在のオフセットと現地時刻を確認してください。",
+          "links": [
+            {
+              "label": "世界時計",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "マイワールドクロック",
+              "href": "/time/personal-world-clock"
+            },
+            {
+              "label": "時差",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "タイムゾーン変換",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "すべてのタイムゾーンを見る",
+              "href": "/timezones"
+            },
+            {
+              "label": "昼夜マップ",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "新年カウントダウン",
+              "href": "/timers/new-year"
+            }
+          ]
+        }
+      ]
+    },
+    "weatherForecast": {
+      "title": "天気予報ガイド",
+      "description": "天気予報の見方を解説：2週間予報、時間別予報、過去の天気、平年値 — そして任意の都市でそれらを見つける方法。",
+      "intro": "気象データは、対象期間によって答えられる質問が異なります。短期予報は非常に正確ですが、長期の見通しや気候平均は、正確な状況ではなく傾向を示します。",
+      "crumbs": [
+        {
+          "label": "天気",
+          "href": "/weather"
+        },
+        {
+          "label": "予報ガイド"
+        }
+      ],
+      "sections": [
+        {
+          "title": "2週間予報",
+          "body": "最新の数値予報モデルは、約14日先まで有用な見通しを示せます。信頼度は時間とともに下がります。最初の3〜5日は概ね信頼できますが、8〜14日目は傾向として捉えるべきです。"
+        },
+        {
+          "title": "時間ごとの予報",
+          "body": "時間別予報は、各時間の気温、降水確率、風、湿度を示します。屋外活動や通勤時間の計画に最適で、今後24〜48時間で最も正確です。"
+        },
+        {
+          "title": "先週の天気と過去の気象",
+          "body": "過去の気象記録は、気象観測所や再解析モデルから得られます。特定の日の状況を把握するのに役立ちますが、地域によってデータの網羅性は異なります。"
+        },
+        {
+          "title": "平年値（気候ノーマル）",
+          "body": "平年値は、気温、降水量などの30年間の平均値です。特定の日に何が起こるかではなく、ある場所・ある月に典型的な状態を示します。",
+          "links": [
+            {
+              "label": "天気ハブ",
+              "href": "/weather"
+            },
+            {
+              "label": "東京の天気",
+              "href": "/weather/tokyo"
+            },
+            {
+              "label": "ロンドンの天気",
+              "href": "/weather/london"
+            },
+            {
+              "label": "ニューヨークの天気",
+              "href": "/weather/new-york"
+            },
+            {
+              "label": "国別の気候",
+              "href": "/countries"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyMoonlightMap": {
+      "title": "月明かりの世界マップ",
+      "description": "月明かりが地球をどう照らすかを学びましょう：照明率、月の出・月の入り、そして月が毎晩異なる時間に見える理由。",
+      "intro": "太陽が地球の半分を照らすように、月は地球の夜側の一部を照らします。見える月明かりの量は、月の満ち欠け、地平線上の月の位置、そしてあなたの場所によって変わります。",
+      "crumbs": [
+        {
+          "label": "天文",
+          "href": "/astronomy"
+        },
+        {
+          "label": "月明かりマップ"
+        }
+      ],
+      "sections": [
+        {
+          "title": "照明率",
+          "body": "月の満ち欠けは、太陽に照らされた月の半球のうち、地球からどれだけ見えるかを表します。新月で0%、上弦・下弦で50%、満月で100%です。上弦に向かう月は夕方に見え、下弦に向かう月は遅く昇り、明け方前が見頃です。"
+        },
+        {
+          "title": "月の出と月の入り",
+          "bullets": [
+            "新月は日の出頃に昇り、日の入り頃に沈むため、通常は見えません。",
+            "上弦の月は正午頃に昇り、真夜中頃に沈みます。",
+            "満月は日の入り頃に昇り、日の出頃に沈みます。",
+            "下弦の月は真夜中頃に昇り、正午頃に沈みます。"
+          ]
+        },
+        {
+          "title": "あなたの場所の月明かりを調べる",
+          "body": "月相や年間の月の表を使って、特定の都市と日付の照明率や月の出時刻を確認できます。",
+          "links": [
+            {
+              "label": "月の満ち欠け",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "都市別・年別の月",
+              "href": "/moon/london/2026"
+            },
+            {
+              "label": "昼夜マップ",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "今夜の空",
+              "href": "/astronomy/night-sky"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyDayNightMap": {
+      "title": "世界の昼と夜マップ",
+      "description": "昼と夜の世界マップの仕組みを学びましょう：明暗境界線、地球の自転、季節、そして緯度によって日照時間が変わる理由。",
+      "intro": "どの瞬間でも、地球の約半分は昼で、残り半分は夜です。その境界である明暗境界線（ターミネーター）は、地球の自転に伴って西へ移動し、各地に日の出と日の入りをもたらします。",
+      "crumbs": [
+        {
+          "label": "天文",
+          "href": "/astronomy"
+        },
+        {
+          "label": "昼夜マップ"
+        }
+      ],
+      "sections": [
+        {
+          "title": "明暗境界線（ターミネーター）",
+          "body": "ターミネーターは昼と夜を分ける移動する線です。平面地図上では直線ではなく、地球の軸が約23.4°傾いているため、季節によって曲線が変わります。",
+          "bullets": [
+            "ターミネーターの東側にある場所では、すでに日の出を迎えています。",
+            "西側の場所では、日の出はあとから訪れます。",
+            "極地付近では、ターミネーターが何か月も地平線の上または下に留まることがあります。"
+          ]
+        },
+        {
+          "title": "日照時間が変わる理由",
+          "body": "赤道では一年を通して約12時間の daylight があります。赤道から離れるほど、日照時間は長い夏の日から短い冬の日まで変化します。北極圏・南極圏では、何日も、あるいは何か月も太陽が昇らない、または沈まないことがあります。"
+        },
+        {
+          "title": "あなたの街の日の出・日の入りを調べる",
+          "links": [
+            {
+              "label": "日の出・日の入り",
+              "href": "/astronomy/sunrise-sunset"
+            },
+            {
+              "label": "都市別・年別の太陽",
+              "href": "/sun/london/2026"
+            },
+            {
+              "label": "月の満ち欠け",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "月までの距離",
+              "href": "/astronomy/moon-distance"
+            },
+            {
+              "label": "季節計算ツール",
+              "href": "/astronomy/seasons"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyMeteorShowers": {
+      "title": "流星群カレンダー",
+      "description": "主な流星群の年間カレンダー。極大日、母天体の彗星、1時間あたりの流星数の目安を紹介します。",
+      "intro": "流星群は、地球が彗星や小惑星が残した塵の帯を通過するときに起こります。毎年同じ時期に繰り返され、それぞれに放射点（流星が飛び出して見える空の点）があります。",
+      "crumbs": [
+        {
+          "label": "天文",
+          "href": "/astronomy"
+        },
+        {
+          "label": "流星群"
+        }
+      ],
+      "sections": [
+        {
+          "title": "主な年間流星群",
+          "bullets": [
+            "しぶんぎ座流星群 — 1月3〜4日頃に極大、1時間あたり最大80〜100個。",
+            "ペルセウス座流星群 — 8月12〜13日頃に極大、1時間あたり最大60〜100個。スイフト・タットル彗星の塵。",
+            "オリオン座流星群 — 10月21〜22日頃に極大、1時間あたり約20個。ハレー彗星の塵。",
+            "しし座流星群 — 11月17〜18日頃に極大、出現数は変動。テンペル・タットル彗星の塵。",
+            "ふたご座流星群 — 12月13〜14日頃に極大、1時間あたり最大120個。最も安定した流星群のひとつ。"
+          ]
+        },
+        {
+          "title": "流星群の観察方法",
+          "body": "街明かりから離れた暗い場所を見つけ、目が暗さに慣れるまで少なくとも20分待ち、放射点のある星座の方向を見てください。観察に最適なのは通常、真夜中過ぎで、地球のあなたの側が塵の流れに向く時間帯です。"
+        },
+        {
+          "title": "天文の関連リソース",
+          "links": [
+            {
+              "label": "今夜の空",
+              "href": "/astronomy/night-sky"
+            },
+            {
+              "label": "月の満ち欠け",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "日食・月食ガイド",
+              "href": "/astronomy/eclipse"
+            },
+            {
+              "label": "季節計算ツール",
+              "href": "/astronomy/seasons"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyNightSky": {
+      "title": "今夜の空 — 惑星と星",
+      "description": "星空観察ガイド：今夜見える惑星や星、見つけ方、月明かりが見え方に与える影響について。",
+      "intro": "夜空は、地球が太陽の周りを公転するにつれて毎晩変化します。惑星は背景の星々の間を移動し、月は満ち欠けを繰り返し、季節とともに見える星座も変わります。",
+      "crumbs": [
+        {
+          "label": "天文",
+          "href": "/astronomy"
+        },
+        {
+          "label": "夜空"
+        }
+      ],
+      "sections": [
+        {
+          "title": "肉眼で見える惑星",
+          "bullets": [
+            "水星と金星は太陽の近くに現れ、日の入り直後か日の出直前に見えます。",
+            "火星は独特の赤みがあり、数週間にわたって明るく見えることがあります。",
+            "木星は通常、金星に次いで明るい惑星で、一年の多くの時期に見えます。",
+            "土星は安定した黄白色の点として見え、小さな望遠鏡でも環が見えます。"
+          ]
+        },
+        {
+          "title": "空の見方",
+          "body": "まず北半球では、北極星（ポラリス）を示す北斗七星を探しましょう。南半球では南十字星を使います。そこから、星図や天文アプリを使えば、あなたの場所と時刻で頭上にある天体を特定できます。"
+        },
+        {
+          "title": "観察に適した時間",
+          "body": "最も良い眺めは、街の光害から離れた、晴れて月のない夜に得られます。下弦に近い三日月や新月は空が最も暗くなり、満月は暗い星を見えにくくします。",
+          "links": [
+            {
+              "label": "月の満ち欠け",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "昼夜マップ",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "流星群",
+              "href": "/astronomy/meteor-showers"
+            },
+            {
+              "label": "惑星ガイド",
+              "href": "/astronomy/planets"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyPlanets": {
+      "title": "太陽系の惑星",
+      "description": "太陽系の8つの惑星を紹介：太陽からの順番、大きさ、自転周期、公転周期、主な特徴。",
+      "intro": "太陽系には、太陽の周りを公転する8つの惑星があります。太陽に近い小さな岩石惑星から、小惑星帯のはるか先にある巨大なガス惑星・氷惑星までさまざまです。",
+      "crumbs": [
+        {
+          "label": "天文",
+          "href": "/astronomy"
+        },
+        {
+          "label": "惑星"
+        }
+      ],
+      "sections": [
+        {
+          "title": "1. 水星",
+          "body": "最小の惑星。公転周期は88日、自転周期は59日。温度は -180°C から 430°C まで変化します。"
+        },
+        {
+          "title": "2. 金星",
+          "body": "地球とほぼ同じ大きさですが、濃いCO₂大気と約465°Cの地表を持ち、ゆっくりと逆回転します。"
+        },
+        {
+          "title": "3. 地球",
+          "body": "私たちの住む惑星。液体の水が地表にあり、生命が知られている唯一の惑星です。1年 = 365.25日。"
+        },
+        {
+          "title": "4. 火星",
+          "body": "赤い惑星。1日（ソル）は約24時間37分、1年は687地球日です。太陽系最大の火山オリンポス山があります。"
+        },
+        {
+          "title": "5. 木星",
+          "body": "最大の惑星で、10時間の自転と12年の公転周期を持つガス巨星です。大赤斑は何世紀も続く嵐です。"
+        },
+        {
+          "title": "6. 土星",
+          "body": "氷と岩でできた環で有名。水よりも密度が低い惑星です。1年は約29地球年です。"
+        },
+        {
+          "title": "7. 天王星",
+          "body": "横倒し（98°）に傾いた氷巨星で、極端な季節があります。1年は84地球年です。"
+        },
+        {
+          "title": "8. 海王星",
+          "body": "最も遠い惑星で、超音速の風が吹く氷巨星です。観測される前の1846年に数学によって発見されました。"
+        },
+        {
+          "title": "準惑星など",
+          "body": "冥王星、ケレス、エリス、ハウメア、マケマケは準惑星に分類されます。小惑星帯は火星と木星の間にあり、カイパーベルトは海王星の先に広がっています。",
+          "links": [
+            {
+              "label": "今夜の空",
+              "href": "/astronomy/night-sky"
+            },
+            {
+              "label": "流星群",
+              "href": "/astronomy/meteor-showers"
+            },
+            {
+              "label": "日食・月食ガイド",
+              "href": "/astronomy/eclipse"
+            }
+          ]
+        }
+      ]
+    },
+    "calendarDays": {
+      "title": "曜日",
+      "description": "1週間の7つの曜日、その由来、英語などでの一般的な略称についてのリファレンスです。",
+      "intro": "7日間の週は何千年も使われてきました。グレゴリオ暦では、国によって週が日曜日から土曜日、または月曜日から日曜日として扱われます。",
+      "crumbs": [
+        {
+          "label": "カレンダー",
+          "href": "/calendar"
+        },
+        {
+          "label": "曜日"
+        }
+      ],
+      "sections": [
+        {
+          "title": "日曜日",
+          "body": "太陽にちなんで名付けられました。ISO 8601では、日曜日は週の7日目（最後の日）です（略称：Sun）。"
+        },
+        {
+          "title": "月曜日",
+          "body": "月にちなんで名付けられました。ISO 8601では、月曜日を週の最初の日としています（略称：Mon）。"
+        },
+        {
+          "title": "火曜日",
+          "body": "北欧神話のテュール（Týr）にちなんで名付けられました（略称：Tue）。"
+        },
+        {
+          "title": "水曜日",
+          "body": "ウォーデン／オーディンにちなんで名付けられました（略称：Wed）。"
+        },
+        {
+          "title": "木曜日",
+          "body": "雷神トールにちなんで名付けられました（略称：Thu）。"
+        },
+        {
+          "title": "金曜日",
+          "body": "フリッグまたはフレイヤにちなんで名付けられました（略称：Fri）。"
+        },
+        {
+          "title": "土曜日",
+          "body": "ローマ神サトゥルヌスにちなんで名付けられました（略称：Sat）。"
+        },
+        {
+          "title": "週に関するツール",
+          "links": [
+            {
+              "label": "曜日計算ツール",
+              "href": "/date/weekday-calculator"
+            },
+            {
+              "label": "週番号計算ツール",
+              "href": "/date/week-number"
+            },
+            {
+              "label": "営業日計算ツール",
+              "href": "/date/business-days"
+            },
+            {
+              "label": "月間カレンダー",
+              "href": "/calendar/monthly"
+            }
+          ]
+        }
+      ]
+    },
+    "calendarFunHolidays": {
+      "title": "楽しい記念日・ユニークな祝日",
+      "description": "世界中の楽しくてユニークな記念日を紹介します。ピザの日から円周率の日まで、さまざまな記念日があります。",
+      "intro": "公式の祝日以外にも、コミュニティは何百もの軽快な記念日を祝っています。こうした楽しい記念日は通常休みにはなりませんが、共通の関心やユニークな伝統を祝う楽しい機会です。",
+      "crumbs": [
+        {
+          "label": "カレンダー",
+          "href": "/calendar"
+        },
+        {
+          "label": "楽しい記念日"
+        }
+      ],
+      "sections": [
+        {
+          "title": "よく知られている楽しい記念日",
+          "bullets": [
+            "3月14日 — 円周率の日（3/14）。世界中の数学愛好家が祝います。",
+            "13日の金曜日 — 多くの文化で迷信と結び付けられる日。",
+            "4月1日 — エイプリルフール。いたずらをする日です。",
+            "10月31日 — ハロウィーン。ケルトのサウィン祭に由来します。",
+            "11月の最終金曜日 — ブラックフライデー。米国の大規模なショッピングの日。"
+          ]
+        },
+        {
+          "title": "食べ物や趣味の記念日",
+          "bullets": [
+            "2月9日 — ナショナル・ピザ・デー（米国）。",
+            "4月20日 — ナショナル・パイナップル・アップサイドダウン・ケーキ・デー（米国）。",
+            "8月8日 — 国際猫の日。",
+            "9月23日 — バイセクシュアルを祝う日。",
+            "12月10日 — 国際人権デー（国連の公式記念日）。"
+          ]
+        },
+        {
+          "title": "公式の祝日を調べる",
+          "body": "国別・年別の公式な祝日については、以下のツールをご利用ください。",
+          "links": [
+            {
+              "label": "祝日ハブ",
+              "href": "/holidays"
+            },
+            {
+              "label": "今日の祝日",
+              "href": "/holidays/today"
+            },
+            {
+              "label": "今後の祝日",
+              "href": "/holidays/upcoming"
+            },
+            {
+              "label": "年間カレンダー",
+              "href": "/calendar/2026"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesDst": {
+      "title": "夏時間（DST）とは？完全ガイド",
+      "description": "夏時間（DST）は、夏の間に時計を1時間進める仕組みです。仕組み、採用国、議論される理由を解説します。",
+      "intro": "年2回の時計変更、対象国、その有用性をめぐる議論について知っておくべきことをまとめました。",
+      "crumbs": [
+        {
+          "label": "時刻",
+          "href": "/time"
+        },
+        {
+          "label": "ガイド",
+          "href": "/guides"
+        },
+        {
+          "label": "夏時間とは？"
+        }
+      ],
+      "sections": [
+        {
+          "title": "夏時間とは？",
+          "body": "夏時間（DST）は、暖かい時期に夕方の明るい時間を長く使うため、時計を1時間進める季節的な慣行です。一般に春に進め（“spring forward”）、秋に戻します（“fall back”）。主な目的は夏の長い日中の自然光を有効活用することです。"
+        },
+        {
+          "title": "どの国が夏時間を採用していますか？",
+          "body": "夏時間は主にヨーロッパと北米を中心に約70か国で実施されています。主な地域：",
+          "bullets": [
+            "北米：アメリカ、カナダ、メキシコ（大部分）",
+            "ヨーロッパ：EU諸国すべて、イギリス、スイス、ノルウェー、ウクライナ",
+            "南米：チリ、パラグアイ、ブラジルの一部",
+            "オセアニア：オーストラリア（一部の州）、ニュージーランド",
+            "中東：イラン、イスラエル、レバノン"
+          ]
+        },
+        {
+          "title": "夏時間はいつ始まり、いつ終わりますか？",
+          "body": "日付は国や半球によって異なります：",
+          "bullets": [
+            "北半球（米国・カナダ・欧州）：通常3月に開始し、11月（米国）または10月（欧州）に終了します。",
+            "南半球（チリ・ニュージーランド）：通常9月/10月に開始し、3月/4月に終了します。",
+            "赤道付近の国：夏時間は採用していません。"
+          ]
+        },
+        {
+          "title": "議論",
+          "body": "夏時間は長年議論の対象です。省エネ効果は小さいとする批判がある一方、時計の変更は睡眠を乱し健康リスクを高めるとも指摘されています。近年、廃止や通年化に動く国・地域もあります。"
+        },
+        {
+          "title": "夏時間が時刻変換に与える影響",
+          "body": "夏時間はタイムゾーン間の時刻変換で重要です。当サイトのタイムゾーン変換は対応都市のDST状態を自動的に考慮します。",
+          "links": [
+            {
+              "label": "タイムゾーン変換",
+              "href": "/time/timezone-converter"
+            }
+          ]
+        },
+        {
+          "title": "関連ツール",
+          "links": [
+            {
+              "label": "タイムゾーン変換",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "世界時計",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "すべてのタイムゾーン",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesLeapYear": {
+      "title": "うるう年の仕組み：完全ガイド",
+      "description": "うるう年の仕組み、2月29日がある理由、判定ルール、ユリウス暦とグレゴリオ暦の歴史を解説します。",
+      "intro": "2月29日が存在する理由、うるう年のルール、暦改正の歴史をわかりやすく説明します。",
+      "crumbs": [
+        {
+          "label": "時刻",
+          "href": "/time"
+        },
+        {
+          "label": "ガイド",
+          "href": "/guides"
+        },
+        {
+          "label": "うるう年"
+        }
+      ],
+      "sections": [
+        {
+          "title": "問題：余分な4分の1日",
+          "body": "地球の公転はちょうど365日ではありません。太陽年は約365.242日です。この余分な約0.242日が積み重なり、4年でほぼ1日になります。"
+        },
+        {
+          "title": "解決策：うるう日",
+          "body": "暦を季節に合わせるため、4年ごとに2月29日という1日を追加します。これがうるう日で、その年をうるう年と呼びます。うるう年がなければ、暦は100年で約24日ずれてしまいます。"
+        },
+        {
+          "title": "うるう年の3つのルール",
+          "body": "うるう年かどうかは次の3つのルールで決まります：",
+          "bullets": [
+            "ルール1：4で割り切れる年はうるう年。",
+            "ルール2：100で割り切れる年はうるう年ではない。",
+            "ルール3：400で割り切れる年はうるう年。"
+          ]
+        },
+        {
+          "title": "例",
+          "body": "2000年はうるう年（400で割り切れる）。1900年はうるう年ではない（100で割り切れるが400ではない）。2004年はうるう年。2100年はうるう年ではありません。"
+        },
+        {
+          "title": "うるう年の歴史",
+          "body": "うるう年の概念は古代ローマにさかのぼります。ユリウス・カエサルは紀元前45年にユリウス暦を導入しました。1582年にグレゴリウス13世がグレゴリオ暦を導入し、400年ごとに3回のうるう日を除いて精度を高めました。"
+        },
+        {
+          "title": "豆知識",
+          "body": "2月29日生まれの人は「leaplings」と呼ばれ、世界に約500万人います。グレゴリオ暦では400年にちょうど97回のうるう年があります。"
+        },
+        {
+          "title": "関連ツール",
+          "links": [
+            {
+              "label": "期間計算",
+              "href": "/date/duration-calculator"
+            },
+            {
+              "label": "カレンダー",
+              "href": "/calendar"
+            },
+            {
+              "label": "営業日計算",
+              "href": "/date/business-days"
+            },
+            {
+              "label": "単位変換",
+              "href": "/converters/unit"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesTimezoneAnomalies": {
+      "title": "珍しいタイムゾーン：30分・45分オフセットガイド",
+      "description": "すべてのタイムゾーンが1時間差とは限りません。インド、ネパール、イランなど、30分・45分オフセットのタイムゾーンを紹介します。",
+      "intro": "1時間単位のルールに当てはまらないタイムゾーンと、その理由・背景を紹介します。",
+      "crumbs": [
+        {
+          "label": "時刻",
+          "href": "/time"
+        },
+        {
+          "label": "ガイド",
+          "href": "/guides"
+        },
+        {
+          "label": "珍しいタイムゾーン"
+        }
+      ],
+      "sections": [
+        {
+          "title": "なぜ珍しいオフセットが存在するのか",
+          "body": "多くのタイムゾーンは経度15度ごとに1時間差ですが、政治的・地理的・歴史的理由からずれる国もあります。"
+        },
+        {
+          "title": "30分オフセットのタイムゾーン",
+          "body": "UTCから30分ずれた地域の例：",
+          "bullets": [
+            "インド（UTC+5:30）— 30分オフセットで最も人口が多い国",
+            "イラン（UTC+3:30）— 通年使用",
+            "ミャンマー（UTC+6:30）",
+            "アフガニスタン（UTC+4:30）",
+            "ニューファンドランド（UTC-3:30）— カナダの州",
+            "ベネズエラ（2016年までUTC-4:30、現在UTC-4）",
+            "スリランカ（UTC+5:30）",
+            "マルキーズ諸島（UTC-9:30）"
+          ]
+        },
+        {
+          "title": "45分オフセットのタイムゾーン",
+          "body": "45分オフセットは世界で3か所のみ：",
+          "bullets": [
+            "ネパール（UTC+5:45）— カトマンズの地方平均時に基づく",
+            "チャタム諸島（UTC+12:45）— ニュージーランド領",
+            "ユークラ（UTC+8:45）— 西オーストラリアの地域"
+          ]
+        },
+        {
+          "title": "インドがUTC+5:30を使う理由",
+          "body": "独立後の1947年、インドは広大な国土で日の出・日の入りのバランスを取るため、30分オフセットの単一タイムゾーンを採用しました。"
+        },
+        {
+          "title": "ネパール独自のUTC+5:45",
+          "body": "ネパールは首都カトマンズの地方平均時に基づきUTC+5:45を採用しました。インドとの差15分は独立性も示しています。"
+        },
+        {
+          "title": "関連ツール",
+          "links": [
+            {
+              "label": "タイムゾーン変換",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "世界時計",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "すべてのタイムゾーン",
+              "href": "/timezones"
+            },
+            {
+              "label": "夏時間とは？",
+              "href": "/guides/dst"
+            },
+            {
+              "label": "タイムゾーンはいくつ？",
+              "href": "/guides/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesTimezones": {
+      "title": "タイムゾーンはいくつある？完全ガイド",
+      "description": "分数オフセットを含めるとタイムゾーンは合計40あります。仕組みや複数タイムゾーンを持つ国について解説します。",
+      "intro": "世界のタイムゾーン、分数オフセット、時間の仕組みが複雑な理由をわかりやすく解説します。",
+      "crumbs": [
+        {
+          "label": "時刻",
+          "href": "/time"
+        },
+        {
+          "label": "ガイド",
+          "href": "/guides"
+        },
+        {
+          "label": "タイムゾーンはいくつ？"
+        }
+      ],
+      "sections": [
+        {
+          "title": "簡単な答え",
+          "body": "分数オフセットを含めると合計40のタイムゾーンがあります。1時間単位の主要24ゾーンに加え、15・30・45分オフセットの16ゾーンがあります。"
+        },
+        {
+          "title": "なぜ24より多いのか？",
+          "body": "すべての国が1時間単位に従えば24ですが、次の要因で増えます：",
+          "bullets": [
+            "30分ゾーン：インド（UTC+5:30）、イラン（UTC+3:30）、アフガニスタン（UTC+4:30）など。",
+            "45分ゾーン：ネパール（UTC+5:45）、チャタム諸島（UTC+12:45）、オーストラリアのユークラ（UTC+8:45）。",
+            "夏時間（DST）：夏に1時間進める国があり一時的なオフセットが生まれます。",
+            "国際日付変更線：国や島を避けて曲がるため差が生じます。"
+          ]
+        },
+        {
+          "title": "タイムゾーンが最も多い国",
+          "body": "国土が広い国は複数のタイムゾーンを持ちます：",
+          "bullets": [
+            "フランス：13（海外領土含む）",
+            "アメリカ：11（領土含む）",
+            "ロシア：11",
+            "イギリス：9（海外領土含む）",
+            "オーストラリア：5（外部領土含む）"
+          ]
+        },
+        {
+          "title": "タイムゾーンはどう測られる？",
+          "body": "タイムゾーンは協定世界時（UTC）からのオフセットで定義されます。UTCは1972年にGMTに代わって世界標準となりました。"
+        },
+        {
+          "title": "関連ツール",
+          "body": "時間ツールを活用しましょう：",
+          "links": [
+            {
+              "label": "タイムゾーン変換",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "世界時計",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "会議プランナー",
+              "href": "/time/meeting-planner"
+            },
+            {
+              "label": "すべてのタイムゾーン",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesUtcVsGmt": {
+      "title": "UTCとGMTの違い：完全ガイド",
+      "description": "UTCとGMTは同じ意味で使われがちですが、同一ではありません。違い、歴史、使い分けを解説します。",
+      "intro": "UTCとGMTの違い、混同される理由、使い分けをわかりやすく説明します。",
+      "crumbs": [
+        {
+          "label": "時刻",
+          "href": "/time"
+        },
+        {
+          "label": "ガイド",
+          "href": "/guides"
+        },
+        {
+          "label": "UTCとGMT"
+        }
+      ],
+      "sections": [
+        {
+          "title": "簡単な答え",
+          "body": "GMTは英国などで使われるタイムゾーンです。UTCは世界の基準となる時間標準です。現在時刻は同じですが、GMTは夏時間を採用することがあり、UTCは変わりません。"
+        },
+        {
+          "title": "GMTとは？",
+          "body": "グリニッジ平均時（GMT）はロンドンのグリニッジ天文台の平均太陽時です。1884年から1972年まで世界標準でした。現在は英国、アイルランド、アイスランド、ポルトガルなどで使われるタイムゾーンです。"
+        },
+        {
+          "title": "UTCとは？",
+          "body": "協定世界時（UTC）は1972年にGMTのより正確な代替として導入されました。原子時計に基づく国際原子時（TAI）を基盤とします。UTCは夏時間を採用しません。"
+        },
+        {
+          "title": "主な違い",
+          "bullets": [
+            "性質：GMTはタイムゾーン（DSTあり得る）。UTCは時間標準（不変）。",
+            "基盤：GMTは天文観測。UTCは原子時計（TAI）。",
+            "用途：GMTは一部の国の民用時。UTCは全タイムゾーンの基準。",
+            "精度：UTCは原子時と閏秒により高精度。"
+          ]
+        },
+        {
+          "title": "なぜ混同されるのか",
+          "body": "UTC+0とGMT（DSTなし）は同じ時刻を示すため、混同されがちです。多くのシステムが歴史的にUTCの意味で「GMT」を使ってきました。"
+        },
+        {
+          "title": "関連ツール",
+          "links": [
+            {
+              "label": "タイムゾーン変換",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "世界時計",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "すべてのタイムゾーン",
+              "href": "/timezones"
+            },
+            {
+              "label": "タイムゾーンはいくつ？",
+              "href": "/guides/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomySeasons": {
+      "title": "季節計算ツール",
+      "description": "現在の季節と、任意の年の次の分点・至点の日付を確認できます。",
+      "intro": "任意の日付の天文学的な季節と、次の分点・至点がいつかを確認します（北半球、UTCのおおよその日付）。",
+      "crumbs": [
+        {
+          "label": "天文学",
+          "href": "/astronomy"
+        }
+      ],
+      "sections": [],
+      "labels": {
+        "chooseDate": "日付を選択",
+        "season": "季節",
+        "nextEvent": "次の天文イベント",
+        "tableTitle": "分点・至点の日付",
+        "year": "年",
+        "marchEquinox": "春分（3月）",
+        "juneSolstice": "夏至（6月）",
+        "septemberEquinox": "秋分（9月）",
+        "decemberSolstice": "冬至（12月）",
+        "note": "日付はUTCのおおよその値で、タイムゾーンにより1日ずれる場合があります。",
+        "day": "日",
+        "days": "日",
+        "inDays": "あと{count}日",
+        "empty": "-"
+      },
+      "eventNames": {
+        "marchEquinox": "春分（3月）",
+        "juneSolstice": "夏至（6月）",
+        "septemberEquinox": "秋分（9月）",
+        "decemberSolstice": "冬至（12月）"
+      },
+      "seasonNames": {
+        "winter": "冬",
+        "spring": "春",
+        "summer": "夏",
+        "autumn": "秋"
+      }
+    },
+    "timeCityIndex": {
+      "title": "都市",
+      "description": "タイムゾーン別に都市を閲覧",
+      "intro": "",
+      "crumbs": [],
+      "sections": []
+    }
+  }
+}

@@ -1,0 +1,2529 @@
+{
+  "common": {
+    "siteName": "datetimefrom.com",
+    "tagline": "Your Universal Utility Platform",
+    "search": "Search tools, cities, countries...",
+    "nav": {
+      "home": "Home",
+      "time": "Time",
+      "date": "Date",
+      "calendar": "Calendar",
+      "calculators": "Calculators",
+      "converters": "Converters",
+      "holidays": "Holidays",
+      "astronomy": "Astronomy",
+      "weather": "Weather",
+      "languages": "Languages",
+      "keyboards": "Keyboards",
+      "tools": "Tools",
+      "timers": "Timers",
+      "widgets": "Widgets",
+      "more": "More",
+      "compare": "Compare",
+      "cities": "Cities"
+    },
+    "footer": {
+      "description": "datetimefrom.com — World-class utilities for time, date, calculations, and more.",
+      "tools": "Tools",
+      "resources": "Resources",
+      "legal": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "contact": "Contact",
+      "rights": "All rights reserved."
+    },
+    "time": {
+      "worldClock": "World Clock",
+      "timezoneConverter": "Timezone Converter",
+      "meetingPlanner": "Meeting Planner"
+    },
+    "date": {
+      "durationCalculator": "Date Duration Calculator",
+      "ageCalculator": "Age Calculator",
+      "businessDays": "Business Days Calculator"
+    },
+    "converters": {
+      "unit": "Unit Converter",
+      "currency": "Currency Converter",
+      "temperature": "Temperature Converter"
+    },
+    "subCategories": {
+      "finance": "Finance",
+      "health": "Health",
+      "math": "Math",
+      "education": "Education"
+    },
+    "quickLinks": "Quick Links",
+    "toolContent": {
+      "headingAbout": "About",
+      "headingHowTo": "How to Use",
+      "headingFeatures": "Key Features",
+      "faqHeading": "Frequently Asked Questions",
+      "relatedHeading": "Related Tools"
+    },
+    "searchRecent": "Recent",
+    "searchNoResults": "No results for \"{query}\"",
+    "close": "Close",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "notFoundTitle": "Page not found",
+    "notFoundDesc": "The page you are looking for does not exist.",
+    "goHome": "Go Home",
+    "errorTitle": "Something went wrong",
+    "errorDesc": "An unexpected error occurred while loading this page.",
+    "tryAgain": "Try again",
+    "oops": "Oops",
+    "toggleTheme": "Toggle theme",
+    "home": "Home",
+    "breadcrumb": "Breadcrumb",
+    "days": "Days"
+  },
+  "home": {
+    "heroTitle": "Your Universal Utility Platform",
+    "heroDescription": "World-class utilities for time, date, weather, holidays, and conversions — built for the US and worldwide.",
+    "popularTools": "Popular Tools",
+    "trendingCalculators": "Trending Calculators",
+    "exploreCountries": "Explore Countries",
+    "exploreLanguages": "Explore Languages",
+    "exploreCities": "Popular Cities",
+    "viewAll": "View All",
+    "guidesTitle": "Guides & Resources",
+    "guidesDescription": "Learn about time zones, daylight saving time, and more with our helpful guides.",
+    "guideTimezonesTitle": "How Many Time Zones Are There?",
+    "guideTimezonesDesc": "Discover why there are more than 24 time zones and which countries have the most.",
+    "guideDstTitle": "What Is Daylight Saving Time?",
+    "guideDstDesc": "Learn how DST works, which countries observe it, and why it's controversial.",
+    "guideHolidaysTitle": "Holidays Today",
+    "guideHolidaysDesc": "See which holidays are being celebrated around the world today."
+  },
+  "time": {
+    "title": "Time Tools",
+    "description": "World clock, timezone converter, meeting planner and more.",
+    "introTitle": "Why Use Our Time Tools?",
+    "introContent": "Our time tools help you stay connected across the globe. Whether you need to check the current time in another city, convert between time zones, or schedule meetings with international colleagues, our suite of time utilities provides accurate real-time information. All tools are free, responsive, and work on any device.",
+    "worldClock": "World Clock",
+    "worldClockDesc": "Current local time in cities worldwide",
+    "timezoneConverter": "Timezone Converter",
+    "timezoneConverterDesc": "Convert time between timezones",
+    "meetingPlanner": "Meeting Planner",
+    "meetingPlannerDesc": "Find the best time for cross-timezone meetings",
+    "worldClockAbout": "The World Clock displays current local time for cities across all time zones worldwide. Whether you need to check the time in Tokyo, London, New York, or Sydney, our tool provides accurate real-time information including UTC offsets and daylight saving status. Stay connected globally by knowing the exact time anywhere.",
+    "worldClockHowTo": [
+      "Search for any city using the search bar or browse by region.",
+      "View current local time with seconds, date, and timezone info.",
+      "Check DST status and UTC offset for each city.",
+      "Click a city for detailed time information and additional data.",
+      "Bookmark frequently viewed cities for quick access."
+    ],
+    "worldClockFeatures": [
+      "Real-time local time display with automatic updates",
+      "Searchable database of thousands of cities worldwide",
+      "DST-aware: automatically adjusts for daylight saving changes",
+      "12-hour and 24-hour format support",
+      "Works on desktop, tablet, and mobile devices"
+    ],
+    "worldClockFAQ1Q": "What is a world clock?",
+    "worldClockFAQ1A": "A world clock displays the current local time for cities across different time zones worldwide. Our World Clock provides real-time information for thousands of cities, showing the date, time, UTC offset, and daylight saving status at a glance.",
+    "worldClockFAQ2Q": "Does the world clock account for DST?",
+    "worldClockFAQ2A": "Yes, our World Clock automatically accounts for Daylight Saving Time changes. It tracks DST start and end dates for each region and adjusts the displayed time accordingly, ensuring you always see the correct local time.",
+    "worldClockFAQ3Q": "How accurate is the world clock?",
+    "worldClockFAQ3A": "The World Clock provides real-time accuracy down to the second. Times are synchronized with system time sources and automatically update to reflect any changes in time zone rules or DST transitions.",
+    "worldClockFAQ4Q": "Can I see multiple cities at once?",
+    "worldClockFAQ4A": "Yes, you can search for and add multiple cities to your custom list. This allows you to view the current time in several locations simultaneously, making it easy to compare times across different regions.",
+    "timezoneConverterAbout": "The Timezone Converter instantly converts time between different time zones worldwide. Perfect for scheduling international calls, planning travel, or coordinating with remote teams, this tool eliminates timezone confusion. Simply select your source and target time zones to get accurate conversion results with DST adjustments applied automatically.",
+    "timezoneConverterHowTo": [
+      "Select your source timezone from the dropdown or search by city.",
+      "Enter the date and time you want to convert.",
+      "Choose the target timezone for conversion.",
+      "View the converted result with DST adjustments included.",
+      "Add multiple time zones to compare times side by side."
+    ],
+    "timezoneConverterFeatures": [
+      "Accurate time conversion between any two time zones",
+      "DST-aware: automatically adjusts for daylight saving time",
+      "Search by city name, country, or timezone abbreviation",
+      "Compare multiple time zones simultaneously",
+      "Instant results with no page reload needed"
+    ],
+    "timezoneConverterFAQ1Q": "What is a timezone converter?",
+    "timezoneConverterFAQ1A": "A timezone converter allows you to convert a specific time from one time zone to another. Our tool instantly calculates the equivalent time in any target timezone, accounting for UTC offsets and daylight saving adjustments.",
+    "timezoneConverterFAQ2Q": "Does the timezone converter handle DST?",
+    "timezoneConverterFAQ2A": "Absolutely. Our converter automatically applies daylight saving time adjustments based on the date and the specific region's DST rules, ensuring accurate conversions year-round.",
+    "timezoneConverterFAQ3Q": "Can I compare multiple time zones at once?",
+    "timezoneConverterFAQ3A": "Yes, you can add multiple target timezones to compare a single source time across several zones simultaneously. This is especially useful for coordinating across distributed teams.",
+    "timezoneConverterFAQ4Q": "Is the timezone converter accurate?",
+    "timezoneConverterFAQ4A": "Yes, our converter uses up-to-date timezone databases and DST rules to provide precise conversions. The results reflect real offsets including any seasonal changes.",
+    "meetingPlannerAbout": "The Meeting Planner helps you schedule meetings across multiple time zones by finding overlapping business hours. Ideal for remote teams, international conference calls, and webinars, this tool shows when participants in different locations are all available. Select cities or time zones and instantly see the best meeting times.",
+    "meetingPlannerHowTo": [
+      "Add meeting participants by selecting their city or timezone.",
+      "View the interactive grid showing working hours across time zones.",
+      "Identify overlapping business hours when everyone is available.",
+      "Click any time slot to select and share it with your team.",
+      "Generate a shareable link for team coordination."
+    ],
+    "meetingPlannerFeatures": [
+      "Find overlapping hours across any number of time zones",
+      "Visual time grid for quick availability comparison",
+      "Supports all major time zones and world cities",
+      "DST-aware: automatically adjusts for seasonal changes",
+      "Shareable meeting time links for team coordination"
+    ],
+    "meetingPlannerFAQ1Q": "What is a meeting planner?",
+    "meetingPlannerFAQ1A": "A meeting planner helps you find the best time for a meeting when participants are in different time zones. It visualizes the working hours of all participants on a grid to reveal overlapping availability.",
+    "meetingPlannerFAQ2Q": "How does the meeting planner find overlap?",
+    "meetingPlannerFAQ2A": "The planner creates a color-coded time grid showing each participant's local business hours. It highlights the time slots where all or most participants are available simultaneously, making it easy to pick the optimal meeting time.",
+    "meetingPlannerFAQ3Q": "Can I save or share meeting times?",
+    "meetingPlannerFAQ3A": "Yes, you can generate a shareable link for any selected meeting time. This link retains the timezone information so recipients see the meeting time in their own local time.",
+    "meetingPlannerFAQ4Q": "Does the meeting planner handle work hours?",
+    "meetingPlannerFAQ4A": "Yes, you can customize business hours for each participant to match their work schedule. The planner uses these custom hours to find the best overlapping windows for your meeting.",
+    "fromLabel": "From",
+    "toLabel": "To",
+    "dateLabel": "Date",
+    "timeLabel": "Time",
+    "swapLabel": "Swap timezones",
+    "timeDifference": "Time Difference",
+    "timeDifferenceDesc": "Compare local times between any two cities.",
+    "personalWorldClock": "Personal World Clock",
+    "personalWorldClockDesc": "Save your favorite cities in a personal clock.",
+    "eventAnnouncer": "Event Time Announcer",
+    "eventAnnouncerDesc": "Show an event time in many cities at once.",
+    "dstChanges": "DST Changes Worldwide",
+    "dstChangesDesc": "See when clocks move forward and back.",
+    "utcTime": "UTC Time",
+    "utcTimeDesc": "Current Coordinated Universal Time and Unix timestamp."
+  },
+  "date": {
+    "title": "Date Tools",
+    "description": "Date duration, age calculator, business days and more.",
+    "introTitle": "Plan and Calculate with Precision",
+    "introContent": "Our date tools make it easy to measure time between dates, calculate exact ages, and determine business days for project planning. Whether you are tracking milestones, preparing contracts, or simply curious, these calculators deliver accurate results instantly.",
+    "durationCalculator": "Date Duration Calculator",
+    "durationCalculatorDesc": "Calculate the exact duration between dates",
+    "ageCalculator": "Age Calculator",
+    "ageCalculatorDesc": "Calculate exact age in years, months, days",
+    "businessDays": "Business Days Calculator",
+    "businessDaysDesc": "Calculate working days between dates",
+    "durationCalculatorAbout": "The Date Duration Calculator precisely calculates the time between any two dates. Whether you are tracking a project timeline, counting down to an event, or calculating your age in days, this tool provides results in years, months, days, hours, minutes, and seconds. Perfect for planning, historical analysis, and curiosity.",
+    "durationCalculatorHowTo": [
+      "Select the start date using the date picker.",
+      "Select the end date you want to measure to.",
+      "Click Calculate to see the exact duration between the two dates.",
+      "View results broken down by years, months, days, hours, minutes, and seconds.",
+      "Use the preset options for common date ranges."
+    ],
+    "durationCalculatorFeatures": [
+      "Precise calculation down to the second",
+      "Results displayed in multiple time units",
+      "Intuitive date picker interface",
+      "Preset date ranges for common calculations",
+      "Works with past, present, and future dates"
+    ],
+    "durationCalculatorFAQ1Q": "What is a date duration?",
+    "durationCalculatorFAQ1A": "Date duration is the amount of time between two dates, measured in years, months, days, hours, minutes, and seconds. Our calculator provides a precise breakdown of the interval in multiple units at once.",
+    "durationCalculatorFAQ2Q": "Can I calculate duration in different units?",
+    "durationCalculatorFAQ2A": "Yes, the calculator automatically shows the duration in years, months, weeks, days, hours, minutes, and seconds simultaneously, giving you a complete picture of the time span.",
+    "durationCalculatorFAQ3Q": "Does the duration include both the start and end dates?",
+    "durationCalculatorFAQ3A": "By default, the calculator measures the exact elapsed time between the two dates. You can choose whether to include or exclude the end date depending on your specific needs.",
+    "durationCalculatorFAQ4Q": "Can I use past dates?",
+    "durationCalculatorFAQ4A": "Absolutely. The calculator works with any dates in the past, present, or future, making it useful for counting time since historical events or planning ahead.",
+    "ageCalculatorAbout": "The Age Calculator computes your exact age in years, months, days, hours, minutes, and seconds based on your date of birth. It also shows the number of days until your next birthday, your birth day of the week, and fun facts about your age. A quick and accurate tool for anyone wanting to know their precise age.",
+    "ageCalculatorHowTo": [
+      "Enter your date of birth using the date picker.",
+      "Optionally set a reference date (defaults to today).",
+      "Click Calculate to compute your exact age.",
+      "View your age in years, months, days, hours, and minutes.",
+      "Check how many days until your next birthday."
+    ],
+    "ageCalculatorFeatures": [
+      "Calculates age down to the second",
+      "Shows days until next birthday",
+      "Displays birth day of the week",
+      "Custom reference date support",
+      "Instant results as you type"
+    ],
+    "ageCalculatorFAQ1Q": "How does age calculation work?",
+    "ageCalculatorFAQ1A": "The age calculator computes your exact age by subtracting your date of birth from a reference date (usually today). It calculates the precise number of years, months, days, hours, and minutes you have lived.",
+    "ageCalculatorFAQ2Q": "What units does the age calculator show?",
+    "ageCalculatorFAQ2A": "The calculator displays your age in years, months, days, hours, minutes, and seconds. It also shows the number of days until your next birthday and what day of the week you were born.",
+    "ageCalculatorFAQ3Q": "Can I calculate age to a specific date?",
+    "ageCalculatorFAQ3A": "Yes, you can set a custom reference date instead of using today's date. This is useful for calculating how old you will be on a future date or how old you were on a past date.",
+    "ageCalculatorFAQ4Q": "Does the age calculator account for leap years?",
+    "ageCalculatorFAQ4A": "Yes, leap years are fully accounted for in the calculation. The algorithm correctly handles February 29 birthdays and the extra day in leap years to ensure precise results.",
+    "businessDaysAbout": "The Business Days Calculator counts the number of working days between two dates, excluding weekends and optionally excluding holidays. Essential for project planning, contract timelines, shipping estimates, and HR calculations. Quickly determine how many business days remain for any deadline.",
+    "businessDaysHowTo": [
+      "Select the start date for your calculation.",
+      "Select the end date.",
+      "Optionally select a country to exclude its public holidays.",
+      "Click Calculate to see the number of business days.",
+      "View the result alongside total calendar days for comparison."
+    ],
+    "businessDaysFeatures": [
+      "Excludes weekends automatically",
+      "Optional holiday exclusion by country",
+      "Shows both business and total calendar days",
+      "Supports any date range from past to future",
+      "Useful for project deadlines and contract timelines"
+    ],
+    "businessDaysFAQ1Q": "What counts as a business day?",
+    "businessDaysFAQ1A": "A business day is typically any weekday from Monday to Friday, excluding weekends and public holidays. Our calculator excludes Saturdays and Sundays by default and can also remove listed holidays.",
+    "businessDaysFAQ2Q": "Can I exclude holidays from the calculation?",
+    "businessDaysFAQ2A": "Yes, you can select a country and its public holidays will be excluded from the business day count. This is useful for project deadlines and contract timelines in specific regions.",
+    "businessDaysFAQ3Q": "Why are weekends excluded from business days?",
+    "businessDaysFAQ3A": "Weekends (Saturday and Sunday) are traditionally non-working days in most countries. The business days concept follows standard workweek conventions used in finance, contracts, and project management.",
+    "businessDaysFAQ4Q": "Can I calculate business days for future dates?",
+    "businessDaysFAQ4A": "Yes, the calculator supports any date range in the past, present, or future. You can plan ahead by calculating how many business days remain until a deadline.",
+    "dateCalculator": "Date Calculator",
+    "dateCalculatorDesc": "Add or subtract days, weeks, months, or years from a date.",
+    "weekdayCalculator": "Weekday Calculator",
+    "weekdayCalculatorDesc": "Find out which day of the week any date falls on.",
+    "weekNumber": "Week Number",
+    "weekNumberDesc": "Find the ISO week number for any date.",
+    "timeDuration": "Time Duration",
+    "timeDurationDesc": "Calculate the time between two moments.",
+    "timeCalculator": "Time Calculator",
+    "timeCalculatorDesc": "Add or subtract hours, minutes, and seconds.",
+    "doomsday": "Doomsday Calculator",
+    "doomsdayDesc": "Find any date's weekday with the Doomsday rule.",
+    "datePattern": "Date Pattern Calculator",
+    "datePatternDesc": "See a date in many common formats.",
+    "ageSeconds": "Age in Seconds",
+    "ageSecondsDesc": "Your age in days, hours, minutes and seconds."
+  },
+  "calendar": {
+    "title": "Calendar",
+    "description": "Yearly calendars, holidays, and events.",
+    "introTitle": "Your Complete Calendar Resource",
+    "introContent": "Browse yearly calendars, check public holidays worldwide, and track important events. Our calendar tools help you plan ahead by providing clear printable calendar views and comprehensive holiday data for every country.",
+    "yearlyCalendar": "Yearly Calendar",
+    "yearlyCalendarDesc": "View full calendar for the year",
+    "holidays": "Holidays",
+    "holidaysDesc": "National and public holidays worldwide",
+    "events": "Events",
+    "eventsDesc": "Important dates and events",
+    "monthly": "Monthly Calendar",
+    "monthlyDesc": "View any month of any year.",
+    "printable": "Printable Calendar",
+    "printableDesc": "Generate a printable month or year calendar.",
+    "onThisDay": "On This Day",
+    "onThisDayDesc": "Historical events for any date.",
+    "funHolidays": "Fun Holidays",
+    "funHolidaysDesc": "Unusual observances from around the world.",
+    "months": "Months of the Year",
+    "monthsDesc": "Month lengths and the origin of their names.",
+    "days": "Days of the Week",
+    "daysDesc": "Weekday names, abbreviations and origins."
+  },
+  "calculators": {
+    "title": "Calculators",
+    "description": "Finance, math, health, and education calculators.",
+    "introTitle": "Calculate with Confidence",
+    "introContent": "From finance and health to math and education, our calculators cover a wide range of needs. Each calculator provides clear results and helpful information to support your decisions. All calculations are performed in your browser for privacy.",
+    "finance": "Finance Calculators",
+    "financeDesc": "Loan, mortgage, tip, and investment calculators",
+    "math": "Math Calculators",
+    "mathDesc": "Percentage, fraction, algebra, and geometry tools",
+    "health": "Health Calculators",
+    "healthDesc": "BMI, BMR, calorie, and fitness calculators",
+    "education": "Education Calculators",
+    "educationDesc": "Grade, GPA, and study planning tools",
+    "loanCalculator": "Loan Calculator",
+    "loanCalculatorDesc": "Calculate monthly loan payments",
+    "bmiCalculator": "BMI Calculator",
+    "bmiCalculatorDesc": "Calculate your body mass index",
+    "tipCalculator": "Tip Calculator",
+    "tipCalculatorDesc": "Calculate restaurant tip amounts",
+    "gradeCalculator": "Grade Calculator",
+    "gradeCalculatorDesc": "Calculate your final grade",
+    "financeAbout": "Our Finance Calculators help you manage your personal and business finances with ease. From loan payment calculations to tip splitting and investment projections, these tools provide accurate financial estimates. Whether planning a major purchase, budgeting, or just splitting a restaurant bill, find the right calculator for your needs.",
+    "financeHowTo": [
+      "Select a finance tool from the available calculators.",
+      "Enter the required financial values such as loan amount or interest rate.",
+      "Adjust parameters like term length or payment frequency.",
+      "View the calculated results with detailed breakdowns.",
+      "Use the results to make informed financial decisions."
+    ],
+    "financeFeatures": [
+      "Loan calculator with amortization schedules",
+      "Tip calculator for easy bill splitting",
+      "Mortgage payment estimates",
+      "Investment return projections",
+      "Instant results with clear financial summaries"
+    ],
+    "financeFAQ1Q": "What finance calculators are available?",
+    "financeFAQ1A": "Our suite includes loan calculators, mortgage payment estimators, tip calculators for dining, investment return projectors, and currency converters for financial planning. Each tool addresses a specific financial need.",
+    "financeFAQ2Q": "Are the financial calculations accurate?",
+    "financeFAQ2A": "Yes, all calculations use standard financial formulas (such as amortization schedules for loans and standard interest compounding) to produce accurate estimates suitable for personal planning.",
+    "financeFAQ3Q": "Is my financial data private?",
+    "financeFAQ3A": "Absolutely. All calculations are performed entirely in your browser — no data is sent to any server. Your loan amounts, income figures, or other financial information never leave your device.",
+    "financeFAQ4Q": "Can I save my calculation results?",
+    "financeFAQ4A": "Results are displayed clearly on screen and can be printed or screenshotted. The in-browser nature means no server-side storage, but you can easily record the results yourself.",
+    "healthAbout": "The Health Calculators help you track and understand important health metrics. Calculate your Body Mass Index (BMI), Basal Metabolic Rate (BMR), calorie needs, and more. These tools provide quick insights to support your health and fitness journey, whether you are monitoring weight, planning meals, or setting fitness goals.",
+    "healthHowTo": [
+      "Choose a health calculator from the available options.",
+      "Enter your personal data such as height, weight, and age.",
+      "View your calculated health metric instantly.",
+      "Review the interpretation and category of your result.",
+      "Use the information to guide your health and fitness decisions."
+    ],
+    "healthFeatures": [
+      "BMI calculator with weight category classification",
+      "BMR calculator for calorie intake planning",
+      "Fitness and activity level assessments",
+      "Instant results with clear health categories",
+      "Privacy-focused: all calculations done in your browser"
+    ],
+    "healthFAQ1Q": "What is BMI?",
+    "healthFAQ1A": "BMI (Body Mass Index) is a measure of body fat based on height and weight. It is calculated by dividing your weight in kilograms by the square of your height in meters. The result places you in categories such as underweight, normal, overweight, or obese.",
+    "healthFAQ2Q": "What is BMR?",
+    "healthFAQ2A": "BMR (Basal Metabolic Rate) is the number of calories your body needs at rest to maintain basic functions like breathing, circulation, and cell production. It provides a baseline for planning daily calorie intake and diet goals.",
+    "healthFAQ3Q": "Are the health calculation results accurate?",
+    "healthFAQ3A": "Health calculators provide estimates based on widely accepted formulas. BMI and BMR calculations use standard medical formulas, but individual results may vary. Always consult a healthcare professional for medical advice.",
+    "healthFAQ4Q": "Is my health data private?",
+    "healthFAQ4A": "Yes, all calculations happen in your browser. Your height, weight, age, and other personal data are never transmitted or stored on any server, ensuring complete privacy.",
+    "mathAbout": "The Math Calculators handle a wide range of mathematical operations from basic arithmetic to advanced algebra. Whether you need percentage calculations, fraction operations, geometry solvers, or algebraic expressions, these tools provide accurate results quickly. Perfect for students, teachers, and professionals.",
+    "mathHowTo": [
+      "Select the math calculator that matches your need.",
+      "Enter your numerical values in the input fields.",
+      "Click Calculate to compute the result.",
+      "Review the step-by-step solution when available.",
+      "Use the result for your homework, work, or projects."
+    ],
+    "mathFeatures": [
+      "Percentage, fraction, and decimal calculators",
+      "Algebraic expression solver",
+      "Geometry and trigonometry tools",
+      "Step-by-step solutions for learning",
+      "Covers K-12 and college-level math"
+    ],
+    "mathFAQ1Q": "What types of math are supported?",
+    "mathFAQ1A": "Our math calculators cover percentages, fractions, decimals, algebra (expression solving), geometry (area, perimeter, volume), and basic trigonometry. There are tools suitable for K-12 through college-level math.",
+    "mathFAQ2Q": "Does the calculator show step-by-step solutions?",
+    "mathFAQ2A": "Yes, many of our math calculators provide step-by-step breakdowns of the solution process. This helps students learn the methodology behind the answer, not just the final result.",
+    "mathFAQ3Q": "Can I use the math calculators on mobile?",
+    "mathFAQ3A": "Yes, all calculators are fully responsive and work seamlessly on smartphones and tablets. The interface adapts to smaller screens while maintaining all functionality.",
+    "mathFAQ4Q": "Is the math calculator free?",
+    "mathFAQ4A": "Yes, all math calculators are completely free with no ads, no registration, and no usage limits. They are designed to be accessible to students, teachers, and professionals alike.",
+    "educationAbout": "The Education Calculators help students and teachers manage academic calculations. Calculate final grades, GPA, weighted averages, and more. Whether you are a student tracking your performance or a teacher computing class grades, these tools simplify academic number crunching.",
+    "educationHowTo": [
+      "Select the calculator you need from the available options.",
+      "Enter your grades or scores as prompted.",
+      "Specify weightings if applicable.",
+      "View your calculated GPA or final grade.",
+      "Adjust inputs to explore different scenarios."
+    ],
+    "educationFeatures": [
+      "Final grade calculator with weighted score support",
+      "GPA calculator for semester and cumulative averages",
+      "Grade percentage converter",
+      "Multiple grading scale support",
+      "Quick and easy to use for students and teachers"
+    ],
+    "educationFAQ1Q": "What is GPA?",
+    "educationFAQ1A": "GPA (Grade Point Average) is a numerical representation of a student's academic performance. It averages grades on a standardized scale (typically 0.0 to 4.0) to provide an overall measure of academic achievement across courses.",
+    "educationFAQ2Q": "How are weighted grades calculated?",
+    "educationFAQ2A": "Weighted grades multiply each assignment or exam score by its weight (percentage of the final grade). The sum of all weighted scores gives the final grade. Our calculator handles any number of assignments with custom weights.",
+    "educationFAQ3Q": "Can I track multiple semesters?",
+    "educationFAQ3A": "Yes, the GPA calculator supports adding multiple semesters or terms. It calculates individual semester GPAs and a cumulative GPA that averages across all entered semesters.",
+    "educationFAQ4Q": "Is the education calculator free?",
+    "educationFAQ4A": "Yes, all education calculators are completely free. Students and teachers can use them without any registration, fees, or limitations."
+  },
+  "converters": {
+    "title": "Converters",
+    "description": "Unit, currency, temperature and more converters.",
+    "introTitle": "Convert Anything Instantly",
+    "introContent": "Our converters handle units, currencies, and temperatures with precision. Whether you are cooking with foreign measurements, planning international travel, or working with scientific data, get accurate conversions in seconds.",
+    "unit": "Unit Converter",
+    "unitDesc": "Convert between units of measurement",
+    "currency": "Currency Converter",
+    "currencyDesc": "Convert currencies with live rates",
+    "temperature": "Temperature Converter",
+    "temperatureDesc": "Convert between temperature scales",
+    "unitAbout": "The Unit Converter handles conversions across multiple measurement categories including length, mass, volume, area, speed, temperature, and more. Whether you need to convert kilometers to miles, kilograms to pounds, or liters to gallons, this tool provides fast, accurate results for all common unit types.",
+    "unitHowTo": [
+      "Select the measurement category from the tabs (length, mass, volume, etc.).",
+      "Choose the source unit you want to convert from.",
+      "Enter the value you wish to convert.",
+      "Select the target unit to see the converted result instantly.",
+      "Swap the source and target units with a single click."
+    ],
+    "unitFeatures": [
+      "Supports 10+ measurement categories",
+      "Hundreds of unit options across all categories",
+      "Real-time conversion as you type",
+      "Swap button for quick inverse conversion",
+      "High precision results with appropriate decimal places"
+    ],
+    "unitFAQ1Q": "What units are supported?",
+    "unitFAQ1A": "Our Unit Converter supports over 10 measurement categories including length, mass, volume, area, speed, temperature, time, pressure, energy, power, and more with hundreds of individual unit options.",
+    "unitFAQ2Q": "How accurate are the conversions?",
+    "unitFAQ2A": "Conversions use precise conversion factors based on international standards. Results are displayed with appropriate decimal places — typically 6-10 significant digits depending on the unit type.",
+    "unitFAQ3Q": "Can I convert between different measurement systems?",
+    "unitFAQ3A": "Yes, the converter handles conversions between metric, imperial, and US customary systems seamlessly. For example, you can convert kilometers to miles, Celsius to Fahrenheit, or liters to gallons.",
+    "unitFAQ4Q": "Are there preset values for common conversions?",
+    "unitFAQ4A": "Yes, many unit categories include quick-preset buttons for common conversion pairs, such as miles to kilometers or pounds to kilograms, saving you time on frequent calculations.",
+    "currencyAbout": "The Currency Converter provides live exchange rates for all major world currencies. Whether you are planning international travel, managing cross-border transactions, or monitoring forex markets, this tool delivers up-to-date conversion rates. Convert between USD, EUR, GBP, JPY, and dozens of other currencies instantly.",
+    "currencyHowTo": [
+      "Select the source currency from the dropdown.",
+      "Enter the amount you want to convert.",
+      "Choose the target currency to see the converted amount.",
+      "View the live exchange rate used for the conversion.",
+      "Swap currencies with one click for reverse conversion."
+    ],
+    "currencyFeatures": [
+      "Live exchange rates updated regularly",
+      "Supports 150+ world currencies",
+      "Real-time conversion as you type",
+      "Swap button for quick inverse conversion",
+      "Useful for travel, business, and forex tracking"
+    ],
+    "currencyFAQ1Q": "How often are exchange rates updated?",
+    "currencyFAQ1A": "Exchange rates are updated regularly throughout the day from reliable financial data sources. The exact frequency depends on the data provider, with most major currencies updated every few minutes.",
+    "currencyFAQ2Q": "Which currencies are supported?",
+    "currencyFAQ2A": "Our Currency Converter supports over 150 world currencies including all major trading pairs such as USD, EUR, GBP, JPY, CNY, AUD, CAD, CHF, and many emerging market currencies.",
+    "currencyFAQ3Q": "Is the currency converter free to use?",
+    "currencyFAQ3A": "Yes, the Currency Converter is completely free with no usage limits or registration required. All conversions are available instantly without any charges.",
+    "currencyFAQ4Q": "How accurate are the currency conversions?",
+    "currencyFAQ4A": "Conversions use live mid-market exchange rates, which are the same rates used by major financial institutions. Note that actual bank or transfer rates may include additional fees or spreads.",
+    "temperatureAbout": "The Temperature Converter instantly converts between Celsius, Fahrenheit, Kelvin, and other temperature scales. Whether you need to check a weather forecast, convert cooking temperatures, or work with scientific measurements, this tool provides accurate conversions for all common temperature units.",
+    "temperatureHowTo": [
+      "Select the source temperature scale.",
+      "Enter the temperature value to convert.",
+      "Choose the target temperature scale.",
+      "View the converted result instantly.",
+      "Swap scales with one click for reverse conversion."
+    ],
+    "temperatureFeatures": [
+      "Supports Celsius, Fahrenheit, Kelvin, and more",
+      "Instant conversion as you type",
+      "Swap button for quick inverse conversion",
+      "High precision results",
+      "Ideal for cooking, weather, and science use"
+    ],
+    "temperatureFAQ1Q": "What temperature scales are supported?",
+    "temperatureFAQ1A": "The converter supports Celsius, Fahrenheit, Kelvin, Rankine, Réaumur, and Delisle scales. You can convert between any two scales with full precision.",
+    "temperatureFAQ2Q": "How is temperature conversion calculated?",
+    "temperatureFAQ2A": "Conversions use standard conversion formulas. For example, to convert Celsius to Fahrenheit, multiply by 9/5 and add 32. To convert Celsius to Kelvin, add 273.15.",
+    "temperatureFAQ3Q": "Is there a formula reference available?",
+    "temperatureFAQ3A": "Yes, the tool shows the conversion formula used for each calculation so you can understand how the result was derived and learn the underlying mathematics.",
+    "temperatureFAQ4Q": "Can I compare all temperature scales at once?",
+    "temperatureFAQ4A": "Yes, you can view a side-by-side comparison table showing the same temperature value expressed in all supported scales simultaneously, giving you a complete overview.",
+    "amount": "Amount",
+    "from": "From",
+    "to": "To",
+    "convertCurrencies": "Convert currencies",
+    "rateComparison": "Rate Comparison",
+    "popularPairs": "Popular Pairs",
+    "lastUpdated": "Last updated",
+    "romanNumerals": "Roman Numerals",
+    "romanNumeralsDesc": "Convert between numbers and Roman numerals."
+  },
+  "astronomy": {
+    "title": "Astronomy – Sunrise & Sunset Times, Moon Phases & Eclipses",
+    "description": "Sunrise and sunset times, golden hour, twilight schedule, daily moon phases, full moon calendars, and upcoming eclipses for every city worldwide.",
+    "introTitle": "Explore the Skies",
+    "introContent": "Discover sunrise and sunset times, track moon phases, and stay informed about upcoming eclipses. Our astronomy tools provide precise celestial data for any location worldwide, perfect for stargazers, photographers, and outdoor enthusiasts.",
+    "sunriseSunset": "Sunrise & Sunset",
+    "sunriseSunsetDesc": "Calculate sunrise, sunset, and daylight hours",
+    "moonPhase": "Moon Phase",
+    "moonPhaseDesc": "Track lunar phases and moon calendar",
+    "eclipse": "Eclipse Calendar",
+    "eclipseDesc": "Upcoming solar and lunar eclipses",
+    "sunriseSunsetAbout": "The Sunrise and Sunset Calculator provides precise daily solar times for any location worldwide. Whether you are planning photography sessions, outdoor activities, or simply curious about daylight hours, this tool calculates sunrise, sunset, solar noon, twilight times, and day length for any date and location.",
+    "sunriseSunsetHowTo": [
+      "Enter a city name or select one from the list.",
+      "Choose the date you want solar times for.",
+      "View the calculated sunrise and sunset times.",
+      "Check civil, nautical, and astronomical twilight times.",
+      "See the total daylight duration for the selected date."
+    ],
+    "sunriseSunsetFeatures": [
+      "Precise sunrise and sunset times for any location",
+      "Includes civil, nautical, and astronomical twilight",
+      "Day length calculation with seasonal comparisons",
+      "Search by city name or coordinates",
+      "Useful for photographers, travelers, and outdoor planners"
+    ],
+    "sunriseSunsetFAQ1Q": "How are sunrise and sunset times calculated?",
+    "sunriseSunsetFAQ1A": "Times are calculated using astronomical algorithms that account for the Earth's rotation, orbital position, atmospheric refraction, and the observer's latitude, longitude, and elevation. These calculations provide times accurate to within a few minutes.",
+    "sunriseSunsetFAQ2Q": "What is twilight?",
+    "sunriseSunsetFAQ2A": "Twilight is the period before sunrise and after sunset when the sky is partially illuminated. There are three types: civil twilight (brightest, sky visible), nautical twilight (horizon visible), and astronomical twilight (dark enough for astronomical observations).",
+    "sunriseSunsetFAQ3Q": "How does location affect sunrise and sunset times?",
+    "sunriseSunsetFAQ3A": "Location determines the angle of the sun relative to the horizon. Latitude affects day length and how quickly the sun rises and sets, while longitude determines the absolute clock time. Elevation can also slightly shift the times.",
+    "sunriseSunsetFAQ4Q": "Why do sunrise and sunset times change daily?",
+    "sunriseSunsetFAQ4A": "Times change daily because the Earth's axial tilt and elliptical orbit cause the sun's apparent position to shift. This results in varying day lengths throughout the year — longer days in summer and shorter days in winter.",
+    "moonPhaseAbout": "The Moon Phase Calendar tracks the current moon phase and provides a complete lunar calendar for any location. From new moon to full moon and everything in between, this tool shows moon illumination, moonrise and moonset times, and upcoming phase changes. Perfect for astronomers, gardeners, and moon enthusiasts.",
+    "moonPhaseHowTo": [
+      "Select a city to view local moon phase information.",
+      "Browse the lunar calendar to see phase changes throughout the month.",
+      "Check current moon illumination percentage.",
+      "View moonrise and moonset times for your location.",
+      "Look ahead to upcoming full moons and new moons."
+    ],
+    "moonPhaseFeatures": [
+      "Current moon phase with illumination percentage",
+      "Complete monthly lunar calendar view",
+      "Moonrise and moonset times for any location",
+      "Upcoming full moon and new moon dates",
+      "Suitable for astronomy, gardening, and planning"
+    ],
+    "moonPhaseFAQ1Q": "How many moon phases are there?",
+    "moonPhaseFAQ1A": "There are eight primary moon phases: new moon, waxing crescent, first quarter, waxing gibbous, full moon, waning gibbous, third quarter, and waning crescent. These cycle approximately every 29.5 days.",
+    "moonPhaseFAQ2Q": "When is the next full moon?",
+    "moonPhaseFAQ2A": "The calculator shows the date and time of the next full moon based on your current date and location. It also provides a full calendar of upcoming full moons and new moons.",
+    "moonPhaseFAQ3Q": "What is moon illumination?",
+    "moonPhaseFAQ3A": "Moon illumination is the percentage of the moon's visible surface that is lit by the sun as seen from Earth. It ranges from 0% at new moon to 100% at full moon, changing gradually throughout the lunar cycle.",
+    "moonPhaseFAQ4Q": "Can I see future moon phases?",
+    "moonPhaseFAQ4A": "Yes, you can scroll through future months in the lunar calendar to see predicted moon phases, illumination percentages, and moonrise/moonset times for any date.",
+    "eclipseAbout": "The Eclipse Calendar shows upcoming solar and lunar eclipses with dates, types, and visibility information. Whether you are an astronomy enthusiast planning to observe an eclipse or a photographer preparing for the next celestial event, this tool provides all the essential eclipse data you need.",
+    "eclipseHowTo": [
+      "Browse the list of upcoming solar and lunar eclipses.",
+      "Click on any eclipse to see detailed information.",
+      "Check visibility regions to see if the eclipse is viewable from your location.",
+      "View eclipse type (total, partial, annular, penumbral).",
+      "Plan your observation with date and time information."
+    ],
+    "eclipseFeatures": [
+      "List of upcoming solar and lunar eclipses",
+      "Eclipse type classification with descriptions",
+      "Visibility information by geographic region",
+      "Dates and times for each eclipse event",
+      "Essential for astronomy planning and education"
+    ],
+    "eclipseFAQ1Q": "What types of eclipses are there?",
+    "eclipseFAQ1A": "There are solar eclipses (total, partial, and annular) and lunar eclipses (total, partial, and penumbral). Solar eclipses occur when the moon blocks the sun, while lunar eclipses occur when Earth blocks sunlight from reaching the moon.",
+    "eclipseFAQ2Q": "When is the next eclipse?",
+    "eclipseFAQ2A": "The eclipse calendar lists all upcoming solar and lunar eclipses with their dates, types, and general visibility regions, so you can find the next event visible from your area.",
+    "eclipseFAQ3Q": "Can I see an eclipse from my location?",
+    "eclipseFAQ3A": "The calendar indicates which geographic regions can view each eclipse. For lunar eclipses, visibility is broader, while solar eclipses are visible only along a narrow path on the Earth's surface.",
+    "eclipseFAQ4Q": "How often do eclipses occur?",
+    "eclipseFAQ4A": "Solar eclipses occur 2-5 times per year, while lunar eclipses occur 1-3 times per year. Total solar eclipses at any given location are rare — typically once every few hundred years.",
+    "moonDistance": "Moon Distance Calculator",
+    "moonDistanceDesc": "How far is the Moon from Earth today? Find perigee, apogee and phase.",
+    "seasons": "Seasons Calculator",
+    "seasonsDesc": "Find the current season and next equinox or solstice.",
+    "dayNightMap": "Day and Night Map",
+    "dayNightMapDesc": "How the day/night boundary moves around Earth.",
+    "nightSky": "Tonight's Sky",
+    "nightSkyDesc": "Planets and stars visible after dark.",
+    "meteorShowers": "Meteor Showers",
+    "meteorShowersDesc": "Annual meteor shower calendar and peak dates.",
+    "planets": "Planets Guide",
+    "planetsDesc": "Facts about all eight planets.",
+    "moonlightMap": "Moonlight World Map",
+    "moonlightMapDesc": "How the Moon lights Earth's night side.",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "dayLength": "Day length"
+  },
+  "countries": {
+    "title": "Countries",
+    "description": "Browse all countries and their timezones, holidays, and cities.",
+    "searchPlaceholder": "Search countries...",
+    "capital": "Capital",
+    "region": "Region",
+    "currency": "Currency",
+    "phoneCode": "Phone Code",
+    "timezones": "Timezones",
+    "languages": "Languages",
+    "cities": "Cities",
+    "holidays": "Holidays",
+    "currentLocalTime": "Current Local Time (Capital)",
+    "majorCitiesIn": "Major Cities in",
+    "upcomingHolidaysIn": "Upcoming Holidays in",
+    "nearbyRegions": "Nearby Regions",
+    "holidaysIn": "Holidays in"
+  },
+  "timezones": {
+    "title": "Timezones",
+    "description": "Browse all IANA timezones with UTC offsets and DST information.",
+    "searchPlaceholder": "Search timezones...",
+    "dstInfo": "DST Information",
+    "utcOffset": "UTC Offset",
+    "abbreviation": "Abbreviation",
+    "offsetMinutes": "Offset (minutes)",
+    "currentTime": "Current Time",
+    "citiesInTimezone": "Cities in this Timezone",
+    "countriesUsing": "Countries using this Timezone",
+    "relatedTimezones": "Related Timezones",
+    "dstObserved": "DST Observed",
+    "currentOffset": "Current Offset",
+    "dstOffset": "DST Offset",
+    "yes": "Yes",
+    "no": "No",
+    "aheadOf": "ahead of",
+    "behind": "behind",
+    "offsetHours": "This timezone {direction} UTC by {hours} hours.",
+    "offsetMinutesStr": "This timezone is offset by {minutes} minutes from UTC.",
+    "dstMayApply": "DST may apply in regions using this timezone during summer months.",
+    "serverTime": "Server time",
+    "abbreviationsTitle": "Time Zone Abbreviations",
+    "abbreviationsDesc": "What UTC, GMT, EST, PST, CET and other codes mean.",
+    "mapTitle": "World Time Zone Map",
+    "mapDesc": "How UTC offsets and the date line divide the globe.",
+    "dstChangesTitle": "DST Changes Worldwide",
+    "dstChangesDesc": "When clocks move forward or back around the world."
+  },
+  "tools": {
+    "title": "All Tools",
+    "description": "Browse all available tools and utilities.",
+    "introTitle": "Find Any Tool You Need",
+    "introContent": "Browse our complete collection of utility tools organized by category. From time converters to health calculators, every tool is designed to be fast, accurate, and easy to use. All tools are completely free with no registration required.",
+    "searchPlaceholder": "Search tools...",
+    "allTools": "All Tools",
+    "favorites": "Favorites",
+    "noResults": "No tools match your search."
+  },
+  "weather": {
+    "title": "Weather",
+    "description": "Weather information, forecasts, and climate data for cities worldwide.",
+    "introTitle": "Weather Information Worldwide",
+    "introContent": "Access current weather conditions, forecasts, and climate data for cities around the world. Our weather tools provide reliable information to help you plan your day, your travels, and your activities.",
+    "nav": {
+      "weather": "Weather"
+    },
+    "topCitiesSubtitle": "Weather for top global cities",
+    "inCity": "Weather in {city}",
+    "feelsLike": "Feels like {temp}°C",
+    "loadError": "Failed to load weather data",
+    "humidityPrecip": "Humidity & Precipitation",
+    "forecast7": "7-Day Forecast",
+    "forecast3": "3-Day Forecast",
+    "humidity": "Humidity",
+    "humidityPct": "Humidity %",
+    "uvIndex": "UV Index",
+    "wind": "Wind",
+    "liveNow": "Live now",
+    "updatedAt": "Updated {time}",
+    "forecastGuide": "Forecast Guide",
+    "forecastGuideDesc": "2-week, hourly, historical and climate data."
+  },
+  "cities": {
+    "title": "Cities",
+    "description": "Browse cities worldwide with time, weather, and astronomy information.",
+    "searchPlaceholder": "Search cities...",
+    "noResults": "No cities found",
+    "loading": "Loading",
+    "cities": "cities",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page",
+    "of": "of"
+  },
+  "holidays": {
+    "title": "Holidays",
+    "description": "Browse holidays and observances worldwide.",
+    "selectCountry": "Select a country",
+    "holidayPage": {
+      "title": "{name} — Dates & Traditions",
+      "description": "{name} is celebrated in {count} countries. See dates for 2026-2030.",
+      "celebratedIn": "Celebrated in",
+      "dates": "Dates",
+      "type": "Type",
+      "country": "Country",
+      "overview": "Overview",
+      "noDescription": "No description available.",
+      "countries": "Countries",
+      "notFound": "Holiday Not Found",
+      "year": "Year",
+      "date": "Date",
+      "dayOfWeek": "Day of Week",
+      "alsoKnownAs": "Also known as \"{name}\""
+    },
+    "yearly": "Holidays in {country} {year}",
+    "browseCountries": "Browse Holidays by Country",
+    "today": "Today",
+    "upcoming": "Upcoming",
+    "subtitle": "Federal holidays and public holidays in the US and around the world.",
+    "todayDesc": "See public holidays being observed today around the world.",
+    "upcomingDesc": "Browse upcoming public holidays and observances around the world.",
+    "noHolidaysToday": "No major public holidays found for today in tracked countries.",
+    "noUpcomingHolidays": "No upcoming holidays found.",
+    "browseAll": "Browse all holidays",
+    "observedToday": "Holidays observed today across tracked countries.",
+    "next60Days": "Public holidays and observances for the next 60 days (live from Nager.Date)."
+  },
+  "regions": {
+    "title": "Regions",
+    "description": "Browse all regions and their cities worldwide.",
+    "cities": "Cities in",
+    "country": "Country",
+    "backToRegions": "Back to Regions"
+  },
+  "keyboards": {
+    "title": "Virtual Keyboards",
+    "description": "Type in different languages using virtual keyboards."
+  },
+  "matrix": {
+    "label": "Related Tools and Regions",
+    "toolsInRegion": "Tools available for this region",
+    "regionsUsingTool": "Regions using this tool",
+    "nearbyCities": "Nearby Cities",
+    "neighboringCountries": "Neighboring Countries"
+  },
+  "languages": {
+    "title": "World Languages",
+    "description": "Explore languages from around the world"
+  },
+  "toolExtras": {
+    "moonDistanceTitle": "Moon Distance Calculator",
+    "moonDistanceDesc": "Find out how far the Moon is from Earth right now or on any date. See perigee, apogee, lunar phase and an approximate distance chart.",
+    "moonDistanceIntro": "How far is the Moon from Earth? Enter any date and time (UTC) to see the approximate distance, lunar phase, and the nearest perigee and apogee.",
+    "date": "Date",
+    "timeUtc": "Time (UTC)",
+    "now": "Now",
+    "distanceFromEarth": "Distance from Earth",
+    "lightTravelTime": "Light travel time",
+    "oneWay": "one way",
+    "lunarPhase": "Lunar phase",
+    "illuminated": "illuminated",
+    "orbitalPosition": "Orbital position",
+    "nearPerigee": "Near perigee",
+    "nearApogee": "Near apogee",
+    "betweenExtremes": "Between extremes",
+    "distanceOver31Days": "Distance over 31 days",
+    "nearestPerigee": "Nearest perigee (closest)",
+    "nearestApogee": "Nearest apogee (farthest)",
+    "aboutCalculation": "About this calculation",
+    "moonDistanceAbout": "The Moon orbits Earth on an elliptical path, so its distance changes continuously. This calculator estimates that distance from the Moon's mean anomaly, showing the closest and farthest points in the current cycle.",
+    "moonDistanceHowTo": [
+      "Pick a date and time in UTC.",
+      "Read the distance in kilometres and miles.",
+      "Check the phase and whether the Moon is near perigee or apogee.",
+      "Use the chart to see how the distance changes over a month."
+    ],
+    "moonDistanceFeatures": [
+      "Distance in km and miles",
+      "Light travel time",
+      "Lunar phase and illumination",
+      "Nearest perigee and apogee"
+    ],
+    "moonDistanceFAQ1Q": "How far is the Moon from Earth?",
+    "moonDistanceFAQ1A": "The average distance is about 384,400 km. It ranges from roughly 356,500 km at perigee to 406,700 km at apogee.",
+    "moonDistanceFAQ2Q": "Is this calculation exact?",
+    "moonDistanceFAQ2A": "It is a simplified approximation, accurate to within a few hundred kilometres. It is suitable for planning and learning, not for spacecraft navigation.",
+    "moonDistanceFAQ3Q": "Does the Moon's distance affect the tides?",
+    "moonDistanceFAQ3A": "Yes. The Moon is the main driver of Earth's tides. When it is nearer, at perigee, tidal ranges can be slightly larger, especially when the Sun and Moon align.",
+    "moonDistanceFAQ4Q": "Can I link to a specific date?",
+    "moonDistanceFAQ4A": "Yes. Use the date and time controls to choose a moment, then copy the page URL to share that exact calculation.",
+    "newYearTitle": "New Year Countdown — Who Celebrates First",
+    "newYearDesc": "Live countdown to the next New Year around the world. See which time zones welcome January 1 first and how long until midnight in each zone.",
+    "newYearIntro": "Count down to the next January 1 in time zones around the world. The New Year begins first in UTC+14 and sweeps westwards — a full 26 hours pass before UTC−12 celebrates.",
+    "localNewYear": "Next New Year where you are",
+    "whoFirst": "Who celebrates first?",
+    "howTravels": "How the New Year travels",
+    "days": "Days",
+    "hrs": "hrs",
+    "min": "min",
+    "sec": "sec",
+    "newYearAbout": "The New Year reaches each time zone at local midnight. Because Earth rotates west to east, the earliest civil time zones on the International Date Line celebrate first.",
+    "newYearHowTo": [
+      "Check the countdown for your local time zone.",
+      "Compare zones to see who reaches midnight first.",
+      "Use the UTC+14 entry to see the first inhabited places to celebrate."
+    ],
+    "newYearFeatures": [
+      "Live local countdown",
+      "Ten major time zones ranked",
+      "UTC offset badges",
+      "Links to time zone guides"
+    ],
+    "newYearFAQ1Q": "Where does the New Year start first?",
+    "newYearFAQ1A": "Kiritimati in Kiribati uses UTC+14, the earliest civil time on Earth, and is normally the first inhabited place to welcome the New Year.",
+    "newYearFAQ2Q": "Why are some places a day apart?",
+    "newYearFAQ2A": "The International Date Line bends around islands and countries, so neighbours can use offsets up to 26 hours apart.",
+    "newYearFAQ3Q": "Which inhabited places use UTC+14?",
+    "newYearFAQ3A": "Kiritimati and a few neighbouring islands in Kiribati use UTC+14, the earliest civil time zone on Earth.",
+    "newYearFAQ4Q": "Does the countdown use my local time?",
+    "newYearFAQ4A": "Yes. The main countdown reflects your browser's local time zone, while the ranked list shows when midnight arrives in each listed zone.",
+    "personalEventsIntro": "Important dates and events — plus your own events, saved in this browser.",
+    "addYourOwn": "Add your own event",
+    "eventName": "Event name",
+    "type": "Type",
+    "addEvent": "Add event",
+    "savedLocally": "personal events saved locally. Events stay on this device.",
+    "yours": "yours",
+    "delete": "Delete",
+    "personal": "Personal",
+    "meeting": "Meeting",
+    "birthday": "Birthday",
+    "appointment": "Appointment",
+    "other": "Other",
+    "tzMapTitle": "Interactive time zone map",
+    "tzMapDesc": "Click a city marker to see its current local time and UTC offset. Coloured bands show standard UTC offsets; boundaries are approximate and political borders can shift them.",
+    "findCity": "Find a city...",
+    "noCity": "No matching city on the map.",
+    "observesDst": "Observes DST",
+    "noDst": "No DST",
+    "fullCityInfo": "Full city time info",
+    "dayNightTitle": "Interactive day & night map",
+    "dayNightDesc": "See which parts of Earth are in daylight right now, or drag the time slider to watch the terminator move. Yellow marks daylight; dark blue marks night.",
+    "dayNightLive": "Live",
+    "chooseTime": "Choose time",
+    "daylight": "Daylight",
+    "night": "Night",
+    "dayLength": "Day length",
+    "sunriseApprox": "Sunrise / sunset (local solar time)",
+    "solarDeclination": "Solar declination",
+    "subsolarLongitude": "Subsolar longitude",
+    "worldSearchAll": "Search all cities...",
+    "sortBy": "Sort by",
+    "utcOffset": "UTC offset",
+    "localTime": "Local time",
+    "cityName": "City name",
+    "timezone": "Timezone",
+    "localDate": "Local date",
+    "addCity": "Add a city",
+    "reset": "Reset",
+    "savedCities": "cities saved in this browser",
+    "remove": "Remove",
+    "noCities": "No cities to show. Add one above or clear your search.",
+    "weather16Note": "Forecasts beyond 7 days are indicative and become less reliable with distance.",
+    "embedTitle": "Embeddable widgets",
+    "embedDesc": "Add a live clock, countdown, or weather badge to your site. Copy the snippet below and paste it into any HTML page.",
+    "clockEmbed": "Live clock widget",
+    "countdownEmbed": "Countdown widget",
+    "weatherEmbed": "Weather badge widget",
+    "copy": "Copy snippet",
+    "copied": "Copied!",
+    "apiDocsTitle": "Free time and date API",
+    "apiDocsDesc": "Use our public JSON endpoints for exchange rates, holidays, time zone information, and historical events. No account required for the free endpoints.",
+    "endpoint": "Endpoint",
+    "example": "Example",
+    "response": "Response",
+    "parameters": "Parameters",
+    "noAuth": "No authentication required",
+    "onThisDayTitle": "On This Day in History",
+    "onThisDayDesc": "Discover historical events that happened on this day, with live data from a public historical events source.",
+    "pickDate": "Pick a date (month and day) to explore what happened in history.",
+    "today": "Today",
+    "loading": "Loading...",
+    "noEvents": "No events found for this date.",
+    "onThisDaySource": "Data source: byabbe.se/on-this-day (Wikimedia). Some dates may have limited coverage.",
+    "weatherIn": "Weather in",
+    "weatherDesc": "Current weather conditions, hourly outlook and 16-day forecast for",
+    "currencyDesc": "Convert currencies with live exchange rates. Free online currency converter for all world currencies.",
+    "eventsDesc": "Important dates and events worldwide. Browse holidays, observances, and special occasions.",
+    "widgetsTitle": "Free Widgets for Your Site",
+    "widgetsDesc": "Add a free live clock, countdown, or weather widget to your website with a simple iframe embed.",
+    "add": "Add",
+    "copyLink": "Copy link",
+    "utcOffsetComparison": "UTC offset comparison",
+    "daytime": "Daytime",
+    "nighttime": "Nighttime",
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "dstActive": "DST active",
+    "shareWorldClock": "Share this clock",
+    "meetingPlannerLead": "Find the best meeting time across time zones, with working hours and DST awareness.",
+    "meetingDate": "Meeting date",
+    "duration": "Duration",
+    "utcSlot": "Selected UTC slot",
+    "workStart": "Work starts",
+    "workEnd": "Work ends",
+    "workDays": "Working days",
+    "addParticipant": "Add participant",
+    "bestTimes": "Best times",
+    "recommended": "Recommended",
+    "allWithinWorkingHours": "All participants are within working hours.",
+    "noPerfectSlot": "No perfect slot found",
+    "noPerfectSlotDesc": "Pick the slot with the fewest conflicts, or adjust working hours.",
+    "best": "Best",
+    "meetingTimeline": "24-hour timeline",
+    "participant": "Participant",
+    "workingHours": "Working hours",
+    "inconvenient": "Inconvenient",
+    "outsideHours": "Outside hours",
+    "selectedSlotDetails": "Selected slot details",
+    "nonexistentTime": "This local time does not exist because of a DST jump.",
+    "ambiguousTime": "This local time is ambiguous because clocks go back.",
+    "nonWorkingDay": "Non-working day",
+    "printableCalendar": "Printable Calendar",
+    "printableCalendarDesc": "Create a printable calendar with holidays, custom styles, and PDF/HTML export.",
+    "printSavePdf": "Print / Save as PDF",
+    "downloadHtml": "Download HTML",
+    "view": "View",
+    "yearly": "Yearly",
+    "monthly": "Monthly",
+    "weekly": "Weekly",
+    "customRange": "Custom range",
+    "yearLabel": "Year",
+    "monthLabel": "Month",
+    "weekOf": "Week of",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "country": "Country",
+    "languageLabel": "Language / format",
+    "firstDayOfWeek": "First day of week",
+    "sunday": "Sunday",
+    "monday": "Monday",
+    "paperSize": "Paper size",
+    "orientation": "Orientation",
+    "portrait": "Portrait",
+    "landscape": "Landscape",
+    "design": "Design",
+    "minimal": "Minimal",
+    "professional": "Professional",
+    "colorful": "Colorful",
+    "weekNumbers": "Week numbers",
+    "showHolidays": "Public holidays",
+    "holidaysSource": "Holiday source",
+    "holidayYearNote": "Dates are shown for the selected year(s).",
+    "holidayLoadError": "Could not load holidays.",
+    "holidaysInMonth": "Holidays this month",
+    "invalidRange": "Please select a valid date range (max 24 months).",
+    "excludePublicHolidays": "Exclude public holidays",
+    "holidaysLoaded": "holidays loaded",
+    "weekendsOnly": "Weekends only (no holiday calendar)",
+    "countBusinessDays": "Count business days",
+    "businessDaysResult": "Business days",
+    "totalCalendarDays": "Total calendar days",
+    "weekendDays": "Weekend days",
+    "publicHolidaysExcluded": "Public holidays excluded",
+    "businessDaysExplain": "Count uses the selected country calendar. By default the start date is excluded and the end date is included; weekends and public holidays are excluded.",
+    "addBusinessDays": "Add business days",
+    "businessDaysToAdd": "Business days to add",
+    "resultDate": "Result date",
+    "addBusinessDaysExplain": "Adds business days to the start date, skipping weekends and (optionally) public holidays for the selected country.",
+    "smartDateCalculator": "Smart Date Calculator",
+    "smartDateCalculatorDesc": "Calculate the difference between dates, add or subtract time, find your age, or count business days with country holidays.",
+    "betweenDates": "Between dates",
+    "addSubtract": "Add / subtract",
+    "ageCalculator": "Age calculator",
+    "businessDaysMode": "Business days",
+    "weeksAndDays": "Weeks & days",
+    "monthsAndDays": "Months & days",
+    "yearsMonthsDays": "Years, months, days",
+    "direction": "Direction",
+    "forward": "Forward",
+    "backward": "Backward",
+    "betweenExplain": "Calendar days are the absolute day difference. Business days exclude weekends and (optionally) public holidays for the selected country. Start date is excluded, end date included.",
+    "startLabel": "Start",
+    "endLabel": "End",
+    "subtract": "Subtract",
+    "daysLabel": "Days",
+    "weeksLabel": "Weeks",
+    "monthsLabel": "Months",
+    "yearsLabel": "Years",
+    "addExplain": "Adds/subtracts years, then months, then days (calendar-aware; month lengths and leap years are handled).",
+    "birthDate": "Birth date",
+    "asOfDate": "As of date",
+    "age": "Age",
+    "totalMonths": "Total months",
+    "ageExplain": "Age is calculated in calendar years, months, and days (leap years and month lengths handled).",
+    "countdownTitle": "Countdown to Any Date",
+    "countdownLead": "Create a shareable event countdown with timezone support, themes, and a live preview.",
+    "createCountdown": "Create countdown",
+    "editCountdown": "Edit countdown",
+    "timezoneLabel": "Event timezone",
+    "description": "Description (optional)",
+    "theme": "Theme",
+    "saveCountdown": "Save countdown",
+    "saveChanges": "Save changes",
+    "newCountdown": "New countdown",
+    "countdownPreview": "Countdown preview",
+    "eventArrived": "The time has arrived!",
+    "eventArrivedDesc": "This countdown has reached zero.",
+    "hoursShort": "Hours",
+    "minutesShort": "Minutes",
+    "secondsShort": "Seconds",
+    "downloadImage": "Download image",
+    "savedCountdowns": "Your saved countdowns",
+    "noSavedCountdowns": "No saved countdowns yet. Create one and click Save.",
+    "savedLocallyCountdowns": "Saved locally in this browser. Share links contain only event details you choose.",
+    "sharedView": "Shared countdown view",
+    "countdownPrivacyNote": "Share links are generated from the event details (no account, no private user data).",
+    "edit": "Edit",
+    "time": "Time",
+    "stopwatchTitle": "Stopwatch",
+    "stopwatchDesc": "Online stopwatch with lap times. Start, stop, reset, and record laps.",
+    "timerTitle": "Online Timer",
+    "timerDesc": "Set an online countdown timer with alarm. Hours, minutes, and seconds.",
+    "themedTimersTitle": "Themed Timers",
+    "themedTimersDesc": "Countdown timers for common activities like cooking, workouts, and study sessions.",
+    "timersTitle": "Timers & Countdowns",
+    "timersDesc": "Online stopwatch, timer, and countdown tools. Track time, set alarms, and count down to any date.",
+    "newYearCountdownTitle": "New Year Countdown",
+    "newYearCountdownDesc": "See who celebrates the New Year first, time zone by time zone.",
+    "compareTitle": "Compare Cities & Countries",
+    "compareDesc": "Compare cities and countries side by side — time, timezone, population, and more.",
+    "compareCitiesTitle": "Compare Cities",
+    "compareCitiesDesc": "Compare current local time, timezone, UTC offset, population, and astronomy between two cities.",
+    "compareCountriesTitle": "Compare {a} vs {b}",
+    "compareCountriesDesc": "Compare {a} and {b} side by side: capital, population, currency, timezones, languages, and more.",
+    "browseCities": "Browse Cities",
+    "browseCountries": "Browse Countries",
+    "cityNotFound": "City Not Found",
+    "weatherKeyword": "weather {city}",
+    "forecastKeyword": "{city} forecast",
+    "temperatureKeyword": "temperature {city}",
+    "loadingCity": "Loading city...",
+    "setLabel": "Set",
+    "pause": "Pause",
+    "timerFinished": "Timer finished!",
+    "start": "Start",
+    "stop": "Stop",
+    "lap": "Lap",
+    "laps": "Laps",
+    "themedCountdowns": "Themed Countdowns",
+    "themedCountdownsDesc": "Live countdowns to popular dates around the world.",
+    "createYourOwn": "Create your own",
+    "newYear": "New Year",
+    "christmas": "Christmas",
+    "halloween": "Halloween",
+    "valentinesDay": "Valentine's Day",
+    "independenceDayUS": "Independence Day (US)",
+    "aprilFoolsDay": "April Fools' Day",
+    "aboutUtc": "About UTC",
+    "timezoneAnomaliesLink": "Time zone anomalies",
+    "nyNoteKiritimati": "First inhabited place to see the New Year",
+    "nyNoteSamoa": "Skipped a day in 2011",
+    "nyNoteAuckland": "Summer New Year",
+    "nyNoteSydney": "Summer New Year",
+    "nyNoteLondon": "UTC / GMT",
+    "nyNoteNewYork": "Eastern Time",
+    "nyNoteLosAngeles": "Pacific Time",
+    "nyNoteHonolulu": "One of the last major cities",
+    "myEvent": "My event",
+    "daysUpper": "DAYS",
+    "hoursUpper": "HOURS",
+    "minutesUpper": "MINUTES",
+    "secondsUpper": "SECONDS",
+    "slate": "Slate",
+    "ocean": "Ocean",
+    "sunset": "Sunset",
+    "forest": "Forest",
+    "rose": "Rose",
+    "copyCode": "Copy code",
+    "copiedCode": "Copied!",
+    "embedGuide": "Embeddable widgets guide",
+    "apiDocsLink": "Free API documentation",
+    "hoursLabel": "Hours",
+    "minutesLabel": "Minutes",
+    "startTime": "Start time",
+    "endTime": "End time",
+    "result": "Result",
+    "isoWeek": "ISO Week",
+    "dateTimeOfBirth": "Date and time of birth",
+    "totalSecondsLived": "Total seconds lived",
+    "firstCity": "First city",
+    "secondCity": "Second city",
+    "sameTime": "Same time",
+    "ahead": "Ahead",
+    "behind": "Behind",
+    "hour": "hour",
+    "minute": "minute",
+    "loanAmount": "Loan Amount ($)",
+    "interestRate": "Interest Rate (%)",
+    "loanTermYears": "Loan Term (years)",
+    "monthlyPayment": "Monthly Payment",
+    "totalPayment": "Total Payment",
+    "billAmount": "Bill Amount ($)",
+    "tipPercentage": "Tip Percentage (%)",
+    "tipAmount": "Tip Amount",
+    "total": "Total",
+    "metricKgCm": "Metric (kg/cm)",
+    "imperialLbIn": "Imperial (lb/in)",
+    "weight": "Weight",
+    "height": "Height",
+    "yourBmi": "Your BMI",
+    "underweight": "Underweight",
+    "normal": "Normal",
+    "overweight": "Overweight",
+    "obese": "Obese",
+    "gradesCommaSeparated": "Grades (comma-separated)",
+    "average": "Average",
+    "letterGrade": "Letter Grade",
+    "percentageCalculator": "Percentage Calculator",
+    "value": "Value",
+    "percentage": "Percentage (%)",
+    "population": "Population",
+    "sunrise": "Sunrise",
+    "moon": "Moon",
+    "illumination": "illumination",
+    "moonrise": "Moonrise",
+    "moonset": "Moonset",
+    "solarNoon": "Solar noon",
+    "goldenHour": "Golden Hour",
+    "updatedJustNow": "Updated just now",
+    "viewWeather": "View Weather",
+    "fullDetails": "Full details",
+    "fullCityDetails": "Full city details ?",
+    "todaysSunriseSunset": "Today's Sunrise & Sunset",
+    "upcomingHolidays": "Upcoming Holidays",
+    "timezoneDetails": "Timezone Details",
+    "fullName": "Full Name",
+    "coordinates": "Coordinates",
+    "elevation": "Elevation",
+    "sameTimezone": "Same timezone",
+    "explore": "Explore",
+    "quickActions": "Quick Actions",
+    "detailedTimePage": "Detailed Time Page",
+    "cityInformation": "City Information",
+    "nearbyCities": "Nearby Cities",
+    "exploreMore": "Explore More",
+    "dstObserved": "DST observed",
+    "dstNotObserved": "No DST",
+    "currentLocalTime": "Current Local Time",
+    "distance": "Distance",
+    "countryOverview": "Country Overview",
+    "geography": "Geography",
+    "climate": "Climate",
+    "economy": "Economy",
+    "currency": "Currency",
+    "officialCurrencyCode": "Official currency code",
+    "phoneCode": "Phone code",
+    "internationalDialingCode": "International dialing code",
+    "keyFacts": "Key Facts",
+    "region": "Region",
+    "subregion": "Subregion",
+    "capital": "Capital",
+    "languages": "Languages",
+    "nativeName": "Native Name",
+    "countryCode": "Country Code",
+    "capitalCoordinates": "Capital Coordinates",
+    "geographicDetails": "Geographic Details",
+    "dataNotYetAvailable": "Data not yet available",
+    "noTimezoneDataAvailable": "No timezone data available",
+    "geographicRange": "Geographic Range",
+    "latitudeRange": "Latitude Range",
+    "longitudeRange": "Longitude Range",
+    "coordinateDataNotYetAvailable": "Coordinate data not yet available",
+    "faq": "Frequently asked questions",
+    "nextFullMoon": "Next Full Moon",
+    "nextNewMoon": "Next New Moon",
+    "phase": "Phase",
+    "name": "Name",
+    "moonPhase": "Moon Phase",
+    "month": "Month",
+    "avgSunrise": "Avg. Sunrise",
+    "avgSunset": "Avg. Sunset",
+    "avgDayLength": "Avg. Day Length",
+    "change": "Change",
+    "morningBegins": "Morning Begins",
+    "eveningEnds": "Evening Ends",
+    "blueHour": "Blue hour",
+    "noCitiesFound": "No cities found.",
+    "language": "Language",
+    "languageInfoAbout": "Information about the {name} language.",
+    "approxSpeakers": "Approximately {count} million speakers worldwide.",
+    "directionLabel": "Direction",
+    "rightToLeft": "Right-to-Left",
+    "leftToRight": "Left-to-Right",
+    "languageInfoCode": "Language information and facts for code: {code}.",
+    "holidayLegend": "Holiday Legend",
+    "countryDetails": "Country Details ?",
+    "timeDifference": "Time Difference",
+    "sideBySideComparison": "Side by Side Comparison",
+    "category": "Category",
+    "viewTimePage": "View {name} Time Page",
+    "viewDetails": "View {name} Details",
+    "comparisonTable": "Comparison Table",
+    "climateDataInfo": "Climate data and timezone information for {name}.",
+    "currentLocalTimeIn": "Current Local Time in {name}",
+    "todayIn": "Today in {name}",
+    "whatTimeIn": "What Time in {name}?",
+    "timeIn": "Time in {name}",
+    "distanceBetween": "Distance Between {nameA} and {nameB}",
+    "distanceInfo": "{nameA} to {nameB}: {km} km ({mi} mi) ? flight time, time difference & more.",
+    "km": "km",
+    "miles": "miles",
+    "flightTime": "Flight Time",
+    "timeDiff": "Time Difference",
+    "bearing": "Bearing",
+    "currentTimeIn": "Current Time in",
+    "straightLineDistance": "Straight line distance",
+    "from": "From",
+    "to": "To",
+    "timeInCity": "Time in {name} ?",
+    "distanceDetails": "Distance details",
+    "kilometers": "Kilometers",
+    "milesLabel": "Miles",
+    "estimatedFlightTime": "Estimated flight time",
+    "estimatedDrivingTime": "Estimated driving time",
+    "economicInfo": "Economic indicators and telecommunications information for {name}.",
+    "aboutEconomy": "About {name} economy",
+    "geographicFacts": "Geographic facts and figures for {name}.",
+    "allMajorMoonPhases": "All major moon phases in {year}",
+    "moonAppearanceNote": "Each dot shows the moon's appearance every night ? hover for details.",
+    "dailyMoonData": "Daily moon data for {name} ({year})",
+    "moonPhasesNear": "Moon phases near {name}",
+    "todayInCity": "Today in {name}",
+    "daylightDurationThroughout": "Daylight duration in {name} throughout {year}",
+    "monthlySunSummary": "Monthly sun summary for {name} ({year})",
+    "fullSunCalendar": "Full {year} sunrise & sunset calendar for {name}",
+    "sunriseSunsetNear": "Sunrise & sunset near {name}",
+    "viewFullCityDetails": "View full city details ?",
+    "astronomyTodayIn": "Astronomy today in {name}",
+    "sameTimezoneCities": "Same timezone cities",
+    "countryDetailsArrow": "Country details ?",
+    "yearlyCalendarFor": "Yearly calendar for {year}. View all months, weeks, and days for {year}.",
+    "yearlyCalendarForShort": "Yearly calendar for {year}.",
+    "printableCalendarTitle": "Printable Calendar {year} - {name}",
+    "cityTimeWeatherMore": "{city}, {country}: Time, Weather & More",
+    "climateTitle": "{name} Climate",
+    "climateDesc": "Climate and timezone information for {name}, including time zones and geographic coordinates.",
+    "distanceMetaDesc": "Calculate the distance between {a}, {aCountry} and {b}, {bCountry}. View in kilometers and miles, plus estimated flight time.",
+    "economyTitle": "{name} Economy",
+    "economyDesc": "Economic indicators for {name}, including currency and telecommunications information.",
+    "geographyTitle": "{name} Geography",
+    "geographyDesc": "Geographic information for {name}, including region, subregion, languages, and capital city coordinates.",
+    "holidaysIn": "Holidays in {name}",
+    "publicHolidaysFor": "Public holidays for {name}.",
+    "publicHolidaysInCountry": "Public holidays, bank holidays, and observances in {name}.",
+    "publicHolidaysInYear": "Public Holidays in {name} {year}",
+    "publicHolidaysInYearDesc": "{count} public holidays and observances in {name} for {year}.",
+    "keyboardTitle": "{name} Keyboard - Free Online Virtual {name} Typing Tool",
+    "keyboardTitleAlt": "{name} Keyboard - Type in {native} Online",
+    "regionTitle": "{region}, {country}",
+    "citiesInRegion": "Cities in {region}, {country}",
+    "timezoneTitle": "{name} Timezone",
+    "calendar": "Calendar",
+    "moonMetaTitle": "Moon Phases & Full Moon Calendar for {city}, {country} ({year})",
+    "moonMetaDesc": "Tonight's moon phase in {city}, plus the complete {year} lunar calendar: exact new moon and full moon dates with traditional names, blue moons, moonrise and moonset times, and daily illumination.",
+    "sunMetaTitle": "Sunrise & Sunset Times in {city}, {country} ({year})",
+    "sunMetaDesc": "Daily sunrise and sunset times for {city}, {country} in {year}. See today's exact sunrise and sunset, golden hour, twilight schedule, solar noon, and day length chart.",
+    "currentTimeMetaTitle": "Current Time in {city}, {country} | Local Time Now",
+    "currentTimeMetaDesc": "Current local time in {city}, {country}. Timezone: {tz} ({abbr}), UTC offset: {offset}. Sunrise: {sunrise}, sunset: {sunset}. Free live clock.",
+    "currentTimeMetaTitleShort": "Current Time in {city}, {country}",
+    "currentTimeMetaDescShort": "Live local time, timezone info, and astronomy for {city}, {country}.",
+    "whatTimeMetaTitle": "What Time Is It in {city}, {country}? | Current Local Time",
+    "whatTimeMetaDesc": "Find out the current local time in {city}, {country}. Timezone: {tz} ({abbr}), population: {pop}. Sunrise: {sunrise}, sunset: {sunset}.",
+    "whatTimeMetaTitleShort": "What Time Is It in {city}, {country}?",
+    "whatTimeMetaDescShort": "Current local time, timezone, sunrise/sunset, and weather for {city}, {country}.",
+    "faqCurrentTimeQ": "What is the current time in {city}?",
+    "faqCurrentTimeA": "The current local time in {city}, {country} is displayed in real time on this page. {city} is in the {tz} timezone ({abbr}).",
+    "faqTimezoneQ": "What is the timezone of {city}?",
+    "faqTimezoneA": "{city} is in the {tz} timezone, abbreviated as {abbr}, with a UTC offset of {offset}.",
+    "faqCountryQ": "What country is {city} in?",
+    "faqCountryA": "{city} is located in {country}.",
+    "faqWhatTimeQ": "What time is it in {city} right now?",
+    "faqWhatTimeA": "The current local time in {city}, {country} is shown on this page with a live clock that updates every second. {city} is in the {tz} timezone ({abbr}), UTC offset {offset}.",
+    "faqWhatTimezoneQ": "What timezone does {city} use?",
+    "faqWhatTimezoneA": "{city} uses the {tz} timezone ({abbr}), with a UTC offset of {offset}. {dst}",
+    "faqPopulationQ": "What is the population of {city}?",
+    "faqPopulationA": "{city} has a population of approximately {pop} people, making it one of the notable cities in {country}.",
+    "faqSunQ": "When does the sun rise and set in {city} today?",
+    "faqSunA": "Today's sunrise in {city} is at {sunrise} and sunset is at {sunset}. Day length is approximately {dayLength}.",
+    "keyboardMetaTitle": "{name} Keyboard - Free Online Virtual {name} Typing Tool",
+    "keyboardMetaTitleAlt": "{name} Keyboard - Type in {native} Online",
+    "fullCalendar": "Full calendar ?",
+    "compareTime": "Compare time",
+    "compareTimeDesc": "Compare the current time in {city} with another city.",
+    "searchForCity": "Search for a city...",
+    "embedThisClock": "Embed This Clock",
+    "embedClockDesc": "Display the current time in {city} on your website with this embeddable widget.",
+    "copyEmbedCode": "Copy Embed Code",
+    "shift": "Shift",
+    "sunriseSunsetDetails": "Sunrise & sunset details ?",
+    "dayNightMapAria": "World map showing current day and night regions",
+    "timezoneMapAria": "World time zone map with city markers",
+    "jumpToToday": "Jump to today",
+    "browseAnyMonth": "Browse any month. Today is highlighted.",
+    "weekday": "Weekday",
+    "doomsdayNote": "Doomsday dates: 1/3 (1/4 in leap years), 2/28 (2/29), 3/7, 4/4, 5/9, 6/6, 7/11, 8/8, 9/5, 10/10, 11/7, 12/12 ? all fall on the same weekday in a given year.",
+    "dayOfWeek": "Day of week",
+    "unixTimestamp": "Unix timestamp",
+    "iso8601": "ISO 8601",
+    "scale": "Scale",
+    "celsius": "Celsius",
+    "fahrenheit": "Fahrenheit",
+    "kelvin": "Kelvin",
+    "trackLunarPhases": "Track lunar phases and moon calendar",
+    "illuminationCycle": "29.5-Day Illumination Cycle",
+    "dayOfCycle": "Day of Cycle",
+    "illuminationPercent": "Illumination %",
+    "dateAndTime": "Date and time",
+    "citiesToAnnounce": "Cities to announce in",
+    "upToN": "(up to {n})",
+    "chooseValidDateTime": "Choose a valid date and time to see the announcement.",
+    "searchCity": "Search city...",
+    "noCitiesYet": "No cities yet. Search above to add one.",
+    "sunriseSunsetCalcDesc": "Calculate sunrise, sunset, and daylight hours",
+    "precipitation": "Precipitation",
+    "cat_length": "Length",
+    "cat_weight": "Weight",
+    "cat_volume": "Volume",
+    "daylightDurationThroughoutYear": "Daylight duration throughout the year",
+    "widgetsIntro": "Embed a live clock, countdown, or weather widget on any website with one line of HTML. Widgets are hosted by datetimefrom.com, so there is nothing to install.",
+    "yourWebsiteAddress": "Your website address",
+    "optionalAbsoluteUrl": "Optional ? used to generate an absolute embed URL.",
+    "showsCurrentTimeInSelectedCity": "Shows the current time in the selected city.",
+    "countsDownToAnyDate": "Counts down to any date you choose.",
+    "weatherWidget": "Weather widget",
+    "showsCurrentWeatherForSelectedCity": "Shows current weather for the selected city.",
+    "worldClockWidget": "World clock widget",
+    "compactClockNoCity": "A compact clock with no city label.",
+    "clockPreview": "Clock preview",
+    "weatherPreview": "Weather preview",
+    "worldClock": "World clock",
+    "countdown": "Countdown",
+    "eventLabel": "Event label",
+    "embeddableWidgetsGuide": "Embeddable widgets guide ?",
+    "freeApiDocs": "Free API documentation ?",
+    "enterPastDateTime": "Enter a valid date and time in the past.",
+    "loadingLiveHolidayData": "Loading live holiday data...",
+    "noHolidaysFound": "No holidays found.",
+    "eventNamePlaceholder": "e.g. Birthday party",
+    "popular": "Popular:",
+    "dstLabel": "DST",
+    "standardOffset": "Standard offset",
+    "greeting": "Greeting",
+    "totalSpeakers": "Total Speakers",
+    "countriesWhereSpoken": "Countries Where Spoken",
+    "facts": "Facts",
+    "script": "script",
+    "liveTimezoneData": "Live timezone data",
+    "liveFromIana": "Live from IANA timezone data (Intl)",
+    "timeGeneral": "Time/General",
+    "weather": "Weather",
+    "timeZone": "Time Zone",
+    "sunAndMoon": "Sun & Moon",
+    "timezones": "Timezones",
+    "majorCitiesIn": "Major cities in {country}",
+    "viewAllCount": "View all {count} ?",
+    "populationDistribution": "Population distribution",
+    "totalPopulationOfTop": "Total population of top {count} cities: {total}",
+    "moonIn": "Moon in {city}",
+    "realTime": "Real-time",
+    "humidity": "Humidity",
+    "wind": "Wind",
+    "tools": "Tools",
+    "currencyExchange": "Currency exchange",
+    "amount": "Amount",
+    "updatedFromExchangeRateApi": "Updated from exchangerate-api.com",
+    "quickLinks": "Quick links",
+    "cities": "Cities",
+    "nearbyRegions": "Nearby regions",
+    "romanNumeralConverter": "Roman numeral converter",
+    "liveClock": "Live clock",
+    "weatherInLondon": "Weather in London",
+    "clockLabel": "clock",
+    "weatherLabel": "weather",
+    "hours": "Hours",
+    "mins": "Mins",
+    "secs": "Secs",
+    "timeHasArrived": "Time has arrived!",
+    "weatherDataUnavailable": "Weather data unavailable",
+    "timeDifferenceFrom": "Time difference from {city}",
+    "businessDaysLead": "Calculate working days between dates, excluding weekends and public holidays.",
+    "moonAge": "Moon age",
+    "city": "City",
+    "compareCountriesCardTitle": "Compare Countries",
+    "compareCountriesCardDesc": "Compare two countries side by side: capital, population, currency, timezones, languages, and more."
+  },
+  "infoPages": {
+    "calendarMonths": {
+      "title": "Months of the Year",
+      "description": "A reference for the twelve months of the Gregorian calendar, their lengths, and the origins of their names.",
+      "intro": "The Gregorian calendar divides the year into twelve months ranging from 28 to 31 days. Learn how each month got its name and how many days it contains.",
+      "crumbs": [
+        {
+          "label": "Calendar",
+          "href": "/calendar"
+        },
+        {
+          "label": "Months"
+        }
+      ],
+      "sections": [
+        {
+          "title": "January",
+          "body": "31 days. Named after Janus, the Roman god of beginnings."
+        },
+        {
+          "title": "February",
+          "body": "28 days (29 in leap years). The shortest month, extended every four years."
+        },
+        {
+          "title": "March",
+          "body": "31 days. Named after Mars, the Roman god of war."
+        },
+        {
+          "title": "April",
+          "body": "30 days. Possibly from Latin aperire, 'to open'."
+        },
+        {
+          "title": "May",
+          "body": "31 days. Named after Maia, a Roman goddess of growth."
+        },
+        {
+          "title": "June",
+          "body": "30 days. Named after Juno, queen of the Roman gods."
+        },
+        {
+          "title": "July",
+          "body": "31 days. Named after Julius Caesar."
+        },
+        {
+          "title": "August",
+          "body": "31 days. Named after Emperor Augustus."
+        },
+        {
+          "title": "September",
+          "body": "30 days. From Latin septem, 'seven'."
+        },
+        {
+          "title": "October",
+          "body": "31 days. From Latin octo, 'eight'."
+        },
+        {
+          "title": "November",
+          "body": "30 days. From Latin novem, 'nine'."
+        },
+        {
+          "title": "December",
+          "body": "31 days. From Latin decem, 'ten'."
+        }
+      ]
+    },
+    "timeDstChanges": {
+      "title": "Daylight Saving Time Changes Worldwide",
+      "description": "Track daylight saving time changes worldwide: when clocks move forward or back, which countries observe DST, and how offsets change.",
+      "intro": "Daylight saving time (DST) is the practice of moving clocks forward during warmer months to make better use of evening daylight. Roughly 70 countries observe it, and the rules differ from region to region.",
+      "crumbs": [
+        {
+          "label": "Time",
+          "href": "/time"
+        },
+        {
+          "label": "DST Changes"
+        }
+      ],
+      "sections": [
+        {
+          "title": "When clocks change",
+          "bullets": [
+            "Northern Hemisphere: clocks usually move forward in March and back in October or November.",
+            "Southern Hemisphere: clocks usually move forward in September or October and back in March or April.",
+            "In the EU and UK, changes happen on the last Sunday of March and October.",
+            "In the United States, DST begins on the second Sunday of March and ends on the first Sunday of November."
+          ]
+        },
+        {
+          "title": "Regions that do not observe DST",
+          "body": "Many countries near the equator have little seasonal variation in daylight and do not use DST. This includes most of Africa, India, China, Japan, and much of South America. Some regions abolished DST permanently in recent years, including Russia (2014) and Turkey (2016)."
+        },
+        {
+          "title": "How DST affects local time",
+          "body": "When DST starts, clocks jump forward one hour ? typically 02:00 becomes 03:00 ? so the day is 23 hours long. When it ends, clocks fall back one hour, making the day 25 hours long. During these transitions, some local times occur twice or not at all.",
+          "links": [
+            {
+              "label": "DST guide",
+              "href": "/guides/dst"
+            },
+            {
+              "label": "Time zone converter",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Time difference",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "Browse time zones",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "timezonesAbbreviations": {
+      "title": "Time Zone Abbreviations",
+      "description": "Explore common time zone abbreviations such as UTC, GMT, EST, PST, CET and IST, what they mean, and where they are used.",
+      "intro": "Time zone abbreviations are short codes used to identify time zones and daylight saving states. Many abbreviations are shared by multiple regions, so the UTC offset is often the most reliable identifier.",
+      "crumbs": [
+        {
+          "label": "Time Zones",
+          "href": "/timezones"
+        },
+        {
+          "label": "Abbreviations"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Universal and global standards",
+          "body": "These abbreviations are used worldwide as reference points rather than belonging to a single city or country.",
+          "bullets": [
+            "UTC ? Coordinated Universal Time, the modern global time standard.",
+            "GMT ? Greenwich Mean Time, the historical predecessor of UTC.",
+            "UT ? Universal Time, an astronomical time scale closely related to UTC.",
+            "Z ? 'Zulu' time, the military and aviation designation for UTC."
+          ]
+        },
+        {
+          "title": "North America",
+          "bullets": [
+            "EST / EDT ? Eastern Standard / Daylight Time (UTC-5 / UTC-4).",
+            "CST / CDT ? Central Standard / Daylight Time (UTC-6 / UTC-5).",
+            "MST / MDT ? Mountain Standard / Daylight Time (UTC-7 / UTC-6).",
+            "PST / PDT ? Pacific Standard / Daylight Time (UTC-8 / UTC-7).",
+            "AKST / AKDT ? Alaska Standard / Daylight Time (UTC-9 / UTC-8).",
+            "HST ? Hawaii Standard Time (UTC-10), no daylight saving."
+          ]
+        },
+        {
+          "title": "Europe, Africa and Asia",
+          "bullets": [
+            "GMT / BST ? United Kingdom (UTC+0 / UTC+1 in summer).",
+            "CET / CEST ? Central European Time (UTC+1 / UTC+2).",
+            "EET / EEST ? Eastern European Time (UTC+2 / UTC+3).",
+            "MSK ? Moscow Standard Time (UTC+3), no daylight saving.",
+            "IST ? India Standard Time (UTC+5:30).",
+            "JST ? Japan Standard Time (UTC+9), no daylight saving.",
+            "AEST / AEDT ? Australian Eastern Time (UTC+10 / UTC+11)."
+          ]
+        },
+        {
+          "title": "Why abbreviations can be ambiguous",
+          "body": "The same abbreviation can refer to different offsets: 'IST' may mean India Standard Time, Irish Standard Time, or Israel Standard Time. 'CST' can mean Central Standard Time, China Standard Time, or Cuba Standard Time. Always confirm the city or UTC offset when precision matters.",
+          "links": [
+            {
+              "label": "Time zone converter",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Time difference",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "All time zones",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "timezonesMap": {
+      "title": "World Time Zone Map",
+      "description": "Understand the world time zone map: how UTC offsets divide the globe, why boundaries bend, and how daylight saving changes them seasonally.",
+      "intro": "A time zone map shows how the world is divided into regions that share the same standard time. Boundaries rarely follow straight lines ? they bend around countries, states, and islands for political and practical reasons.",
+      "crumbs": [
+        {
+          "label": "Time Zones",
+          "href": "/timezones"
+        },
+        {
+          "label": "Map"
+        }
+      ],
+      "sections": [
+        {
+          "title": "How to read a time zone map",
+          "body": "Each band represents a UTC offset ? the difference from Coordinated Universal Time. Offsets range from UTC-12 to UTC+14. The International Date Line, near 180? longitude, is where the calendar date changes.",
+          "bullets": [
+            "Colors or bands show standard offsets, usually in whole or half hours.",
+            "Some regions use 30- or 45-minute offsets, such as India (UTC+5:30) and Nepal (UTC+5:45).",
+            "Daylight saving shifts many regions one hour forward during part of the year.",
+            "Political decisions can change offsets and boundaries with little notice."
+          ]
+        },
+        {
+          "title": "Notable time zone features",
+          "bullets": [
+            "The International Date Line zig-zags to keep island nations on the same day.",
+            "Kiribati uses UTC+14, the furthest-forward time zone on Earth.",
+            "China spans five geographic time zones but uses a single standard time (UTC+8).",
+            "The Pacific/Apia time zone skipped a full day in 2011 when it crossed the Date Line."
+          ]
+        },
+        {
+          "title": "Explore by city or country",
+          "body": "Use the tools below to find the exact current offset and local time for any location, rather than relying on a static map.",
+          "links": [
+            {
+              "label": "World clock",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "Personal world clock",
+              "href": "/time/personal-world-clock"
+            },
+            {
+              "label": "Time difference",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "Time zone converter",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Browse all time zones",
+              "href": "/timezones"
+            },
+            {
+              "label": "Day & night map",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "New Year countdown",
+              "href": "/timers/new-year"
+            }
+          ]
+        }
+      ]
+    },
+    "weatherForecast": {
+      "title": "Weather Forecast Guide",
+      "description": "Understand weather forecasts: 2-week outlooks, hourly predictions, historical weather, and climate normals ? and where to find them for any city.",
+      "intro": "Weather data answers different questions depending on the time range. Short-term forecasts are highly accurate, while longer-range outlooks and climate averages describe patterns rather than exact conditions.",
+      "crumbs": [
+        {
+          "label": "Weather",
+          "href": "/weather"
+        },
+        {
+          "label": "Forecast Guide"
+        }
+      ],
+      "sections": [
+        {
+          "title": "2-week forecast",
+          "body": "Modern numerical weather models can give useful outlooks up to about 14 days ahead. Confidence decreases with time: the first 3?5 days are generally reliable, while days 8?14 should be treated as trends."
+        },
+        {
+          "title": "Hour-by-hour forecast",
+          "body": "Hourly forecasts show temperature, precipitation probability, wind, and humidity for each hour. They are ideal for planning outdoor activities and commute times, and are most accurate within the next 24?48 hours."
+        },
+        {
+          "title": "Past week and historical weather",
+          "body": "Historical weather records come from weather stations and reanalysis models. They are useful for understanding what conditions were like on a specific date, though coverage varies by region."
+        },
+        {
+          "title": "Climate normals",
+          "body": "Climate normals are 30-year averages of temperature, rainfall, and other measures. They describe what is typical for a place and month, rather than what will happen on a particular day.",
+          "links": [
+            {
+              "label": "Weather hub",
+              "href": "/weather"
+            },
+            {
+              "label": "Weather in Tokyo",
+              "href": "/weather/tokyo"
+            },
+            {
+              "label": "Weather in London",
+              "href": "/weather/london"
+            },
+            {
+              "label": "Weather in New York",
+              "href": "/weather/new-york"
+            },
+            {
+              "label": "Climate by country",
+              "href": "/countries"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyMoonlightMap": {
+      "title": "Moonlight World Map",
+      "description": "Learn how moonlight illuminates Earth: the illuminated fraction, moonrise and moonset, and why the Moon is visible at different times each night.",
+      "intro": "Just as the Sun lights half of Earth, the Moon lights part of our planet's night side. How much moonlight you see depends on the Moon's phase, its position above the horizon, and your location.",
+      "crumbs": [
+        {
+          "label": "Astronomy",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Moonlight Map"
+        }
+      ],
+      "sections": [
+        {
+          "title": "The illuminated fraction",
+          "body": "The Moon's phase describes how much of its sunlit half we can see from Earth: 0% at new Moon, 50% at first and last quarter, and 100% at full Moon. A waxing Moon is visible in the evening; a waning Moon rises later and is best seen before dawn."
+        },
+        {
+          "title": "Moonrise and moonset",
+          "bullets": [
+            "New Moon rises around sunrise and sets around sunset, so it is usually invisible.",
+            "First quarter rises around noon and sets around midnight.",
+            "Full Moon rises around sunset and sets around sunrise.",
+            "Last quarter rises around midnight and sets around noon."
+          ]
+        },
+        {
+          "title": "Finding moonlight for your location",
+          "body": "Use the moon phase and yearly moon tables to see the illuminated fraction and moonrise times for a specific city and date.",
+          "links": [
+            {
+              "label": "Moon phase",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "Moon by city and year",
+              "href": "/moon/london/2026"
+            },
+            {
+              "label": "Day and night map",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "Tonight's sky",
+              "href": "/astronomy/night-sky"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyDayNightMap": {
+      "title": "Day and Night World Map",
+      "description": "Learn how the day and night world map works: the terminator line, Earth's rotation, seasons, and why daylight hours vary by latitude.",
+      "intro": "At any moment, roughly half of Earth is in daylight and half is in darkness. The boundary between them — the terminator — sweeps westward as the planet rotates, giving each location its sunrise and sunset.",
+      "crumbs": [
+        {
+          "label": "Astronomy",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Day & Night Map"
+        }
+      ],
+      "sections": [
+        {
+          "title": "The terminator line",
+          "body": "The terminator is the moving line separating day from night. It is not a straight line on a flat map: its curve changes with the season because Earth's axis is tilted by about 23.4°.",
+          "bullets": [
+            "Locations east of the terminator have already seen sunrise.",
+            "Locations west of it will see sunrise later.",
+            "Near the poles, the terminator can remain above or below the horizon for months."
+          ]
+        },
+        {
+          "title": "Why daylight hours vary",
+          "body": "The equator receives about 12 hours of daylight year-round. Away from the equator, daylight ranges from long summer days to short winter days. Above the Arctic and Antarctic Circles, the Sun may not rise or set for days or months."
+        },
+        {
+          "title": "Explore sunrise and sunset for your city",
+          "links": [
+            {
+              "label": "Sunrise and sunset",
+              "href": "/astronomy/sunrise-sunset"
+            },
+            {
+              "label": "Sun by city and year",
+              "href": "/sun/london/2026"
+            },
+            {
+              "label": "Moon phases",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "Moon distance",
+              "href": "/astronomy/moon-distance"
+            },
+            {
+              "label": "Seasons calculator",
+              "href": "/astronomy/seasons"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyMeteorShowers": {
+      "title": "Meteor Showers Calendar",
+      "description": "A yearly calendar of major meteor showers, their peak dates, parent comets, and how many meteors per hour you can expect.",
+      "intro": "Meteor showers occur when Earth passes through debris left by comets or asteroids. They recur at the same time each year, and each has a radiant — the point in the sky from which the meteors appear to originate.",
+      "crumbs": [
+        {
+          "label": "Astronomy",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Meteor Showers"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Major annual meteor showers",
+          "bullets": [
+            "Quadrantids — peak around 3–4 January, up to 80–100 meteors/hour.",
+            "Perseids — peak around 12–13 August, up to 60–100 meteors/hour; debris from Comet Swift–Tuttle.",
+            "Orionids — peak around 21–22 October, about 20 meteors/hour; debris from Halley's Comet.",
+            "Leonids — peak around 17–18 November, variable rates; debris from Comet Tempel–Tuttle.",
+            "Geminids — peak around 13–14 December, up to 120 meteors/hour; one of the most reliable showers."
+          ]
+        },
+        {
+          "title": "How to watch a meteor shower",
+          "body": "Find a dark location away from city lights, allow at least 20 minutes for your eyes to adapt, and look toward the radiant's constellation. The best viewing is usually in the hours after midnight, when your side of Earth faces into the debris stream."
+        },
+        {
+          "title": "More astronomy resources",
+          "links": [
+            {
+              "label": "Tonight's sky",
+              "href": "/astronomy/night-sky"
+            },
+            {
+              "label": "Moon phase",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "Eclipse guide",
+              "href": "/astronomy/eclipse"
+            },
+            {
+              "label": "Seasons calculator",
+              "href": "/astronomy/seasons"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyNightSky": {
+      "title": "Tonight's Sky — Planets and Stars",
+      "description": "A guide to stargazing: what planets and stars are visible tonight, how to find them, and how moonlight affects visibility.",
+      "intro": "The night sky changes every evening as Earth orbits the Sun. Planets drift against the background stars, the Moon cycles through its phases, and different constellations come into view with the seasons.",
+      "crumbs": [
+        {
+          "label": "Astronomy",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Night Sky"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Planets visible to the naked eye",
+          "bullets": [
+            "Mercury and Venus appear close to the Sun, shortly after sunset or before sunrise.",
+            "Mars has a distinct reddish color and can be bright for weeks at a time.",
+            "Jupiter is usually the second-brightest planet after Venus and is visible for much of the year.",
+            "Saturn appears as a steady yellowish point; a small telescope reveals its rings."
+          ]
+        },
+        {
+          "title": "Finding your way around the sky",
+          "body": "Start by locating the Big Dipper, which points to Polaris (the North Star) in the Northern Hemisphere. In the Southern Hemisphere, use the Southern Cross. From there, star charts and astronomy apps can identify what is overhead at your location and time."
+        },
+        {
+          "title": "When to observe",
+          "body": "The best views come on clear, moonless nights away from city light pollution. A waning crescent Moon or new Moon provides the darkest skies, while a full Moon washes out faint stars.",
+          "links": [
+            {
+              "label": "Moon phase",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "Day and night map",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "Meteor showers",
+              "href": "/astronomy/meteor-showers"
+            },
+            {
+              "label": "Planets guide",
+              "href": "/astronomy/planets"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyPlanets": {
+      "title": "Planets of the Solar System",
+      "description": "Explore the eight planets of our solar system: their order from the Sun, sizes, day lengths, years, and key facts.",
+      "intro": "The solar system has eight planets orbiting the Sun. They range from small, rocky worlds close to the Sun to giant gas and ice planets far beyond the asteroid belt.",
+      "crumbs": [
+        {
+          "label": "Astronomy",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Planets"
+        }
+      ],
+      "sections": [
+        {
+          "title": "1. Mercury",
+          "body": "Smallest planet; 88-day year, 59-day rotation. Temperatures swing from −180°C to 430°C."
+        },
+        {
+          "title": "2. Venus",
+          "body": "Similar in size to Earth but with a dense CO₂ atmosphere and surface near 465°C; rotates backwards slowly."
+        },
+        {
+          "title": "3. Earth",
+          "body": "Our home world; the only known planet with liquid surface water and life. One year = 365.25 days."
+        },
+        {
+          "title": "4. Mars",
+          "body": "The red planet; a day (sol) is about 24h 37m, a year is 687 Earth days. Home to Olympus Mons, the tallest volcano."
+        },
+        {
+          "title": "5. Jupiter",
+          "body": "Largest planet, a gas giant with a 10-hour day and a 12-year orbit. The Great Red Spot is a centuries-old storm."
+        },
+        {
+          "title": "6. Saturn",
+          "body": "Famous for its rings made of ice and rock; less dense than water. A year lasts about 29 Earth years."
+        },
+        {
+          "title": "7. Uranus",
+          "body": "An ice giant tilted on its side (98°), giving extreme seasons. A year lasts 84 Earth years."
+        },
+        {
+          "title": "8. Neptune",
+          "body": "The farthest planet, an ice giant with supersonic winds; discovered in 1846 through mathematics before being observed."
+        },
+        {
+          "title": "Dwarf planets and more",
+          "body": "Pluto, Ceres, Eris, Haumea, and Makemake are classified as dwarf planets. The asteroid belt lies between Mars and Jupiter, and the Kuiper Belt extends beyond Neptune.",
+          "links": [
+            {
+              "label": "Tonight's sky",
+              "href": "/astronomy/night-sky"
+            },
+            {
+              "label": "Meteor showers",
+              "href": "/astronomy/meteor-showers"
+            },
+            {
+              "label": "Eclipse guide",
+              "href": "/astronomy/eclipse"
+            }
+          ]
+        }
+      ]
+    },
+    "calendarDays": {
+      "title": "Days of the Week",
+      "description": "A reference for the seven days of the week, their origins, and common abbreviations in English and other languages.",
+      "intro": "The seven-day week has been used for thousands of years. In the Gregorian calendar, the week runs from Sunday to Saturday in some countries and Monday to Sunday in others.",
+      "crumbs": [
+        {
+          "label": "Calendar",
+          "href": "/calendar"
+        },
+        {
+          "label": "Days"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Sunday",
+          "body": "Named after the Sun. In ISO 8601, Sunday is the seventh and final day of the week (abbreviation: Sun)."
+        },
+        {
+          "title": "Monday",
+          "body": "Named after the Moon. ISO 8601 treats Monday as the first day of the week (abbreviation: Mon)."
+        },
+        {
+          "title": "Tuesday",
+          "body": "Named after the Norse god Týr (abbreviation: Tue)."
+        },
+        {
+          "title": "Wednesday",
+          "body": "Named after Woden/Odin (abbreviation: Wed)."
+        },
+        {
+          "title": "Thursday",
+          "body": "Named after Thor, the thunder god (abbreviation: Thu)."
+        },
+        {
+          "title": "Friday",
+          "body": "Named after Frigg or Freya (abbreviation: Fri)."
+        },
+        {
+          "title": "Saturday",
+          "body": "Named after the Roman god Saturn (abbreviation: Sat)."
+        },
+        {
+          "title": "Week-based tools",
+          "links": [
+            {
+              "label": "Weekday calculator",
+              "href": "/date/weekday-calculator"
+            },
+            {
+              "label": "Week number calculator",
+              "href": "/date/week-number"
+            },
+            {
+              "label": "Business days calculator",
+              "href": "/date/business-days"
+            },
+            {
+              "label": "Monthly calendar",
+              "href": "/calendar/monthly"
+            }
+          ]
+        }
+      ]
+    },
+    "calendarFunHolidays": {
+      "title": "Fun Holidays and Observances",
+      "description": "Discover fun and unusual holidays and observances from around the world, from National Pizza Day to Pi Day and everything in between.",
+      "intro": "Beyond public holidays, communities celebrate hundreds of lighthearted observances. These fun holidays are not usually days off work, but they are a playful way to mark shared interests and quirky traditions.",
+      "crumbs": [
+        {
+          "label": "Calendar",
+          "href": "/calendar"
+        },
+        {
+          "label": "Fun Holidays"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Well-known fun holidays",
+          "bullets": [
+            "14 March — Pi Day (3/14), celebrated by math enthusiasts worldwide.",
+            "Friday the 13th — a day associated with superstition in many cultures.",
+            "1 April — April Fools' Day, a day of practical jokes.",
+            "31 October — Halloween, with roots in the Celtic festival of Samhain.",
+            "Last Friday in November — Black Friday, a major shopping day in the US."
+          ]
+        },
+        {
+          "title": "Food and hobby observances",
+          "bullets": [
+            "9 February — National Pizza Day (US).",
+            "20 April — National Pineapple Upside-Down Cake Day (US).",
+            "8 August — International Cat Day.",
+            "23 September — Celebrate Bisexuality Day.",
+            "10 December — International Human Rights Day (a formal UN observance)."
+          ]
+        },
+        {
+          "title": "Explore official holidays",
+          "body": "For official public holidays by country and year, use the holiday tools below.",
+          "links": [
+            {
+              "label": "Holidays hub",
+              "href": "/holidays"
+            },
+            {
+              "label": "Holidays today",
+              "href": "/holidays/today"
+            },
+            {
+              "label": "Upcoming holidays",
+              "href": "/holidays/upcoming"
+            },
+            {
+              "label": "Yearly calendar",
+              "href": "/calendar/2026"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesDst": {
+      "title": "What Is Daylight Saving Time? Complete Guide",
+      "description": "Daylight Saving Time (DST) is the practice of moving clocks forward by one hour during summer months. Learn how DST works, which countries use it, and why it remains controversial.",
+      "intro": "Everything you need to know about the practice of changing clocks twice a year, which countries participate, and the ongoing debate about its usefulness.",
+      "crumbs": [
+        {
+          "label": "Time",
+          "href": "/time"
+        },
+        {
+          "label": "Guides",
+          "href": "/guides"
+        },
+        {
+          "label": "What Is DST?"
+        }
+      ],
+      "sections": [
+        {
+          "title": "What Is DST?",
+          "body": "Daylight Saving Time (DST) is the seasonal practice of advancing clocks by one hour during the warmer months so that evening daylight lasts longer. Clocks are typically set forward in spring (?spring forward?) and set back in autumn (?fall back?). The primary purpose is to make better use of natural daylight during the longer days of summer. Supporters argue it saves energy, reduces traffic accidents, and promotes outdoor activities."
+        },
+        {
+          "title": "Which Countries Use DST?",
+          "body": "DST is observed in approximately 70 countries worldwide, primarily in Europe and North America. Notable regions include:",
+          "bullets": [
+            "North America: United States, Canada, Mexico (most of the country)",
+            "Europe: All EU countries, United Kingdom, Switzerland, Norway, Ukraine",
+            "South America: Chile, Paraguay, parts of Brazil",
+            "Oceania: Australia (some states), New Zealand",
+            "Middle East: Iran, Israel, Lebanon"
+          ],
+          "links": []
+        },
+        {
+          "title": "When Does DST Start and End?",
+          "body": "The dates vary by country and hemisphere:",
+          "bullets": [
+            "Northern Hemisphere (US, Canada, Europe): DST typically starts in March and ends in November (US) or October (Europe).",
+            "Southern Hemisphere (Chile, New Zealand): DST typically starts in September/October and ends in March/April.",
+            "Equatorial countries: Do not observe DST."
+          ]
+        },
+        {
+          "title": "The Controversy",
+          "body": "DST has been a subject of debate for decades. Critics argue that energy savings are minimal or nonexistent, while clock changes disrupt sleep patterns, increase health risks, and cause confusion for international business. Several countries and regions have recently moved to abolish DST or make it permanent. The European Union voted to end mandatory DST in 2019 (pending implementation), and several US states have passed laws to adopt permanent DST (pending federal approval)."
+        },
+        {
+          "title": "How DST Affects Time Conversion",
+          "body": "DST is a critical factor when converting time between zones. Our timezone converter automatically accounts for DST status in all supported cities, so you always get the correct offset without manual calculations.",
+          "links": [
+            {
+              "label": "Timezone Converter",
+              "href": "/time/timezone-converter"
+            }
+          ]
+        },
+        {
+          "title": "Related Tools",
+          "links": [
+            {
+              "label": "Timezone Converter",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "World Clock",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "All Timezones",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesLeapYear": {
+      "title": "How Leap Years Work: A Complete Guide",
+      "description": "Learn how leap years work, why we have leap days (February 29), the rules for determining leap years, and the history of the Julian and Gregorian calendar reforms.",
+      "intro": "A complete guide to understanding why we have February 29, the rules behind leap years, and the fascinating history of calendar reforms.",
+      "crumbs": [
+        {
+          "label": "Time",
+          "href": "/time"
+        },
+        {
+          "label": "Guides",
+          "href": "/guides"
+        },
+        {
+          "label": "Leap Years"
+        }
+      ],
+      "sections": [
+        {
+          "title": "The Problem: The Extra Quarter Day",
+          "body": "The Earth does not orbit the sun in exactly 365 days. A full solar year is approximately 365.242 days long ? about 365 days, 5 hours, 48 minutes, and 45 seconds. That extra 0.242 days (roughly a quarter of a day) accumulates over time. After four years, the extra quarter-days add up to nearly one full day."
+        },
+        {
+          "title": "The Solution: Leap Days",
+          "body": "To keep our calendar aligned with the seasons, we add an extra day ? February 29 ? every four years. This is called a leap day, and years that include it are called leap years. Without leap years, our calendar would drift by approximately 24 days every century, causing spring to eventually arrive in what we consider winter months."
+        },
+        {
+          "title": "The 3 Rules of Leap Years",
+          "body": "Determining whether a year is a leap year follows three simple rules:",
+          "bullets": [
+            "Rule 1: If the year is divisible by 4, it is a leap year.",
+            "Rule 2: If the year is divisible by 100, it is not a leap year.",
+            "Rule 3: If the year is divisible by 400, it is a leap year."
+          ],
+          "links": []
+        },
+        {
+          "title": "Examples",
+          "body": "The year 2000 was a leap year (divisible by 400). The year 1900 was not a leap year (divisible by 100 but not 400). The year 2004 was a leap year (divisible by 4, not by 100). The year 2100 will not be a leap year."
+        },
+        {
+          "title": "The History of Leap Years",
+          "body": "The concept of leap years dates back to ancient Rome. Julius Caesar introduced the Julian calendar in 45 BCE, which added a leap day every four years. However, this overcorrected slightly ? the Julian calendar gained about one extra day every 128 years. In 1582, Pope Gregory XIII introduced the Gregorian calendar, which refined the system by removing three leap days every 400 years (the century rule). This is the calendar system most of the world uses today."
+        },
+        {
+          "title": "Fun Facts",
+          "body": "People born on February 29 are called leaplings or leapers. There are approximately 5 million leaplings worldwide, and they typically celebrate their birthdays on February 28 or March 1 in non-leap years. The Gregorian calendar has exactly 97 leap years every 400 years (not 100, as a simple ?every 4 years? rule would suggest)."
+        },
+        {
+          "title": "Related Tools",
+          "links": [
+            {
+              "label": "Duration Calculator",
+              "href": "/date/duration-calculator"
+            },
+            {
+              "label": "Calendar",
+              "href": "/calendar"
+            },
+            {
+              "label": "Business Days Calculator",
+              "href": "/date/business-days"
+            },
+            {
+              "label": "Unit Converter",
+              "href": "/converters/unit"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesTimezoneAnomalies": {
+      "title": "Unusual Time Zones: 30-Minute and 45-Minute Offsets Guide",
+      "description": "Not all time zones are one hour apart. Discover the world's unusual time zones with 30-minute and 45-minute offsets, including India, Nepal, Iran, and more.",
+      "intro": "Explore the world's time zones that break the one-hour rule, why they exist, and the fascinating stories behind their unusual offsets.",
+      "crumbs": [
+        {
+          "label": "Time",
+          "href": "/time"
+        },
+        {
+          "label": "Guides",
+          "href": "/guides"
+        },
+        {
+          "label": "Unusual Time Zones"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Why Unusual Offsets Exist",
+          "body": "Most time zones are exactly one hour apart, corresponding to 15-degree slices of longitude. However, many countries and territories deviate from this system due to political decisions, geographic positioning, and historical reasons. Some nations choose a fractional offset to better align daylight with daily schedules, while others do so to assert independence from neighboring countries or former colonial powers. These fractional offsets create the 30-minute and 45-minute time zones that stand out on any world map."
+        },
+        {
+          "title": "30-Minute Offset Zones",
+          "body": "Several regions around the world use a 30-minute offset from UTC:",
+          "bullets": [
+            "India (UTC+5:30) ? the most populous country with a half-hour offset",
+            "Iran (UTC+3:30) ? observed year-round in Iran",
+            "Myanmar (UTC+6:30) ? formerly known as Burma Time",
+            "Afghanistan (UTC+4:30) ? one of three zones at this offset",
+            "Newfoundland (UTC-3:30) ? a Canadian province with its own time zone",
+            "Venezuela (was UTC-4:30 until 2016, now UTC-4)",
+            "Sri Lanka (UTC+5:30) ? shares India's offset",
+            "Marquesas Islands (UTC-9:30) ? part of French Polynesia"
+          ]
+        },
+        {
+          "title": "45-Minute Offset Zones",
+          "body": "Only three places in the world use a 45-minute offset, making them truly unique:",
+          "bullets": [
+            "Nepal (UTC+5:45) ? based on the local mean time of Kathmandu",
+            "Chatham Islands (UTC+12:45) ? a territory of New Zealand",
+            "Eucla (UTC+8:45) ? a remote region in Western Australia"
+          ]
+        },
+        {
+          "title": "Why India Uses UTC+5:30",
+          "body": "Before independence, India had multiple time zones, including Bombay Time and Calcutta Time. After gaining independence in 1947, India chose a single time zone with a 30-minute offset to balance sunrise and sunset times across the country's vast east-west expanse. The city of Allahabad (now Prayagraj) was chosen as the reference longitude. Despite ongoing debates about splitting the country into two time zones, the single UTC+5:30 offset remains in place today."
+        },
+        {
+          "title": "Nepal's Unique UTC+5:45",
+          "body": "Nepal set its time zone to UTC+5:45 based on the local mean time of its capital, Kathmandu, specifically measured at the ridge of Mount Gaurishankar. This 15-minute deviation from India's time zone also serves to assert Nepal's independence from its powerful neighbor. Nepal is one of only three places on Earth that use a 45-minute offset, making it a remarkable outlier in global timekeeping."
+        },
+        {
+          "title": "Related Tools",
+          "links": [
+            {
+              "label": "Timezone Converter",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "World Clock",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "All Timezones",
+              "href": "/timezones"
+            },
+            {
+              "label": "What Is DST?",
+              "href": "/guides/dst"
+            },
+            {
+              "label": "How Many Time Zones?",
+              "href": "/guides/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesTimezones": {
+      "title": "How Many Time Zones Are There? Complete Guide",
+      "description": "There are 40 time zones in total, including fractional zones. Learn how time zones work, why some countries have multiple zones, and which countries use fractional offsets.",
+      "intro": "A complete guide to understanding the world's time zones, fractional offsets, and why timekeeping is more complex than you think.",
+      "crumbs": [
+        {
+          "label": "Time",
+          "href": "/time"
+        },
+        {
+          "label": "Guides",
+          "href": "/guides"
+        },
+        {
+          "label": "How Many Time Zones?"
+        }
+      ],
+      "sections": [
+        {
+          "title": "The Quick Answer",
+          "body": "There are 40 time zones in total when counting all fractional-hour offsets, including the 24 primary one-hour zones and 16 additional zones with 15, 30, or 45-minute offsets. The International Date Line creates further variations."
+        },
+        {
+          "title": "Why More Than 24?",
+          "body": "If every country followed the original one-hour-per-zone system, there would be exactly 24 time zones. However, several factors create additional zones:",
+          "bullets": [
+            "Half-hour zones: Countries like India (UTC+5:30), Iran (UTC+3:30), and Afghanistan (UTC+4:30) use 30-minute offsets.",
+            "Quarter-hour zones: Nepal (UTC+5:45), the Chatham Islands of New Zealand (UTC+12:45), and the Australian Eucla region (UTC+8:45) use 45-minute offsets.",
+            "Daylight saving time (DST): Many countries shift their clocks forward by one hour during summer, creating temporary additional time zone offsets.",
+            "The International Date Line: This line zigzags to avoid cutting through countries and island groups, creating 12-hour offsets on opposite sides."
+          ]
+        },
+        {
+          "title": "Countries with the Most Time Zones",
+          "body": "Some countries span multiple time zones due to their large geographic size:",
+          "bullets": [
+            "France: 13 time zones (including overseas territories) ? the most of any country",
+            "United States: 11 time zones (including territories)",
+            "Russia: 11 time zones",
+            "United Kingdom: 9 time zones (including overseas territories)",
+            "Australia: 5 time zones (including external territories)"
+          ]
+        },
+        {
+          "title": "How Are Time Zones Measured?",
+          "body": "Time zones are defined by their offset from Coordinated Universal Time (UTC), the world's time standard. UTC replaced Greenwich Mean Time (GMT) as the global time reference in 1972. Each time zone is typically one hour (15 degrees of longitude) wide, but political and geographic boundaries often cause deviations."
+        },
+        {
+          "title": "Related Tools",
+          "body": "Explore our time tools to work with time zones:",
+          "links": [
+            {
+              "label": "Timezone Converter",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "World Clock",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "Meeting Planner",
+              "href": "/time/meeting-planner"
+            },
+            {
+              "label": "All Timezones",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesUtcVsGmt": {
+      "title": "UTC vs GMT: What's the Difference? Complete Guide",
+      "description": "UTC (Coordinated Universal Time) and GMT (Greenwich Mean Time) are often used interchangeably, but they're not the same. Learn the key differences, history, and when to use each standard.",
+      "intro": "A clear explanation of how Coordinated Universal Time and Greenwich Mean Time differ, why people confuse them, and when to use each.",
+      "crumbs": [
+        {
+          "label": "Time",
+          "href": "/time"
+        },
+        {
+          "label": "Guides",
+          "href": "/guides"
+        },
+        {
+          "label": "UTC vs GMT"
+        }
+      ],
+      "sections": [
+        {
+          "title": "The Quick Answer",
+          "body": "GMT is a time zone used in the United Kingdom and some African countries. UTC is a time standard ? the world's reference clock. They display the same current time, but GMT can observe daylight saving time offsets, while UTC never changes. In practice, UTC+0 and GMT during standard time are identical, but they serve different purposes."
+        },
+        {
+          "title": "What Is GMT?",
+          "body": "Greenwich Mean Time is the mean solar time at the Royal Observatory in Greenwich, London. From 1884 until 1972, it served as the world's primary time standard, used by navigators and astronomers worldwide. Today, GMT is a time zone used by the United Kingdom, Ireland, Iceland, Portugal, and several West African countries including Ghana and Senegal. These countries may switch to GMT+1 during summer months for daylight saving time."
+        },
+        {
+          "title": "What Is UTC?",
+          "body": "Coordinated Universal Time was introduced in 1972 as a more precise replacement for GMT. UTC is based on International Atomic Time (TAI), which uses atomic clocks for extreme accuracy. To keep UTC within 0.9 seconds of astronomical time, leap seconds are added occasionally. Unlike GMT, UTC never observes daylight saving time ? it is a constant reference point used by the internet, aviation, finance, and scientific communities worldwide."
+        },
+        {
+          "title": "Key Differences",
+          "bullets": [
+            "Nature: GMT is a time zone (can observe DST). UTC is a time standard (never changes).",
+            "Basis: GMT is based on astronomical observations (solar time at Greenwich). UTC is based on atomic clocks (TAI).",
+            "Usage: GMT is used in specific countries as their civil time. UTC is the universal reference from which all time zones are defined.",
+            "Precision: UTC is more precise, using atomic time with occasional leap second adjustments."
+          ]
+        },
+        {
+          "title": "Why People Confuse Them",
+          "body": "Because UTC+0 and GMT (without DST) show the same clock time, the terms are often used interchangeably in casual conversation. Many computer systems and internet protocols ? including email headers and HTTP date headers ? historically used ?GMT? when they actually mean UTC. The aviation and broadcasting industries also frequently use ?Zulu time? (military notation for UTC). This widespread conflation means most people treat them as the same thing, even though technically they are not."
+        },
+        {
+          "title": "Related Tools",
+          "links": [
+            {
+              "label": "Timezone Converter",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "World Clock",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "All Timezones",
+              "href": "/timezones"
+            },
+            {
+              "label": "How Many Time Zones?",
+              "href": "/guides/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomySeasons": {
+      "title": "Seasons Calculator",
+      "description": "Find the current season and the dates of the next equinox or solstice for any year.",
+      "intro": "Find the astronomical season for any date and when the next equinox or solstice occurs (Northern Hemisphere, approximate UTC dates).",
+      "crumbs": [
+        {
+          "label": "Astronomy",
+          "href": "/astronomy"
+        }
+      ],
+      "sections": [],
+      "labels": {
+        "chooseDate": "Choose a date",
+        "season": "Season",
+        "nextEvent": "Next astronomical event",
+        "tableTitle": "Equinox and solstice dates",
+        "year": "Year",
+        "marchEquinox": "March equinox",
+        "juneSolstice": "June solstice",
+        "septemberEquinox": "September equinox",
+        "decemberSolstice": "December solstice",
+        "note": "Dates are approximate in UTC and may vary by a day depending on your time zone.",
+        "day": "day",
+        "days": "days",
+        "inDays": "in {count} days",
+        "empty": "-"
+      },
+      "eventNames": {
+        "marchEquinox": "March equinox",
+        "juneSolstice": "June solstice",
+        "septemberEquinox": "September equinox",
+        "decemberSolstice": "December solstice"
+      },
+      "seasonNames": {
+        "winter": "Winter",
+        "spring": "Spring",
+        "summer": "Summer",
+        "autumn": "Autumn"
+      }
+    },
+    "timeCityIndex": {
+      "title": "Cities",
+      "description": "Browse cities by timezone",
+      "intro": "",
+      "crumbs": [],
+      "sections": []
+    }
+  }
+}

@@ -51,12 +51,14 @@ export async function generateMetadata({
   params: Promise<{ locale: string; year: string; country: string }>;
 }): Promise<Metadata> {
   const { locale, year, country: countryCode } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   const country = countries.find(
     (c) => c.code.toLowerCase() === countryCode.toLowerCase()
   );
+  const countryName = country?.name ?? countryCode;
   return {
-    title: `Printable Calendar ${year} - ${country?.name ?? countryCode}`,
-    description: `Printable yearly calendar for ${year} showing public holidays in ${country?.name ?? countryCode}.`,
+    title: te("printableCalendarTitle", { year: String(year), name: countryName }),
+    description: te("printableCalendarDesc", { year: String(year), name: countryName }),
     alternates: getAlternates(locale, `/calendar/${year}/${countryCode}`),
   };
 }
@@ -64,11 +66,12 @@ export async function generateMetadata({
 export default async function PrintableCalendarPage({
   params,
 }: {
-  params: Promise<{ country: string; year: string }>;
+  params: Promise<{ locale: string; country: string; year: string }>;
 }) {
-  const { country: countryCode, year: yearStr } = await params;
+  const { locale, country: countryCode, year: yearStr } = await params;
   const year = parseInt(yearStr);
   const commonT = await getTranslations("common");
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
 
   const country = countries.find(
     (c) => c.code.toLowerCase() === countryCode.toLowerCase()
@@ -206,7 +209,7 @@ export default async function PrintableCalendarPage({
 
       {holidays.length > 0 && (
         <div className="mt-12">
-          <h2 className="text-xl font-semibold mb-4">Holiday Legend</h2>
+          <h2 className="text-xl font-semibold mb-4">{te("holidayLegend")}</h2>
           <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
             {holidays.map((h) => (
               <div key={h.slug + h.date} className="flex items-center gap-3 text-sm">

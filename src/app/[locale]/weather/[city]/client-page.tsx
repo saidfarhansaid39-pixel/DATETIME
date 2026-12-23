@@ -11,18 +11,20 @@ import { useCity } from "@/lib/use-city-data";
 import { notFound } from "next/navigation";
 import type { WeatherData, OpenMeteoResponse } from "@/lib/weather-types";
 import { mapWeatherData } from "@/lib/weather-types";
-import { LineChart, Line, BarChart, Bar, ComposedChart, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from "recharts";
+import { LineChart, Line, BarChart, Bar, ComposedChart, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from "@/components/charts/lazy-recharts";
 
 const CACHE_KEY_PREFIX = "weather_cache_";
 const CACHE_TTL_MS = 10 * 60 * 1000;
 
-export default function CityWeatherClient() {
+export default function CityWeatherClient({ initialWeather }: { initialWeather?: WeatherData | null }) {
+  const te = useTranslations("toolExtras");
   const params = useParams();
   const slug = params.city as string;
   const t = useTranslations("weather");
+  const x = useTranslations("toolExtras");
   const { city, loading: cityLoading } = useCity(slug);
-  const [weather, setWeather] = useState<WeatherData | null>(null);
-  const [weatherLoading, setWeatherLoading] = useState(true);
+  const [weather, setWeather] = useState<WeatherData | null>(initialWeather ?? null);
+  const [weatherLoading, setWeatherLoading] = useState(!initialWeather);
   const [error, setError] = useState<string | null>(null);
   const retryCount = useRef(0);
 
@@ -76,12 +78,13 @@ export default function CityWeatherClient() {
     const refreshTimer = setInterval(() => {
       void fetchWeather(1, true);
     }, CACHE_TTL_MS);
-    fetchWeather(retryCount.current);
+    if (initialWeather) void fetchWeather(1, true);
+    else void fetchWeather(retryCount.current);
 
     return () => clearInterval(refreshTimer);
-  }, [city, slug]);
+  }, [city, slug, initialWeather]);
 
-  if (cityLoading) return <div className="p-8 text-center text-muted-foreground">Loading city...</div>;
+  if (cityLoading) return <div className="p-8 text-center text-muted-foreground">{x("loadingCity")}</div>;
   if (!city) notFound();
 
   const windDir = (deg: number) => {
@@ -184,7 +187,7 @@ export default function CityWeatherClient() {
 
           <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4">
             <Card><CardContent className="p-3 text-center sm:p-4"><p className="text-xs text-muted-foreground">{t("humidity")}</p><p className="text-lg font-semibold sm:text-xl">{weather.hourly[0]?.humidity ?? "—"}%</p></CardContent></Card>
-            <Card><CardContent className="p-3 text-center sm:p-4"><p className="text-xs text-muted-foreground">Precipitation</p><p className="text-lg font-semibold sm:text-xl">{weather.hourly[0]?.precip ?? "—"}%</p></CardContent></Card>
+            <Card><CardContent className="p-3 text-center sm:p-4"><p className="text-xs text-muted-foreground">{te("precipitation")}</p><p className="text-lg font-semibold sm:text-xl">{weather.hourly[0]?.precip ?? "—"}%</p></CardContent></Card>
             <Card><CardContent className="p-3 text-center sm:p-4"><p className="text-xs text-muted-foreground">{t("uvIndex")}</p><p className="text-lg font-semibold sm:text-xl">{weather.daily[0]?.uvIndex ?? "—"}</p></CardContent></Card>
             <Card><CardContent className="p-3 text-center sm:p-4"><p className="text-xs text-muted-foreground">{t("wind")}</p><p className="text-lg font-semibold sm:text-xl break-words">{weather.current.windSpeed} km/h</p></CardContent></Card>
           </div>
@@ -202,7 +205,7 @@ export default function CityWeatherClient() {
                     </div>
                   ))}
                 </div>
-                <p className="text-xs text-muted-foreground mt-4">Forecasts beyond 7 days are indicative and become less reliable with distance.</p>
+                <p className="text-xs text-muted-foreground mt-4">{x("weather16Note")}</p>
               </CardContent>
             </Card>
           )}

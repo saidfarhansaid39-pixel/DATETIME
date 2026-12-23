@@ -1,0 +1,2557 @@
+{
+  "common": {
+    "siteName": "datetimefrom.com",
+    "tagline": "Ferramentas de hora, data e conversão de classe mundial",
+    "search": "Buscar",
+    "nav": {
+      "home": "Início",
+      "time": "Hora",
+      "date": "Data",
+      "calendar": "Calendário",
+      "calculators": "Calculadoras",
+      "converters": "Conversores",
+      "holidays": "Feriados",
+      "astronomy": "Astronomia",
+      "weather": "Clima",
+      "languages": "Idiomas",
+      "keyboards": "Teclados",
+      "tools": "Ferramentas",
+      "timers": "Temporizadores",
+      "widgets": "Widgets",
+      "more": "Mais",
+      "countries": "Países",
+      "cities": "Cidades",
+      "timezones": "Fusos horários",
+      "compare": "Comparar",
+      "guides": "Guias",
+      "apiDocs": "Documentação da API"
+    },
+    "footer": {
+      "description": "datetimefrom.com — Utilitários de classe mundial para hora, data, cálculos e muito mais.",
+      "tools": "Ferramentas",
+      "resources": "Recursos",
+      "legal": "Legal",
+      "privacy": "Privacidade",
+      "terms": "Termos",
+      "contact": "Contato",
+      "rights": "Todos os direitos reservados.",
+      "about": "Sobre",
+      "copyright": "© 2026 datetimefrom.com. Todos os direitos reservados."
+    },
+    "time": {
+      "worldClock": "Relógio Mundial",
+      "timezoneConverter": "Conversor de fuso horário",
+      "meetingPlanner": "Planejador de reuniões"
+    },
+    "date": {
+      "durationCalculator": "Calculadora de duração de data",
+      "ageCalculator": "Calculadora de idade",
+      "businessDays": "Dias ?teis"
+    },
+    "converters": {
+      "unit": "Conversor de unidades",
+      "currency": "Conversor de moedas",
+      "temperature": "Conversor de temperatura"
+    },
+    "subCategories": {
+      "finance": "Finanças",
+      "health": "Saúde",
+      "math": "Matemática",
+      "education": "Education"
+    },
+    "quickLinks": "Links rápidos",
+    "toolContent": {
+      "headingAbout": "Sobre esta ferramenta",
+      "headingHowTo": "Como usar",
+      "headingFeatures": "Recursos",
+      "faqHeading": "Perguntas frequentes",
+      "relatedHeading": "Ferramentas relacionadas"
+    },
+    "searchRecent": "Pesquisas recentes",
+    "searchNoResults": "Nenhum resultado para \"{query}\"",
+    "close": "Fechar",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "language": "Idioma",
+    "home": "Início",
+    "searchPlaceholder": "Buscar cidade, país, fuso horário ou ferramenta...",
+    "darkMode": "Modo escuro",
+    "lightMode": "Modo claro",
+    "menu": "Menu",
+    "loading": "Carregando...",
+    "error": "Algo deu errado",
+    "retry": "Tentar novamente",
+    "backToHome": "Voltar ao início",
+    "viewAll": "Ver tudo",
+    "learnMore": "Saiba mais",
+    "getStarted": "Começar",
+    "popular": "Popular",
+    "trending": "Em alta",
+    "new": "Novo",
+    "related": "Ferramentas relacionadas",
+    "share": "Compartilhar",
+    "copy": "Copiar",
+    "copied": "Copiado!",
+    "notFoundTitle": "Página não encontrada",
+    "notFoundDesc": "A página que você procura não existe.",
+    "goHome": "Vá para casa",
+    "errorTitle": "Algo deu errado",
+    "errorDesc": "Ocorreu um erro inesperado ao carregar esta página.",
+    "tryAgain": "Tentar novamente",
+    "oops": "Ops",
+    "toggleTheme": "Alternar tema",
+    "breadcrumb": "Breadcrumb",
+    "days": "Days"
+  },
+  "home": {
+    "heroTitle": "As melhores ferramentas do mundo para hora, data e conversão",
+    "heroDescription": "Ferramentas de classe mundial para hora, data, clima, feriados e conversões — para o Brasil e o mundo.",
+    "popularTools": "Ferramentas populares",
+    "trendingCalculators": "Calculadoras populares",
+    "exploreCountries": "Explorar países",
+    "exploreLanguages": "Explorar idiomas",
+    "exploreCities": "Explorar cidades",
+    "viewAll": "Ver tudo",
+    "guidesTitle": "Guias populares",
+    "guidesDescription": "Aprenda sobre fusos horários, horário de verão e muito mais com nossos guias úteis.",
+    "guideTimezonesTitle": "Quantos fusos horários existem?",
+    "guideTimezonesDesc": "Descubra por que existem mais de 24 fusos horários e quais países têm mais.",
+    "guideDstTitle": "O que é o horário de verão?",
+    "guideDstDesc": "Saiba como funciona o horário de verão, quais países o observam e por que ele é controverso.",
+    "guideHolidaysTitle": "Planejamento de feriados",
+    "guideHolidaysDesc": "Veja quais feriados estão sendo comemorados em todo o mundo hoje."
+  },
+  "time": {
+    "title": "Ferramentas de hora",
+    "description": "Relógio mundial, conversor de fuso horário, planejador de reuniões e muito mais.",
+    "introTitle": "Por que usar nossas ferramentas de tempo?",
+    "introContent": "Nossas ferramentas de tempo ajudam você a ficar conectado em todo o mundo. Se você precisa verificar a hora atual em outra cidade, converter fusos horários ou agendar reuniões com colegas internacionais, nosso conjunto de utilitários de horário fornece informações precisas em tempo real. Todas as ferramentas são gratuitas, responsivas e funcionam em qualquer dispositivo.",
+    "worldClock": "Relógio mundial",
+    "worldClockDesc": "Hora atual em cidades ao redor do mundo",
+    "timezoneConverter": "Conversor de fuso horário",
+    "timezoneConverterDesc": "Converta horários entre fusos horários",
+    "meetingPlanner": "Planejador de reuniões",
+    "meetingPlannerDesc": "Encontre o melhor horário para reuniões entre fusos horários",
+    "worldClockAbout": "O Relógio Mundial exibe a hora local atual de cidades em todos os fusos horários do mundo. Se você precisa verificar a hora em Tóquio, Londres, Nova York ou Sydney, nossa ferramenta fornece informações precisas em tempo real, incluindo deslocamentos UTC e status de horário de verão. Fique conectado globalmente sabendo a hora exata em qualquer lugar.",
+    "worldClockHowTo": [
+      "Search for any city using the search bar or browse by region.",
+      "View current local time with seconds, date, and timezone info.",
+      "Check DST status and UTC offset for each city.",
+      "Click a city for detailed time information and additional data.",
+      "Bookmark frequently viewed cities for quick access."
+    ],
+    "worldClockFeatures": [
+      "Real-time local time display with automatic updates",
+      "Searchable database of thousands of cities worldwide",
+      "DST-aware: automatically adjusts for daylight saving changes",
+      "12-hour and 24-hour format support",
+      "Works on desktop, tablet, and mobile devices"
+    ],
+    "worldClockFAQ1Q": "O que é um relógio mundial?",
+    "worldClockFAQ1A": "Um relógio mundial exibe a hora local atual para cidades em diferentes fusos horários em todo o mundo. Nosso Relógio Mundial fornece informações em tempo real para milhares de cidades, mostrando rapidamente a data, a hora, o deslocamento UTC e o status do horário de verão.",
+    "worldClockFAQ2Q": "O relógio mundial leva em conta o horário de verão?",
+    "worldClockFAQ2A": "Sim, nosso Relógio Mundial contabiliza automaticamente as alterações do horário de verão. Ele rastreia as datas de início e término do horário de verão para cada região e ajusta a hora exibida de acordo, garantindo que você sempre veja a hora local correta.",
+    "worldClockFAQ3Q": "Quão preciso é o relógio mundial?",
+    "worldClockFAQ3A": "O Relógio Mundial fornece precisão em tempo real até o segundo. Os horários são sincronizados com as fontes de horário do sistema e atualizados automaticamente para refletir quaisquer alterações nas regras de fuso horário ou transições de horário de verão.",
+    "worldClockFAQ4Q": "Posso ver várias cidades ao mesmo tempo?",
+    "worldClockFAQ4A": "Sim, você pode pesquisar e adicionar várias cidades à sua lista personalizada. Isso permite visualizar a hora atual em vários locais simultaneamente, facilitando a comparação de horários em diferentes regiões.",
+    "timezoneConverterAbout": "O Conversor de Fuso Horário converte instantaneamente a hora entre diferentes fusos horários em todo o mundo. Perfeita para agendar chamadas internacionais, planejar viagens ou coordenar equipes remotas, esta ferramenta elimina confusão de fuso horário. Basta selecionar os fusos horários de origem e destino para obter resultados de conversão precisos com ajustes de horário de verão aplicados automaticamente.",
+    "timezoneConverterHowTo": [
+      "Select your source timezone from the dropdown or search by city.",
+      "Enter the date and time you want to convert.",
+      "Choose the target timezone for conversion.",
+      "View the converted result with DST adjustments included.",
+      "Add multiple time zones to compare times side by side."
+    ],
+    "timezoneConverterFeatures": [
+      "Accurate time conversion between any two time zones",
+      "DST-aware: automatically adjusts for daylight saving time",
+      "Search by city name, country, or timezone abbreviation",
+      "Compare multiple time zones simultaneously",
+      "Instant results with no page reload needed"
+    ],
+    "timezoneConverterFAQ1Q": "O que é um conversor de fuso horário?",
+    "timezoneConverterFAQ1A": "Um conversor de fuso horário permite converter um horário específico de um fuso horário para outro. Nossa ferramenta calcula instantaneamente o horário equivalente em qualquer fuso horário alvo, contabilizando as compensações UTC e os ajustes de horário de verão.",
+    "timezoneConverterFAQ2Q": "O conversor de fuso horário suporta o horário de verão?",
+    "timezoneConverterFAQ2A": "Absolutamente. Nosso conversor aplica automaticamente ajustes de horário de verão com base na data e nas regras de horário de verão da região específica, garantindo conversões precisas durante todo o ano.",
+    "timezoneConverterFAQ3Q": "Posso comparar vários fusos horários ao mesmo tempo?",
+    "timezoneConverterFAQ3A": "Sim, você pode adicionar vários fusos horários de destino para comparar um único horário de origem em vários fusos simultaneamente. Isso é especialmente útil para coordenação entre equipes distribuídas.",
+    "timezoneConverterFAQ4Q": "O conversor de fuso horário é preciso?",
+    "timezoneConverterFAQ4A": "Sim, nosso conversor usa bancos de dados de fuso horário atualizados e regras de horário de verão para fornecer conversões precisas. Os resultados refletem compensações reais, incluindo quaisquer mudanças sazonais.",
+    "meetingPlannerAbout": "O Meeting Planner ajuda você a agendar reuniões em vários fusos horários, encontrando horários comerciais sobrepostos. Ideal para equipes remotas, teleconferências internacionais e webinars, esta ferramenta mostra quando participantes em locais diferentes estão disponíveis. Selecione cidades ou fusos horários e veja instantaneamente os melhores horários para reuniões.",
+    "meetingPlannerHowTo": [
+      "Add meeting participants by selecting their city or timezone.",
+      "View the interactive grid showing working hours across time zones.",
+      "Identify overlapping business hours when everyone is available.",
+      "Click any time slot to select and share it with your team.",
+      "Generate a shareable link for team coordination."
+    ],
+    "meetingPlannerFeatures": [
+      "Find overlapping hours across any number of time zones",
+      "Visual time grid for quick availability comparison",
+      "Supports all major time zones and world cities",
+      "DST-aware: automatically adjusts for seasonal changes",
+      "Shareable meeting time links for team coordination"
+    ],
+    "meetingPlannerFAQ1Q": "O que é um planejador de reuniões?",
+    "meetingPlannerFAQ1A": "Um planejador de reuniões ajuda você a encontrar o melhor horário para uma reunião quando os participantes estão em fusos horários diferentes. Ele visualiza as horas de trabalho de todos os participantes em uma grade para revelar disponibilidades sobrepostas.",
+    "meetingPlannerFAQ2Q": "Como o planejador da reunião encontra sobreposições?",
+    "meetingPlannerFAQ2A": "O planejador cria uma grade de horário codificada por cores mostrando o horário comercial local de cada participante. Ele destaca os horários em que todos ou a maioria dos participantes estão disponíveis simultaneamente, facilitando a escolha do horário ideal para a reunião.",
+    "meetingPlannerFAQ3Q": "Posso salvar ou compartilhar horários de reuniões?",
+    "meetingPlannerFAQ3A": "Sim, você pode gerar um link compartilhável para qualquer horário de reunião selecionado. Este link retém as informações de fuso horário para que os destinatários vejam o horário da reunião em seu próprio horário local.",
+    "meetingPlannerFAQ4Q": "O planejador de reuniões cuida do horário de trabalho?",
+    "meetingPlannerFAQ4A": "Sim, você pode personalizar o horário comercial de cada participante de acordo com seu horário de trabalho. O planejador usa esses horários personalizados para encontrar as melhores janelas sobrepostas para sua reunião.",
+    "fromLabel": "From",
+    "toLabel": "To",
+    "dateLabel": "Date",
+    "timeLabel": "Time",
+    "swapLabel": "Trocar fuso horário",
+    "subtitle": "Relógios mundiais, conversores de fuso horário e mais",
+    "utc": "Hora UTC",
+    "utcDesc": "Hora universal coordenada atual",
+    "timeDifference": "Diferença de horário",
+    "timeDifferenceDesc": "Compare os horários locais entre duas cidades.",
+    "personalWorldClock": "Relógio mundial pessoal",
+    "personalWorldClockDesc": "Salve suas cidades favoritas em um relógio pessoal.",
+    "eventAnnouncer": "Anunciador de horário de evento",
+    "eventAnnouncerDesc": "Mostre o horário de um evento em muitas cidades ao mesmo tempo.",
+    "dstChanges": "Mudanças de horário de verão no mundo",
+    "dstChangesDesc": "Veja quando os relógios avançam ou atrasam.",
+    "utcTime": "Hora UTC",
+    "utcTimeDesc": "Hora universal coordenada atual e timestamp Unix."
+  },
+  "date": {
+    "title": "Ferramentas de data",
+    "description": "Duração da data, calculadora de idade, dias úteis e muito mais.",
+    "introTitle": "Planeje e calcule com precisão",
+    "introContent": "Nossas ferramentas de datas facilitam medir o tempo entre datas, calcular idades exatas e determinar dias ?teis para planejamento de projetos. Seja para acompanhar marcos, preparar contratos ou por curiosidade, estas calculadoras entregam resultados precisos instantaneamente.",
+    "durationCalculator": "Calculadora de duração de data",
+    "durationCalculatorDesc": "Calcule a duração exata entre as datas",
+    "ageCalculator": "Calculadora de idade",
+    "ageCalculatorDesc": "Calcule a idade exata em anos, meses e dias",
+    "businessDays": "Calculadora de dias ?teis",
+    "businessDaysDesc": "Calcule dias ?teis entre datas",
+    "durationCalculatorAbout": "A Calculadora de Duração de Data calcula com precisão o tempo entre duas datas. Esteja você acompanhando o cronograma de um projeto, fazendo a contagem regressiva para um evento ou calculando sua idade em dias, esta ferramenta fornece resultados em anos, meses, dias, horas, minutos e segundos. Perfeito para planejamento, análise histórica e curiosidade.",
+    "durationCalculatorHowTo": [
+      "Select the start date using the date picker.",
+      "Select the end date you want to measure to.",
+      "Click Calculate to see the exact duration between the two dates.",
+      "View results broken down by years, months, days, hours, minutes, and seconds.",
+      "Use the preset options for common date ranges."
+    ],
+    "durationCalculatorFeatures": [
+      "Precise calculation down to the second",
+      "Results displayed in multiple time units",
+      "Intuitive date picker interface",
+      "Preset date ranges for common calculations",
+      "Works with past, present, and future dates"
+    ],
+    "durationCalculatorFAQ1Q": "O que é a duração de uma data?",
+    "durationCalculatorFAQ1A": "A duração da data é a quantidade de tempo entre duas datas, medida em anos, meses, dias, horas, minutos e segundos. Nossa calculadora fornece uma análise precisa do intervalo em várias unidades de uma só vez.",
+    "durationCalculatorFAQ2Q": "Posso calcular a duração em unidades diferentes?",
+    "durationCalculatorFAQ2A": "Sim, a calculadora mostra automaticamente a duração em anos, meses, semanas, dias, horas, minutos e segundos simultaneamente, dando-lhe uma imagem completa do intervalo de tempo.",
+    "durationCalculatorFAQ3Q": "A duração inclui as datas de início e término?",
+    "durationCalculatorFAQ3A": "Por padrão, a calculadora mede o tempo exato decorrido entre as duas datas. Você pode escolher incluir ou excluir a data de término dependendo de suas necessidades específicas.",
+    "durationCalculatorFAQ4Q": "Posso usar datas passadas?",
+    "durationCalculatorFAQ4A": "Absolutamente. A calculadora funciona com qualquer data do passado, presente ou futuro, tornando-a útil para contar o tempo desde eventos históricos ou planejar o futuro.",
+    "ageCalculatorAbout": "A Calculadora de Idade calcula sua idade exata em anos, meses, dias, horas, minutos e segundos com base na sua data de nascimento. Ele também mostra o número de dias até seu próximo aniversário, o dia da semana em que você nasceu e curiosidades sobre sua idade. Uma ferramenta rápida e precisa para quem deseja saber a idade exata.",
+    "ageCalculatorHowTo": [
+      "Enter your date of birth using the date picker.",
+      "Optionally set a reference date (defaults to today).",
+      "Click Calculate to compute your exact age.",
+      "View your age in years, months, days, hours, and minutes.",
+      "Check how many days until your next birthday."
+    ],
+    "ageCalculatorFeatures": [
+      "Calculates age down to the second",
+      "Shows days until next birthday",
+      "Displays birth day of the week",
+      "Custom reference date support",
+      "Instant results as you type"
+    ],
+    "ageCalculatorFAQ1Q": "Como funciona o cálculo da idade?",
+    "ageCalculatorFAQ1A": "A calculadora de idade calcula sua idade exata subtraindo sua data de nascimento de uma data de referência (geralmente hoje). Ele calcula o número preciso de anos, meses, dias, horas e minutos que você viveu.",
+    "ageCalculatorFAQ2Q": "Quais unidades a calculadora de idade mostra?",
+    "ageCalculatorFAQ2A": "A calculadora exibe sua idade em anos, meses, dias, horas, minutos e segundos. Também mostra o número de dias até o seu próximo aniversário e em que dia da semana você nasceu.",
+    "ageCalculatorFAQ3Q": "Posso calcular a idade para uma data específica?",
+    "ageCalculatorFAQ3A": "Sim, você pode definir uma data de referência personalizada em vez de usar a data de hoje. Isso é útil para calcular quantos anos você terá em uma data futura ou quantos anos você tinha em uma data passada.",
+    "ageCalculatorFAQ4Q": "A calculadora de idade considera anos bissextos?",
+    "ageCalculatorFAQ4A": "Sim, os anos bissextos são totalmente contabilizados no cálculo. O algoritmo lida corretamente com os aniversários de 29 de fevereiro e o dia extra em anos bissextos para garantir resultados precisos.",
+    "businessDaysAbout": "A Calculadora de Dias Úteis conta o número de dias úteis entre duas datas, excluindo finais de semana e opcionalmente excluindo feriados. Essencial para planejamento de projetos, cronogramas de contratos, estimativas de remessa e cálculos de RH. Determine rapidamente quantos dias úteis faltam para qualquer prazo.",
+    "businessDaysHowTo": [
+      "Select the start date for your calculation.",
+      "Select the end date.",
+      "Optionally select a country to exclude its public holidays.",
+      "Click Calculate to see the number of business days.",
+      "View the result alongside total calendar days for comparison."
+    ],
+    "businessDaysFeatures": [
+      "Excludes weekends automatically",
+      "Optional holiday exclusion by country",
+      "Shows both business and total calendar days",
+      "Supports any date range from past to future",
+      "Useful for project deadlines and contract timelines"
+    ],
+    "businessDaysFAQ1Q": "O que conta como dia ?til?",
+    "businessDaysFAQ1A": "Um dia útil normalmente é qualquer dia da semana, de segunda a sexta-feira, exceto fins de semana e feriados. Nossa calculadora exclui sábados e domingos por padrão e também pode remover feriados listados.",
+    "businessDaysFAQ2Q": "Posso excluir feriados do cálculo?",
+    "businessDaysFAQ2A": "Sim, você pode selecionar um país e seus feriados serão excluídos da contagem de dias úteis. Isso é útil para prazos de projetos e contratos em regiões específicas.",
+    "businessDaysFAQ3Q": "Por que os fins de semana são excluídos dos dias úteis?",
+    "businessDaysFAQ3A": "Os fins de semana (sábado e domingo) são tradicionalmente dias não úteis na maioria dos países. O conceito de dias úteis segue as convenções padrão de semana de trabalho usadas em finanças, contratos e gerenciamento de projetos.",
+    "businessDaysFAQ4Q": "Posso calcular dias ?teis para datas futuras?",
+    "businessDaysFAQ4A": "Sim, a calculadora suporta qualquer intervalo de datas no passado, presente ou futuro. Voc? pode se planejar calculando quantos dias ?teis restam at? um prazo.",
+    "dateCalculator": "Calculadora de datas",
+    "dateCalculatorDesc": "Adicione ou subtraia dias, semanas, meses ou anos de uma data.",
+    "weekdayCalculator": "Calculadora de dia da semana",
+    "weekdayCalculatorDesc": "Descubra em qual dia da semana cai qualquer data.",
+    "weekNumber": "Número da semana",
+    "weekNumberDesc": "Encontre o número da semana ISO para qualquer data.",
+    "timeDuration": "Duração de tempo",
+    "timeDurationDesc": "Calcule o tempo entre dois momentos.",
+    "timeCalculator": "Calculadora de tempo",
+    "timeCalculatorDesc": "Adicione ou subtraia horas, minutos e segundos.",
+    "doomsday": "Calculadora Doomsday",
+    "doomsdayDesc": "Encontre o dia da semana de qualquer data com a regra Doomsday.",
+    "datePattern": "Calculadora de padrões de data",
+    "datePatternDesc": "Veja uma data em muitos formatos comuns.",
+    "ageSeconds": "Idade em segundos",
+    "ageSecondsDesc": "Sua idade em dias, horas, minutos e segundos."
+  },
+  "calendar": {
+    "title": "Calendário",
+    "description": "Calendários anuais, feriados e eventos.",
+    "introTitle": "Seu recurso de calendário completo",
+    "introContent": "Navegue pelos calendários anuais, verifique feriados em todo o mundo e acompanhe eventos importantes. Nossas ferramentas de calendário ajudam você a planejar com antecedência, fornecendo visualizações de calendário claras e imprimíveis e dados abrangentes de feriados para cada país.",
+    "yearlyCalendar": "Calendário Anual",
+    "yearlyCalendarDesc": "Veja o calendário completo do ano",
+    "holidays": "Holidays",
+    "holidaysDesc": "Feriados nacionais e públicos em todo o mundo",
+    "events": "Events",
+    "eventsDesc": "Datas e eventos importantes",
+    "subtitle": "Calendários, eventos e datas importantes",
+    "onThisDay": "Neste dia",
+    "monthly": "Calendário mensal",
+    "monthlyDesc": "Veja qualquer mês de qualquer ano.",
+    "printable": "Calendário para impressão",
+    "printableDesc": "Gere um calendário mensal ou anual para impressão.",
+    "onThisDayDesc": "Eventos históricos para qualquer data.",
+    "funHolidays": "Feriados divertidos",
+    "funHolidaysDesc": "Comemorações inusitadas de todo o mundo.",
+    "months": "Meses do ano",
+    "monthsDesc": "Duração dos meses e origem dos seus nomes.",
+    "days": "Dias da semana",
+    "daysDesc": "Nomes, abreviações e origens dos dias."
+  },
+  "calculators": {
+    "title": "Calculators",
+    "description": "Calculadoras de finanças, matemática, saúde e educação.",
+    "introTitle": "Calcule com confiança",
+    "introContent": "Desde finanças e saúde até matemática e educação, nossas calculadoras cobrem uma ampla gama de necessidades. Cada calculadora fornece resultados claros e informações úteis para apoiar suas decisões. Todos os cálculos são realizados no seu navegador para privacidade.",
+    "finance": "Calculadoras Financeiras",
+    "financeDesc": "Calculadoras de empréstimos, hipotecas, gorjetas e investimentos",
+    "math": "Calculadoras matemáticas",
+    "mathDesc": "Ferramentas de porcentagem, fração, álgebra e geometria",
+    "health": "Calculadoras de Saúde",
+    "healthDesc": "Calculadoras de IMC, TMB, calorias e fitness",
+    "education": "Calculadoras educacionais",
+    "educationDesc": "Ferramentas de notas, GPA e planejamento de estudos",
+    "loanCalculator": "Calculadora de Empréstimo",
+    "loanCalculatorDesc": "Calcular pagamentos mensais de empréstimos",
+    "bmiCalculator": "Calculadora de IMC",
+    "bmiCalculatorDesc": "Calcule seu ?ndice de massa corporal",
+    "tipCalculator": "Calculadora de gorjetas",
+    "tipCalculatorDesc": "Calcule valores de gorjeta em restaurantes",
+    "gradeCalculator": "Calculadora de notas",
+    "gradeCalculatorDesc": "Calcule sua nota final",
+    "financeAbout": "Nossas calculadoras financeiras ajudam você a gerenciar suas finanças pessoais e empresariais com facilidade. Desde cálculos de pagamento de empréstimos até divisão de gorjetas e projeções de investimentos, essas ferramentas fornecem estimativas financeiras precisas. Seja planejando uma compra importante, fazendo um orçamento ou apenas dividindo a conta de um restaurante, encontre a calculadora certa para suas necessidades.",
+    "financeHowTo": [
+      "Select a finance tool from the available calculators.",
+      "Enter the required financial values such as loan amount or interest rate.",
+      "Adjust parameters like term length or payment frequency.",
+      "View the calculated results with detailed breakdowns.",
+      "Use the results to make informed financial decisions."
+    ],
+    "financeFeatures": [
+      "Loan calculator with amortization schedules",
+      "Tip calculator for easy bill splitting",
+      "Mortgage payment estimates",
+      "Investment return projections",
+      "Instant results with clear financial summaries"
+    ],
+    "financeFAQ1Q": "Quais calculadoras financeiras estão disponíveis?",
+    "financeFAQ1A": "Nosso pacote inclui calculadoras de empréstimos, estimadores de pagamento de hipotecas, calculadoras de gorjetas para refeições, projetores de retorno de investimento e conversores de moeda para planejamento financeiro. Cada ferramenta atende a uma necessidade financeira específica.",
+    "financeFAQ2Q": "Os cálculos financeiros são precisos?",
+    "financeFAQ2A": "Sim, todos os cálculos utilizam fórmulas financeiras padrão (como cronogramas de amortização de empréstimos e juros compostos padrão) para produzir estimativas precisas e adequadas ao planejamento pessoal.",
+    "financeFAQ3Q": "Meus dados financeiros são privados?",
+    "financeFAQ3A": "Absolutamente. Todos os cálculos são realizados inteiramente no seu navegador – nenhum dado é enviado para nenhum servidor. Os valores dos seus empréstimos, valores de renda ou outras informações financeiras nunca saem do seu dispositivo.",
+    "financeFAQ4Q": "Posso salvar meus resultados de cálculo?",
+    "financeFAQ4A": "Os resultados são exibidos claramente na tela e podem ser impressos ou capturados em captura de tela. A natureza do navegador significa que não há armazenamento no servidor, mas você mesmo pode registrar facilmente os resultados.",
+    "healthAbout": "As calculadoras de saúde ajudam você a rastrear e compreender métricas importantes de saúde. Calcule seu Índice de Massa Corporal (IMC), Taxa Metabólica Basal (TMB), necessidades calóricas e muito mais. Essas ferramentas fornecem insights rápidos para apoiar sua jornada de saúde e condicionamento físico, esteja você monitorando peso, planejando refeições ou definindo metas de condicionamento físico.",
+    "healthHowTo": [
+      "Choose a health calculator from the available options.",
+      "Enter your personal data such as height, weight, and age.",
+      "View your calculated health metric instantly.",
+      "Review the interpretation and category of your result.",
+      "Use the information to guide your health and fitness decisions."
+    ],
+    "healthFeatures": [
+      "BMI calculator with weight category classification",
+      "BMR calculator for calorie intake planning",
+      "Fitness and activity level assessments",
+      "Instant results with clear health categories",
+      "Privacy-focused: all calculations done in your browser"
+    ],
+    "healthFAQ1Q": "O que é IMC?",
+    "healthFAQ1A": "O IMC (?ndice de Massa Corporal) ? uma medida de gordura corporal baseada em altura e peso. ? calculado dividindo seu peso em quilogramas pelo quadrado da sua altura em metros. O resultado coloca voc? em categorias como abaixo do peso, normal, sobrepeso ou obesidade.",
+    "healthFAQ2Q": "O que é TMB?",
+    "healthFAQ2A": "TMB (Taxa Metabólica Basal) é o número de calorias que seu corpo necessita em repouso para manter funções básicas como respiração, circulação e produção celular. Ele fornece uma base para planejar a ingestão diária de calorias e metas de dieta.",
+    "healthFAQ3Q": "Os resultados do cálculo de saúde são precisos?",
+    "healthFAQ3A": "As calculadoras de saúde fornecem estimativas baseadas em fórmulas amplamente aceitas. Os cálculos de IMC e TMB usam fórmulas médicas padrão, mas os resultados individuais podem variar. Consulte sempre um profissional de saúde para aconselhamento médico.",
+    "healthFAQ4Q": "Os meus dados de saúde são privados?",
+    "healthFAQ4A": "Sim, todos os cálculos acontecem no seu navegador. Sua altura, peso, idade e outros dados pessoais nunca são transmitidos ou armazenados em nenhum servidor, garantindo total privacidade.",
+    "mathAbout": "As calculadoras matemáticas lidam com uma ampla gama de operações matemáticas, desde aritmética básica até álgebra avançada. Quer você precise de cálculos percentuais, operações com frações, solucionadores de geometria ou expressões algébricas, essas ferramentas fornecem resultados precisos rapidamente. Perfeito para estudantes, professores e profissionais.",
+    "mathHowTo": [
+      "Select the math calculator that matches your need.",
+      "Enter your numerical values in the input fields.",
+      "Click Calculate to compute the result.",
+      "Review the step-by-step solution when available.",
+      "Use the result for your homework, work, or projects."
+    ],
+    "mathFeatures": [
+      "Percentage, fraction, and decimal calculators",
+      "Algebraic expression solver",
+      "Geometry and trigonometry tools",
+      "Step-by-step solutions for learning",
+      "Covers K-12 and college-level math"
+    ],
+    "mathFAQ1Q": "Que tipos de matemática são suportados?",
+    "mathFAQ1A": "Nossas calculadoras matemáticas cobrem porcentagens, frações, decimais, álgebra (solução de expressões), geometria (área, perímetro, volume) e trigonometria básica. Existem ferramentas adequadas para o ensino fundamental e médio até a matemática de nível universitário.",
+    "mathFAQ2Q": "A calculadora mostra soluções passo a passo?",
+    "mathFAQ2A": "Sim, muitas de nossas calculadoras matemáticas fornecem detalhamentos passo a passo do processo de solução. Isso ajuda os alunos a aprender a metodologia por trás da resposta, não apenas o resultado final.",
+    "mathFAQ3Q": "Posso usar as calculadoras matemáticas no celular?",
+    "mathFAQ3A": "Sim, todas as calculadoras respondem totalmente e funcionam perfeitamente em smartphones e tablets. A interface se adapta a telas menores, mantendo todas as funcionalidades.",
+    "mathFAQ4Q": "A calculadora matemática é gratuita?",
+    "mathFAQ4A": "Sim, todas as calculadoras matemáticas são totalmente gratuitas, sem anúncios, sem registro e sem limites de uso. Eles são projetados para serem acessíveis a estudantes, professores e profissionais.",
+    "educationAbout": "As Calculadoras Educacionais ajudam alunos e professores a gerenciar cálculos acadêmicos. Calcule notas finais, GPA, médias ponderadas e muito mais. Quer você seja um aluno monitorando seu desempenho ou um professor computando as notas das aulas, essas ferramentas simplificam o processamento de números acadêmicos.",
+    "educationHowTo": [
+      "Select the calculator you need from the available options.",
+      "Enter your grades or scores as prompted.",
+      "Specify weightings if applicable.",
+      "View your calculated GPA or final grade.",
+      "Adjust inputs to explore different scenarios."
+    ],
+    "educationFeatures": [
+      "Final grade calculator with weighted score support",
+      "GPA calculator for semester and cumulative averages",
+      "Grade percentage converter",
+      "Multiple grading scale support",
+      "Quick and easy to use for students and teachers"
+    ],
+    "educationFAQ1Q": "O que é GPA?",
+    "educationFAQ1A": "GPA (Grade Point Average) é uma representação numérica do desempenho acadêmico de um aluno. Ele calcula a média das notas em uma escala padronizada (normalmente de 0,0 a 4,0) para fornecer uma medida geral do desempenho acadêmico em todos os cursos.",
+    "educationFAQ2Q": "Como as notas ponderadas são calculadas?",
+    "educationFAQ2A": "As notas ponderadas multiplicam a nota de cada trabalho ou exame pelo seu peso (percentagem da nota final). A soma de todas as notas ponderadas dá a nota final. Nossa calculadora lida com qualquer número de tarefas com pesos personalizados.",
+    "educationFAQ3Q": "Posso acompanhar vários semestres?",
+    "educationFAQ3A": "Sim, a calculadora GPA suporta a adição de vários semestres ou períodos. Ele calcula GPAs semestrais individuais e um GPA cumulativo que calcula a média de todos os semestres inseridos.",
+    "educationFAQ4Q": "A calculadora educacional ? gratuita?",
+    "educationFAQ4A": "Sim, todas as calculadoras educacionais são totalmente gratuitas. Alunos e professores podem usá-los sem qualquer registro, taxas ou limitações."
+  },
+  "converters": {
+    "title": "Conversores",
+    "description": "Conversores de unidades, moeda, temperatura e mais.",
+    "introTitle": "Converta qualquer coisa instantaneamente",
+    "introContent": "Nossos conversores lidam com unidades, moedas e temperaturas com precisão. Esteja você cozinhando com medições estrangeiras, planejando viagens internacionais ou trabalhando com dados científicos, obtenha conversões precisas em segundos.",
+    "unit": "Conversor de unidades",
+    "unitDesc": "Converta entre unidades de medida",
+    "currency": "Conversor de moedas",
+    "currencyDesc": "Converta com taxas de câmbio em tempo real",
+    "temperature": "Conversor de temperatura",
+    "temperatureDesc": "Converta entre escalas de temperatura",
+    "unitAbout": "O Conversor de Unidades lida com conversões em diversas categorias de medição, incluindo comprimento, massa, volume, área, velocidade, temperatura e muito mais. Se você precisa converter quilômetros em milhas, quilogramas em libras ou litros em galões, esta ferramenta fornece resultados rápidos e precisos para todos os tipos de unidades comuns.",
+    "unitHowTo": [
+      "Select the measurement category from the tabs (length, mass, volume, etc.).",
+      "Choose the source unit you want to convert from.",
+      "Enter the value you wish to convert.",
+      "Select the target unit to see the converted result instantly.",
+      "Swap the source and target units with a single click."
+    ],
+    "unitFeatures": [
+      "Supports 10+ measurement categories",
+      "Hundreds of unit options across all categories",
+      "Real-time conversion as you type",
+      "Swap button for quick inverse conversion",
+      "High precision results with appropriate decimal places"
+    ],
+    "unitFAQ1Q": "Quais unidades são suportadas?",
+    "unitFAQ1A": "Nosso conversor de unidades oferece suporte a mais de 10 categorias de medição, incluindo comprimento, massa, volume, área, velocidade, temperatura, tempo, pressão, energia, potência e muito mais, com centenas de opções de unidades individuais.",
+    "unitFAQ2Q": "Quão precisas são as conversões?",
+    "unitFAQ2A": "As conversões usam fatores de conversão precisos com base em padrões internacionais. Os resultados são exibidos com casas decimais apropriadas — normalmente de 6 a 10 dígitos significativos, dependendo do tipo de unidade.",
+    "unitFAQ3Q": "Posso converter entre diferentes sistemas de medida?",
+    "unitFAQ3A": "Sim, o conversor lida perfeitamente com conversões entre sistemas métricos, imperiais e habituais dos EUA. Por exemplo, você pode converter quilômetros em milhas, Celsius em Fahrenheit ou litros em galões.",
+    "unitFAQ4Q": "Existem valores predefinidos para conversões comuns?",
+    "unitFAQ4A": "Sim, muitas categorias de unidades incluem botões de predefinição rápida para pares de conversão comuns, como milhas para quilômetros ou libras para quilogramas, economizando tempo em cálculos frequentes.",
+    "currencyAbout": "O Conversor de Moedas fornece taxas de câmbio ao vivo para todas as principais moedas mundiais. Esteja você planejando viagens internacionais, gerenciando transações internacionais ou monitorando mercados cambiais, esta ferramenta oferece taxas de conversão atualizadas. Converta entre USD, EUR, GBP, JPY e dezenas de outras moedas instantaneamente.",
+    "currencyHowTo": [
+      "Select the source currency from the dropdown.",
+      "Enter the amount you want to convert.",
+      "Choose the target currency to see the converted amount.",
+      "View the live exchange rate used for the conversion.",
+      "Swap currencies with one click for reverse conversion."
+    ],
+    "currencyFeatures": [
+      "Live exchange rates updated regularly",
+      "Supports 150+ world currencies",
+      "Real-time conversion as you type",
+      "Swap button for quick inverse conversion",
+      "Useful for travel, business, and forex tracking"
+    ],
+    "currencyFAQ1Q": "Com que frequência as taxas de câmbio são atualizadas?",
+    "currencyFAQ1A": "As taxas de câmbio são atualizadas regularmente ao longo do dia a partir de fontes de dados financeiros confiáveis. A frequência exata depende do provedor de dados, com a maioria das principais moedas atualizadas a cada poucos minutos.",
+    "currencyFAQ2Q": "Quais moedas são suportadas?",
+    "currencyFAQ2A": "Nosso conversor de moedas suporta mais de 150 moedas mundiais, incluindo todos os principais pares como USD, EUR, GBP, JPY, CNY, AUD, CAD, CHF e muitas moedas de mercados emergentes.",
+    "currencyFAQ3Q": "O conversor de moedas ? gratuito?",
+    "currencyFAQ3A": "Sim, o Conversor de Moeda é totalmente gratuito, sem limites de uso ou necessidade de registro. Todas as conversões estão disponíveis instantaneamente, sem quaisquer custos.",
+    "currencyFAQ4Q": "Quão precisas são as conversões de moeda?",
+    "currencyFAQ4A": "As conversões usam taxas de câmbio médias de mercado em tempo real, que são as mesmas taxas usadas pelas principais instituições financeiras. Observe que as taxas bancárias ou de transferência reais podem incluir taxas ou spreads adicionais.",
+    "temperatureAbout": "O Conversor de Temperatura converte instantaneamente entre Celsius, Fahrenheit, Kelvin e outras escalas de temperatura. Se você precisa verificar a previsão do tempo, converter temperaturas de cozimento ou trabalhar com medições científicas, esta ferramenta fornece conversões precisas para todas as unidades de temperatura comuns.",
+    "temperatureHowTo": [
+      "Select the source temperature scale.",
+      "Enter the temperature value to convert.",
+      "Choose the target temperature scale.",
+      "View the converted result instantly.",
+      "Swap scales with one click for reverse conversion."
+    ],
+    "temperatureFeatures": [
+      "Supports Celsius, Fahrenheit, Kelvin, and more",
+      "Instant conversion as you type",
+      "Swap button for quick inverse conversion",
+      "High precision results",
+      "Ideal for cooking, weather, and science use"
+    ],
+    "temperatureFAQ1Q": "Quais escalas de temperatura são suportadas?",
+    "temperatureFAQ1A": "O conversor suporta escalas Celsius, Fahrenheit, Kelvin, Rankine, Réaumur e Delisle. Você pode converter entre quaisquer duas escalas com total precisão.",
+    "temperatureFAQ2Q": "Como a conversão de temperatura é calculada?",
+    "temperatureFAQ2A": "As conversões usam fórmulas de conversão padrão. Por exemplo, para converter Celsius em Fahrenheit, multiplique por 9/5 e adicione 32. Para converter Celsius em Kelvin, adicione 273,15.",
+    "temperatureFAQ3Q": "Existe uma referência de fórmula disponível?",
+    "temperatureFAQ3A": "Sim, a ferramenta mostra a fórmula de conversão usada para cada cálculo para que você possa entender como o resultado foi derivado e aprender a matemática subjacente.",
+    "temperatureFAQ4Q": "Posso comparar todas as escalas de temperatura de uma vez?",
+    "temperatureFAQ4A": "Sim, você pode visualizar uma tabela de comparação lado a lado mostrando o mesmo valor de temperatura expresso em todas as escalas suportadas simultaneamente, proporcionando uma visão geral completa.",
+    "amount": "Amount",
+    "from": "From",
+    "to": "To",
+    "convertCurrencies": "Converter moedas",
+    "rateComparison": "Comparação de taxas",
+    "popularPairs": "Pares populares",
+    "lastUpdated": "Última atualização",
+    "subtitle": "Unidades, moedas, temperaturas e mais",
+    "romanNumerals": "Números romanos",
+    "romanNumeralsDesc": "Converta entre números e números romanos."
+  },
+  "astronomy": {
+    "title": "Astronomia - horários do nascer e do pôr do sol, fases da lua e eclipses",
+    "description": "Horários do nascer e pôr do sol, hora dourada, horário do crepúsculo, fases diárias da lua, calendários da lua cheia e próximos eclipses para todas as cidades do mundo.",
+    "introTitle": "Explore os céus",
+    "introContent": "Descubra os horários do nascer e do pôr do sol, acompanhe as fases da lua e mantenha-se informado sobre os próximos eclipses. Nossas ferramentas de astronomia fornecem dados celestes precisos para qualquer local do mundo, perfeitos para observadores de estrelas, fotógrafos e entusiastas de atividades ao ar livre.",
+    "sunriseSunset": "Nascer e pôr do sol",
+    "sunriseSunsetDesc": "Calcule o nascer do sol, o pôr do sol e as horas do dia",
+    "moonPhase": "Fase da Lua",
+    "moonPhaseDesc": "Acompanhe as fases lunares e o calendário lunar",
+    "eclipse": "Calendário Eclipse",
+    "eclipseDesc": "Próximos eclipses solares e lunares",
+    "sunriseSunsetAbout": "A Calculadora do Nascer e do Pôr do Sol fornece horários solares diários precisos para qualquer local do mundo. Esteja você planejando sessões fotográficas, atividades ao ar livre ou simplesmente curioso sobre o horário de verão, esta ferramenta calcula o nascer do sol, o pôr do sol, o meio-dia solar, o crepúsculo e a duração do dia para qualquer data e local.",
+    "sunriseSunsetHowTo": [
+      "Enter a city name or select one from the list.",
+      "Choose the date you want solar times for.",
+      "View the calculated sunrise and sunset times.",
+      "Check civil, nautical, and astronomical twilight times.",
+      "See the total daylight duration for the selected date."
+    ],
+    "sunriseSunsetFeatures": [
+      "Precise sunrise and sunset times for any location",
+      "Includes civil, nautical, and astronomical twilight",
+      "Day length calculation with seasonal comparisons",
+      "Search by city name or coordinates",
+      "Useful for photographers, travelers, and outdoor planners"
+    ],
+    "sunriseSunsetFAQ1Q": "Como são calculados os horários do nascer e do pôr do sol?",
+    "sunriseSunsetFAQ1A": "Os tempos são calculados usando algoritmos astronômicos que levam em conta a rotação da Terra, posição orbital, refração atmosférica e latitude, longitude e elevação do observador. Esses cálculos fornecem tempos com precisão de alguns minutos.",
+    "sunriseSunsetFAQ2Q": "O que é crepúsculo?",
+    "sunriseSunsetFAQ2A": "O crepúsculo é o período antes do nascer do sol e depois do pôr do sol, quando o céu está parcialmente iluminado. Existem três tipos: crepúsculo civil (mais claro, céu visível), crepúsculo náutico (horizonte visível) e crepúsculo astronômico (escuro o suficiente para observações astronômicas).",
+    "sunriseSunsetFAQ3Q": "Como a localização afeta os horários do nascer e do pôr do sol?",
+    "sunriseSunsetFAQ3A": "A localização determina o ângulo do sol em relação ao horizonte. A latitude afeta a duração do dia e a rapidez com que o sol nasce e se põe, enquanto a longitude determina a hora absoluta do relógio. A elevação também pode alterar ligeiramente os tempos.",
+    "sunriseSunsetFAQ4Q": "Por que os horários do nascer e do pôr do sol mudam diariamente?",
+    "sunriseSunsetFAQ4A": "Os tempos mudam diariamente porque a inclinação axial da Terra e a órbita elíptica fazem com que a posição aparente do Sol mude. Isso resulta em diferentes durações dos dias ao longo do ano – dias mais longos no verão e dias mais curtos no inverno.",
+    "moonPhaseAbout": "O Calendário das Fases da Lua rastreia a fase atual da lua e fornece um calendário lunar completo para qualquer local. Da lua nova à lua cheia e tudo mais, esta ferramenta mostra a iluminação da lua, os horários do nascer e do pôr da lua e as próximas mudanças de fase. Perfeito para astrônomos, jardineiros e entusiastas da lua.",
+    "moonPhaseHowTo": [
+      "Select a city to view local moon phase information.",
+      "Browse the lunar calendar to see phase changes throughout the month.",
+      "Check current moon illumination percentage.",
+      "View moonrise and moonset times for your location.",
+      "Look ahead to upcoming full moons and new moons."
+    ],
+    "moonPhaseFeatures": [
+      "Current moon phase with illumination percentage",
+      "Complete monthly lunar calendar view",
+      "Moonrise and moonset times for any location",
+      "Upcoming full moon and new moon dates",
+      "Suitable for astronomy, gardening, and planning"
+    ],
+    "moonPhaseFAQ1Q": "Quantas fases da lua existem?",
+    "moonPhaseFAQ1A": "Existem oito fases lunares principais: lua nova, crescente, quarto crescente, gibosa crescente, lua cheia, gibosa minguante, quarto minguante e minguante. Esse ciclo dura aproximadamente 29,5 dias.",
+    "moonPhaseFAQ2Q": "Quando é a próxima lua cheia?",
+    "moonPhaseFAQ2A": "A calculadora mostra a data e hora da próxima lua cheia com base na data e localização atuais. Ele também fornece um calendário completo das próximas luas cheias e luas novas.",
+    "moonPhaseFAQ3Q": "O que é a iluminação da lua?",
+    "moonPhaseFAQ3A": "A iluminação da lua é a porcentagem da superfície visível da lua que é iluminada pelo sol vista da Terra. Varia de 0% na lua nova a 100% na lua cheia, mudando gradualmente ao longo do ciclo lunar.",
+    "moonPhaseFAQ4Q": "Posso ver fases futuras da lua?",
+    "moonPhaseFAQ4A": "Sim, você pode percorrer os meses futuros no calendário lunar para ver as fases da lua previstas, porcentagens de iluminação e horários de nascer/pôr da lua para qualquer data.",
+    "eclipseAbout": "O Calendário Eclipse mostra os próximos eclipses solares e lunares com datas, tipos e informações de visibilidade. Quer você seja um entusiasta da astronomia planejando observar um eclipse ou um fotógrafo se preparando para o próximo evento celestial, esta ferramenta fornece todos os dados essenciais do eclipse que você precisa.",
+    "eclipseHowTo": [
+      "Browse the list of upcoming solar and lunar eclipses.",
+      "Click on any eclipse to see detailed information.",
+      "Check visibility regions to see if the eclipse is viewable from your location.",
+      "View eclipse type (total, partial, annular, penumbral).",
+      "Plan your observation with date and time information."
+    ],
+    "eclipseFeatures": [
+      "List of upcoming solar and lunar eclipses",
+      "Eclipse type classification with descriptions",
+      "Visibility information by geographic region",
+      "Dates and times for each eclipse event",
+      "Essential for astronomy planning and education"
+    ],
+    "eclipseFAQ1Q": "Quais tipos de eclipses existem?",
+    "eclipseFAQ1A": "Existem eclipses solares (totais, parciais e anulares) e eclipses lunares (totais, parciais e penumbrais). Eclipses solares ocorrem quando a lua bloqueia o sol, enquanto eclipses lunares ocorrem quando a Terra bloqueia a luz solar que chega ? lua.",
+    "eclipseFAQ2Q": "Quando será o próximo eclipse?",
+    "eclipseFAQ2A": "O calendário de eclipses lista todos os próximos eclipses solares e lunares com suas datas, tipos e regiões de visibilidade geral, para que você possa encontrar o próximo evento visível em sua área.",
+    "eclipseFAQ3Q": "Posso ver um eclipse da minha localização?",
+    "eclipseFAQ3A": "O calendário indica quais regiões geográficas podem visualizar cada eclipse. Para os eclipses lunares, a visibilidade é mais ampla, enquanto os eclipses solares são visíveis apenas ao longo de um caminho estreito na superfície da Terra.",
+    "eclipseFAQ4Q": "Com que frequência ocorrem eclipses?",
+    "eclipseFAQ4A": "Os eclipses solares ocorrem 2 a 5 vezes por ano, enquanto os eclipses lunares ocorrem 1 a 3 vezes por ano. Eclipses solares totais em qualquer local são raros – normalmente uma vez a cada centenas de anos.",
+    "moonDistance": "Calculadora de distância lunar",
+    "moonDistanceDesc": "Qual é a distância da Lua hoje? Encontre perigeu, apogeu e fase.",
+    "seasons": "Calculadora de estações",
+    "seasonsDesc": "Encontre a estação atual e o próximo equinócio ou solstício.",
+    "dayNightMap": "Mapa de dia e noite",
+    "dayNightMapDesc": "Como o limite dia/noite se move ao redor da Terra.",
+    "nightSky": "O céu desta noite",
+    "nightSkyDesc": "Planetas e estrelas visíveis após o anoitecer.",
+    "meteorShowers": "Chuvas de meteoros",
+    "meteorShowersDesc": "Calendário anual de chuvas de meteoros e datas de pico.",
+    "planets": "Guia dos planetas",
+    "planetsDesc": "Fatos sobre os oito planetas.",
+    "moonlightMap": "Mapa mundial do luar",
+    "moonlightMapDesc": "Como a Lua ilumina o lado noturno da Terra.",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "dayLength": "Day length"
+  },
+  "countries": {
+    "title": "Countries",
+    "description": "Navegue por todos os países e seus fusos horários, feriados e cidades.",
+    "searchPlaceholder": "Pesquisar países...",
+    "capital": "Capital",
+    "region": "Region",
+    "currency": "Currency",
+    "phoneCode": "Código do telefone",
+    "timezones": "Timezones",
+    "languages": "Languages",
+    "cities": "Cities",
+    "holidays": "Holidays",
+    "currentLocalTime": "Hora local atual (capital)",
+    "majorCitiesIn": "Principais cidades em",
+    "upcomingHolidaysIn": "Próximos feriados em",
+    "nearbyRegions": "Regiões próximas",
+    "holidaysIn": "Feriados em"
+  },
+  "timezones": {
+    "title": "Timezones",
+    "description": "Navegue por todos os fusos horários da IANA com compensações UTC e informações de horário de verão.",
+    "searchPlaceholder": "Pesquisar fusos horários...",
+    "dstInfo": "Informações de horário de verão",
+    "utcOffset": "Compensação UTC",
+    "abbreviation": "Abbreviation",
+    "offsetMinutes": "Deslocamento (minutos)",
+    "currentTime": "Hora atual",
+    "citiesInTimezone": "Cidades neste fuso horário",
+    "countriesUsing": "Países que usam este fuso horário",
+    "relatedTimezones": "Fusos horários relacionados",
+    "dstObserved": "Horário de verão observado",
+    "currentOffset": "Deslocamento atual",
+    "dstOffset": "Deslocamento do horário de verão",
+    "yes": "Yes",
+    "no": "No",
+    "aheadOf": "à frente de",
+    "behind": "behind",
+    "offsetHours": "Este fuso horário {direction} UTC em {hours} horas.",
+    "offsetMinutesStr": "Este fuso horário está deslocado em {minutes} minutos em relação ao UTC.",
+    "dstMayApply": "O horário de verão pode ser aplicado em regiões que usam esse fuso horário durante os meses de verão.",
+    "serverTime": "Hora do servidor",
+    "abbreviationsTitle": "Abreviações de fusos horários",
+    "abbreviationsDesc": "O que significam UTC, GMT, EST, PST, CET e outros códigos.",
+    "mapTitle": "Mapa mundial de fusos horários",
+    "mapDesc": "Como os deslocamentos UTC e a linha de data dividem o globo.",
+    "dstChangesTitle": "Mudanças de horário de verão no mundo",
+    "dstChangesDesc": "Quando os relógios avançam ou atrasam no mundo."
+  },
+  "tools": {
+    "title": "Todas as ferramentas",
+    "description": "Navegue por todas as ferramentas e utilitários disponíveis.",
+    "introTitle": "Encontre qualquer ferramenta que voc? precisa",
+    "introContent": "Navegue por nossa coleção completa de ferramentas utilitárias organizadas por categoria. De conversores de tempo a calculadoras de saúde, todas as ferramentas são projetadas para serem rápidas, precisas e fáceis de usar. Todas as ferramentas são totalmente gratuitas, sem necessidade de registro.",
+    "searchPlaceholder": "Ferramentas de pesquisa...",
+    "allTools": "Todas as ferramentas",
+    "favorites": "Favorites",
+    "noResults": "Nenhuma ferramenta corresponde ? sua pesquisa."
+  },
+  "weather": {
+    "title": "Clima",
+    "description": "Informações meteorológicas, previsões e dados climáticos para cidades em todo o mundo.",
+    "introTitle": "Informações meteorológicas em todo o mundo",
+    "introContent": "Acesse condições climáticas atuais, previsões e dados climáticos para cidades ao redor do mundo. Nossas ferramentas meteorológicas fornecem informações confiáveis ​​para ajudá-lo a planejar seu dia, suas viagens e suas atividades.",
+    "nav": {
+      "weather": "Weather"
+    },
+    "topCitiesSubtitle": "Clima para as principais cidades do mundo",
+    "inCity": "Tempo em {city}",
+    "feelsLike": "Parece {temp}°C",
+    "loadError": "Falha ao carregar dados meteorológicos",
+    "humidityPrecip": "Umidade e precipitação",
+    "forecast7": "Previsão de 7 dias",
+    "forecast3": "Previsão de 3 dias",
+    "humidity": "Humidity",
+    "humidityPct": "Umidade %",
+    "uvIndex": "Índice UV",
+    "wind": "Wind",
+    "liveNow": "Viva agora",
+    "updatedAt": "Atualizado {time}",
+    "subtitle": "Clima atual e previsões para cidades do mundo todo",
+    "forecastGuide": "Guia de previsão",
+    "forecastGuideDesc": "Dados de 2 semanas, horários, históricos e climáticos."
+  },
+  "cities": {
+    "title": "Cities",
+    "description": "Navegue por cidades em todo o mundo com informações de hora, clima e astronomia.",
+    "searchPlaceholder": "Pesquisar cidades...",
+    "noResults": "Nenhuma cidade encontrada",
+    "loading": "Loading",
+    "cities": "cities",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page",
+    "of": "of"
+  },
+  "holidays": {
+    "title": "Feriados",
+    "description": "Procure feriados e datas comemorativas em todo o mundo.",
+    "selectCountry": "Selecione um país",
+    "holidayPage": {
+      "title": "{name} — Datas e Tradições",
+      "description": "{name} é comemorado em {count} países. Veja as datas para 2026-2030.",
+      "celebratedIn": "Comemorado em",
+      "dates": "Dates",
+      "type": "Type",
+      "country": "Country",
+      "overview": "Overview",
+      "noDescription": "Nenhuma descrição disponível.",
+      "countries": "Countries",
+      "notFound": "Feriado não encontrado",
+      "year": "Ano",
+      "date": "Data",
+      "dayOfWeek": "Dia da semana",
+      "alsoKnownAs": "Também conhecido como \"{name}\""
+    },
+    "yearly": "Feriados em {country} {year}",
+    "browseCountries": "Procure feriados por país",
+    "today": "Today",
+    "upcoming": "Upcoming",
+    "subtitle": "Feriados e datas comemorativas no Brasil e no mundo.",
+    "todayDesc": "Veja os feriados observados hoje ao redor do mundo.",
+    "upcomingDesc": "Navegue pelos próximos feriados e observâncias ao redor do mundo.",
+    "noHolidaysToday": "Nenhum feriado importante encontrado hoje nos países acompanhados.",
+    "noUpcomingHolidays": "Nenhum feriado próximo encontrado.",
+    "browseAll": "Ver todos os feriados",
+    "observedToday": "Feriados observados hoje nos países acompanhados.",
+    "next60Days": "Feriados e observâncias dos próximos 60 dias (ao vivo de Nager.Date)."
+  },
+  "regions": {
+    "title": "Regions",
+    "description": "Navegue por todas as regiões e suas cidades em todo o mundo.",
+    "cities": "Cidades em",
+    "country": "Country",
+    "backToRegions": "Voltar para Regiões"
+  },
+  "keyboards": {
+    "title": "Teclados Virtuais",
+    "description": "Digite em diferentes idiomas usando teclados virtuais."
+  },
+  "matrix": {
+    "label": "Ferramentas e regiões relacionadas",
+    "toolsInRegion": "Ferramentas disponíveis para esta região",
+    "regionsUsingTool": "Regiões que usam esta ferramenta",
+    "nearbyCities": "Cidades próximas",
+    "neighboringCountries": "Países vizinhos"
+  },
+  "languages": {
+    "title": "Línguas Mundiais",
+    "description": "Explore idiomas de todo o mundo"
+  },
+  "toolExtras": {
+    "moonDistanceTitle": "Calculadora de distância da lua",
+    "moonDistanceDesc": "Descubra a que distância a Lua está da Terra agora ou em qualquer data. Veja perigeu, apogeu, fase lunar e um gráfico de distância aproximada.",
+    "moonDistanceIntro": "A que distância está a Lua da Terra? Insira qualquer data e hora (UTC) para ver a distância aproximada, a fase lunar e o perigeu e apogeu mais próximos.",
+    "date": "Date",
+    "timeUtc": "Hora (UTC)",
+    "now": "Agora",
+    "distanceFromEarth": "Distância da Terra",
+    "lightTravelTime": "Tempo de viagem leve",
+    "oneWay": "só de ida",
+    "lunarPhase": "Fase lunar",
+    "illuminated": "illuminated",
+    "orbitalPosition": "Posição orbital",
+    "nearPerigee": "Perto do perigeu",
+    "nearApogee": "Perto do apogeu",
+    "betweenExtremes": "Entre extremos",
+    "distanceOver31Days": "Distância superior a 31 dias",
+    "nearestPerigee": "Perigeu mais próximo (mais próximo)",
+    "nearestApogee": "Apogeu mais próximo (mais distante)",
+    "aboutCalculation": "Sobre este cálculo",
+    "moonDistanceAbout": "A Lua orbita a Terra em uma trajetória elíptica, então sua distância muda continuamente. Esta calculadora estima a distância da anomalia média da Lua, mostrando os pontos mais próximos e mais distantes no ciclo atual.",
+    "moonDistanceHowTo": [
+      "Pick a date and time in UTC.",
+      "Read the distance in kilometres and miles.",
+      "Check the phase and whether the Moon is near perigee or apogee.",
+      "Use the chart to see how the distance changes over a month."
+    ],
+    "moonDistanceFeatures": [
+      "Distance in km and miles",
+      "Light travel time",
+      "Lunar phase and illumination",
+      "Nearest perigee and apogee"
+    ],
+    "moonDistanceFAQ1Q": "A que distância está a Lua da Terra?",
+    "moonDistanceFAQ1A": "A distância média é de cerca de 384.400 km. Varia de aproximadamente 356.500 km no perigeu a 406.700 km no apogeu.",
+    "moonDistanceFAQ2Q": "Este cálculo é exato?",
+    "moonDistanceFAQ2A": "É uma aproximação simplificada, com precisão de algumas centenas de quilómetros. É adequado para planejamento e aprendizagem, não para navegação em espaçonaves.",
+    "moonDistanceFAQ3Q": "A distância da Lua afeta as marés?",
+    "moonDistanceFAQ3A": "Sim. A Lua é o principal impulsionador das marés da Terra. Quando está mais próximo, no perigeu, a amplitude das marés pode ser um pouco maior, especialmente quando o Sol e a Lua se alinham.",
+    "moonDistanceFAQ4Q": "Posso vincular a uma data específica?",
+    "moonDistanceFAQ4A": "Sim. Use os controles de data e hora para escolher um momento e copie o URL da página para compartilhar o cálculo exato.",
+    "newYearTitle": "Contagem regressiva de Ano Novo ? Quem celebra primeiro",
+    "newYearDesc": "Contagem regressiva ao vivo para o próximo ano novo em todo o mundo. Veja quais fusos horários recebem primeiro 1º de janeiro e quanto tempo até meia-noite em cada fuso.",
+    "newYearIntro": "Contagem regressiva para o próximo dia 1º de janeiro em fusos horários de todo o mundo. O Ano Novo começa primeiro em UTC+14 e se estende para o oeste – 26 horas completas antes da celebração do UTC-12.",
+    "localNewYear": "Próximo Ano Novo na sua região",
+    "whoFirst": "Quem celebra primeiro?",
+    "howTravels": "Como o Ano Novo viaja",
+    "days": "Dias",
+    "hrs": "h",
+    "min": "min",
+    "sec": "s",
+    "newYearAbout": "O Ano Novo chega a cada fuso horário à meia-noite local. Como a Terra gira de oeste para leste, os primeiros fusos horários civis na Linha Internacional de Data são comemorados primeiro.",
+    "newYearHowTo": [
+      "Check the countdown for your local time zone.",
+      "Compare zones to see who reaches midnight first.",
+      "Use the UTC+14 entry to see the first inhabited places to celebrate."
+    ],
+    "newYearFeatures": [
+      "Live local countdown",
+      "Ten major time zones ranked",
+      "UTC offset badges",
+      "Links to time zone guides"
+    ],
+    "newYearFAQ1Q": "Onde o Ano Novo começa primeiro?",
+    "newYearFAQ1A": "Kiritimati em Kiribati usa UTC+14, o horário civil mais antigo da Terra, e é normalmente o primeiro lugar habitado a receber o Ano Novo.",
+    "newYearFAQ2Q": "Por que alguns lugares têm um dia de diferença?",
+    "newYearFAQ2A": "A Linha Internacional de Data contorna ilhas e países, para que os vizinhos possam usar compensações com até 26 horas de intervalo.",
+    "newYearFAQ3Q": "Quais lugares habitados usam UTC+14?",
+    "newYearFAQ3A": "Kiritimati e algumas ilhas vizinhas de Kiribati usam UTC+14, o fuso horário civil mais antigo da Terra.",
+    "newYearFAQ4Q": "A contagem regressiva usa meu horário local?",
+    "newYearFAQ4A": "Sim. A contagem regressiva principal reflete o fuso horário local do seu navegador, enquanto a lista de classificação mostra quando chega a meia-noite em cada fuso listado.",
+    "personalEventsIntro": "Datas e eventos importantes — além dos seus próprios eventos, salvos neste navegador.",
+    "addYourOwn": "Adicione seu próprio evento",
+    "eventName": "Nome do evento",
+    "type": "Type",
+    "addEvent": "Adicionar evento",
+    "savedLocally": "eventos pessoais salvos localmente. Os eventos ficam neste dispositivo.",
+    "yours": "yours",
+    "delete": "Delete",
+    "personal": "Personal",
+    "meeting": "Meeting",
+    "birthday": "Birthday",
+    "appointment": "Appointment",
+    "other": "Other",
+    "tzMapTitle": "Mapa interativo de fuso horário",
+    "tzMapDesc": "Clique em um marcador de cidade para ver sua hora local atual e o deslocamento UTC. As faixas coloridas mostram as compensações UTC padrão; as fronteiras são aproximadas e as fronteiras políticas podem alterá-las.",
+    "findCity": "Encontre uma cidade...",
+    "noCity": "Nenhuma cidade correspondente no mapa.",
+    "observesDst": "Observa o horário de verão",
+    "noDst": "Sem horário de verão",
+    "fullCityInfo": "Informações completas sobre o horário da cidade",
+    "dayNightTitle": "Mapa interativo de dia e noite",
+    "dayNightDesc": "Veja quais partes da Terra estão sob luz do dia agora ou arraste o controle deslizante de tempo para observar o movimento do terminador. Amarelo marca a luz do dia; azul escuro marca a noite.",
+    "dayNightLive": "Live",
+    "chooseTime": "Escolha o horário",
+    "daylight": "Daylight",
+    "night": "Night",
+    "dayLength": "Duração do dia",
+    "sunriseApprox": "Nascer/pôr do sol (hora solar local)",
+    "solarDeclination": "Declinação solar",
+    "subsolarLongitude": "Longitude subsolar",
+    "worldSearchAll": "Pesquisar todas as cidades...",
+    "sortBy": "Classificar por",
+    "utcOffset": "Deslocamento UTC",
+    "localTime": "Hora local",
+    "cityName": "Nome da cidade",
+    "timezone": "Timezone",
+    "localDate": "Data local",
+    "addCity": "Adicionar cidade",
+    "reset": "Reset",
+    "savedCities": "cidades salvas neste navegador",
+    "remove": "Remove",
+    "noCities": "Nenhuma cidade para mostrar. Adicione uma acima ou limpe sua pesquisa.",
+    "weather16Note": "As previsões além de 7 dias são indicativas e tornam-se menos confiáveis com a distância.",
+    "embedTitle": "Widgets incorporáveis",
+    "embedDesc": "Adicione um relógio ao vivo, uma contagem regressiva ou um emblema meteorológico ao seu site. Copie o trecho abaixo e cole-o em qualquer página HTML.",
+    "clockEmbed": "Widget de relógio ao vivo",
+    "countdownEmbed": "Widget de contagem regressiva",
+    "weatherEmbed": "Widget de emblema meteorológico",
+    "copy": "Copiar trecho",
+    "copied": "Copiado!",
+    "apiDocsTitle": "API gratuita de hora e data",
+    "apiDocsDesc": "Use nossos endpoints JSON públicos para taxas de câmbio, feriados, informações de fuso horário e eventos históricos. Nenhuma conta é necessária para os endpoints gratuitos.",
+    "endpoint": "Endpoint",
+    "example": "Example",
+    "response": "Response",
+    "parameters": "Parameters",
+    "noAuth": "Nenhuma autenticação necessária",
+    "onThisDayTitle": "Neste dia na história",
+    "onThisDayDesc": "Descubra eventos históricos que aconteceram neste dia.",
+    "pickDate": "Escolha uma data (mês e dia) para explorar o que aconteceu na história.",
+    "today": "Hoje",
+    "loading": "Carregando...",
+    "noEvents": "Nenhum evento encontrado para esta data.",
+    "onThisDaySource": "Fonte de dados: byabbe.se/on-this-day (Wikimedia). Algumas datas podem ter cobertura limitada.",
+    "weatherIn": "Clima em",
+    "weatherDesc": "Condições atuais, previsão por hora e de 16 dias para",
+    "currencyDesc": "Converta moedas com taxas de câmbio em tempo real. Conversor gratuito com BRL, USD, EUR e mais.",
+    "eventsDesc": "Datas e eventos importantes em todo o mundo. Procure feriados, datas comemorativas e ocasiões especiais.",
+    "widgetsTitle": "Widgets grátis para seu site",
+    "widgetsDesc": "Adicione um relógio ao vivo gratuito, contagem regressiva ou widget de previsão do tempo ao seu site com uma simples incorporação de iframe.",
+    "add": "Adicionar",
+    "copyLink": "Copiar link",
+    "utcOffsetComparison": "Comparação de deslocamento UTC",
+    "daytime": "Dia",
+    "nighttime": "Noite",
+    "moveUp": "Mover para cima",
+    "moveDown": "Mover para baixo",
+    "dstActive": "Horário de verão ativo",
+    "shareWorldClock": "Compartilhar este relógio",
+    "meetingPlannerLead": "Encontre o melhor horário de reunião entre fusos horários, com horário de trabalho e horário de verão.",
+    "meetingDate": "Data da reunião",
+    "duration": "Duração",
+    "utcSlot": "Faixa UTC selecionada",
+    "workStart": "Início do trabalho",
+    "workEnd": "Fim do trabalho",
+    "workDays": "Dias úteis",
+    "addParticipant": "Adicionar participante",
+    "bestTimes": "Melhores horários",
+    "recommended": "Recomendado",
+    "allWithinWorkingHours": "Todos os participantes estão no horário de trabalho.",
+    "noPerfectSlot": "Nenhum horário perfeito encontrado",
+    "noPerfectSlotDesc": "Escolha o horário com menos conflitos ou ajuste o horário de trabalho.",
+    "best": "Melhor",
+    "meetingTimeline": "Linha do tempo de 24 horas",
+    "participant": "Participante",
+    "workingHours": "Horário de trabalho",
+    "inconvenient": "Inconveniente",
+    "outsideHours": "Fora do horário",
+    "selectedSlotDetails": "Detalhes do horário selecionado",
+    "nonexistentTime": "Este horário local não existe por causa da mudança de horário.",
+    "ambiguousTime": "Este horário local é ambíguo porque o relógio atrasa.",
+    "nonWorkingDay": "Dia não útil",
+    "printableCalendar": "Calendário para impressão",
+    "printableCalendarDesc": "Create a printable calendar with holidays, custom styles, and PDF/HTML export.",
+    "printSavePdf": "Imprimir / Salvar como PDF",
+    "downloadHtml": "Baixar HTML",
+    "view": "Visualização",
+    "yearly": "Anual",
+    "monthly": "Mensal",
+    "weekly": "Semanal",
+    "customRange": "Intervalo personalizado",
+    "yearLabel": "Ano",
+    "monthLabel": "Mês",
+    "weekOf": "Semana de",
+    "startDate": "Data inicial",
+    "endDate": "Data final",
+    "country": "País",
+    "languageLabel": "Idioma / formato",
+    "firstDayOfWeek": "Primeiro dia da semana",
+    "sunday": "Domingo",
+    "monday": "Segunda-feira",
+    "paperSize": "Tamanho do papel",
+    "orientation": "Orientação",
+    "portrait": "Retrato",
+    "landscape": "Paisagem",
+    "design": "Design",
+    "minimal": "Mínimo",
+    "professional": "Profissional",
+    "colorful": "Colorido",
+    "weekNumbers": "Números da semana",
+    "showHolidays": "Feriados",
+    "holidaysSource": "Fonte dos feriados",
+    "holidayYearNote": "As datas são mostradas para o(s) ano(s) selecionado(s).",
+    "holidayLoadError": "Não foi possível carregar os feriados.",
+    "holidaysInMonth": "Feriados deste mês",
+    "invalidRange": "Selecione um intervalo de datas válido (máx. 24 meses).",
+    "excludePublicHolidays": "Excluir feriados",
+    "holidaysLoaded": "feriados carregados",
+    "weekendsOnly": "Apenas fins de semana (sem calendário de feriados)",
+    "countBusinessDays": "Contar dias úteis",
+    "businessDaysResult": "Dias úteis",
+    "totalCalendarDays": "Total de dias corridos",
+    "weekendDays": "Dias de fim de semana",
+    "publicHolidaysExcluded": "Feriados excluídos",
+    "businessDaysExplain": "A contagem usa o calendário do país selecionado. Por padrão, a data inicial é excluída e a data final incluída; fins de semana e feriados são excluídos.",
+    "addBusinessDays": "Adicionar dias úteis",
+    "businessDaysToAdd": "Dias úteis a adicionar",
+    "resultDate": "Data resultante",
+    "addBusinessDaysExplain": "Adiciona dias úteis à data inicial, pulando fins de semana e (opcionalmente) feriados do país selecionado.",
+    "smartDateCalculator": "Calculadora de datas inteligente",
+    "smartDateCalculatorDesc": "Calcule a diferença entre datas, adicione ou subtraia tempo, descubra sua idade ou conte dias úteis com feriados do país.",
+    "betweenDates": "Entre datas",
+    "addSubtract": "Adicionar / subtrair",
+    "ageCalculator": "Calculadora de idade",
+    "businessDaysMode": "Dias úteis",
+    "weeksAndDays": "Semanas e dias",
+    "monthsAndDays": "Meses e dias",
+    "yearsMonthsDays": "Anos, meses, dias",
+    "direction": "Direção",
+    "forward": "Para frente",
+    "backward": "Para trás",
+    "betweenExplain": "Dias corridos são a diferença absoluta de dias. Dias úteis excluem fins de semana e (opcionalmente) feriados do país selecionado. Data inicial excluída, data final incluída.",
+    "startLabel": "Início",
+    "endLabel": "Fim",
+    "subtract": "Subtrair",
+    "daysLabel": "Dias",
+    "weeksLabel": "Semanas",
+    "monthsLabel": "Meses",
+    "yearsLabel": "Anos",
+    "addExplain": "Adiciona/subtrai anos, depois meses e depois dias (com base no calendário; meses e anos bissextos são tratados).",
+    "birthDate": "Data de nascimento",
+    "asOfDate": "Na data de",
+    "age": "Idade",
+    "totalMonths": "Total de meses",
+    "ageExplain": "A idade é calculada em anos, meses e dias de calendário (anos bissextos e duração dos meses considerados).",
+    "countdownTitle": "Contagem regressiva para qualquer data",
+    "countdownLead": "Crie uma contagem regressiva compartilhável com fuso horário, temas e prévia ao vivo.",
+    "createCountdown": "Criar contagem regressiva",
+    "editCountdown": "Editar contagem regressiva",
+    "timezoneLabel": "Fuso horário do evento",
+    "description": "Descrição (opcional)",
+    "theme": "Tema",
+    "saveCountdown": "Salvar contagem regressiva",
+    "saveChanges": "Salvar alterações",
+    "newCountdown": "Nova contagem regressiva",
+    "countdownPreview": "Visualização da contagem regressiva",
+    "eventArrived": "Chegou a hora!",
+    "eventArrivedDesc": "Esta contagem regressiva chegou a zero.",
+    "hoursShort": "Horas",
+    "minutesShort": "Minutos",
+    "secondsShort": "Segundos",
+    "downloadImage": "Baixar imagem",
+    "savedCountdowns": "Suas contagens regressivas salvas",
+    "noSavedCountdowns": "Nenhuma contagem regressiva salva ainda. Crie uma e clique em Salvar.",
+    "savedLocallyCountdowns": "Salvos localmente neste navegador. Links compartilhados contêm apenas os detalhes do evento que você escolher.",
+    "sharedView": "Visualização de contagem compartilhada",
+    "countdownPrivacyNote": "Os links de compartilhamento são gerados a partir dos detalhes do evento (sem conta, sem dados privados).",
+    "edit": "Editar",
+    "time": "Hora",
+    "stopwatchTitle": "Cronômetro",
+    "stopwatchDesc": "Cronômetro online com tempos de volta. Inicie, pare, reinicie e registre voltas.",
+    "timerTitle": "Temporizador online",
+    "timerDesc": "Defina um temporizador online com alarme. Horas, minutos e segundos.",
+    "themedTimersTitle": "Temporizadores temáticos",
+    "themedTimersDesc": "Temporizadores para atividades comuns como cozinhar, treinar e estudar.",
+    "timersTitle": "Temporizadores e contagens regressivas",
+    "timersDesc": "Ferramentas online de cronômetro, temporizador e contagem regressiva. Acompanhe o tempo e conte até qualquer data.",
+    "newYearCountdownTitle": "Contagem regressiva de Ano Novo",
+    "newYearCountdownDesc": "Veja quem comemora o Ano Novo primeiro, fuso horário por fuso horário.",
+    "compareTitle": "Comparar cidades e países",
+    "compareDesc": "Compare cidades e países lado a lado — hora, fuso horário, população e mais.",
+    "compareCitiesTitle": "Comparar cidades",
+    "compareCitiesDesc": "Compare hora local, fuso horário, deslocamento UTC, população e astronomia entre duas cidades.",
+    "compareCountriesTitle": "Comparar {a} vs {b}",
+    "compareCountriesDesc": "Compare {a} e {b} lado a lado: capital, população, moeda, fuso horário, idiomas e muito mais.",
+    "browseCities": "Explorar cidades",
+    "browseCountries": "Explorar países",
+    "cityNotFound": "Cidade não encontrada",
+    "weatherKeyword": "clima {city}",
+    "forecastKeyword": "previsão {city}",
+    "temperatureKeyword": "temperatura {city}",
+    "loadingCity": "Carregando cidade...",
+    "setLabel": "Definir",
+    "pause": "Pausar",
+    "timerFinished": "Temporizador finalizado!",
+    "start": "Iniciar",
+    "stop": "Parar",
+    "lap": "Volta",
+    "laps": "Voltas",
+    "themedCountdowns": "Contagens regressivas temáticas",
+    "themedCountdownsDesc": "Contagens regressivas ao vivo para datas populares ao redor do mundo.",
+    "createYourOwn": "Crie a sua",
+    "newYear": "Ano Novo",
+    "christmas": "Natal",
+    "halloween": "Halloween",
+    "valentinesDay": "Dia dos Namorados",
+    "independenceDayUS": "Dia da Independência (EUA)",
+    "aprilFoolsDay": "Dia da Mentira",
+    "aboutUtc": "Sobre UTC",
+    "timezoneAnomaliesLink": "Anomalias de fuso horário",
+    "nyNoteKiritimati": "Primeiro lugar habitado a ver o Ano Novo",
+    "nyNoteSamoa": "Pulou um dia em 2011",
+    "nyNoteAuckland": "Verão Ano Novo",
+    "nyNoteSydney": "Verão Ano Novo",
+    "nyNoteLondon": "UTC / GMT",
+    "nyNoteNewYork": "Hora do Leste",
+    "nyNoteLosAngeles": "Horário do Pacífico",
+    "nyNoteHonolulu": "Uma das ?ltimas grandes cidades",
+    "myEvent": "Meu evento",
+    "daysUpper": "DIAS",
+    "hoursUpper": "HORAS",
+    "minutesUpper": "MINUTOS",
+    "secondsUpper": "SEGUNDOS",
+    "slate": "Ardósia",
+    "ocean": "Oceano",
+    "sunset": "Pôr do sol",
+    "forest": "Floresta",
+    "rose": "Rosa",
+    "copyCode": "Copiar código",
+    "copiedCode": "Copiado!",
+    "embedGuide": "Guia de widgets incorporáveis",
+    "apiDocsLink": "Documentação API gratuita",
+    "hoursLabel": "Horas",
+    "minutesLabel": "Minutos",
+    "startTime": "Hora de início",
+    "endTime": "Hora de término",
+    "result": "Resultado",
+    "isoWeek": "Semana ISO",
+    "dateTimeOfBirth": "Data e hora de nascimento",
+    "totalSecondsLived": "Total de segundos vividos",
+    "firstCity": "Primeira cidade",
+    "secondCity": "Segunda cidade",
+    "sameTime": "Mesma hora",
+    "ahead": "? frente",
+    "behind": "Atrás",
+    "hour": "hora",
+    "minute": "minuto",
+    "loanAmount": "Valor do empréstimo ($)",
+    "interestRate": "Taxa de juros (%)",
+    "loanTermYears": "Prazo do empréstimo (anos)",
+    "monthlyPayment": "Pagamento mensal",
+    "totalPayment": "Pagamento total",
+    "billAmount": "Valor da conta ($)",
+    "tipPercentage": "Porcentagem da gorjeta (%)",
+    "tipAmount": "Valor da gorjeta",
+    "total": "Total",
+    "metricKgCm": "Métrico (kg/cm)",
+    "imperialLbIn": "Imperial (lb/pol.)",
+    "weight": "Peso",
+    "height": "Altura",
+    "yourBmi": "Seu IMC",
+    "underweight": "Abaixo do peso",
+    "normal": "Normal",
+    "overweight": "Sobrepeso",
+    "obese": "Obesidade",
+    "gradesCommaSeparated": "Notas (separadas por vírgula)",
+    "average": "Média",
+    "letterGrade": "Nota em letra",
+    "percentageCalculator": "Calculadora de porcentagem",
+    "value": "Valor",
+    "percentage": "Porcentagem (%)",
+    "population": "Population",
+    "sunrise": "Nascer do sol",
+    "moon": "Lua",
+    "illumination": "illumination",
+    "moonrise": "Nascer da lua",
+    "moonset": "Pôr da lua",
+    "solarNoon": "Meio-dia solar",
+    "goldenHour": "Hora dourada",
+    "updatedJustNow": "Atualizado agora",
+    "viewWeather": "Ver clima ?",
+    "fullDetails": "Detalhes completos ?",
+    "fullCityDetails": "Detalhes completos da cidade ?",
+    "todaysSunriseSunset": "Nascer e pôr do sol de hoje",
+    "upcomingHolidays": "Próximos feriados",
+    "timezoneDetails": "Detalhes do fuso horário",
+    "fullName": "Nome completo",
+    "coordinates": "Coordenadas",
+    "elevation": "Elevation",
+    "sameTimezone": "Mesmo fuso horário",
+    "explore": "Explorar",
+    "quickActions": "Ações rápidas",
+    "detailedTimePage": "Página de tempo detalhada",
+    "cityInformation": "Informações da cidade",
+    "nearbyCities": "Cidades próximas",
+    "exploreMore": "Explorar mais",
+    "dstObserved": "Horário de verão observado",
+    "dstNotObserved": "Sem horário de verão",
+    "currentLocalTime": "Hora local atual",
+    "distance": "Distância",
+    "countryOverview": "Visão geral do país",
+    "geography": "Geografia",
+    "climate": "Clima",
+    "economy": "Economia",
+    "currency": "Moeda",
+    "officialCurrencyCode": "Código oficial da moeda",
+    "phoneCode": "Código do telefone",
+    "internationalDialingCode": "Código de discagem internacional",
+    "keyFacts": "Fatos principais",
+    "region": "Região",
+    "subregion": "Sub-região",
+    "capital": "Capital",
+    "languages": "Idiomas",
+    "nativeName": "Nome nativo",
+    "countryCode": "Código do país",
+    "capitalCoordinates": "Coordenadas da capital",
+    "geographicDetails": "Detalhes geográficos",
+    "dataNotYetAvailable": "Dados ainda não disponíveis",
+    "noTimezoneDataAvailable": "Não há dados de fuso horário disponíveis",
+    "geographicRange": "Faixa geográfica",
+    "latitudeRange": "Faixa de latitude",
+    "longitudeRange": "Faixa de longitude",
+    "coordinateDataNotYetAvailable": "Dados de coordenadas ainda não disponíveis",
+    "faq": "Perguntas frequentes",
+    "nextFullMoon": "Próxima Lua Cheia",
+    "nextNewMoon": "Próxima Lua Nova",
+    "phase": "Fase",
+    "name": "Nome",
+    "moonPhase": "Fase da lua",
+    "month": "Mês",
+    "avgSunrise": "Média Nascer do sol",
+    "avgSunset": "Média Pôr do sol",
+    "avgDayLength": "Média Duração do dia",
+    "change": "Change",
+    "morningBegins": "A manhã começa",
+    "eveningEnds": "Fim da noite",
+    "blueHour": "Hora azul",
+    "noCitiesFound": "Nenhuma cidade encontrada.",
+    "language": "Idioma",
+    "languageInfoAbout": "Informações sobre o idioma {name}.",
+    "approxSpeakers": "Aproximadamente {count} milhões de falantes em todo o mundo.",
+    "directionLabel": "Direction",
+    "rightToLeft": "Da direita para a esquerda",
+    "leftToRight": "Da esquerda para a direita",
+    "languageInfoCode": "Informações e fatos sobre o idioma para o código: {code}.",
+    "holidayLegend": "Legenda de feriados",
+    "countryDetails": "Detalhes do país?",
+    "timeDifference": "Diferença horária",
+    "sideBySideComparison": "Comparação lado a lado",
+    "category": "Categoria",
+    "viewTimePage": "Ver página de tempo {name}",
+    "viewDetails": "Ver detalhes de {name}",
+    "comparisonTable": "Tabela comparativa",
+    "climateDataInfo": "Dados climáticos e informações de fuso horário para {name}.",
+    "currentLocalTimeIn": "Hora local atual em {name}",
+    "todayIn": "Hoje em {name}",
+    "whatTimeIn": "Que horas em {name}?",
+    "timeIn": "Hora em {name}",
+    "distanceBetween": "Distância entre {nameA} e {nameB}",
+    "distanceInfo": "{nameA} a {nameB}: {km} km ({mi} mi) ? tempo de voo, diferença horária e muito mais.",
+    "km": "km",
+    "miles": "milhas",
+    "flightTime": "Tempo de voo",
+    "timeDiff": "Diferença horária",
+    "bearing": "Rumo",
+    "currentTimeIn": "Hora atual em",
+    "straightLineDistance": "Distância em linha reta",
+    "from": "De",
+    "to": "Para",
+    "timeInCity": "Hora em {name} ?",
+    "distanceDetails": "Detalhes da distância",
+    "kilometers": "Quilômetros",
+    "milesLabel": "Milhas",
+    "estimatedFlightTime": "Tempo estimado de voo",
+    "estimatedDrivingTime": "Tempo estimado de condução",
+    "economicInfo": "Indicadores económicos e informação de telecomunicações para {name}.",
+    "aboutEconomy": "Sobre a economia de {name}",
+    "geographicFacts": "Fatos e números geográficos para {name}.",
+    "allMajorMoonPhases": "Todas as principais fases da lua em {year}",
+    "moonAppearanceNote": "Cada ponto mostra a aparência da lua todas as noites? passe o mouse para obter detalhes.",
+    "dailyMoonData": "Dados diários da lua para {name} ({year})",
+    "moonPhasesNear": "Fases da lua perto de {name}",
+    "todayInCity": "Hoje em {name}",
+    "daylightDurationThroughout": "Duração da luz do dia em {name} ao longo de {year}",
+    "monthlySunSummary": "Resumo solar mensal para {name} ({year})",
+    "fullSunCalendar": "Calendário completo de nascer e pôr do sol de {year} para {name}",
+    "sunriseSunsetNear": "Nascer e pôr do sol perto de {name}",
+    "viewFullCityDetails": "Ver detalhes completos da cidade ?",
+    "astronomyTodayIn": "Astronomia hoje em {name}",
+    "sameTimezoneCities": "Cidades com mesmo fuso horário",
+    "countryDetailsArrow": "Detalhes do país?",
+    "yearlyCalendarFor": "Calendário anual para {year}. Veja todos os meses, semanas e dias de {year}.",
+    "yearlyCalendarForShort": "Calendário anual para {year}.",
+    "printableCalendarTitle": "Calendário imprimível {year} - {name}",
+    "cityTimeWeatherMore": "{city}, {country}: hora, clima e mais",
+    "climateTitle": "Clima de {name}",
+    "climateDesc": "Informações sobre clima e fuso horário para {name}, incluindo fusos horários e coordenadas geográficas.",
+    "distanceMetaDesc": "Calcule a distância entre {a}, {aCountry} e {b}, {bCountry}. Visualize em quilômetros e milhas, além do tempo estimado de voo.",
+    "economyTitle": "Economia de {name}",
+    "economyDesc": "Indicadores económicos para {name}, incluindo informações monetárias e de telecomunicações.",
+    "geographyTitle": "Geografia de {name}",
+    "geographyDesc": "Informações geográficas para {name}, incluindo região, sub-região, idiomas e coordenadas da capital.",
+    "holidaysIn": "Feriados em {name}",
+    "publicHolidaysFor": "Feriados para {name}.",
+    "publicHolidaysInCountry": "Feriados, feriados e datas comemorativas em {name}.",
+    "publicHolidaysInYear": "Feriados em {name} {year}",
+    "publicHolidaysInYearDesc": "{count} feriados e datas comemorativas em {name} para {year}.",
+    "keyboardTitle": "{name} Teclado - Ferramenta de digitação virtual on-line gratuita {name}",
+    "keyboardTitleAlt": "Teclado {name} - Digite em {native} online",
+    "regionTitle": "{region}, {country}",
+    "citiesInRegion": "Cidades em {region}, {country}",
+    "timezoneTitle": "{name} Fuso horário",
+    "calendar": "Calendário",
+    "moonMetaTitle": "Fases da Lua e Calendário da Lua Cheia para {city}, {country} ({year})",
+    "moonMetaDesc": "A fase da lua desta noite em {city}, além do calendário lunar {year} completo: datas exatas de lua nova e lua cheia com nomes tradicionais, luas azuis, horários de nascer e pôr da lua e iluminação diária.",
+    "sunMetaTitle": "Nascer e pôr do sol em {city}, {country} ({year})",
+    "sunMetaDesc": "Horários diários do nascer e pôr do sol para {city}, {country} em {year}. Veja o nascer e o pôr do sol exatos de hoje, a hora dourada, a programação do crepúsculo, o meio-dia solar e o gráfico de duração do dia.",
+    "currentTimeMetaTitle": "Hora atual em {city}, {country} | Hora local agora",
+    "currentTimeMetaDesc": "Hora local atual em {city}, {country}. Fuso horário: {tz} ({abbr}), deslocamento UTC: {offset}. Nascer do sol: {sunrise}, pôr do sol: {sunset}. Relógio ao vivo grátis.",
+    "currentTimeMetaTitleShort": "Hora atual em {city}, {country}",
+    "currentTimeMetaDescShort": "Hora local ao vivo, informações de fuso horário e astronomia para {city}, {country}.",
+    "whatTimeMetaTitle": "Que horas são em {city}, {country}? | Hora local atual",
+    "whatTimeMetaDesc": "Descubra a hora local atual em {city}, {country}. Fuso horário: {tz} ({abbr}), população: {pop}. Nascer do sol: {sunrise}, pôr do sol: {sunset}.",
+    "whatTimeMetaTitleShort": "Que horas são em {city}, {country}?",
+    "whatTimeMetaDescShort": "Hora local atual, fuso horário, nascer/pôr do sol e clima para {city}, {country}.",
+    "faqCurrentTimeQ": "Qual ? a hora atual em {city}?",
+    "faqCurrentTimeA": "A hora local atual em {city}, {country} é exibida em tempo real nesta página. {city} está no fuso horário {tz} ({abbr}).",
+    "faqTimezoneQ": "Qual é o fuso horário de {city}?",
+    "faqTimezoneA": "{city} está no fuso horário {tz}, abreviado como {abbr}, com um deslocamento UTC de {offset}.",
+    "faqCountryQ": "Em que país está {city}?",
+    "faqCountryA": "{city} fica em {country}.",
+    "faqWhatTimeQ": "Que horas são em {city} agora?",
+    "faqWhatTimeA": "A hora local atual em {city}, {country} é mostrada nesta página com um relógio ao vivo que é atualizado a cada segundo. {city} está no fuso horário {tz} ({abbr}), deslocamento UTC {offset}.",
+    "faqWhatTimezoneQ": "Qual fuso horário {city} usa?",
+    "faqWhatTimezoneA": "{city} usa o fuso horário {tz} ({abbr}), com um deslocamento UTC de {offset}. {dst}",
+    "faqPopulationQ": "Qual é a população de {city}?",
+    "faqPopulationA": "{city} tem uma população de aproximadamente {pop} pessoas, o que a torna uma das cidades notáveis ​​em {country}.",
+    "faqSunQ": "Quando o sol nasce e se põe em {city} hoje?",
+    "faqSunA": "O nascer do sol de hoje em {city} é às {sunrise} e o pôr do sol é às {sunset}. A duração do dia é de aproximadamente {dayLength}.",
+    "keyboardMetaTitle": "{name} Teclado - Ferramenta de digitação virtual on-line gratuita {name}",
+    "keyboardMetaTitleAlt": "Teclado {name} - Digite em {native} online",
+    "fullCalendar": "Calendário completo?",
+    "compareTime": "Comparar tempo",
+    "compareTimeDesc": "Compare a hora atual em {city} com outra cidade.",
+    "searchForCity": "Buscar uma cidade...",
+    "embedThisClock": "Incorporar este relógio",
+    "embedClockDesc": "Exiba a hora atual em {city} no seu site com este widget incorporável.",
+    "copyEmbedCode": "Copiar código incorporado",
+    "shift": "Shift",
+    "sunriseSunsetDetails": "Detalhes do nascer e do pôr do sol?",
+    "dayNightMapAria": "Mapa mundial mostrando as regiões diurnas e noturnas atuais",
+    "timezoneMapAria": "Mapa do fuso horário mundial com marcadores de cidade",
+    "jumpToToday": "Ir para hoje",
+    "browseAnyMonth": "Navegue em qualquer mês. Hoje está em destaque.",
+    "weekday": "Dia da semana",
+    "doomsdayNote": "Datas Doomsday: 1/3 (1/4 em anos bissextos), 2/28 (2/29), 3/7, 4/4, 5/9, 6/6, 7/11, 8/8, 9/5, 10/10, 11/7, 12/12 ? todas caem no mesmo dia da semana em um determinado ano.",
+    "dayOfWeek": "Dia da semana",
+    "unixTimestamp": "Timestamp Unix",
+    "iso8601": "ISO 8601",
+    "scale": "Escala",
+    "celsius": "Celsius",
+    "fahrenheit": "Fahrenheit",
+    "kelvin": "Kelvin",
+    "trackLunarPhases": "Acompanhe as fases lunares e o calendário lunar",
+    "illuminationCycle": "Ciclo de iluminação de 29,5 dias",
+    "dayOfCycle": "Dia do ciclo",
+    "illuminationPercent": "% de iluminação",
+    "dateAndTime": "Data e hora",
+    "citiesToAnnounce": "Cidades para anunciar",
+    "upToN": "(at? {n})",
+    "chooseValidDateTime": "Escolha uma data e hora válidas para ver o anúncio.",
+    "searchCity": "Buscar cidade...",
+    "noCitiesYet": "Nenhuma cidade ainda. Pesquise acima para adicionar uma.",
+    "sunriseSunsetCalcDesc": "Calcule o nascer do sol, o pôr do sol e as horas do dia",
+    "precipitation": "Precipitation",
+    "cat_length": "Comprimento",
+    "cat_weight": "Peso",
+    "cat_volume": "Volume",
+    "daylightDurationThroughoutYear": "Duração da luz do dia durante todo o ano",
+    "widgetsIntro": "Incorpore um relógio ao vivo, contagem regressiva ou widget de previsão do tempo em qualquer site com uma linha de HTML. Os widgets são hospedados por datetimefrom.com, portanto não há nada para instalar.",
+    "yourWebsiteAddress": "Endereço do seu site",
+    "optionalAbsoluteUrl": "Opcional? usado para gerar um URL de incorporação absoluto.",
+    "showsCurrentTimeInSelectedCity": "Mostra a hora atual na cidade selecionada.",
+    "countsDownToAnyDate": "Conta regressivamente at? qualquer data que voc? escolher.",
+    "weatherWidget": "Widget de clima",
+    "showsCurrentWeatherForSelectedCity": "Mostra o clima atual da cidade selecionada.",
+    "worldClockWidget": "Widget de relógio mundial",
+    "compactClockNoCity": "Um relógio compacto sem etiqueta de cidade.",
+    "clockPreview": "Pré-visualização do relógio",
+    "weatherPreview": "Pré-visualização do tempo",
+    "worldClock": "Relógio mundial",
+    "countdown": "Contagem regressiva",
+    "eventLabel": "Nome do evento",
+    "embeddableWidgetsGuide": "Guia de widgets incorporáveis?",
+    "freeApiDocs": "Documentação API gratuita?",
+    "enterPastDateTime": "Insira uma data e hora válidas no passado.",
+    "loadingLiveHolidayData": "Carregando dados de feriados ao vivo...",
+    "noHolidaysFound": "Nenhum feriado encontrado.",
+    "eventNamePlaceholder": "por exemplo Festa de aniversário",
+    "popular": "Popular:",
+    "dstLabel": "Horário de verão",
+    "standardOffset": "Deslocamento padrão",
+    "greeting": "Greeting",
+    "totalSpeakers": "Total de falantes",
+    "countriesWhereSpoken": "Países onde se fala",
+    "facts": "Fatos",
+    "script": "escrita",
+    "liveTimezoneData": "Dados de fuso horário ao vivo",
+    "liveFromIana": "Ao vivo a partir de dados de fuso horário da IANA (internacional)",
+    "timeGeneral": "Hora/Geral",
+    "weather": "Clima",
+    "timeZone": "Fuso horário",
+    "sunAndMoon": "Sol e lua",
+    "timezones": "Fusos horários",
+    "majorCitiesIn": "Principais cidades em {country}",
+    "viewAllCount": "Ver todas {count} ?",
+    "populationDistribution": "Distribuição populacional",
+    "totalPopulationOfTop": "População total das {count} principais cidades: {total}",
+    "moonIn": "Lua em {city}",
+    "realTime": "Tempo real",
+    "humidity": "Umidade",
+    "wind": "Vento",
+    "tools": "Ferramentas",
+    "currencyExchange": "Câmbio",
+    "amount": "Valor",
+    "updatedFromExchangeRateApi": "Atualizado de exchangerate-api.com",
+    "quickLinks": "Links rápidos",
+    "cities": "Cidades",
+    "nearbyRegions": "Regiões próximas",
+    "romanNumeralConverter": "Conversor de algarismos romanos",
+    "liveClock": "Relógio ao vivo",
+    "weatherInLondon": "Clima em Londres",
+    "clockLabel": "relógio",
+    "weatherLabel": "clima",
+    "hours": "Horas",
+    "mins": "Min",
+    "secs": "Seg",
+    "timeHasArrived": "A hora chegou!",
+    "weatherDataUnavailable": "Dados meteorológicos indisponíveis",
+    "timeDifferenceFrom": "Diferença horária de {city}",
+    "businessDaysLead": "Calculate working days between dates, excluding weekends and public holidays.",
+    "moonAge": "Moon age",
+    "city": "City",
+    "compareCountriesCardTitle": "Compare Countries",
+    "compareCountriesCardDesc": "Compare two countries side by side: capital, population, currency, timezones, languages, and more."
+  },
+  "infoPages": {
+    "calendarMonths": {
+      "title": "Meses do Ano",
+      "description": "Uma referência sobre os doze meses do calendário gregoriano, suas durações e a origem de seus nomes.",
+      "intro": "O calendário gregoriano divide o ano em doze meses com duração de 28 a 31 dias. Saiba como cada mês recebeu seu nome e quantos dias ele tem.",
+      "crumbs": [
+        {
+          "label": "Calendário",
+          "href": "/calendar"
+        },
+        {
+          "label": "Meses"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Janeiro",
+          "body": "31 dias. Nomeado em homenagem a Jano, o deus romano dos começos."
+        },
+        {
+          "title": "Fevereiro",
+          "body": "28 dias (29 em anos bissextos). O mês mais curto, estendido a cada quatro anos."
+        },
+        {
+          "title": "Março",
+          "body": "31 dias. Nomeado em homenagem a Marte, o deus romano da guerra."
+        },
+        {
+          "title": "Abril",
+          "body": "30 dias. Possivelmente do latim aperire, \"abrir\"."
+        },
+        {
+          "title": "Maio",
+          "body": "31 dias. Nomeado em homenagem a Maia, uma deusa romana do crescimento."
+        },
+        {
+          "title": "Junho",
+          "body": "30 dias. Nomeado em homenagem a Juno, rainha dos deuses romanos."
+        },
+        {
+          "title": "Julho",
+          "body": "31 dias. Nomeado em homenagem a Júlio César."
+        },
+        {
+          "title": "Agosto",
+          "body": "31 dias. Nomeado em homenagem ao imperador Augusto."
+        },
+        {
+          "title": "Setembro",
+          "body": "30 dias. Do latim septem, \"sete\"."
+        },
+        {
+          "title": "Outubro",
+          "body": "31 dias. Do latim octo, \"oito\"."
+        },
+        {
+          "title": "Novembro",
+          "body": "30 dias. Do latim novem, \"nove\"."
+        },
+        {
+          "title": "Dezembro",
+          "body": "31 dias. Do latim decem, \"dez\"."
+        }
+      ]
+    },
+    "timeDstChanges": {
+      "title": "Mudanças do horário de verão no mundo",
+      "description": "Acompanhe as mudanças do horário de verão no mundo: quando os relógios adiantam ou atrasam, quais países adotam o horário de verão e como os deslocamentos mudam.",
+      "intro": "O horário de verão (DST) é a prática de adiantar os relógios durante os meses mais quentes para aproveitar melhor a luz do dia à noite. Cerca de 70 países o adotam, e as regras variam de região para região.",
+      "crumbs": [
+        {
+          "label": "Hora",
+          "href": "/time"
+        },
+        {
+          "label": "Mudanças do horário de verão"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Quando os relógios mudam",
+          "bullets": [
+            "Hemisfério Norte: os relógios geralmente adiantam em março e atrasam em outubro ou novembro.",
+            "Hemisfério Sul: os relógios geralmente adiantam em setembro ou outubro e atrasam em março ou abril.",
+            "Na UE e no Reino Unido, as mudanças ocorrem no último domingo de março e de outubro.",
+            "Nos Estados Unidos, o horário de verão começa no segundo domingo de março e termina no primeiro domingo de novembro."
+          ]
+        },
+        {
+          "title": "Regiões que não adotam o horário de verão",
+          "body": "Muitos países próximos ao equador têm pouca variação sazonal de luz do dia e não usam o horário de verão. Isso inclui a maior parte da África, Índia, China, Japão e grande parte da América do Sul. Algumas regiões aboliram o horário de verão permanentemente nos últimos anos, incluindo a Rússia (2014) e a Turquia (2016)."
+        },
+        {
+          "title": "Como o horário de verão afeta a hora local",
+          "body": "Quando o horário de verão começa, os relógios adiantam uma hora — normalmente 02:00 vira 03:00 —, então o dia tem 23 horas. Quando termina, os relógios atrasam uma hora, tornando o dia de 25 horas. Durante essas transições, alguns horários locais ocorrem duas vezes ou não ocorrem.",
+          "links": [
+            {
+              "label": "Guia do horário de verão",
+              "href": "/guides/dst"
+            },
+            {
+              "label": "Conversor de fuso horário",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Diferença de horário",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "Ver fusos horários",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "timezonesAbbreviations": {
+      "title": "Abreviações de fusos horários",
+      "description": "Explore abreviações comuns de fusos horários como UTC, GMT, EST, PST, CET e IST, o que significam e onde são usadas.",
+      "intro": "As abreviações de fusos horários são códigos curtos usados para identificar fusos horários e estados de horário de verão. Muitas abreviações são compartilhadas por várias regiões, por isso o deslocamento UTC costuma ser o identificador mais confiável.",
+      "crumbs": [
+        {
+          "label": "Fusos horários",
+          "href": "/timezones"
+        },
+        {
+          "label": "Abreviações"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Padrões universais e globais",
+          "body": "Essas abreviações são usadas em todo o mundo como pontos de referência, em vez de pertencerem a uma única cidade ou país.",
+          "bullets": [
+            "UTC — Tempo Universal Coordenado, o padrão global moderno de tempo.",
+            "GMT — Tempo Médio de Greenwich, o predecessor histórico do UTC.",
+            "UT — Tempo Universal, uma escala de tempo astronômica intimamente relacionada ao UTC.",
+            "Z — Hora \"Zulu\", a designação militar e da aviação para UTC."
+          ]
+        },
+        {
+          "title": "América do Norte",
+          "bullets": [
+            "EST / EDT — Horário Padrão / de Verão do Leste (UTC-5 / UTC-4).",
+            "CST / CDT — Horário Padrão / de Verão Central (UTC-6 / UTC-5).",
+            "MST / MDT — Horário Padrão / de Verão das Montanhas (UTC-7 / UTC-6).",
+            "PST / PDT — Horário Padrão / de Verão do Pacífico (UTC-8 / UTC-7).",
+            "AKST / AKDT — Horário Padrão / de Verão do Alasca (UTC-9 / UTC-8).",
+            "HST — Horário Padrão do Havaí (UTC-10), sem horário de verão."
+          ]
+        },
+        {
+          "title": "Europa, África e Ásia",
+          "bullets": [
+            "GMT / BST — Reino Unido (UTC+0 / UTC+1 no verão).",
+            "CET / CEST — Horário da Europa Central (UTC+1 / UTC+2).",
+            "EET / EEST — Horário da Europa Oriental (UTC+2 / UTC+3).",
+            "MSK — Horário Padrão de Moscou (UTC+3), sem horário de verão.",
+            "IST — Horário Padrão da Índia (UTC+5:30).",
+            "JST — Horário Padrão do Japão (UTC+9), sem horário de verão.",
+            "AEST / AEDT — Horário do Leste Australiano (UTC+10 / UTC+11)."
+          ]
+        },
+        {
+          "title": "Por que as abreviações podem ser ambíguas",
+          "body": "A mesma abreviação pode se referir a deslocamentos diferentes: \"IST\" pode significar Horário Padrão da Índia, Horário Padrão da Irlanda ou Horário Padrão de Israel. \"CST\" pode significar Horário Padrão Central, Horário Padrão da China ou Horário Padrão de Cuba. Sempre confirme a cidade ou o deslocamento UTC quando a precisão for importante.",
+          "links": [
+            {
+              "label": "Conversor de fuso horário",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Diferença de horário",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "Todos os fusos horários",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "timezonesMap": {
+      "title": "Mapa mundial de fusos horários",
+      "description": "Entenda o mapa mundial de fusos horários: como os deslocamentos UTC dividem o globo, por que as fronteiras se curvam e como o horário de verão as altera sazonalmente.",
+      "intro": "Um mapa de fusos horários mostra como o mundo é dividido em regiões que compartilham o mesmo horário padrão. As fronteiras raramente seguem linhas retas — elas contornam países, estados e ilhas por razões políticas e práticas.",
+      "crumbs": [
+        {
+          "label": "Fusos horários",
+          "href": "/timezones"
+        },
+        {
+          "label": "Mapa"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Como ler um mapa de fusos horários",
+          "body": "Cada faixa representa um deslocamento UTC — a diferença em relação ao Tempo Universal Coordenado. Os deslocamentos vão de UTC-12 a UTC+14. A Linha Internacional de Data, perto da longitude 180°, é onde a data do calendário muda.",
+          "bullets": [
+            "As cores ou faixas mostram deslocamentos padrão, geralmente em horas inteiras ou meias horas.",
+            "Algumas regiões usam deslocamentos de 30 ou 45 minutos, como Índia (UTC+5:30) e Nepal (UTC+5:45).",
+            "O horário de verão desloca muitas regiões uma hora à frente durante parte do ano.",
+            "Decisões políticas podem mudar deslocamentos e fronteiras com pouco aviso."
+          ]
+        },
+        {
+          "title": "Características notáveis dos fusos horários",
+          "bullets": [
+            "A Linha Internacional de Data ziguezagueia para manter nações insulares no mesmo dia.",
+            "Kiribati usa UTC+14, o fuso horário mais adiantado da Terra.",
+            "A China abrange cinco fusos horários geográficos, mas usa um único horário padrão (UTC+8).",
+            "O fuso horário Pacific/Apia pulou um dia inteiro em 2011 ao cruzar a Linha de Data."
+          ]
+        },
+        {
+          "title": "Explore por cidade ou país",
+          "body": "Use as ferramentas abaixo para encontrar o deslocamento atual exato e a hora local de qualquer lugar, em vez de depender de um mapa estático.",
+          "links": [
+            {
+              "label": "Relógio mundial",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "Relógio mundial pessoal",
+              "href": "/time/personal-world-clock"
+            },
+            {
+              "label": "Diferença de horário",
+              "href": "/time/time-difference"
+            },
+            {
+              "label": "Conversor de fuso horário",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Todos os fusos horários",
+              "href": "/timezones"
+            },
+            {
+              "label": "Mapa de dia e noite",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "Contagem regressiva para o Ano Novo",
+              "href": "/timers/new-year"
+            }
+          ]
+        }
+      ]
+    },
+    "weatherForecast": {
+      "title": "Guia de previsão do tempo",
+      "description": "Entenda as previsões do tempo: tendências de 2 semanas, previsões hora a hora, clima passado e normais climatológicas — e onde encontrá-las para qualquer cidade.",
+      "intro": "Os dados meteorológicos respondem a perguntas diferentes dependendo do período. As previsões de curto prazo são muito precisas, enquanto as tendências de longo prazo e as médias climáticas descrevem padrões, e não condições exatas.",
+      "crumbs": [
+        {
+          "label": "Clima",
+          "href": "/weather"
+        },
+        {
+          "label": "Guia de previsão"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Previsão de 2 semanas",
+          "body": "Os modelos meteorológicos numéricos modernos podem oferecer tendências úteis com até cerca de 14 dias de antecedência. A confiança diminui com o tempo: os primeiros 3–5 dias geralmente são confiáveis, enquanto os dias 8–14 devem ser tratados como tendências."
+        },
+        {
+          "title": "Previsão hora a hora",
+          "body": "As previsões horárias mostram temperatura, probabilidade de precipitação, vento e umidade para cada hora. São ideais para planejar atividades ao ar livre e deslocamentos, e são mais precisas nas próximas 24–48 horas."
+        },
+        {
+          "title": "Semana passada e clima histórico",
+          "body": "Os registros históricos do tempo vêm de estações meteorológicas e modelos de reanálise. São úteis para entender como estavam as condições em uma data específica, embora a cobertura varie por região."
+        },
+        {
+          "title": "Normais climatológicas",
+          "body": "As normais climatológicas são médias de 30 anos de temperatura, precipitação e outras medidas. Elas descrevem o que é típico para um lugar e um mês, e não o que acontecerá em um dia específico.",
+          "links": [
+            {
+              "label": "Central do clima",
+              "href": "/weather"
+            },
+            {
+              "label": "Clima em Tóquio",
+              "href": "/weather/tokyo"
+            },
+            {
+              "label": "Clima em Londres",
+              "href": "/weather/london"
+            },
+            {
+              "label": "Clima em Nova York",
+              "href": "/weather/new-york"
+            },
+            {
+              "label": "Clima por país",
+              "href": "/countries"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyMoonlightMap": {
+      "title": "Mapa mundial do luar",
+      "description": "Saiba como o luar ilumina a Terra: a fração iluminada, o nascer e o pôr da Lua e por que a Lua é visível em horários diferentes a cada noite.",
+      "intro": "Assim como o Sol ilumina metade da Terra, a Lua ilumina parte do lado noturno do nosso planeta. A quantidade de luar que você vê depende da fase da Lua, de sua posição acima do horizonte e da sua localização.",
+      "crumbs": [
+        {
+          "label": "Astronomia",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Mapa do luar"
+        }
+      ],
+      "sections": [
+        {
+          "title": "A fração iluminada",
+          "body": "A fase da Lua descreve quanto de sua face iluminada pelo Sol podemos ver da Terra: 0% na Lua nova, 50% no quarto crescente e no quarto minguante, e 100% na Lua cheia. Uma Lua crescente é visível à noite; uma Lua minguante nasce mais tarde e é melhor vista antes do amanhecer."
+        },
+        {
+          "title": "Nascer e pôr da Lua",
+          "bullets": [
+            "A Lua nova nasce por volta do nascer do sol e se põe por volta do pôr do sol, por isso geralmente é invisível.",
+            "O quarto crescente nasce por volta do meio-dia e se põe por volta da meia-noite.",
+            "A Lua cheia nasce por volta do pôr do sol e se põe por volta do nascer do sol.",
+            "O quarto minguante nasce por volta da meia-noite e se põe por volta do meio-dia."
+          ]
+        },
+        {
+          "title": "Encontrando o luar para sua localização",
+          "body": "Use as tabelas de fases da Lua e de luas anuais para ver a fração iluminada e os horários do nascer da Lua para uma cidade e data específicas.",
+          "links": [
+            {
+              "label": "Fase da Lua",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "Lua por cidade e ano",
+              "href": "/moon/london/2026"
+            },
+            {
+              "label": "Mapa de dia e noite",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "Céu desta noite",
+              "href": "/astronomy/night-sky"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyDayNightMap": {
+      "title": "Mapa mundial de dia e noite",
+      "description": "Entenda como funciona o mapa mundial de dia e noite: a linha do terminador, a rotação da Terra, as estações e por que as horas de luz variam conforme a latitude.",
+      "intro": "A qualquer momento, cerca de metade da Terra está em luz do dia e metade na escuridão. A fronteira entre elas — o terminador — avança para oeste à medida que o planeta gira, dando a cada lugar seu nascer e pôr do sol.",
+      "crumbs": [
+        {
+          "label": "Astronomia",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Mapa de dia e noite"
+        }
+      ],
+      "sections": [
+        {
+          "title": "A linha do terminador",
+          "body": "O terminador é a linha móvel que separa o dia da noite. Não é uma linha reta em um mapa plano: sua curva muda com a estação porque o eixo da Terra é inclinado em cerca de 23,4°.",
+          "bullets": [
+            "Locais a leste do terminador já viram o nascer do sol.",
+            "Locais a oeste dele verão o nascer do sol mais tarde.",
+            "Perto dos polos, o terminador pode permanecer acima ou abaixo do horizonte por meses."
+          ]
+        },
+        {
+          "title": "Por que as horas de luz variam",
+          "body": "O equador recebe cerca de 12 horas de luz do dia o ano todo. Longe do equador, a luz do dia varia de longos dias de verão a curtos dias de inverno. Acima dos círculos Ártico e Antártico, o Sol pode não nascer ou não se pôr por dias ou meses."
+        },
+        {
+          "title": "Explore o nascer e o pôr do sol para sua cidade",
+          "links": [
+            {
+              "label": "Nascer e pôr do sol",
+              "href": "/astronomy/sunrise-sunset"
+            },
+            {
+              "label": "Sol por cidade e ano",
+              "href": "/sun/london/2026"
+            },
+            {
+              "label": "Fases da Lua",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "Distância da Lua",
+              "href": "/astronomy/moon-distance"
+            },
+            {
+              "label": "Calculadora de estações",
+              "href": "/astronomy/seasons"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyMeteorShowers": {
+      "title": "Calendário de chuvas de meteoros",
+      "description": "Um calendário anual das principais chuvas de meteoros, suas datas de pico, cometas de origem e quantos meteoros por hora você pode esperar.",
+      "intro": "As chuvas de meteoros ocorrem quando a Terra atravessa detritos deixados por cometas ou asteroides. Elas se repetem na mesma época todos os anos, e cada uma tem um radiante — o ponto no céu de onde os meteoros parecem se originar.",
+      "crumbs": [
+        {
+          "label": "Astronomia",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Chuvas de meteoros"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Principais chuvas de meteoros anuais",
+          "bullets": [
+            "Quadrântidas — pico por volta de 3–4 de janeiro, até 80–100 meteoros/hora.",
+            "Perseidas — pico por volta de 12–13 de agosto, até 60–100 meteoros/hora; detritos do cometa Swift–Tuttle.",
+            "Oriônidas — pico por volta de 21–22 de outubro, cerca de 20 meteoros/hora; detritos do cometa Halley.",
+            "Leônidas — pico por volta de 17–18 de novembro, taxas variáveis; detritos do cometa Tempel–Tuttle.",
+            "Geminídeas — pico por volta de 13–14 de dezembro, até 120 meteoros/hora; uma das chuvas mais confiáveis."
+          ]
+        },
+        {
+          "title": "Como observar uma chuva de meteoros",
+          "body": "Encontre um local escuro, longe das luzes da cidade, deixe pelo menos 20 minutos para seus olhos se adaptarem e olhe na direção da constelação do radiante. A melhor observação geralmente ocorre nas horas após a meia-noite, quando o seu lado da Terra está voltado para o fluxo de detritos."
+        },
+        {
+          "title": "Mais recursos de astronomia",
+          "links": [
+            {
+              "label": "Céu desta noite",
+              "href": "/astronomy/night-sky"
+            },
+            {
+              "label": "Fase da Lua",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "Guia de eclipses",
+              "href": "/astronomy/eclipse"
+            },
+            {
+              "label": "Calculadora de estações",
+              "href": "/astronomy/seasons"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyNightSky": {
+      "title": "Céu desta noite — Planetas e estrelas",
+      "description": "Um guia de observação do céu: quais planetas e estrelas estão visíveis esta noite, como encontrá-los e como o luar afeta a visibilidade.",
+      "intro": "O céu noturno muda a cada noite à medida que a Terra orbita o Sol. Os planetas se deslocam contra o fundo das estrelas, a Lua passa por suas fases e diferentes constelações aparecem com as estações.",
+      "crumbs": [
+        {
+          "label": "Astronomia",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Céu noturno"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Planetas visíveis a olho nu",
+          "bullets": [
+            "Mercúrio e Vênus aparecem perto do Sol, logo após o pôr do sol ou antes do nascer do sol.",
+            "Marte tem uma cor avermelhada distinta e pode ficar brilhante por semanas.",
+            "Júpiter geralmente é o segundo planeta mais brilhante depois de Vênus e é visível durante grande parte do ano.",
+            "Saturno aparece como um ponto amarelado estável; um pequeno telescópio revela seus anéis."
+          ]
+        },
+        {
+          "title": "Como se orientar no céu",
+          "body": "Comece localizando a Ursa Maior, que aponta para Polaris (a Estrela do Norte) no Hemisfério Norte. No Hemisfério Sul, use o Cruzeiro do Sul. A partir daí, mapas estelares e aplicativos de astronomia podem identificar o que está acima da sua localização e horário."
+        },
+        {
+          "title": "Quando observar",
+          "body": "As melhores vistas ocorrem em noites claras e sem lua, longe da poluição luminosa das cidades. Uma Lua minguante crescente ou Lua nova oferece os céus mais escuros, enquanto uma Lua cheia ofusca as estrelas fracas.",
+          "links": [
+            {
+              "label": "Fase da Lua",
+              "href": "/astronomy/moon-phase"
+            },
+            {
+              "label": "Mapa de dia e noite",
+              "href": "/astronomy/day-night-map"
+            },
+            {
+              "label": "Chuvas de meteoros",
+              "href": "/astronomy/meteor-showers"
+            },
+            {
+              "label": "Guia dos planetas",
+              "href": "/astronomy/planets"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomyPlanets": {
+      "title": "Planetas do Sistema Solar",
+      "description": "Explore os oito planetas do nosso sistema solar: sua ordem a partir do Sol, tamanhos, duração dos dias, anos e fatos principais.",
+      "intro": "O sistema solar tem oito planetas orbitando o Sol. Eles vão de pequenos mundos rochosos próximos ao Sol a planetas gigantes gasosos e gelados muito além do cinturão de asteroides.",
+      "crumbs": [
+        {
+          "label": "Astronomia",
+          "href": "/astronomy"
+        },
+        {
+          "label": "Planetas"
+        }
+      ],
+      "sections": [
+        {
+          "title": "1. Mercúrio",
+          "body": "O menor planeta; ano de 88 dias, rotação de 59 dias. As temperaturas variam de -180 °C a 430 °C."
+        },
+        {
+          "title": "2. Vênus",
+          "body": "Tamanho semelhante ao da Terra, mas com uma atmosfera densa de CO₂ e superfície próxima de 465 °C; gira lentamente para trás."
+        },
+        {
+          "title": "3. Terra",
+          "body": "Nosso lar; o único planeta conhecido com água líquida na superfície e vida. Um ano = 365,25 dias."
+        },
+        {
+          "title": "4. Marte",
+          "body": "O planeta vermelho; um dia (sol) tem cerca de 24h 37min, um ano tem 687 dias terrestres. Abriga o Olympus Mons, o maior vulcão."
+        },
+        {
+          "title": "5. Júpiter",
+          "body": "O maior planeta, um gigante gasoso com um dia de 10 horas e uma órbita de 12 anos. A Grande Mancha Vermelha é uma tempestade com séculos de idade."
+        },
+        {
+          "title": "6. Saturno",
+          "body": "Famoso por seus anéis feitos de gelo e rocha; menos denso que a água. Um ano dura cerca de 29 anos terrestres."
+        },
+        {
+          "title": "7. Urano",
+          "body": "Um gigante de gelo inclinado de lado (98°), o que gera estações extremas. Um ano dura 84 anos terrestres."
+        },
+        {
+          "title": "8. Netuno",
+          "body": "O planeta mais distante, um gigante de gelo com ventos supersônicos; descoberto em 1846 por meio da matemática antes de ser observado."
+        },
+        {
+          "title": "Planetas anões e mais",
+          "body": "Plutão, Ceres, Éris, Haumea e Makemake são classificados como planetas anões. O cinturão de asteroides fica entre Marte e Júpiter, e o Cinturão de Kuiper se estende além de Netuno.",
+          "links": [
+            {
+              "label": "Céu desta noite",
+              "href": "/astronomy/night-sky"
+            },
+            {
+              "label": "Chuvas de meteoros",
+              "href": "/astronomy/meteor-showers"
+            },
+            {
+              "label": "Guia de eclipses",
+              "href": "/astronomy/eclipse"
+            }
+          ]
+        }
+      ]
+    },
+    "calendarDays": {
+      "title": "Dias da semana",
+      "description": "Uma referência sobre os sete dias da semana, suas origens e abreviações comuns em inglês e em outros idiomas.",
+      "intro": "A semana de sete dias é usada há milhares de anos. No calendário gregoriano, a semana vai de domingo a sábado em alguns países e de segunda a domingo em outros.",
+      "crumbs": [
+        {
+          "label": "Calendário",
+          "href": "/calendar"
+        },
+        {
+          "label": "Dias"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Domingo",
+          "body": "Nomeado em homenagem ao Sol. Na ISO 8601, o domingo é o sétimo e último dia da semana (abreviação: Sun)."
+        },
+        {
+          "title": "Segunda-feira",
+          "body": "Nomeado em homenagem à Lua. A ISO 8601 considera a segunda-feira como o primeiro dia da semana (abreviação: Mon)."
+        },
+        {
+          "title": "Terça-feira",
+          "body": "Nomeado em homenagem ao deus nórdico Týr (abreviação: Tue)."
+        },
+        {
+          "title": "Quarta-feira",
+          "body": "Nomeado em homenagem a Woden/Odin (abreviação: Wed)."
+        },
+        {
+          "title": "Quinta-feira",
+          "body": "Nomeado em homenagem a Thor, o deus do trovão (abreviação: Thu)."
+        },
+        {
+          "title": "Sexta-feira",
+          "body": "Nomeado em homenagem a Frigg ou Freya (abreviação: Fri)."
+        },
+        {
+          "title": "Sábado",
+          "body": "Nomeado em homenagem ao deus romano Saturno (abreviação: Sat)."
+        },
+        {
+          "title": "Ferramentas baseadas na semana",
+          "links": [
+            {
+              "label": "Calculadora de dia da semana",
+              "href": "/date/weekday-calculator"
+            },
+            {
+              "label": "Calculadora de número da semana",
+              "href": "/date/week-number"
+            },
+            {
+              "label": "Calculadora de dias úteis",
+              "href": "/date/business-days"
+            },
+            {
+              "label": "Calendário mensal",
+              "href": "/calendar/monthly"
+            }
+          ]
+        }
+      ]
+    },
+    "calendarFunHolidays": {
+      "title": "Feriados divertidos e datas comemorativas",
+      "description": "Descubra feriados divertidos e incomuns de todo o mundo, do Dia da Pizza ao Dia do Pi e muito mais.",
+      "intro": "Além dos feriados oficiais, as comunidades celebram centenas de datas comemorativas bem-humoradas. Esses feriados divertidos geralmente não são dias de folga, mas são uma forma divertida de marcar interesses em comum e tradições curiosas.",
+      "crumbs": [
+        {
+          "label": "Calendário",
+          "href": "/calendar"
+        },
+        {
+          "label": "Feriados divertidos"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Feriados divertidos conhecidos",
+          "bullets": [
+            "14 de março — Dia do Pi (3/14), celebrado por entusiastas da matemática no mundo todo.",
+            "Sexta-feira 13 — um dia associado à superstição em muitas culturas.",
+            "1º de abril — Dia da Mentira, um dia de pegadinhas.",
+            "31 de outubro — Halloween, com raízes no festival celta de Samhain.",
+            "Última sexta-feira de novembro — Black Friday, um grande dia de compras nos EUA."
+          ]
+        },
+        {
+          "title": "Datas de comida e hobbies",
+          "bullets": [
+            "9 de fevereiro — Dia Nacional da Pizza (EUA).",
+            "20 de abril — Dia Nacional do Bolo de Abacaxi Invertido (EUA).",
+            "8 de agosto — Dia Internacional do Gato.",
+            "23 de setembro — Dia da Visibilidade Bissexual.",
+            "10 de dezembro — Dia Internacional dos Direitos Humanos (uma data oficial da ONU)."
+          ]
+        },
+        {
+          "title": "Explore feriados oficiais",
+          "body": "Para feriados públicos oficiais por país e ano, use as ferramentas abaixo.",
+          "links": [
+            {
+              "label": "Central de feriados",
+              "href": "/holidays"
+            },
+            {
+              "label": "Feriados de hoje",
+              "href": "/holidays/today"
+            },
+            {
+              "label": "Próximos feriados",
+              "href": "/holidays/upcoming"
+            },
+            {
+              "label": "Calendário anual",
+              "href": "/calendar/2026"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesDst": {
+      "title": "O que é o horário de verão? Guia completo",
+      "description": "O horário de verão (DST) é a prática de adiantar os relógios em uma hora durante os meses de verão. Saiba como funciona, quais países usam e por que é controverso.",
+      "intro": "Tudo o que você precisa saber sobre a mudança de horário duas vezes por ano, quais países participam e o debate sobre sua utilidade.",
+      "crumbs": [
+        {
+          "label": "Hora",
+          "href": "/time"
+        },
+        {
+          "label": "Guias",
+          "href": "/guides"
+        },
+        {
+          "label": "O que é o horário de verão?"
+        }
+      ],
+      "sections": [
+        {
+          "title": "O que é o horário de verão?",
+          "body": "O horário de verão (DST) é a prática sazonal de adiantar os relógios em uma hora nos meses mais quentes para aproveitar melhor a luz do fim do dia. Os relógios geralmente são adiantados na primavera (“spring forward”) e atrasados no outono (“fall back”). O objetivo principal é aproveitar melhor a luz natural no verão."
+        },
+        {
+          "title": "Quais países usam o horário de verão?",
+          "body": "O DST é observado em cerca de 70 países, principalmente na Europa e na América do Norte. Regiões notáveis:",
+          "bullets": [
+            "América do Norte: Estados Unidos, Canadá, México (maior parte)",
+            "Europa: todos os países da UE, Reino Unido, Suíça, Noruega, Ucrânia",
+            "América do Sul: Chile, Paraguai, partes do Brasil",
+            "Oceania: Austrália (alguns estados), Nova Zelândia",
+            "Oriente Médio: Irã, Israel, Líbano"
+          ]
+        },
+        {
+          "title": "Quando começa e termina o horário de verão?",
+          "body": "As datas variam por país e hemisfério:",
+          "bullets": [
+            "Hemisfério Norte (EUA, Canadá, Europa): geralmente começa em março e termina em novembro (EUA) ou outubro (Europa).",
+            "Hemisfério Sul (Chile, Nova Zelândia): geralmente começa em setembro/outubro e termina em março/abril.",
+            "Países equatoriais: não observam o DST."
+          ]
+        },
+        {
+          "title": "A controvérsia",
+          "body": "O DST é debatido há décadas. Críticos dizem que a economia de energia é mínima, enquanto as mudanças de horário prejudicam o sono e aumentam riscos à saúde. Vários países aboliram o DST ou o tornaram permanente."
+        },
+        {
+          "title": "Como o DST afeta a conversão de horário",
+          "body": "O DST é um fator crucial ao converter horários entre fusos. Nosso conversor de fuso horário considera automaticamente o status do DST em todas as cidades suportadas.",
+          "links": [
+            {
+              "label": "Conversor de fuso horário",
+              "href": "/time/timezone-converter"
+            }
+          ]
+        },
+        {
+          "title": "Ferramentas relacionadas",
+          "links": [
+            {
+              "label": "Conversor de fuso horário",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Relógio mundial",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "Todos os fusos horários",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesLeapYear": {
+      "title": "Como funcionam os anos bissextos: guia completo",
+      "description": "Aprenda como funcionam os anos bissextos, por que existe o 29 de fevereiro, as regras para determiná-los e a história das reformas dos calendários juliano e gregoriano.",
+      "intro": "Um guia completo para entender por que existe o 29 de fevereiro, as regras dos anos bissextos e a história das reformas do calendário.",
+      "crumbs": [
+        {
+          "label": "Hora",
+          "href": "/time"
+        },
+        {
+          "label": "Guias",
+          "href": "/guides"
+        },
+        {
+          "label": "Anos bissextos"
+        }
+      ],
+      "sections": [
+        {
+          "title": "O problema: o quarto de dia extra",
+          "body": "A Terra não orbita o Sol em exatamente 365 dias. Um ano solar dura cerca de 365,242 dias. Esse quarto de dia extra se acumula e, após quatro anos, soma quase um dia inteiro."
+        },
+        {
+          "title": "A solução: os dias bissextos",
+          "body": "Para manter o calendário alinhado às estações, adicionamos um dia extra — 29 de fevereiro — a cada quatro anos. Esse é o dia bissexto, e os anos que o têm são anos bissextos."
+        },
+        {
+          "title": "As 3 regras dos anos bissextos",
+          "body": "Para determinar se um ano é bissexto, aplicam-se três regras:",
+          "bullets": [
+            "Regra 1: se o ano é divisível por 4, é bissexto.",
+            "Regra 2: se o ano é divisível por 100, não é bissexto.",
+            "Regra 3: se o ano é divisível por 400, é bissexto."
+          ]
+        },
+        {
+          "title": "Exemplos",
+          "body": "O ano 2000 foi bissexto (divisível por 400). O ano 1900 não foi (divisível por 100, mas não por 400). O ano 2004 foi bissexto. O ano 2100 não será bissexto."
+        },
+        {
+          "title": "A história dos anos bissextos",
+          "body": "O conceito remonta à Roma antiga. Júlio César introduziu o calendário juliano em 45 a.C. Em 1582, o papa Gregório XIII introduziu o calendário gregoriano, removendo três dias bissextos a cada 400 anos."
+        },
+        {
+          "title": "Curiosidades",
+          "body": "Pessoas nascidas em 29 de fevereiro são chamadas de “leaplings”. Há cerca de 5 milhões no mundo. O calendário gregoriano tem exatamente 97 anos bissextos a cada 400 anos."
+        },
+        {
+          "title": "Ferramentas relacionadas",
+          "links": [
+            {
+              "label": "Calculadora de duração",
+              "href": "/date/duration-calculator"
+            },
+            {
+              "label": "Calendário",
+              "href": "/calendar"
+            },
+            {
+              "label": "Calculadora de dias úteis",
+              "href": "/date/business-days"
+            },
+            {
+              "label": "Conversor de unidades",
+              "href": "/converters/unit"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesTimezoneAnomalies": {
+      "title": "Fusos horários incomuns: guia de deslocamentos de 30 e 45 minutos",
+      "description": "Nem todos os fusos horários têm uma hora de diferença. Descubra fusos com deslocamentos de 30 e 45 minutos, incluindo Índia, Nepal, Irã e mais.",
+      "intro": "Explore fusos horários que quebram a regra de uma hora, por que existem e as histórias por trás de seus deslocamentos incomuns.",
+      "crumbs": [
+        {
+          "label": "Hora",
+          "href": "/time"
+        },
+        {
+          "label": "Guias",
+          "href": "/guides"
+        },
+        {
+          "label": "Fusos horários incomuns"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Por que existem deslocamentos incomuns",
+          "body": "A maioria dos fusos horários difere por exatamente uma hora. No entanto, muitos países fogem desse padrão por razões políticas, geográficas ou históricas."
+        },
+        {
+          "title": "Fusos com deslocamento de 30 minutos",
+          "body": "Várias regiões usam deslocamento de 30 minutos em relação ao UTC:",
+          "bullets": [
+            "Índia (UTC+5:30) — o país mais populoso com deslocamento de meia hora",
+            "Irã (UTC+3:30) — observado o ano todo",
+            "Mianmar (UTC+6:30) — antigo Burma Time",
+            "Afeganistão (UTC+4:30)",
+            "Terra Nova (UTC-3:30) — província canadense com fuso próprio",
+            "Venezuela (UTC-4:30 até 2016, agora UTC-4)",
+            "Sri Lanka (UTC+5:30) — compartilha o deslocamento com a Índia",
+            "Ilhas Marquesas (UTC-9:30) — Polinésia Francesa"
+          ]
+        },
+        {
+          "title": "Fusos com deslocamento de 45 minutos",
+          "body": "Apenas três lugares no mundo usam deslocamento de 45 minutos:",
+          "bullets": [
+            "Nepal (UTC+5:45) — baseado na hora solar média de Katmandu",
+            "Ilhas Chatham (UTC+12:45) — território da Nova Zelândia",
+            "Eucla (UTC+8:45) — região remota da Austrália Ocidental"
+          ]
+        },
+        {
+          "title": "Por que a Índia usa UTC+5:30",
+          "body": "Após a independência em 1947, a Índia escolheu um único fuso com deslocamento de 30 minutos para equilibrar o nascer e o pôr do sol em seu vasto território."
+        },
+        {
+          "title": "O UTC+5:45 único do Nepal",
+          "body": "O Nepal definiu seu fuso como UTC+5:45 com base na hora solar média de Katmandu. A diferença de 15 minutos em relação à Índia também afirma sua independência."
+        },
+        {
+          "title": "Ferramentas relacionadas",
+          "links": [
+            {
+              "label": "Conversor de fuso horário",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Relógio mundial",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "Todos os fusos horários",
+              "href": "/timezones"
+            },
+            {
+              "label": "O que é o horário de verão?",
+              "href": "/guides/dst"
+            },
+            {
+              "label": "Quantos fusos horários existem?",
+              "href": "/guides/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesTimezones": {
+      "title": "Quantos fusos horários existem? Guia completo",
+      "description": "Existem 40 fusos horários no total, incluindo os fracionários. Saiba como funcionam e por que alguns países têm vários.",
+      "intro": "Um guia completo para entender os fusos horários do mundo, deslocamentos fracionários e por que medir o tempo é mais complexo do que parece.",
+      "crumbs": [
+        {
+          "label": "Hora",
+          "href": "/time"
+        },
+        {
+          "label": "Guias",
+          "href": "/guides"
+        },
+        {
+          "label": "Quantos fusos horários?"
+        }
+      ],
+      "sections": [
+        {
+          "title": "A resposta rápida",
+          "body": "Existem 40 fusos horários no total quando se contam todos os deslocamentos fracionários, incluindo os 24 fusos principais de uma hora e 16 fusos adicionais com deslocamentos de 15, 30 ou 45 minutos."
+        },
+        {
+          "title": "Por que mais de 24?",
+          "body": "Se todos os países seguissem o sistema original de uma hora por fuso, haveria exatamente 24. Vários fatores criam fusos adicionais:",
+          "bullets": [
+            "Fusos de meia hora: Índia (UTC+5:30), Irã (UTC+3:30) e Afeganistão (UTC+4:30).",
+            "Fusos de quarto de hora: Nepal (UTC+5:45), Ilhas Chatham (UTC+12:45) e Eucla na Austrália (UTC+8:45).",
+            "Horário de verão (DST): muitos países adiantam o relógio em uma hora no verão.",
+            "Linha Internacional de Data: ziguezagueia para evitar países e ilhas."
+          ]
+        },
+        {
+          "title": "Países com mais fusos horários",
+          "body": "Alguns países abrangem vários fusos devido ao tamanho:",
+          "bullets": [
+            "França: 13 fusos horários (incluindo territórios ultramarinos)",
+            "Estados Unidos: 11 fusos horários (incluindo territórios)",
+            "Rússia: 11 fusos horários",
+            "Reino Unido: 9 fusos horários (incluindo territórios ultramarinos)",
+            "Austrália: 5 fusos horários (incluindo territórios externos)"
+          ]
+        },
+        {
+          "title": "Como os fusos horários são medidos?",
+          "body": "Os fusos horários são definidos pelo deslocamento em relação ao Tempo Universal Coordenado (UTC), o padrão mundial desde 1972."
+        },
+        {
+          "title": "Ferramentas relacionadas",
+          "body": "Explore nossas ferramentas de hora:",
+          "links": [
+            {
+              "label": "Conversor de fuso horário",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Relógio mundial",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "Planejador de reuniões",
+              "href": "/time/meeting-planner"
+            },
+            {
+              "label": "Todos os fusos horários",
+              "href": "/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "guidesUtcVsGmt": {
+      "title": "UTC vs GMT: qual é a diferença? Guia completo",
+      "description": "UTC e GMT são frequentemente usados como sinônimos, mas não são a mesma coisa. Veja as diferenças, a história e quando usar cada padrão.",
+      "intro": "Uma explicação clara de como UTC e GMT diferem, por que são confundidos e quando usar cada um.",
+      "crumbs": [
+        {
+          "label": "Hora",
+          "href": "/time"
+        },
+        {
+          "label": "Guias",
+          "href": "/guides"
+        },
+        {
+          "label": "UTC vs GMT"
+        }
+      ],
+      "sections": [
+        {
+          "title": "A resposta rápida",
+          "body": "GMT é um fuso horário usado no Reino Unido e em alguns países africanos. UTC é um padrão de tempo — o relógio de referência mundial. Mostram a mesma hora, mas o GMT pode observar horário de verão, enquanto o UTC nunca muda."
+        },
+        {
+          "title": "O que é GMT?",
+          "body": "Greenwich Mean Time é a hora solar média no Observatório Real de Greenwich, Londres. De 1884 a 1972 foi o padrão mundial principal. Hoje é um fuso horário usado pelo Reino Unido, Irlanda, Islândia, Portugal e vários países da África Ocidental."
+        },
+        {
+          "title": "O que é UTC?",
+          "body": "O Tempo Universal Coordenado (UTC) foi introduzido em 1972 como substituto mais preciso do GMT. Baseia-se no Tempo Atômico Internacional (TAI). Diferente do GMT, o UTC nunca observa horário de verão."
+        },
+        {
+          "title": "Diferenças principais",
+          "bullets": [
+            "Natureza: GMT é um fuso horário (pode observar DST). UTC é um padrão de tempo (nunca muda).",
+            "Base: GMT baseia-se em observações astronômicas. UTC em relógios atômicos (TAI).",
+            "Uso: GMT é usado como hora civil em alguns países. UTC é a referência universal.",
+            "Precisão: UTC é mais preciso graças ao tempo atômico e aos segundos bissextos."
+          ]
+        },
+        {
+          "title": "Por que são confundidos",
+          "body": "Como UTC+0 e GMT (sem DST) mostram a mesma hora, os termos são usados de forma intercambiável. Muitos sistemas usaram historicamente “GMT” quando queriam dizer UTC."
+        },
+        {
+          "title": "Ferramentas relacionadas",
+          "links": [
+            {
+              "label": "Conversor de fuso horário",
+              "href": "/time/timezone-converter"
+            },
+            {
+              "label": "Relógio mundial",
+              "href": "/time/world-clock"
+            },
+            {
+              "label": "Todos os fusos horários",
+              "href": "/timezones"
+            },
+            {
+              "label": "Quantos fusos horários existem?",
+              "href": "/guides/timezones"
+            }
+          ]
+        }
+      ]
+    },
+    "astronomySeasons": {
+      "title": "Calculadora de estações",
+      "description": "Encontre a estação atual e as datas do próximo equinócio ou solstício para qualquer ano.",
+      "intro": "Encontre a estação astronômica para qualquer data e quando ocorre o próximo equinócio ou solstício (hemisfério norte, datas UTC aproximadas).",
+      "crumbs": [
+        {
+          "label": "Astronomia",
+          "href": "/astronomy"
+        }
+      ],
+      "sections": [],
+      "labels": {
+        "chooseDate": "Escolha uma data",
+        "season": "Estação",
+        "nextEvent": "Próximo evento astronômico",
+        "tableTitle": "Datas de equinócios e solstícios",
+        "year": "Ano",
+        "marchEquinox": "Equinócio de março",
+        "juneSolstice": "Solstício de junho",
+        "septemberEquinox": "Equinócio de setembro",
+        "decemberSolstice": "Solstício de dezembro",
+        "note": "As datas são aproximadas em UTC e podem variar um dia dependendo do seu fuso horário.",
+        "day": "dia",
+        "days": "dias",
+        "inDays": "em {count} dias",
+        "empty": "-"
+      },
+      "eventNames": {
+        "marchEquinox": "Equinócio de março",
+        "juneSolstice": "Solstício de junho",
+        "septemberEquinox": "Equinócio de setembro",
+        "decemberSolstice": "Solstício de dezembro"
+      },
+      "seasonNames": {
+        "winter": "Inverno",
+        "spring": "Primavera",
+        "summer": "Verão",
+        "autumn": "Outono"
+      }
+    },
+    "timeCityIndex": {
+      "title": "Cidades",
+      "description": "Navegue por cidades por fuso horário",
+      "intro": "",
+      "crumbs": [],
+      "sections": []
+    }
+  }
+}

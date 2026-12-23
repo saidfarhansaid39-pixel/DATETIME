@@ -9,13 +9,14 @@ import CalendarYearClient from "./client-page";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; year: string }> }): Promise<Metadata> {
   const { locale, year } = await params;
   const t = await getTranslations({ locale, namespace: "calendar" });
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   return {
     title: `${year} ${t("title")}`,
-    description: `Yearly calendar for ${year}. View all months, weeks, and days for ${year}.`,
+    description: te("yearlyCalendarFor", { year }),
     keywords: [`calendar ${year}`, `year ${year}`, `${year} calendar`, `yearly calendar ${year}`, `${year} months`],
     openGraph: {
       title: `${year} ${t("title")}`,
-      description: `Yearly calendar for ${year}.`,
+      description: te("yearlyCalendarForShort", { year }),
       type: "website",
     },
     alternates: getAlternates(locale, `/calendar/${year}`),
@@ -25,6 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function YearCalendarPage({ params }: { params: Promise<{ locale: string; year: string }> }) {
   const { locale, year } = await params;
   const t = await getTranslations({ locale, namespace: "calendar" });
+  const common = await getTranslations({ locale, namespace: "common" });
 
   const webAppSchema = {
     "@context": "https://schema.org",
@@ -37,7 +39,7 @@ export default async function YearCalendarPage({ params }: { params: Promise<{ l
 
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: `/${locale}/calendar` }, { label: `${year}` }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: `/${locale}/calendar` }, { label: `${year}` }]} />
       <JsonLd data={webAppSchema as Record<string, unknown>} />
       <h1 className="sr-only">{`${year} ${t("title")}`}</h1>
       <CalendarYearClient />

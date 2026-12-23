@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { getAlternates } from "@/lib/seo-helpers";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
@@ -14,15 +15,17 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale, slug } = await params;
   const country = countries.find((c) => getCountrySlug(c) === slug);
   if (!country) return {};
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   return {
-    title: `${country.name} Economy`,
-    description: `Economic indicators for ${country.name}, including currency and telecommunications information.`,
+    title: te("economyTitle", { name: country.name }),
+    description: te("economyDesc", { name: country.name }),
     alternates: getAlternates(locale, `/economy/${slug}`),
   };
 }
 
 export default async function EconomyPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
   const { locale, slug } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   const country = countries.find((c) => getCountrySlug(c) === slug);
   if (!country) notFound();
 
@@ -60,39 +63,39 @@ export default async function EconomyPage({ params }: { params: Promise<{ locale
       />
 
       <h1 className="text-3xl sm:text-4xl font-bold mb-2">{country.name} Economy</h1>
-      <p className="text-muted-foreground mb-6">Economic indicators and telecommunications information for {country.name}.</p>
+      <p className="text-muted-foreground mb-6">{te("economicInfo", { name: country.name })}</p>
 
       <div className="flex flex-wrap gap-2 mb-8">
         <Button variant="outline" size="sm" asChild>
-          <Link href={`/countries/${slug}`}>Country Overview</Link>
+          <Link href={`/countries/${slug}`}>{te("countryOverview")}</Link>
         </Button>
         <Button variant="outline" size="sm" asChild>
-          <Link href={`/geography/${slug}`}>Geography</Link>
+          <Link href={`/geography/${slug}`}>{te("geography")}</Link>
         </Button>
         <Button variant="outline" size="sm" asChild>
-          <Link href={`/climate/${slug}`}>Climate</Link>
+          <Link href={`/climate/${slug}`}>{te("climate")}</Link>
         </Button>
       </div>
 
       <div className="grid md:grid-cols-2 gap-6 mb-8">
         <Card>
           <CardContent className="p-4 sm:p-6">
-            <h2 className="text-lg font-semibold mb-4">Currency</h2>
+            <h2 className="text-lg font-semibold mb-4">{te("currency")}</h2>
             <p className="text-3xl font-bold mb-1">{country.currency}</p>
-            <p className="text-sm text-muted-foreground">Official currency code</p>
+            <p className="text-sm text-muted-foreground">{te("officialCurrencyCode")}</p>
           </CardContent>
         </Card>
         <Card>
           <CardContent className="p-4 sm:p-6">
-            <h2 className="text-lg font-semibold mb-4">Phone Code</h2>
+            <h2 className="text-lg font-semibold mb-4">{te("phoneCode")}</h2>
             <p className="text-3xl font-bold mb-1">{country.phoneCode}</p>
-            <p className="text-sm text-muted-foreground">International dialing code</p>
+            <p className="text-sm text-muted-foreground">{te("internationalDialingCode")}</p>
           </CardContent>
         </Card>
       </div>
 
       <section className="mb-8">
-        <h2 className="text-2xl font-semibold mb-3">About {country.name} Economy</h2>
+        <h2 className="text-2xl font-semibold mb-3">{te("aboutEconomy", { name: country.name })}</h2>
         <p className="text-muted-foreground leading-relaxed mb-4">
           {country.name} uses the {country.currency} as its official currency and the international dialing code is {country.phoneCode}. Economic indicators such as GDP, exports, imports, and unemployment rates provide insight into the country&apos;s economic health and development. These metrics help businesses, investors, and researchers make informed decisions about trade, investment, and market entry.
         </p>

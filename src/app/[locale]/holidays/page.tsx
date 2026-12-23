@@ -1,6 +1,6 @@
 import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent, CardTitle, CardDescription } from "@/components/ui/card";
@@ -13,27 +13,29 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "holidays" });
   return {
-    title: `${t("title")}`,
-    description: "Browse public holidays by country worldwide.",
+    title: t("title"),
+    description: t("description"),
     keywords: ["public holidays", "national holidays", "bank holidays", "holidays by country", "observances"],
     openGraph: {
-      title: `${t("title")}`,
-      description: "Browse public holidays by country worldwide.",
+      title: t("title"),
+      description: t("description"),
       type: "website",
     },
     alternates: getAlternates(locale, "/holidays"),
+    robots: getRobotsForLocalePath(locale, "/holidays"),
   };
 }
 
 export default async function HolidaysIndexPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "holidays" });
 
   const topHolidays = [...new Map(holidays.map(h => [h.name, h])).values()].slice(0, 50);
   const holidayItemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "Public Holidays Worldwide",
-    description: "Browse public holidays, bank holidays, and observances from countries around the world.",
+    name: t("title"),
+    description: t("description"),
     numberOfItems: holidays.length,
     itemListElement: topHolidays.map((h, i) => ({
       "@type": "ListItem",

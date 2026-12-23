@@ -18,10 +18,15 @@ export async function generateMetadata({ params }: { params: Promise<{ language:
   const lang = languages.find((l) => l.code === language);
   if (!lang) return {};
 
-  const layout = await prisma.layout.findUnique({
-    where: { languageCode: language },
-    select: { seoContent: true },
-  });
+  let layout: { seoContent: string | null } | null = null;
+  try {
+    layout = await prisma.layout.findUnique({
+      where: { languageCode: language },
+      select: { seoContent: true },
+    });
+  } catch {
+    layout = null;
+  }
 
   const description = layout?.seoContent
     ? stripHtml(layout.seoContent).slice(0, 160)
@@ -39,15 +44,21 @@ export async function generateMetadata({ params }: { params: Promise<{ language:
 }
 
 export default async function KeyboardPage({ params }: { params: Promise<{ language: string; locale: string }> }) {
-  const { language } = await params;
+  const { language, locale } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   const commonT = await getTranslations("common");
 
   const lang = languages.find((l) => l.code === language);
   if (!lang) notFound();
 
-  const layout = await prisma.layout.findUnique({
-    where: { languageCode: language },
-  });
+  let layout: any = null;
+  try {
+    layout = await prisma.layout.findUnique({
+      where: { languageCode: language },
+    });
+  } catch {
+    layout = null;
+  }
 
   if (!layout) {
     return notFound();
@@ -114,7 +125,7 @@ export default async function KeyboardPage({ params }: { params: Promise<{ langu
 
         {faq && faq.length > 0 && (
           <section className="mb-8">
-            <h2 className="text-2xl font-bold mb-6">Frequently Asked Questions</h2>
+            <h2 className="text-2xl font-bold mb-6">{te("faq")}</h2>
             <div className="space-y-4">
               {faq.map((f, i) => (
                 <details key={i} className="group border rounded-lg overflow-hidden">

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { useTranslations } from "next-intl";
 import { Card, CardContent, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
@@ -40,11 +41,14 @@ function bandColor(offset: number): string {
 }
 
 export default function InteractiveTimezoneMap({ cities }: { cities: MapCity[] }) {
-  const [now, setNow] = useState(() => new Date());
+  const t = useTranslations("toolExtras");
+  const te = t;
+  const [now, setNow] = useState<Date | null>(null);
   const [selected, setSelected] = useState(cities[0]?.slug ?? "");
   const [query, setQuery] = useState("");
 
   useEffect(() => {
+    setNow(new Date());
     const id = setInterval(() => setNow(new Date()), 1000);
     return () => clearInterval(id);
   }, []);
@@ -56,6 +60,7 @@ export default function InteractiveTimezoneMap({ cities }: { cities: MapCity[] }
 
   const info = useMemo(() => {
     if (!city) return null;
+    if (!now) return { current: 0, observesDst: false, time: "--:--:--" };
     const current = offsetAt(city.timezone, now);
     const jan = offsetAt(city.timezone, new Date(Date.UTC(now.getUTCFullYear(), 0, 15, 12)));
     const jul = offsetAt(city.timezone, new Date(Date.UTC(now.getUTCFullYear(), 6, 15, 12)));
@@ -70,15 +75,12 @@ export default function InteractiveTimezoneMap({ cities }: { cities: MapCity[] }
   return (
     <Card className="mb-8">
       <CardContent className="p-5 sm:p-6">
-        <CardTitle className="text-xl mb-2">Interactive time zone map</CardTitle>
-        <p className="text-sm text-muted-foreground mb-5">
-          Click a city marker to see its current local time and UTC offset. Coloured bands show standard UTC offsets;
-          boundaries are approximate and political borders can shift them.
-        </p>
+        <CardTitle className="text-xl mb-2">{t("tzMapTitle")}</CardTitle>
+        <p className="text-sm text-muted-foreground mb-5">{t("tzMapDesc")}</p>
 
         <div className="grid lg:grid-cols-[1fr_280px] gap-5">
           <div className="overflow-x-auto rounded-xl border border-border bg-muted/20 p-2">
-            <svg viewBox={`0 0 ${W} ${H}`} className="w-full min-w-[520px]" role="img" aria-label="World time zone map with city markers">
+            <svg viewBox={`0 0 ${W} ${H}`} className="w-full min-w-[520px]" role="img" aria-label={te("timezoneMapAria")}>
               {Array.from({ length: 27 }, (_, i) => i - 12).map((offset) => {
                 const x = ((offset * 15 - 7.5 + 180) / 360) * W;
                 return <rect key={offset} x={x} y={0} width={(15 / 360) * W} height={H} fill={bandColor(offset)} />;
@@ -110,7 +112,7 @@ export default function InteractiveTimezoneMap({ cities }: { cities: MapCity[] }
           </div>
 
           <div className="space-y-4">
-            <Input type="search" placeholder="Find a city..." value={query} onChange={(e) => setQuery(e.target.value)} />
+            <Input type="search" placeholder={t("findCity")} value={query} onChange={(e) => setQuery(e.target.value)} />
             <div className="max-h-52 overflow-y-auto rounded-lg border border-border divide-y divide-border">
               {filtered.slice(0, 40).map((c) => (
                 <button key={c.slug} type="button" onClick={() => setSelected(c.slug)}
@@ -118,7 +120,7 @@ export default function InteractiveTimezoneMap({ cities }: { cities: MapCity[] }
                   {c.name} <span className="text-muted-foreground text-xs">· {c.countryName}</span>
                 </button>
               ))}
-              {filtered.length === 0 && <p className="p-3 text-sm text-muted-foreground">No matching city on the map.</p>}
+              {filtered.length === 0 && <p className="p-3 text-sm text-muted-foreground">{t("noCity")}</p>}
             </div>
             {city && info && (
               <div className="rounded-xl border border-border p-4 space-y-2">
@@ -126,9 +128,9 @@ export default function InteractiveTimezoneMap({ cities }: { cities: MapCity[] }
                 <p className="text-2xl font-bold tabular-nums">{info.time}</p>
                 <div className="flex flex-wrap gap-2">
                   <Badge variant="secondary">UTC{info.current >= 0 ? "+" : ""}{info.current}</Badge>
-                  <Badge variant="outline">{info.observesDst ? "Observes DST" : "No DST"}</Badge>
+                  <Badge variant="outline">{info.observesDst ? t("observesDst") : t("noDst")}</Badge>
                 </div>
-                <Link href={`/time/city/${city.slug}`} className="inline-block text-sm text-primary hover:underline">Full city time info →</Link>
+                <Link href={`/time/city/${city.slug}`} className="inline-block text-sm text-primary hover:underline">{t("fullCityInfo")} →</Link>
               </div>
             )}
           </div>

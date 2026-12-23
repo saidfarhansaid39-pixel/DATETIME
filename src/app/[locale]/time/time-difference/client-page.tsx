@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
+import { useTranslations } from "next-intl";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
 import { cities } from "@/lib/data";
@@ -18,10 +19,13 @@ function offsetMinutes(tz: string, date: Date): number {
 const options = [...cities].sort((a, b) => b.population - a.population).slice(0, 400);
 
 export default function Client() {
+  const t = useTranslations("time");
+  const commonT = useTranslations("common");
+  const te = useTranslations("toolExtras");
   const [a, setA] = useState("new-york");
   const [b, setB] = useState("london");
-  const [now, setNow] = useState(new Date());
-  useEffect(() => { const id = setInterval(() => setNow(new Date()), 1000); return () => clearInterval(id); }, []);
+  const [now, setNow] = useState(() => new Date(Date.UTC(2026, 0, 1, 0, 0, 0)));
+  useEffect(() => { setNow(new Date()); const id = setInterval(() => setNow(new Date()), 1000); return () => clearInterval(id); }, []);
 
   const ca = options.find((c) => c.slug === a) ?? options[0];
   const cb = options.find((c) => c.slug === b) ?? options[1];
@@ -41,28 +45,31 @@ export default function Client() {
     return `UTC${sign}${String(Math.floor(abs / 60)).padStart(2, "0")}:${String(abs % 60).padStart(2, "0")}`;
   };
   const fmtDiff = (m: number) => {
-    if (m === 0) return "Same time";
+    if (m === 0) return te("sameTime");
     const abs = Math.abs(m);
     const h = Math.floor(abs / 60);
     const min = abs % 60;
-    const text = `${h ? `${h} hour${h === 1 ? "" : "s"}` : ""}${h && min ? " " : ""}${min ? `${min} minute${min === 1 ? "" : "s"}` : ""}`;
-    return m > 0 ? `${text} ahead` : `${text} behind`;
+    const partsText = [];
+    if (h) partsText.push(`${h} ${h === 1 ? te("hour") : te("hoursLabel").toLowerCase()}`);
+    if (min) partsText.push(`${min} ${min === 1 ? te("minute") : te("minutesLabel").toLowerCase()}`);
+    const text = partsText.join(" ");
+    return m > 0 ? `${text} ${te("ahead")}` : `${text} ${te("behind")}`;
   };
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-      <Breadcrumbs items={[{ label: "Time", href: "/time" }, { label: "Time Difference" }]} className="mb-6" />
-      <h1 className="text-3xl sm:text-4xl font-bold mb-4">Time Difference</h1>
-      <p className="text-muted-foreground mb-8">Compare local times and UTC offsets between any two cities.</p>
+      <Breadcrumbs items={[{ label: commonT("nav.time"), href: "/time" }, { label: t("timeDifference") }]} className="mb-6" />
+      <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("timeDifference")}</h1>
+      <p className="text-muted-foreground mb-8">{t("timeDifferenceDesc")}</p>
       <Card>
         <CardContent className="p-6 space-y-6">
           <div className="grid sm:grid-cols-2 gap-4">
-            <label className="text-sm block">First city
+            <label className="text-sm block">{te("firstCity")}
               <select value={a} onChange={(e) => setA(e.target.value)} className="mt-1.5 w-full rounded-lg border border-border bg-background px-3 py-2 text-sm">
                 {options.map((c) => <option key={c.slug} value={c.slug}>{c.name}, {c.countryCode}</option>)}
               </select>
             </label>
-            <label className="text-sm block">Second city
+            <label className="text-sm block">{te("secondCity")}
               <select value={b} onChange={(e) => setB(e.target.value)} className="mt-1.5 w-full rounded-lg border border-border bg-background px-3 py-2 text-sm">
                 {options.map((c) => <option key={c.slug} value={c.slug}>{c.name}, {c.countryCode}</option>)}
               </select>

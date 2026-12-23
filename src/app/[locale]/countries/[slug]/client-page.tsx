@@ -74,6 +74,7 @@ export default function CountryDetailClient({ countryCode, capital, topCities, c
   const slug = params.slug as string;
   const commonT = useTranslations("common");
   const t = useTranslations("countries");
+  const te = useTranslations("toolExtras");
   const [currentTime, setCurrentTime] = useState("");
   const [now, setNow] = useState<Date | null>(null);
 
@@ -142,32 +143,32 @@ export default function CountryDetailClient({ countryCode, capital, topCities, c
       </div>
 
       <div className="flex flex-wrap gap-2 mb-8">
-        <Button variant="outline" size="sm" asChild><Link href={`/time/world-clock`}>Time/General</Link></Button>
-        <Button variant="outline" size="sm" asChild><Link href={`/astronomy/sunrise-sunset?country=${country.code.toLowerCase()}`}>Weather</Link></Button>
-        <Button variant="outline" size="sm" asChild><Link href={`/timezones/${slugToTimezone(country.timezones[0])}`}>Time Zone</Link></Button>
-        <Button variant="outline" size="sm" asChild><Link href={`/holidays/${country.code.toLowerCase()}`}>Holidays</Link></Button>
-        <Button variant="secondary" size="sm" asChild><Link href={`/countries/${slug}`}>Sun &amp; Moon</Link></Button>
+        <Button variant="outline" size="sm" asChild><Link href={`/time/world-clock`}>{te("timeGeneral")}</Link></Button>
+        <Button variant="outline" size="sm" asChild><Link href={`/astronomy/sunrise-sunset?country=${country.code.toLowerCase()}`}>{te("weather")}</Link></Button>
+        <Button variant="outline" size="sm" asChild><Link href={`/timezones/${slugToTimezone(country.timezones[0])}`}>{te("timeZone")}</Link></Button>
+        <Button variant="outline" size="sm" asChild><Link href={`/holidays/${country.code.toLowerCase()}`}>{commonT("nav.holidays")}</Link></Button>
+        <Button variant="secondary" size="sm" asChild><Link href={`/countries/${slug}`}>{te("sunAndMoon")}</Link></Button>
       </div>
 
       <div className="grid lg:grid-cols-[1fr,300px] gap-8">
         <div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Capital</p><p className="font-semibold">{country.capital}</p></CardContent></Card>
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Region</p><p className="font-semibold">{country.region} &middot; {country.subregion}</p></CardContent></Card>
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Currency</p><p className="font-semibold">{country.currency}</p></CardContent></Card>
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Languages</p><p className="font-semibold text-sm">{countryLanguages.join(", ")}</p></CardContent></Card>
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Phone Code</p><p className="font-semibold">{country.phoneCode}</p></CardContent></Card>
-            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Timezones</p><p className="font-semibold">{country.timezones.length}</p></CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{te("capital")}</p><p className="font-semibold">{country.capital}</p></CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{te("region")}</p><p className="font-semibold">{country.region} &middot; {country.subregion}</p></CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{te("currency")}</p><p className="font-semibold">{country.currency}</p></CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{commonT("nav.languages")}</p><p className="font-semibold text-sm">{countryLanguages.join(", ")}</p></CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{te("phoneCode")}</p><p className="font-semibold">{country.phoneCode}</p></CardContent></Card>
+            <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">{te("timezones")}</p><p className="font-semibold">{country.timezones.length}</p></CardContent></Card>
           </div>
 
           {topCities.length > 0 && (
             <Card className="mb-8">
               <CardContent className="p-4 sm:p-5">
                 <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-                  <h2 className="text-lg font-semibold">Major Cities in {country.name}</h2>
+                  <h2 className="text-lg font-semibold">{te("majorCitiesIn", { country: country.name })}</h2>
                   {cityCount > topCities.length && (
                     <Button variant="link" size="sm" asChild>
-                      <Link href={`/cities?country=${country.code.toLowerCase()}`}>View all {cityCount} &rarr;</Link>
+                      <Link href={`/cities?country=${country.code.toLowerCase()}`}>{te("viewAllCount", { count: String(cityCount) })}</Link>
                     </Button>
                   )}
                 </div>
@@ -189,7 +190,7 @@ export default function CountryDetailClient({ countryCode, capital, topCities, c
           {topCities.length > 1 && (
             <Card className="mb-8">
               <CardContent className="p-4 sm:p-5">
-                <h2 className="text-lg font-semibold mb-4">Population Distribution</h2>
+                <h2 className="text-lg font-semibold mb-4">{te("populationDistribution")}</h2>
                 <div className="space-y-0.5">
                   {topCities.slice(0, 10).map((city) => (
                     <PopulationBar
@@ -203,7 +204,7 @@ export default function CountryDetailClient({ countryCode, capital, topCities, c
                 </div>
                 {totalPopulation > 0 && (
                   <p className="text-xs text-muted-foreground mt-3">
-                    Total population of top {topCities.length} cities: {totalPopulation.toLocaleString()}
+                    {te("totalPopulationOfTop", { count: String(topCities.length), total: totalPopulation.toLocaleString() })}
                   </p>
                 )}
               </CardContent>
@@ -215,9 +216,9 @@ export default function CountryDetailClient({ countryCode, capital, topCities, c
               <CardContent className="flex gap-3 p-4 sm:items-center sm:gap-6 sm:p-6">
                 <div className="shrink-0 text-4xl sm:text-5xl">{moonData.moonIcon}</div>
                 <div className="min-w-0">
-                  <p className="text-sm text-muted-foreground">Moon in {capitalCity?.name}</p>
+                  <p className="text-sm text-muted-foreground">{te("moonIn", { city: capitalCity?.name || "" })}</p>
                   <p className="text-xl font-bold">{moonData.moonPhase}</p>
-                  <p className="text-sm text-muted-foreground">{moonData.moonIllumination}% illumination</p>
+                  <p className="text-sm text-muted-foreground">{moonData.moonIllumination}% {te("illumination")}</p>
                   <div className="mt-1 flex flex-wrap gap-x-4 gap-y-0.5 text-xs text-muted-foreground">
                     <span>Moonrise: {moonData.moonrise}</span>
                     <span>Moonset: {moonData.moonset}</span>
@@ -347,7 +348,7 @@ export default function CountryDetailClient({ countryCode, capital, topCities, c
         <div className="space-y-4">
           <Card>
             <CardContent className="p-5">
-              <h3 className="font-semibold mb-3">Tools</h3>
+              <h3 className="font-semibold mb-3">{te("tools")}</h3>
               <div className="space-y-2">
                 <Button variant="ghost" size="sm" className="w-full justify-start" asChild>
                   <Link href="/time/world-clock">🕐 World Clock</Link>
@@ -409,7 +410,7 @@ export default function CountryDetailClient({ countryCode, capital, topCities, c
 
           <Card>
             <CardContent className="p-5">
-              <h3 className="font-semibold mb-3">Quick Links</h3>
+              <h3 className="font-semibold mb-3">{te("quickLinks")}</h3>
               <div className="space-y-1">
                 {capitalCity && (
                   <Link href={`/time/city/${capitalCity.id}`} className="block text-sm text-muted-foreground hover:text-foreground transition-colors py-1">
@@ -436,7 +437,7 @@ export default function CountryDetailClient({ countryCode, capital, topCities, c
 
           <Card>
             <CardContent className="p-5">
-              <h3 className="font-semibold mb-3">Nearby Regions</h3>
+              <h3 className="font-semibold mb-3">{te("nearbyRegions")}</h3>
               <div className="space-y-1">
                 {countries
                   .filter((c) => c.region === country.region && c.code !== country.code)

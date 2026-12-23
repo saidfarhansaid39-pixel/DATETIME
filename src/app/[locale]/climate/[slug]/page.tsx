@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
+import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import { getAlternates } from "@/lib/seo-helpers";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
@@ -16,17 +17,22 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale, slug } = await params;
   const country = countries.find((c) => getCountrySlug(c) === slug);
   if (!country) return {};
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   return {
-    title: `${country.name} Climate`,
-    description: `Climate and timezone information for ${country.name}, including time zones and geographic coordinates.`,
+    title: te("climateTitle", { name: country.name }),
+    description: te("climateDesc", { name: country.name }),
     alternates: getAlternates(locale, `/climate/${slug}`),
   };
 }
 
 export default async function ClimatePage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
   const { locale, slug } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   const country = countries.find((c) => getCountrySlug(c) === slug);
   if (!country) notFound();
+
+  const countryT = await getTranslations("countries");
+  const commonT = await getTranslations("common");
 
   const cities = getCitiesByCountryCode(country.code);
   const capitalCity = cities.find(
@@ -64,7 +70,7 @@ export default async function ClimatePage({ params }: { params: Promise<{ locale
       <JsonLd data={jsonLd as Record<string, unknown>} />
       <Breadcrumbs
         items={[
-          { label: "Countries", href: "/countries" },
+          { label: countryT("title"), href: "/countries" },
           { label: country.name, href: `/countries/${slug}` },
           { label: "Climate" },
         ]}
@@ -72,24 +78,24 @@ export default async function ClimatePage({ params }: { params: Promise<{ locale
       />
 
       <h1 className="text-3xl sm:text-4xl font-bold mb-2">{country.name} Climate</h1>
-      <p className="text-muted-foreground mb-6">Climate data and timezone information for {country.name}.</p>
+      <p className="text-muted-foreground mb-6">{te("climateDataInfo", { name: country.name })}</p>
 
       <div className="flex flex-wrap gap-2 mb-8">
         <Button variant="outline" size="sm" asChild>
-          <Link href={`/countries/${slug}`}>Country Overview</Link>
+          <Link href={`/countries/${slug}`}>{te("countryOverview")}</Link>
         </Button>
         <Button variant="outline" size="sm" asChild>
-          <Link href={`/economy/${slug}`}>Economy</Link>
+          <Link href={`/economy/${slug}`}>{te("economy")}</Link>
         </Button>
         <Button variant="outline" size="sm" asChild>
-          <Link href={`/geography/${slug}`}>Geography</Link>
+          <Link href={`/geography/${slug}`}>{te("geography")}</Link>
         </Button>
       </div>
 
       <div className="grid md:grid-cols-2 gap-6 mb-8">
         <Card>
           <CardContent className="p-4 sm:p-6">
-            <h2 className="text-lg font-semibold mb-4">Time Zones</h2>
+            <h2 className="text-lg font-semibold mb-4">{countryT("timezones")}</h2>
             {country.timezones.length > 0 ? (
               <ul className="space-y-2">
                 {country.timezones.map((tz) => (
@@ -99,25 +105,25 @@ export default async function ClimatePage({ params }: { params: Promise<{ locale
                 ))}
               </ul>
             ) : (
-              <p className="text-sm italic text-muted-foreground">No timezone data available</p>
+              <p className="text-sm italic text-muted-foreground">{te("noTimezoneDataAvailable")}</p>
             )}
           </CardContent>
         </Card>
 
         <Card>
           <CardContent className="p-4 sm:p-6">
-            <h2 className="text-lg font-semibold mb-4">Geographic Range</h2>
+            <h2 className="text-lg font-semibold mb-4">{te("geographicRange")}</h2>
             {capitalCity ? (
               <div className="space-y-3">
                 <div>
-                  <p className="text-sm text-muted-foreground mb-1">Capital Coordinates</p>
+                  <p className="text-sm text-muted-foreground mb-1">{te("capitalCoordinates")}</p>
                   <p className="text-xl font-bold">
                     {capitalCity.lat.toFixed(4)}, {capitalCity.lng.toFixed(4)}
                   </p>
                 </div>
                 {minLat !== null && maxLat !== null && (
                   <div>
-                    <p className="text-sm text-muted-foreground mb-1">Latitude Range</p>
+                    <p className="text-sm text-muted-foreground mb-1">{te("latitudeRange")}</p>
                     <p className="font-medium">
                       {minLat.toFixed(2)} to {maxLat.toFixed(2)}
                     </p>
@@ -125,7 +131,7 @@ export default async function ClimatePage({ params }: { params: Promise<{ locale
                 )}
                 {minLng !== null && maxLng !== null && (
                   <div>
-                    <p className="text-sm text-muted-foreground mb-1">Longitude Range</p>
+                    <p className="text-sm text-muted-foreground mb-1">{te("longitudeRange")}</p>
                     <p className="font-medium">
                       {minLng.toFixed(2)} to {maxLng.toFixed(2)}
                     </p>
@@ -133,14 +139,14 @@ export default async function ClimatePage({ params }: { params: Promise<{ locale
                 )}
               </div>
             ) : (
-              <p className="text-sm italic text-muted-foreground">Coordinate data not yet available</p>
+              <p className="text-sm italic text-muted-foreground">{te("coordinateDataNotYetAvailable")}</p>
             )}
           </CardContent>
         </Card>
       </div>
 
       <section className="mb-8">
-        <h2 className="text-2xl font-semibold mb-3">About {country.name} Climate</h2>
+        <h2 className="text-2xl font-semibold mb-3">{commonT("toolContent.headingAbout")} {country.name} Climate</h2>
         <p className="text-muted-foreground leading-relaxed mb-4">
           {country.name} spans a latitude range of {minLat !== null ? `${minLat.toFixed(2)}° to ${maxLat?.toFixed(2)}°` : "various latitudes"} and includes {country.timezones.length > 1 ? `${country.timezones.length} time zones` : "one time zone"}. Climate data such as temperature averages, precipitation levels, and sunshine hours help travelers and businesses plan activities and understand seasonal patterns.
         </p>

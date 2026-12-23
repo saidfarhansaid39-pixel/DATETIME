@@ -1,3 +1,17 @@
-import type { Metadata } from "next"; import { getAlternates } from "@/lib/seo-helpers"; import { getTranslations } from "next-intl/server"; import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld"; import Client from "./client-page";
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> { const { locale } = await params; return { title: "Date Pattern Calculator", description: "Format a date in common patterns: ISO, US, European, long form, and more.", alternates: getAlternates(locale, "/date/date-pattern") }; }
-export default async function Page({ params }: { params: Promise<{ locale: string }> }) { const { locale } = await params; const common = await getTranslations({ locale, namespace: "common" }); return (<><BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: common("nav.date"), href: "/date" }, { label: "Date Pattern" }]} /><Client /></>); }
+import type { Metadata } from "next";
+import { getAlternates } from "@/lib/seo-helpers";
+import { getTranslations } from "next-intl/server";
+import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
+import Client from "./client-page";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "date" });
+  return { title: t("datePattern"), description: t("datePatternDesc"), alternates: getAlternates(locale, "/date/date-pattern") };
+}
+export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  const common = await getTranslations({ locale, namespace: "common" });
+  const t = await getTranslations({ locale, namespace: "date" });
+  return (<><BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: common("nav.date"), href: "/date" }, { label: t("datePattern") }]} /><Client /></>);
+}

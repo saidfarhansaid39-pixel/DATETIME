@@ -9,15 +9,14 @@ import AstronomyEclipseClient from "./client-page";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "astronomy" });
+  const title = t("eclipse");
+  const description = t("eclipseDesc");
   return {
-    title: `Solar & Lunar Eclipse Calendar \u2013 Dates, Times & Visibility`,
-    description: "Upcoming solar and lunar eclipses with exact dates, visibility regions, and viewing information for the next eclipse from anywhere in the world.",
+    title,
+    description,
     keywords: ["next eclipse", "solar eclipse dates", "lunar eclipse calendar", "eclipse visibility map", "when is the next eclipse"],
-    openGraph: {
-      title: `Solar & Lunar Eclipse Calendar \u2013 Dates, Times & Visibility`,
-      description: "Upcoming solar and lunar eclipses with dates, visibility maps, and viewing information.",
-      type: "website",
-    },
+    openGraph: { title, description, type: "website" },
     alternates: getAlternates(locale, "/astronomy/eclipse"),
   };
 }
@@ -25,11 +24,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function EclipsePage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "astronomy" });
+  const common = await getTranslations({ locale, namespace: "common" });
 
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "Eclipse Calendar",
+    name: t("eclipse"),
     url: `https://datetimefrom.com/${locale}/astronomy/eclipse`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
@@ -37,7 +37,7 @@ export default async function EclipsePage({ params }: { params: Promise<{ locale
 
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: `/${locale}/astronomy` }, { label: t("eclipse") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: `/${locale}/astronomy` }, { label: t("eclipse") }]} />
       <JsonLd data={webAppSchema as Record<string, unknown>} />
       <h1 className="sr-only">{t("eclipse")}</h1>
       <AstronomyEclipseClient />

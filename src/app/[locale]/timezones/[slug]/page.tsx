@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { getAlternates } from "@/lib/seo-helpers";
 import { timezones, getTimezoneSlug } from "@/lib/data";
 import { JsonLd } from "@/components/shared/json-ld";

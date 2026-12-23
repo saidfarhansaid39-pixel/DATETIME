@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { countries } from "@/lib/data";
 import { JsonLd } from "@/components/shared/json-ld";
@@ -13,6 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: `Holidays in ${country.toUpperCase()}`,
     description: `Public holidays for ${country.toUpperCase()}.`,
     alternates: getAlternates(locale, `/holidays/${country}`),
+    robots: getRobotsForLocalePath(locale, `/holidays/${country}`),
   };
 }
 

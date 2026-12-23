@@ -28,6 +28,7 @@ export default async function MatrixNavigation({
   const relatedGeo: Array<{ slug: string; name: string; href: string }> = [];
   const neighborGeo: Array<{ slug: string; name: string; href: string }> = [];
 
+  try {
   // Functional → Geographic (tool context → cities/countries)
   if (tool) {
     const cityRows = await prisma.cityTool.findMany({
@@ -143,6 +144,25 @@ export default async function MatrixNavigation({
       .sort((a, b) => a.name.localeCompare(b.name));
     for (const c of sameRegion) {
       neighborGeo.push({ slug: c.code, name: `${c.flag} ${c.name}`, href: `/${locale}/countries/${getCountrySlug(c)}` });
+    }
+  }
+
+  } catch {
+    // The database is optional; fall back to curated local data when it is unavailable.
+    if (tool) {
+      for (const c of cities.slice(0, 6)) {
+        if (!relatedGeo.some(rg => rg.slug === c.slug)) {
+          relatedGeo.push({ slug: c.slug, name: c.name, href: `/${locale}/time/city/${c.slug}` });
+        }
+      }
+    }
+    if (city) {
+      const curated = cities.find(c => c.slug === city || c.name.toLowerCase().replace(/[^a-z0-9]+/g, "-") === city);
+      if (curated) {
+        for (const c of cities.filter(x => x.countryCode === curated.countryCode && x.slug !== curated.slug).slice(0, 8)) {
+          neighborGeo.push({ slug: c.slug, name: c.name, href: `/${locale}/time/city/${c.slug}` });
+        }
+      }
     }
   }
 

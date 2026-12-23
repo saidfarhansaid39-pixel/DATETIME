@@ -12,11 +12,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const t = await getTranslations({ locale, namespace: "calculators" });
   return {
     title: `${t("education")}`,
-    description: "Free online education calculators. Grade calculator, GPA calculator, and student planning tools.",
+    description: t("educationDesc"),
     keywords: ["education calculator", "grade calculator", "GPA calculator", "final grade calculator", "student tools"],
     openGraph: {
       title: `${t("education")}`,
-      description: "Free online education calculators for grades, GPA, and student planning.",
+      description: t("educationDesc"),
       type: "website",
     },
     alternates: getAlternates(locale, "/calculators/education"),
@@ -26,18 +26,19 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function EducationPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "calculators" });
+  const common = await getTranslations({ locale, namespace: "common" });
 
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "Education Calculators",
+    name: t("education"),
     url: `https://datetimefrom.com/${locale}/calculators/education`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: `/${locale}/calculators` }, { label: t("education") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: `/${locale}/calculators` }, { label: t("education") }]} />
       <JsonLd data={webAppSchema as Record<string, unknown>} />
       <h1 className="sr-only">{t("education")}</h1>
       <CalculatorsEducationClient />

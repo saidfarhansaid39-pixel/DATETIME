@@ -12,11 +12,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const t = await getTranslations({ locale, namespace: "calculators" });
   return {
     title: `${t("health")}`,
-    description: "Free online health calculators. BMI calculator, BMR calculator, calorie counter, and fitness tools.",
+    description: t("healthDesc"),
     keywords: ["health calculator", "BMI calculator", "BMR calculator", "fitness calculator", "body mass index"],
     openGraph: {
       title: `${t("health")}`,
-      description: "Free online health calculators for BMI, BMR, calories, and fitness.",
+      description: t("healthDesc"),
       type: "website",
     },
     alternates: getAlternates(locale, "/calculators/health"),
@@ -26,11 +26,12 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function HealthPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "calculators" });
+  const common = await getTranslations({ locale, namespace: "common" });
 
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    name: "Health Calculators",
+    name: t("health"),
     url: `https://datetimefrom.com/${locale}/calculators/health`,
     applicationCategory: "HealthApplication",
     operatingSystem: "All",
@@ -38,7 +39,7 @@ export default async function HealthPage({ params }: { params: Promise<{ locale:
 
   return (
     <>
-      <BreadcrumbJsonLd items={[{ label: "Home", href: "/" }, { label: t("title"), href: `/${locale}/calculators` }, { label: t("health") }]} />
+      <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: `/${locale}/calculators` }, { label: t("health") }]} />
       <JsonLd data={webAppSchema as Record<string, unknown>} />
       <h1 className="sr-only">{t("health")}</h1>
       <CalculatorsHealthClient />

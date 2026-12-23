@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { useTranslations } from "next-intl";
 import { Card, CardContent, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
@@ -46,16 +47,26 @@ function daylightHours(lat: number, delta: number): number | null {
 }
 
 export default function InteractiveDayNightMap({ cities }: { cities: MapCity[] }) {
+  const te = useTranslations("toolExtras");
+  const t = useTranslations("toolExtras");
   const [live, setLive] = useState(true);
-  const [now, setNow] = useState(() => new Date());
-  const [manualMinutes, setManualMinutes] = useState(() => new Date().getUTCHours() * 60);
+  const [now, setNow] = useState(() => new Date(Date.UTC(2026, 0, 1, 0, 0, 0)));
+  const [manualMinutes, setManualMinutes] = useState(0);
+  const [mounted, setMounted] = useState(false);
   const [selected, setSelected] = useState(cities[0]?.slug ?? "");
 
   useEffect(() => {
-    if (!live) return;
+    const real = new Date();
+    setNow(real);
+    setManualMinutes(real.getUTCHours() * 60);
+    setMounted(true);
+  }, []);
+
+  useEffect(() => {
+    if (!live || !mounted) return;
     const id = setInterval(() => setNow(new Date()), 15_000);
     return () => clearInterval(id);
-  }, [live]);
+  }, [live, mounted]);
 
   const viewDate = useMemo(() => {
     if (live) return now;
@@ -101,15 +112,12 @@ export default function InteractiveDayNightMap({ cities }: { cities: MapCity[] }
   return (
     <Card className="mb-8">
       <CardContent className="p-5 sm:p-6">
-        <CardTitle className="text-xl mb-2">Interactive day &amp; night map</CardTitle>
-        <p className="text-sm text-muted-foreground mb-5">
-          See which parts of Earth are in daylight right now, or drag the time slider to watch the terminator move.
-          Yellow marks daylight; dark blue marks night.
-        </p>
+        <CardTitle className="text-xl mb-2">{t("dayNightTitle")}</CardTitle>
+        <p className="text-sm text-muted-foreground mb-5">{t("dayNightDesc")}</p>
 
         <div className="flex flex-wrap items-center gap-3 mb-5">
-          <Button size="sm" variant={live ? "default" : "outline"} onClick={() => setLive(true)}>Live</Button>
-          <Button size="sm" variant={!live ? "default" : "outline"} onClick={() => setLive(false)}>Choose time</Button>
+          <Button size="sm" variant={live ? "default" : "outline"} onClick={() => setLive(true)}>{t("dayNightLive")}</Button>
+          <Button size="sm" variant={!live ? "default" : "outline"} onClick={() => setLive(false)}>{t("chooseTime")}</Button>
           <Input
             type="range" min={0} max={1439} step={15}
             value={live ? viewDate.getUTCHours() * 60 + viewDate.getUTCMinutes() : manualMinutes}
@@ -123,7 +131,7 @@ export default function InteractiveDayNightMap({ cities }: { cities: MapCity[] }
 
         <div className="grid lg:grid-cols-[1fr_280px] gap-5">
           <div className="overflow-x-auto rounded-xl border border-border p-2 bg-slate-900">
-            <svg viewBox={`0 0 ${W} ${H}`} className="w-full min-w-[520px]" role="img" aria-label="World map showing current day and night regions">
+            <svg viewBox={`0 0 ${W} ${H}`} className="w-full min-w-[520px]" role="img" aria-label={te("dayNightMapAria")}>
               {cells.map((c, i) => (
                 <rect key={i} x={c.x} y={c.y} width={W / 36 + 0.5} height={H / 18 + 0.5}
                   fill={c.lit ? "#facc15" : "#1e3a8a"} fillOpacity={c.lit ? 0.55 : 0.72} />
@@ -162,16 +170,16 @@ export default function InteractiveDayNightMap({ cities }: { cities: MapCity[] }
                 <p className="text-2xl font-bold tabular-nums">{cityInfo.time}</p>
                 <div className="flex flex-wrap gap-2">
                   <Badge variant={cityInfo.alt > 0 ? "secondary" : "outline"}>
-                    {cityInfo.alt > 0 ? "Daylight" : "Night"}
+                    {cityInfo.alt > 0 ? t("daylight") : t("night")}
                   </Badge>
                   <Badge variant="outline">Sun {cityInfo.alt.toFixed(1)}°</Badge>
                 </div>
-                <p className="text-sm text-muted-foreground">Day length: <strong>{cityInfo.hours?.toFixed(1) ?? "—"} h</strong></p>
-                <p className="text-sm text-muted-foreground">Sunrise ≈ {fmtHour(cityInfo.rise)} · Sunset ≈ {fmtHour(cityInfo.set)} local solar time</p>
+                <p className="text-sm text-muted-foreground">{t("dayLength")}: <strong>{cityInfo.hours?.toFixed(1) ?? "—"} h</strong></p>
+                <p className="text-sm text-muted-foreground">{t("sunriseApprox")}: {fmtHour(cityInfo.rise)} · {fmtHour(cityInfo.set)}</p>
                 <Link href={`/astronomy/sunrise-sunset`} className="inline-block text-sm text-primary hover:underline">Sunrise &amp; sunset details →</Link>
               </div>
             )}
-            <p className="text-xs text-muted-foreground">Solar declination: {delta.toFixed(1)}° · Subsolar longitude: {subsolar.toFixed(1)}°</p>
+            <p className="text-xs text-muted-foreground">{t("solarDeclination")}: {delta.toFixed(1)}° · {t("subsolarLongitude")}: {subsolar.toFixed(1)}°</p>
           </div>
         </div>
       </CardContent>
