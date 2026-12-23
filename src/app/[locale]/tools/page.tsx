@@ -64,6 +64,8 @@ export default async function ToolsPage({ params }: { params: Promise<{ locale: 
     { id: "tz-abbr", title: "Time Zone Abbreviations", description: "What EST, PST, CET, UTC and others mean.", icon: "🔤", href: "/timezones/abbreviations", category: commonT("nav.time") },
     { id: "dst-changes", title: "DST Changes Worldwide", description: "When clocks move forward and back.", icon: "🔁", href: "/time/dst-changes", category: commonT("nav.time") },
     { id: "time-changes", title: te("timeChangesTitle"), description: te("timeChangesDesc"), icon: "⏩", href: "/time/changes", category: commonT("nav.time") },
+    { id: "sun-calculator", title: te("sunCalTitle"), description: te("sunCalDesc"), icon: "☀️", href: "/astronomy/sun-calculator", category: commonT("nav.astronomy") },
+    { id: "moon-calculator", title: te("moonCalTitle"), description: te("moonCalDesc"), icon: "🌙", href: "/astronomy/moon-calculator", category: commonT("nav.astronomy") },
     { id: "monthly", title: "Monthly Calendar", description: "View any month of any year.", icon: "📅", href: "/calendar/monthly", category: commonT("nav.calendar") },
     { id: "printable", title: "Printable Calendar", description: "Generate a printable month or year calendar.", icon: "🖨️", href: "/calendar/printable", category: commonT("nav.calendar") },
     { id: "on-this-day", title: "On This Day", description: "Historical events for any date.", icon: "📜", href: "/calendar/on-this-day", category: commonT("nav.calendar") },

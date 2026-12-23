@@ -80,6 +80,8 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
     { path: "/astronomy/moon-phase", priority: 0.7 },
     { path: "/astronomy/moon-distance", priority: 0.7 },
     { path: "/astronomy/sunrise-sunset", priority: 0.6 },
+    { path: "/astronomy/sun-calculator", priority: 0.7 },
+    { path: "/astronomy/moon-calculator", priority: 0.7 },
     { path: "/astronomy/eclipse", priority: 0.5 },
     { path: "/astronomy/seasons", priority: 0.6 },
     { path: "/astronomy/day-night-map", priority: 0.5 },

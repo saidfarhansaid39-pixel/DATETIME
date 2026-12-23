@@ -25,10 +25,13 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default function AstronomyPage() {
   const t = useTranslations("astronomy");
+  const te = useTranslations("toolExtras");
   const commonT = useTranslations("common");
   const cat = commonT("nav.astronomy");
   const tools: ToolCardData[] = [
     { id: "sunrise-sunset", title: t("sunriseSunset"), description: t("sunriseSunsetDesc"), icon: "🌅", href: "/astronomy/sunrise-sunset", category: cat },
+    { id: "sun-calculator", title: te("sunCalTitle"), description: te("sunCalDesc"), icon: "☀️", href: "/astronomy/sun-calculator", category: cat },
+    { id: "moon-calculator", title: te("moonCalTitle"), description: te("moonCalDesc"), icon: "🌙", href: "/astronomy/moon-calculator", category: cat },
     { id: "moon-phase", title: t("moonPhase"), description: t("moonPhaseDesc"), icon: "🌙", href: "/astronomy/moon-phase", category: cat },
     { id: "moon-distance", title: t("moonDistance"), description: t("moonDistanceDesc"), icon: "🌕", href: "/astronomy/moon-distance", category: cat },
     { id: "eclipse", title: t("eclipse"), description: t("eclipseDesc"), icon: "🌑", href: "/astronomy/eclipse", category: cat },
