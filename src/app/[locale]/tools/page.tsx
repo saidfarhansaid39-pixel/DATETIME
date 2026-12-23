@@ -31,6 +31,7 @@ export default async function ToolsPage({ params }: { params: Promise<{ locale: 
   const tAstro = await getTranslations({ locale, namespace: "astronomy" });
   const tCalc = await getTranslations({ locale, namespace: "calculators" });
   const commonT = await getTranslations({ locale, namespace: "common" });
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
 
   const allTools: ToolCardData[] = [
     { id: "world-clock", title: tTime("worldClock"), description: tTime("worldClockDesc"), icon: "🕐", href: "/time/world-clock", category: commonT("nav.time") },
@@ -62,6 +63,7 @@ export default async function ToolsPage({ params }: { params: Promise<{ locale: 
     { id: "tz-map", title: "World Time Zone Map", description: "Understand UTC offsets and the date line.", icon: "🗺️", href: "/timezones/map", category: commonT("nav.time") },
     { id: "tz-abbr", title: "Time Zone Abbreviations", description: "What EST, PST, CET, UTC and others mean.", icon: "🔤", href: "/timezones/abbreviations", category: commonT("nav.time") },
     { id: "dst-changes", title: "DST Changes Worldwide", description: "When clocks move forward and back.", icon: "🔁", href: "/time/dst-changes", category: commonT("nav.time") },
+    { id: "time-changes", title: te("timeChangesTitle"), description: te("timeChangesDesc"), icon: "⏩", href: "/time/changes", category: commonT("nav.time") },
     { id: "monthly", title: "Monthly Calendar", description: "View any month of any year.", icon: "📅", href: "/calendar/monthly", category: commonT("nav.calendar") },
     { id: "printable", title: "Printable Calendar", description: "Generate a printable month or year calendar.", icon: "🖨️", href: "/calendar/printable", category: commonT("nav.calendar") },
     { id: "on-this-day", title: "On This Day", description: "Historical events for any date.", icon: "📜", href: "/calendar/on-this-day", category: commonT("nav.calendar") },

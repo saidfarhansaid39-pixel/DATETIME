@@ -27,6 +27,7 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
     { path: "/time/personal-world-clock", priority: 0.7 },
     { path: "/time/event-announcer", priority: 0.6 },
     { path: "/time/dst-changes", priority: 0.6 },
+    { path: "/time/changes", priority: 0.7 },
     { path: "/time/utc", priority: 0.7 },
     { path: "/date", priority: 0.9 },
     { path: "/date/duration-calculator", priority: 0.7 },

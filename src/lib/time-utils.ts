@@ -1,14 +1,45 @@
-﻿export function getTimeZoneOffsetMinutes(date: Date, timeZone: string): number {
-  const dtf = new Intl.DateTimeFormat("en-US", {
-    timeZone,
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-    hour: "2-digit",
-    minute: "2-digit",
-    second: "2-digit",
-    hour12: false,
-  });
+﻿const offsetFormatters = new Map<string, Intl.DateTimeFormat>();
+const partsFormatters = new Map<string, Intl.DateTimeFormat>();
+
+function getOffsetFormatter(timeZone: string): Intl.DateTimeFormat {
+  let dtf = offsetFormatters.get(timeZone);
+  if (!dtf) {
+    dtf = new Intl.DateTimeFormat("en-US", {
+      timeZone,
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hour12: false,
+    });
+    offsetFormatters.set(timeZone, dtf);
+  }
+  return dtf;
+}
+
+function getPartsFormatter(timeZone: string): Intl.DateTimeFormat {
+  let dtf = partsFormatters.get(timeZone);
+  if (!dtf) {
+    dtf = new Intl.DateTimeFormat("en-US", {
+      timeZone,
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      weekday: "short",
+      hour12: false,
+    });
+    partsFormatters.set(timeZone, dtf);
+  }
+  return dtf;
+}
+
+export function getTimeZoneOffsetMinutes(date: Date, timeZone: string): number {
+  const dtf = getOffsetFormatter(timeZone);
   const parts = dtf.formatToParts(date);
   const map: Record<string, string> = {};
   for (const p of parts) if (p.type !== "literal") map[p.type] = p.value;
@@ -51,17 +82,7 @@ export function isDSTActive(date: Date, timeZone: string): boolean {
 }
 
 export function getTimeZoneParts(date: Date, timeZone: string) {
-  const dtf = new Intl.DateTimeFormat("en-US", {
-    timeZone,
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-    hour: "2-digit",
-    minute: "2-digit",
-    second: "2-digit",
-    weekday: "short",
-    hour12: false,
-  });
+  const dtf = getPartsFormatter(timeZone);
   const parts = dtf.formatToParts(date);
   const map: Record<string, string> = {};
   for (const p of parts) if (p.type !== "literal") map[p.type] = p.value;

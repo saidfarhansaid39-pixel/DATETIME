@@ -26,6 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default function TimePage() {
   const t = useTranslations("time");
+  const te = useTranslations("toolExtras");
   const commonT = useTranslations("common");
   const cat = commonT("nav.time");
   const tools: ToolCardData[] = [
@@ -36,6 +37,7 @@ export default function TimePage() {
     { id: "personal-world-clock", title: t("personalWorldClock"), description: t("personalWorldClockDesc"), icon: "⭐", href: "/time/personal-world-clock", category: cat },
     { id: "event-announcer", title: t("eventAnnouncer"), description: t("eventAnnouncerDesc"), icon: "📣", href: "/time/event-announcer", category: cat },
     { id: "dst-changes", title: t("dstChanges"), description: t("dstChangesDesc"), icon: "🕰️", href: "/time/dst-changes", category: cat },
+    { id: "time-changes", title: te("timeChangesTitle"), description: te("timeChangesDesc"), icon: "⏩", href: "/time/changes", category: cat },
     { id: "utc", title: t("utcTime"), description: t("utcTimeDesc"), icon: "🌐", href: "/time/utc", category: cat },
   ];
 
