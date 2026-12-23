@@ -42,7 +42,6 @@ export default async function BusinessDaysPage({ params }: { params: Promise<{ l
     <>
       <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("title"), href: "/date" }, { label: t("businessDays") }]} />
       <JsonLd data={webAppSchema as Record<string, unknown>} />
-      <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("businessDays")}</h1>
       <DateBusinessDaysClient />
       <ToolContent locale={locale} ns="date" toolKey="businessDays" />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
