@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
-import { isIndexableLocalePath, isPilotLimitedLocale } from "../pilot-policy";
+import { getPilotIndexablePaths, isIndexableLocalePath, isPilotLimitedLocale } from "../pilot-policy";
+import { getRobotsForLocalePath } from "@/lib/seo-helpers";
+import { locales } from "@/i18n/locale-registry";
 
 describe("pilot policy", () => {
   it("treats non-pilot locales as fully indexable", () => {
@@ -71,5 +73,17 @@ describe("pilot policy", () => {
     expect(isIndexableLocalePath("en-au", "/weather/sydney")).toBe(true);
     expect(isIndexableLocalePath("en-in", "/holidays/in")).toBe(true);
     expect(isIndexableLocalePath("en-in", "/time/city/london")).toBe(false);
+  });
+
+  it("every allowlisted pilot path resolves to index: true robots", () => {
+    for (const locale of locales) {
+      if (!isPilotLimitedLocale(locale)) continue;
+      for (const path of getPilotIndexablePaths(locale)) {
+        const robots = getRobotsForLocalePath(locale, path);
+        expect(robots, `${locale} ${path} should return robots`).toBeDefined();
+        expect((robots as any).index, `${locale} ${path} should be indexable`).toBe(true);
+        expect((robots as any).follow, `${locale} ${path} should be follow`).toBe(true);
+      }
+    }
   });
 });

@@ -1,6 +1,6 @@
 ﻿import type { Metadata } from "next";
 import { Suspense } from "react";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import TimeWorldClockClient from "./client-page";
 
@@ -19,6 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description,
     keywords: ["world clock", "current time", "time zones", "international clock", "UTC time", "GMT"],
     alternates: getAlternates(locale, "/time/world-clock"),
+    robots: getRobotsForLocalePath(locale, "/time/world-clock"),
     openGraph: { title, description, type: "website" },
   };
 }
