@@ -6,6 +6,7 @@ import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "@/i18n/navigation";
+import { JsonLd } from "@/components/shared/json-ld";
 
 export const revalidate = 86400;
 
@@ -53,7 +54,7 @@ export default async function ApiDocsPage({ params }: { params: Promise<{ locale
 
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <JsonLd data={schema} />
       <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: t("apiDocsTitle") }]} />
       <Breadcrumbs items={[{ label: t("apiDocsTitle") }]} className="mb-6" />
       <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("apiDocsTitle")}</h1>

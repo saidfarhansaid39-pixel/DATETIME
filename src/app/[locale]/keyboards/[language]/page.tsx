@@ -6,7 +6,7 @@ import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Badge } from "@/components/ui/badge";
 import type { Metadata } from "next";
 import { getAlternates } from "@/lib/seo-helpers";
-import Script from "next/script";
+import { JsonLd } from "@/components/shared/json-ld";
 import { prisma } from "@/lib/prisma";
 
 function stripHtml(html: string): string {
@@ -98,9 +98,9 @@ export default async function KeyboardPage({ params }: { params: Promise<{ langu
 
   return (
     <>
-      <Script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <Script id="webapp-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppSchema) }} />
-      {faqSchema && <Script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
+      <JsonLd id="breadcrumb-schema" data={breadcrumbSchema} />
+      <JsonLd id="webapp-schema" data={webAppSchema} />
+      {faqSchema && <JsonLd id="faq-schema" data={faqSchema} />}
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
         <Breadcrumbs

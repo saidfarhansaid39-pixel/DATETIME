@@ -5,6 +5,7 @@ import { generateAboutSection, generateFAQs } from "@/lib/seo-content";
 import { getNearbyCities } from "@/lib/nearby-cities";
 import { Link } from "@/i18n/navigation";
 import { Card, CardContent } from "@/components/ui/card";
+import { JsonLd } from "@/components/shared/json-ld";
 
 interface Props {
   city: City;
@@ -59,7 +60,7 @@ export function CitySEOContent({ city, country, tz, astronomy, holidays, faqHead
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <JsonLd data={jsonLd} />
 
       {/* About Section */}
       <Card className="mb-6">

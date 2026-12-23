@@ -1,4 +1,4 @@
-import Script from "next/script";
+import { JsonLd } from "@/components/shared/json-ld";
 
 const BASE_URL = "https://datetimefrom.com";
 
@@ -24,17 +24,14 @@ export function BreadcrumbJsonLd({ items }: BreadcrumbJsonLdProps) {
     ...(item.href ? { item: absoluteUrl(item.href) } : {}),
   }));
 
-  const json = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement,
-  };
-
   return (
-    <Script
+    <JsonLd
       id="breadcrumb-jsonld"
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(json) }}
+      data={{
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement,
+      }}
     />
   );
 }
