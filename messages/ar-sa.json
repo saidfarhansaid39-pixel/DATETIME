@@ -1474,7 +1474,27 @@
     "moonPhaseFull": "البدر",
     "moonPhaseWaningGibbous": "أحدب متناقص",
     "moonPhaseLastQuarter": "الربع الأخير",
-    "moonPhaseWaningCrescent": "هلال متناقص"
+    "moonPhaseWaningCrescent": "هلال متناقص",
+    "histWeatherTitle": "الطقس السابق",
+    "histWeatherDesc": "سجلات الطقس اليومية التاريخية للحرارة والهطول والرياح لأي فترة تعود إلى عام 1940.",
+    "histWeatherStart": "تاريخ البداية",
+    "histWeatherEnd": "تاريخ النهاية",
+    "histWeatherLoad": "عرض الطقس",
+    "histWeatherLoading": "جارٍ تحميل بيانات الطقس التاريخية…",
+    "histWeatherError": "بيانات الطقس التاريخية غير متاحة حاليًا، يرجى المحاولة لاحقًا.",
+    "histWeatherNoData": "لا توجد سجلات طقس لهذه الفترة.",
+    "histWeatherAvgTemp": "متوسط الحرارة",
+    "histWeatherMaxTemp": "أعلى حرارة",
+    "histWeatherMinTemp": "أدنى حرارة",
+    "histWeatherPrecip": "إجمالي الهطول",
+    "histWeatherMaxWind": "أقصى سرعة رياح",
+    "histWeatherDate": "التاريخ",
+    "histWeatherTemp": "الحرارة",
+    "histWeatherWind": "الرياح",
+    "histWeatherCondition": "الحالة",
+    "histWeatherChart": "درجات الحرارة العظمى والصغرى اليومية",
+    "histWeatherNote": "تأتي البيانات من أرشيف Open-Meteo (إعادة تحليل ERA5) وقد تختلف عن قياسات المحطات المحلية.",
+    "histWeatherBack": "التوقعات الحالية"
   },
   "infoPages": {
     "calendarMonths": {

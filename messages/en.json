@@ -1473,7 +1473,27 @@
     "moonPhaseFull": "Full Moon",
     "moonPhaseWaningGibbous": "Waning Gibbous",
     "moonPhaseLastQuarter": "Last Quarter",
-    "moonPhaseWaningCrescent": "Waning Crescent"
+    "moonPhaseWaningCrescent": "Waning Crescent",
+    "histWeatherTitle": "Past Weather",
+    "histWeatherDesc": "Historical daily weather records with temperatures, precipitation and wind for any date range back to 1940.",
+    "histWeatherStart": "Start date",
+    "histWeatherEnd": "End date",
+    "histWeatherLoad": "Load weather",
+    "histWeatherLoading": "Loading historical weather…",
+    "histWeatherError": "Historical weather is currently unavailable. Please try again later.",
+    "histWeatherNoData": "No weather records found for this date range.",
+    "histWeatherAvgTemp": "Average temperature",
+    "histWeatherMaxTemp": "Highest temperature",
+    "histWeatherMinTemp": "Lowest temperature",
+    "histWeatherPrecip": "Total precipitation",
+    "histWeatherMaxWind": "Max wind speed",
+    "histWeatherDate": "Date",
+    "histWeatherTemp": "Temperature",
+    "histWeatherWind": "Wind",
+    "histWeatherCondition": "Condition",
+    "histWeatherChart": "Daily high and low temperatures",
+    "histWeatherNote": "Historical weather comes from the Open-Meteo archive (ERA5 reanalysis) and may differ from local station measurements.",
+    "histWeatherBack": "Current forecast"
   },
   "infoPages": {
     "calendarMonths": {

@@ -1504,7 +1504,27 @@
     "moonPhaseFull": "Vollmond",
     "moonPhaseWaningGibbous": "Abnehmender Mond",
     "moonPhaseLastQuarter": "Letztes Viertel",
-    "moonPhaseWaningCrescent": "Abnehmende Sichel"
+    "moonPhaseWaningCrescent": "Abnehmende Sichel",
+    "histWeatherTitle": "Vergangenes Wetter",
+    "histWeatherDesc": "Historische Tageswetterdaten mit Temperaturen, Niederschlag und Wind für jeden Zeitraum seit 1940.",
+    "histWeatherStart": "Startdatum",
+    "histWeatherEnd": "Enddatum",
+    "histWeatherLoad": "Wetter laden",
+    "histWeatherLoading": "Historische Wetterdaten werden geladen…",
+    "histWeatherError": "Historische Wetterdaten sind derzeit nicht verfügbar.",
+    "histWeatherNoData": "Für diesen Zeitraum wurden keine Wetterdaten gefunden.",
+    "histWeatherAvgTemp": "Durchschnittstemperatur",
+    "histWeatherMaxTemp": "Höchsttemperatur",
+    "histWeatherMinTemp": "Tiefsttemperatur",
+    "histWeatherPrecip": "Gesamtniederschlag",
+    "histWeatherMaxWind": "Maximaler Wind",
+    "histWeatherDate": "Datum",
+    "histWeatherTemp": "Temperatur",
+    "histWeatherWind": "Wind",
+    "histWeatherCondition": "Wetterlage",
+    "histWeatherChart": "Tägliche Höchst- und Tiefsttemperaturen",
+    "histWeatherNote": "Die Daten stammen aus dem Open-Meteo-Archiv (ERA5-Reanalyse) und können von lokalen Messungen abweichen.",
+    "histWeatherBack": "Aktuelle Vorhersage"
   },
   "infoPages": {
     "calendarMonths": {

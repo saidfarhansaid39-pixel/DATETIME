@@ -1473,7 +1473,27 @@
     "moonPhaseFull": "Pleine Lune",
     "moonPhaseWaningGibbous": "Lune gibbeuse décroissante",
     "moonPhaseLastQuarter": "Dernier Quartier",
-    "moonPhaseWaningCrescent": "Croissant décroissant"
+    "moonPhaseWaningCrescent": "Croissant décroissant",
+    "histWeatherTitle": "Météo passée",
+    "histWeatherDesc": "Relevés météo quotidiens historiques : températures, précipitations et vent pour toute période depuis 1940.",
+    "histWeatherStart": "Date de début",
+    "histWeatherEnd": "Date de fin",
+    "histWeatherLoad": "Afficher la météo",
+    "histWeatherLoading": "Chargement des données historiques…",
+    "histWeatherError": "Les données météo historiques sont momentanément indisponibles.",
+    "histWeatherNoData": "Aucun relevé trouvé pour cette période.",
+    "histWeatherAvgTemp": "Température moyenne",
+    "histWeatherMaxTemp": "Température maximale",
+    "histWeatherMinTemp": "Température minimale",
+    "histWeatherPrecip": "Précipitations totales",
+    "histWeatherMaxWind": "Vent maximal",
+    "histWeatherDate": "Date",
+    "histWeatherTemp": "Température",
+    "histWeatherWind": "Vent",
+    "histWeatherCondition": "Conditions",
+    "histWeatherChart": "Températures maximales et minimales quotidiennes",
+    "histWeatherNote": "Les données proviennent des archives Open-Meteo (réanalyse ERA5) et peuvent différer des mesures de station locales.",
+    "histWeatherBack": "Prévisions actuelles"
   },
   "infoPages": {
     "calendarMonths": {

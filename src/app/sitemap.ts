@@ -127,6 +127,17 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       });
     }
 
+    const topWeatherCities = [...cities].sort((a, b) => b.population - a.population).slice(0, 100);
+    for (const city of topWeatherCities) {
+      const p = `/weather/${city.slug}/history`;
+      if (!shouldIncludeInSitemap(locale, p)) continue;
+      entries.push({
+        url: localeUrl(locale, p),
+        changeFrequency: "daily" as const,
+        priority: 0.5,
+      });
+    }
+
     for (const country of countries) {
       const p = `/countries/${getCountrySlug(country)}`;
       if (!shouldIncludeInSitemap(locale, p)) continue;

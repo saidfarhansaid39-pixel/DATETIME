@@ -1504,7 +1504,27 @@
     "moonPhaseFull": "満月",
     "moonPhaseWaningGibbous": "居待ち月",
     "moonPhaseLastQuarter": "下弦の月",
-    "moonPhaseWaningCrescent": "有明月"
+    "moonPhaseWaningCrescent": "有明月",
+    "histWeatherTitle": "過去の天気",
+    "histWeatherDesc": "1940年までの任意の期間について、気温・降水量・風速の日別過去データを表示します。",
+    "histWeatherStart": "開始日",
+    "histWeatherEnd": "終了日",
+    "histWeatherLoad": "天気を表示",
+    "histWeatherLoading": "過去の天気データを読み込み中…",
+    "histWeatherError": "過去の天気データは現在利用できません。",
+    "histWeatherNoData": "この期間の観測データはありません。",
+    "histWeatherAvgTemp": "平均気温",
+    "histWeatherMaxTemp": "最高気温",
+    "histWeatherMinTemp": "最低気温",
+    "histWeatherPrecip": "総降水量",
+    "histWeatherMaxWind": "最大風速",
+    "histWeatherDate": "日付",
+    "histWeatherTemp": "気温",
+    "histWeatherWind": "風速",
+    "histWeatherCondition": "天候",
+    "histWeatherChart": "日別の最高気温と最低気温",
+    "histWeatherNote": "データはOpen-Meteoアーカイブ（ERA5再解析）によるもので、現地観測値と異なる場合があります。",
+    "histWeatherBack": "現在の予報"
   },
   "infoPages": {
     "calendarMonths": {

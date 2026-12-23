@@ -4,6 +4,7 @@ import { useParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useState, useEffect, useRef } from "react";
 import { ErrorBoundary } from "@/components/shared/error-boundary";
+import { Link } from "@/i18n/navigation";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -209,6 +210,12 @@ export default function CityWeatherClient({ initialWeather }: { initialWeather?:
               </CardContent>
             </Card>
           )}
+
+          <div className="mt-6 text-center">
+            <Link href={`/weather/${slug}/history`} className="text-primary hover:underline text-sm font-medium">
+              {te("histWeatherTitle")} →
+            </Link>
+          </div>
         </>
       )}
     </div>
