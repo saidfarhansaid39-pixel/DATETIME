@@ -108,7 +108,7 @@ export default function InteractiveDayNightMap({ cities }: { cities: MapCity[] }
           <Button size="sm" variant={!live ? "default" : "outline"} onClick={() => { setManualMinutes((m) => m ?? now.getUTCHours() * 60); setLive(false); }}>{t("chooseTime")}</Button>
           <Input
             type="range" min={0} max={1439} step={15}
-            value={live ? viewDate.getUTCHours() * 60 + viewDate.getUTCMinutes() : manualMinutes}
+            value={live ? viewDate.getUTCHours() * 60 + viewDate.getUTCMinutes() : (manualMinutes ?? now.getUTCHours() * 60)}
             onChange={(e) => { setLive(false); setManualMinutes(Number(e.target.value)); }}
             className="flex-1 min-w-[200px]"
           />

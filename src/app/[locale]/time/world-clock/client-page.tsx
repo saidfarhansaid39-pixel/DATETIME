@@ -11,6 +11,7 @@ import { cities } from "@/lib/data";
 import { Link } from "@/i18n/navigation";
 import { Search, Plus, X, ArrowUp, ArrowDown, Copy, Check, Share2, Sun, Moon, Clock } from "lucide-react";
 import { useState, useEffect, useMemo } from "react";
+import { useNow } from "@/hooks/use-now";
 import { useSearchParams } from "next/navigation";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "@/components/charts/lazy-recharts";
 import { formatUtcOffset, getTimeZoneOffsetMinutes, isDSTActive, isDayTimeInZone, getTimeZoneParts } from "@/lib/time-utils";
