@@ -1,7 +1,8 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { useEffect, useMemo, useState } from "react";
+import { useMemo } from "react";
+import { useNow } from "@/hooks/use-now";
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, ReferenceLine } from "@/components/charts/lazy-recharts";
 import { ErrorBoundary } from "@/components/shared/error-boundary";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
@@ -13,8 +14,7 @@ export default function AstronomyMoonPhaseClient() {
   const commonT = useTranslations("common");
   const te = useTranslations("toolExtras");
   const locale = useLocale();
-  const [today, setToday] = useState(() => new Date(Date.UTC(2026, 0, 1, 12, 0, 0)));
-  useEffect(() => { setToday(new Date()); }, []);
+  const today = useNow(60000);
   const moon = useMemo(() => calculateMoonPhase(today), [today]);
 
   const weekDays = useMemo(() => {

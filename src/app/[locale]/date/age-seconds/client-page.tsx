@@ -1,5 +1,6 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useNow } from "@/hooks/use-now";
 import { useTranslations } from "next-intl";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
@@ -10,12 +11,8 @@ export default function Client() {
   const commonT = useTranslations("common");
   const te = useTranslations("toolExtras");
   const [birth, setBirth] = useState("2000-01-01T00:00");
-  const [now, setNow] = useState(() => new Date(Date.UTC(2026, 0, 1, 0, 0, 0)));
-  useEffect(() => {
-    setNow(new Date());
-    const id = setInterval(() => setNow(new Date()), 1000);
-    return () => clearInterval(id);
-  }, []);
+  const now = useNow(1000);
+
   const b = new Date(birth);
   const valid = !isNaN(b.getTime()) && b.getTime() <= now.getTime();
   const seconds = valid ? Math.floor((now.getTime() - b.getTime()) / 1000) : 0;

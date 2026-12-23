@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
+import { useNow } from "@/hooks/use-now";
 import { useTranslations } from "next-intl";
 import { Card, CardContent, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -50,26 +51,13 @@ export default function InteractiveDayNightMap({ cities }: { cities: MapCity[] }
   const te = useTranslations("toolExtras");
   const t = useTranslations("toolExtras");
   const [live, setLive] = useState(true);
-  const [now, setNow] = useState(() => new Date(Date.UTC(2026, 0, 1, 0, 0, 0)));
-  const [manualMinutes, setManualMinutes] = useState(0);
-  const [mounted, setMounted] = useState(false);
+  const now = useNow(15000);
+  const [manualMinutes, setManualMinutes] = useState<number | null>(null);
   const [selected, setSelected] = useState(cities[0]?.slug ?? "");
 
-  useEffect(() => {
-    const real = new Date();
-    setNow(real);
-    setManualMinutes(real.getUTCHours() * 60);
-    setMounted(true);
-  }, []);
-
-  useEffect(() => {
-    if (!live || !mounted) return;
-    const id = setInterval(() => setNow(new Date()), 15_000);
-    return () => clearInterval(id);
-  }, [live, mounted]);
 
   const viewDate = useMemo(() => {
-    if (live) return now;
+    if (live || manualMinutes === null) return now;
     const d = new Date(now);
     d.setUTCHours(Math.floor(manualMinutes / 60), manualMinutes % 60, 0, 0);
     return d;
@@ -117,7 +105,7 @@ export default function InteractiveDayNightMap({ cities }: { cities: MapCity[] }
 
         <div className="flex flex-wrap items-center gap-3 mb-5">
           <Button size="sm" variant={live ? "default" : "outline"} onClick={() => setLive(true)}>{t("dayNightLive")}</Button>
-          <Button size="sm" variant={!live ? "default" : "outline"} onClick={() => setLive(false)}>{t("chooseTime")}</Button>
+          <Button size="sm" variant={!live ? "default" : "outline"} onClick={() => { setManualMinutes((m) => m ?? now.getUTCHours() * 60); setLive(false); }}>{t("chooseTime")}</Button>
           <Input
             type="range" min={0} max={1439} step={15}
             value={live ? viewDate.getUTCHours() * 60 + viewDate.getUTCMinutes() : manualMinutes}

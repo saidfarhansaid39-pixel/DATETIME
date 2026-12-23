@@ -81,8 +81,9 @@ describe("pilot policy", () => {
       for (const path of getPilotIndexablePaths(locale)) {
         const robots = getRobotsForLocalePath(locale, path);
         expect(robots, `${locale} ${path} should return robots`).toBeDefined();
-        expect((robots as any).index, `${locale} ${path} should be indexable`).toBe(true);
-        expect((robots as any).follow, `${locale} ${path} should be follow`).toBe(true);
+        const r = robots as { index?: boolean; follow?: boolean };
+        expect(r.index, `${locale} ${path} should be indexable`).toBe(true);
+        expect(r.follow, `${locale} ${path} should be follow`).toBe(true);
       }
     }
   });

@@ -1,5 +1,6 @@
 ﻿"use client";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { useNow } from "@/hooks/use-now";
 import { useLocale, useTranslations } from "next-intl";
 import { useSearchParams } from "next/navigation";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
@@ -70,18 +71,20 @@ export default function CountdownClient() {
   const [timezone, setTimezone] = useState("UTC");
   const [description, setDescription] = useState("");
   const [theme, setTheme] = useState<Theme>("ocean");
-  const [now, setNow] = useState(() => new Date(Date.UTC(2026, 0, 1, 0, 0, 0)));
-  const [saved, setSaved] = useState<CountdownEvent[]>([]);
+  const now = useNow(1000);
+  const [saved, setSaved] = useState<CountdownEvent[]>(() => {
+    if (typeof window === "undefined") return [];
+    try { const raw = localStorage.getItem(STORAGE_KEY); if (raw) { const arr = JSON.parse(raw); if (Array.isArray(arr)) return arr.filter((x): x is CountdownEvent => Boolean(x && typeof x === "object" && "id" in x && typeof (x as {id:unknown}).id === "string")); } } catch {}
+    return [];
+  });
   const [editingId, setEditingId] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
   const [sharedMode, setSharedMode] = useState(false);
   const previewRef = useRef<HTMLDivElement | null>(null);
 
-  useEffect(() => { setNow(new Date()); const id = setInterval(() => setNow(new Date()), 1000); return () => clearInterval(id); }, []);
 
-  useEffect(() => {
-    try { const raw = localStorage.getItem(STORAGE_KEY); if (raw) { const arr = JSON.parse(raw); if (Array.isArray(arr)) setSaved(arr.filter((x)=>x && typeof x.id==="string")); } } catch {}
-  }, []);
+
+
 
   useEffect(() => {
     const ev = parseEvent(searchParams.get("event"));
@@ -95,9 +98,9 @@ export default function CountdownClient() {
   const target = useMemo(() => {
     try {
       const r = zonedDateTimeToUtcMs(date, time, timezone);
-      if (!Number.isFinite(r.utcMs)) return { utcMs: Date.now(), offsetMinutes: 0 };
+      if (!Number.isFinite(r.utcMs)) return { utcMs: 0, offsetMinutes: 0 };
       return r;
-    } catch { return { utcMs: Date.now(), offsetMinutes: 0 }; }
+    } catch { return { utcMs: 0, offsetMinutes: 0 }; }
   }, [date, time, timezone]);
   const p = parts(target.utcMs, now.getTime());
   const themeCfg = THEMES[theme];
@@ -181,7 +184,7 @@ export default function CountdownClient() {
             <label className="text-sm block">{t("theme")}
               <div className="mt-2 flex flex-wrap gap-2">
                 {(Object.keys(THEMES) as Theme[]).map(k=>(
-                  <button key={k} type="button" onClick={()=>setTheme(k)} className={`px-3 py-1.5 rounded-lg border text-sm ${theme===k?"border-primary bg-primary/10":"border-border"}`}>{t(THEMES[k].key as any)}</button>
+                  <button key={k} type="button" onClick={()=>setTheme(k)} className={`px-3 py-1.5 rounded-lg border text-sm ${theme===k?"border-primary bg-primary/10":"border-border"}`}>{t(THEMES[k].key)}</button>
                 ))}
               </div>
             </label>

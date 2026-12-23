@@ -33,7 +33,7 @@ export default function WorldClockClient() {
   const x = useTranslations("toolExtras");
   const locale = useLocale();
   const searchParams = useSearchParams();
-  const [now, setNow] = useState<Date | null>(null);
+  const now = useNow(1000);
   const [query, setQuery] = useState("");
   const [selectedSlugs, setSelectedSlugs] = useState<string[]>(TOP_CITIES);
   const [sort, setSort] = useState<"time" | "name" | "offset">("offset");
@@ -70,11 +70,7 @@ export default function WorldClockClient() {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  useEffect(() => {
-    setNow(new Date());
-    const id = setInterval(() => setNow(new Date()), 1000);
-    return () => clearInterval(id);
-  }, []);
+
 
   useEffect(() => {
     if (!hydrated) return;
@@ -123,9 +119,6 @@ export default function WorldClockClient() {
     : selectedSlugs.map((s) => CITY_BY_SLUG.get(s)).filter(Boolean) as typeof cities;
 
   const enriched = base.map((city) => {
-    if (!now) {
-      return { city, parts: { hour: 0, minute: 0, second: 0 }, offsetMinutes: 0, time: "--:--:--", date: "", dst: false, day: true };
-    }
     const parts = getTimeZoneParts(now, city.timezone);
     const offsetMinutes = getTimeZoneOffsetMinutes(now, city.timezone);
     const time = new Intl.DateTimeFormat(locale, { timeZone: city.timezone, hour: "2-digit", minute: "2-digit", second: "2-digit", hour12 }).format(now);

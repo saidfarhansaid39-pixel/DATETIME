@@ -70,10 +70,12 @@ export function Navbar() {
     };
   }, []);
 
-  useEffect(() => {
-    setMobileOpen(false);
-    setMoreOpen(false);
-  }, [pathname]);
+  const prevPathname = useRef(pathname);
+  if (prevPathname.current !== pathname) {
+    prevPathname.current = pathname;
+    if (mobileOpen) setMobileOpen(false);
+    if (moreOpen) setMoreOpen(false);
+  }
 
   const moreActive = moreItems.some((item) => pathname.startsWith(item.href));
 

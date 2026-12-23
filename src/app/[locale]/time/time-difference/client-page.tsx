@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
+import { useNow } from "@/hooks/use-now";
 import { useTranslations } from "next-intl";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
@@ -24,8 +25,8 @@ export default function Client() {
   const te = useTranslations("toolExtras");
   const [a, setA] = useState("new-york");
   const [b, setB] = useState("london");
-  const [now, setNow] = useState(() => new Date(Date.UTC(2026, 0, 1, 0, 0, 0)));
-  useEffect(() => { setNow(new Date()); const id = setInterval(() => setNow(new Date()), 1000); return () => clearInterval(id); }, []);
+  const now = useNow(1000);
+
 
   const ca = options.find((c) => c.slug === a) ?? options[0];
   const cb = options.find((c) => c.slug === b) ?? options[1];

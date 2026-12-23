@@ -10,7 +10,8 @@ export function ThemeToggle() {
   const [dark, setDark] = useState(false);
 
   useEffect(() => {
-    setDark(document.documentElement.classList.contains("dark"));
+    const isDark = document.documentElement.classList.contains("dark");
+    queueMicrotask(() => setDark(isDark));
   }, []);
 
   const toggle = () => {

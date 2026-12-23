@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
+import { useNow } from "@/hooks/use-now";
 import { useTranslations } from "next-intl";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
@@ -13,9 +14,9 @@ export default function Client(){
   const t = useTranslations("time");
   const commonT = useTranslations("common");
   const te = useTranslations("toolExtras");
-  const [q,setQ]=useState(""); const [items,setItems]=useState<Item[]>([]); const [now,setNow]=useState(() => new Date(Date.UTC(2026, 0, 1, 0, 0, 0)));
+  const [q,setQ]=useState(""); const [items,setItems]=useState<Item[]>([]); const now = useNow(1000);
   useEffect(()=>{ try{ const raw=localStorage.getItem(KEY); if(raw) setItems(JSON.parse(raw)); }catch{} },[]);
-  useEffect(()=>{ setNow(new Date()); const id=setInterval(()=>setNow(new Date()),1000); return ()=>clearInterval(id); },[]);
+
   const save=(next:Item[])=>{ setItems(next); try{ localStorage.setItem(KEY, JSON.stringify(next)); }catch{} };
   const results = useMemo(()=> q.trim().length<2?[]:cities.filter(c=>`${c.name} ${c.countryCode} ${c.timezone}`.toLowerCase().includes(q.toLowerCase())).slice(0,8),[q]);
   const add=(c:any)=>{ if(items.some(i=>i.slug===c.slug)) return; save([...items,{slug:c.slug,name:c.name,timezone:c.timezone,countryCode:c.countryCode}]); setQ(""); };

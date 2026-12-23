@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useNow } from "@/hooks/use-now";
 import { useTranslations } from "next-intl";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
@@ -8,8 +8,8 @@ export default function Client() {
   const t = useTranslations("time");
   const commonT = useTranslations("common");
   const te = useTranslations("toolExtras");
-  const [now, setNow] = useState(() => new Date(Date.UTC(2026, 0, 1, 0, 0, 0)));
-  useEffect(() => { setNow(new Date()); const id = setInterval(() => setNow(new Date()), 250); return () => clearInterval(id); }, []);
+  const now = useNow(250);
+
   const time = new Intl.DateTimeFormat("en-GB", { timeZone: "UTC", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false }).format(now);
   const date = new Intl.DateTimeFormat("en-US", { timeZone: "UTC", weekday: "long", year: "numeric", month: "long", day: "numeric" }).format(now);
   return (

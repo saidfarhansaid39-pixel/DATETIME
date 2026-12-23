@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
+import { useNow } from "@/hooks/use-now";
 import { useTranslations } from "next-intl";
 import { Card, CardContent, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -43,15 +44,10 @@ function bandColor(offset: number): string {
 export default function InteractiveTimezoneMap({ cities }: { cities: MapCity[] }) {
   const t = useTranslations("toolExtras");
   const te = t;
-  const [now, setNow] = useState<Date | null>(null);
+  const now = useNow(1000);
   const [selected, setSelected] = useState(cities[0]?.slug ?? "");
   const [query, setQuery] = useState("");
 
-  useEffect(() => {
-    setNow(new Date());
-    const id = setInterval(() => setNow(new Date()), 1000);
-    return () => clearInterval(id);
-  }, []);
 
   const city = cities.find((c) => c.slug === selected) ?? cities[0];
   const filtered = query
@@ -60,7 +56,7 @@ export default function InteractiveTimezoneMap({ cities }: { cities: MapCity[] }
 
   const info = useMemo(() => {
     if (!city) return null;
-    if (!now) return { current: 0, observesDst: false, time: "--:--:--" };
+
     const current = offsetAt(city.timezone, now);
     const jan = offsetAt(city.timezone, new Date(Date.UTC(now.getUTCFullYear(), 0, 15, 12)));
     const jul = offsetAt(city.timezone, new Date(Date.UTC(now.getUTCFullYear(), 6, 15, 12)));

@@ -6,6 +6,7 @@ import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "@/i18n/navigation";
+import NextLink from "next/link";
 import { JsonLd } from "@/components/shared/json-ld";
 
 export const revalidate = 86400;
@@ -67,7 +68,7 @@ export default async function ApiDocsPage({ params }: { params: Promise<{ locale
             <CardContent className="p-5">
               <p className="text-sm font-semibold">{t("endpoint")}: <code className="text-primary">{ep.path}</code></p>
               <p className="text-sm text-muted-foreground mt-1">{t("parameters")}: {ep.params}</p>
-              <p className="text-sm mt-2">{t("example")}: <a className="text-primary hover:underline break-all" href={ep.example}>{ep.example}</a></p>
+              <p className="text-sm mt-2">{t("example")}: <NextLink className="text-primary hover:underline break-all" href={ep.example} prefetch={false}>{ep.example}</NextLink></p>
             </CardContent>
           </Card>
         ))}
