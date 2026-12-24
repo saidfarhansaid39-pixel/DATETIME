@@ -1258,7 +1258,7 @@
     "straightLineDistance": "Straight line distance",
     "from": "From",
     "to": "To",
-    "timeInCity": "Time in {name} ?",
+    "timeInCity": "Time in {name}",
     "distanceDetails": "Distance details",
     "kilometers": "Kilometers",
     "milesLabel": "Miles",

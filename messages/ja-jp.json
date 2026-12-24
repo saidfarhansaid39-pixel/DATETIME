@@ -1288,7 +1288,7 @@
     "straightLineDistance": "直線距離",
     "from": "From",
     "to": "To",
-    "timeInCity": "{name}の時間 ?",
+    "timeInCity": "{name}の現在時刻",
     "distanceDetails": "距離の詳細",
     "kilometers": "Kilometers",
     "milesLabel": "Miles",

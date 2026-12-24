@@ -1288,7 +1288,7 @@
     "straightLineDistance": "Distanza in linea d'aria",
     "from": "Da",
     "to": "A",
-    "timeInCity": "Ora a {name} ?",
+    "timeInCity": "Ora a {name}",
     "distanceDetails": "Dettagli distanza",
     "kilometers": "Chilometri",
     "milesLabel": "Miglia",

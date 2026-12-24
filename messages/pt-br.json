@@ -1288,7 +1288,7 @@
     "straightLineDistance": "Distância em linha reta",
     "from": "De",
     "to": "Para",
-    "timeInCity": "Hora em {name} ?",
+    "timeInCity": "Hora em {name}",
     "distanceDetails": "Detalhes da distância",
     "kilometers": "Quilômetros",
     "milesLabel": "Milhas",

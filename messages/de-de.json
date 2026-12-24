@@ -1288,7 +1288,7 @@
     "straightLineDistance": "Luftlinienentfernung",
     "from": "Von",
     "to": "Nach",
-    "timeInCity": "Zeit in {name} ?",
+    "timeInCity": "Zeit in {name}",
     "distanceDetails": "Entfernungsdetails",
     "kilometers": "Kilometer",
     "milesLabel": "Meilen",
