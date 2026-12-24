@@ -9,12 +9,13 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { cities } from "@/lib/data";
 import { Link } from "@/i18n/navigation";
-import { Search, Plus, X, ArrowUp, ArrowDown, Copy, Check, Share2, Sun, Moon, Clock } from "lucide-react";
+import { Search, Plus, X, ArrowUp, ArrowDown, Check, Share2, Sun, Moon, Clock } from "lucide-react";
 import { useState, useEffect, useMemo } from "react";
 import { useNow } from "@/hooks/use-now";
 import { useSearchParams } from "next/navigation";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "@/components/charts/lazy-recharts";
 import { formatUtcOffset, getTimeZoneOffsetMinutes, isDSTActive, isDayTimeInZone, getTimeZoneParts } from "@/lib/time-utils";
+import { getNextTimeZoneTransition, type TimeZoneTransition } from "@/lib/dst-transitions";
 import { copyToClipboard } from "@/lib/share-state";
 
 const TOP_CITIES = [...cities].sort((a, b) => b.population - a.population).slice(0, 20).map((c) => c.slug);
@@ -46,30 +47,34 @@ export default function WorldClockClient() {
   const [hydrated, setHydrated] = useState(false);
 
   useEffect(() => {
+    let cancelled = false;
     const urlCities = parseCityList(searchParams.get("cities") || searchParams.get("c"));
     const urlHour = searchParams.get("h");
-    let nextHour12 = false;
-    let nextSlugs = TOP_CITIES;
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw) as string[];
-        if (Array.isArray(parsed) && parsed.length > 0) nextSlugs = parsed.filter((s) => CITY_BY_SLUG.has(s));
-      }
-      const prefs = JSON.parse(localStorage.getItem(PREF_KEY) || "{}") as { hour12?: boolean; sort?: "time" | "name" | "offset"; showTimezone?: boolean; showDate?: boolean };
-      if (typeof prefs.hour12 === "boolean") nextHour12 = prefs.hour12;
-      if (prefs.sort) setSort(prefs.sort);
-      if (typeof prefs.showTimezone === "boolean") setShowTimezone(prefs.showTimezone);
-      if (typeof prefs.showDate === "boolean") setShowDate(prefs.showDate);
-    } catch { /* ignore */ }
-    if (urlCities.length > 0) nextSlugs = urlCities;
-    if (urlHour === "12") nextHour12 = true;
-    if (urlHour === "24") nextHour12 = false;
-    setSelectedSlugs(nextSlugs.length > 0 ? nextSlugs : TOP_CITIES);
-    setHour12(nextHour12);
-    setHydrated(true);
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+    Promise.resolve().then(() => {
+      if (cancelled) return;
+      let nextHour12 = false;
+      let nextSlugs = TOP_CITIES;
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw) as string[];
+          if (Array.isArray(parsed) && parsed.length > 0) nextSlugs = parsed.filter((s) => CITY_BY_SLUG.has(s));
+        }
+        const prefs = JSON.parse(localStorage.getItem(PREF_KEY) || "{}") as { hour12?: boolean; sort?: "time" | "name" | "offset"; showTimezone?: boolean; showDate?: boolean };
+        if (typeof prefs.hour12 === "boolean") nextHour12 = prefs.hour12;
+        if (prefs.sort) setSort(prefs.sort);
+        if (typeof prefs.showTimezone === "boolean") setShowTimezone(prefs.showTimezone);
+        if (typeof prefs.showDate === "boolean") setShowDate(prefs.showDate);
+      } catch { /* ignore */ }
+      if (urlCities.length > 0) nextSlugs = urlCities;
+      if (urlHour === "12") nextHour12 = true;
+      if (urlHour === "24") nextHour12 = false;
+      setSelectedSlugs(nextSlugs.length > 0 ? nextSlugs : TOP_CITIES);
+      setHour12(nextHour12);
+      setHydrated(true);
+    });
+    return () => { cancelled = true; };
+  }, [searchParams]);
 
 
 
@@ -119,6 +124,14 @@ export default function WorldClockClient() {
         c.countryCode.toLowerCase().includes(query.toLowerCase()))
     : selectedSlugs.map((s) => CITY_BY_SLUG.get(s)).filter(Boolean) as typeof cities;
 
+  // Transition lists are cached per timezone in dst-transitions.ts, so this is map lookups only.
+  const nextChanges = new Map<string, TimeZoneTransition | null>();
+  for (const city of base) {
+    if (!nextChanges.has(city.timezone)) {
+      nextChanges.set(city.timezone, getNextTimeZoneTransition(city.timezone, now));
+    }
+  }
+
   const enriched = base.map((city) => {
     const parts = getTimeZoneParts(now, city.timezone);
     const offsetMinutes = getTimeZoneOffsetMinutes(now, city.timezone);
@@ -126,7 +139,8 @@ export default function WorldClockClient() {
     const date = new Intl.DateTimeFormat(locale, { timeZone: city.timezone, weekday: "short", year: "numeric", month: "short", day: "numeric" }).format(now);
     const dst = isDSTActive(now, city.timezone);
     const day = isDayTimeInZone(now, city.timezone);
-    return { city, parts, offsetMinutes, time, date, dst, day };
+    const nextChange = nextChanges.get(city.timezone) ?? null;
+    return { city, parts, offsetMinutes, time, date, dst, day, nextChange };
   });
 
   const filtered = [...enriched].sort((a, b) => {
@@ -227,7 +241,7 @@ export default function WorldClockClient() {
       </Card>
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-        {filtered.map(({ city, offsetMinutes, time, date, dst, day }, index) => (
+        {filtered.map(({ city, offsetMinutes, time, date, dst, day, nextChange }, index) => (
           <Card key={city.slug} className="h-full hover:border-primary/20 hover:shadow-lg transition-all group">
             <CardContent className="p-5">
               <div className="flex items-start justify-between gap-2 mb-3">
@@ -263,6 +277,11 @@ export default function WorldClockClient() {
                 {dst && <Badge variant="secondary" className="text-xs">DST</Badge>}
                 {showTimezone && <Badge variant="secondary" className="text-xs">{city.timezone}</Badge>}
               </div>
+              {nextChange && nextChange.utcMs - now.getTime() < 120 * 86400000 && (
+                <p className="text-[11px] text-muted-foreground mt-2">
+                  ⏩ <Link href="/time/changes" className="hover:text-primary hover:underline">{x("wcNextChange")}: {nextChange.localDate}</Link>
+                </p>
+              )}
             </CardContent>
           </Card>
         ))}

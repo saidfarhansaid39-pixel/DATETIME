@@ -1500,7 +1500,8 @@
     "calEventAdd": "Ajouter",
     "calEventEmpty": "Aucun événement personnalisé.",
     "calEventRemove": "Supprimer",
-    "calEventNote": "Vos événements restent dans ce navigateur et figurent sur le calendrier imprimé ou enregistré."
+    "calEventNote": "Vos événements restent dans ce navigateur et figurent sur le calendrier imprimé ou enregistré.",
+    "wcNextChange": "Prochain changement d’heure"
   },
   "infoPages": {
     "calendarMonths": {

@@ -105,11 +105,22 @@ export function getTimeZoneTransitions(
   return out;
 }
 
+const transitionListCache = new Map<string, TimeZoneTransition[]>();
+
+function getCachedTransitions(timeZone: string, startYear: number, endYear: number): TimeZoneTransition[] {
+  const key = `${timeZone}:${startYear}:${endYear}`;
+  const hit = transitionListCache.get(key);
+  if (hit) return hit;
+  const list = getTimeZoneTransitions(timeZone, startYear, endYear);
+  transitionListCache.set(key, list);
+  return list;
+}
+
 export function getNextTimeZoneTransition(
   timeZone: string,
   from: Date = new Date()
 ): TimeZoneTransition | null {
   const year = from.getUTCFullYear();
-  const transitions = getTimeZoneTransitions(timeZone, year, year + 1);
+  const transitions = getCachedTransitions(timeZone, year, year + 1);
   return transitions.find((t) => t.utcMs > from.getTime()) ?? null;
 }

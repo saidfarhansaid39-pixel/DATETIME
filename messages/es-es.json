@@ -1531,7 +1531,8 @@
     "calEventAdd": "Añadir evento",
     "calEventEmpty": "Aún no hay eventos personalizados.",
     "calEventRemove": "Eliminar",
-    "calEventNote": "Tus eventos se guardan solo en este navegador y aparecen al imprimir o guardar el calendario."
+    "calEventNote": "Tus eventos se guardan solo en este navegador y aparecen al imprimir o guardar el calendario.",
+    "wcNextChange": "Próximo cambio de hora"
   },
   "infoPages": {
     "calendarMonths": {

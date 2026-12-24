@@ -1500,7 +1500,8 @@
     "calEventAdd": "Add event",
     "calEventEmpty": "No custom events yet.",
     "calEventRemove": "Remove",
-    "calEventNote": "Your events stay in this browser only and are included when you print or save the calendar."
+    "calEventNote": "Your events stay in this browser only and are included when you print or save the calendar.",
+    "wcNextChange": "Next clock change"
   },
   "infoPages": {
     "calendarMonths": {

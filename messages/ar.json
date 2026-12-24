@@ -1500,7 +1500,8 @@
     "calEventAdd": "إضافة حدث",
     "calEventEmpty": "لا توجد أحداث مخصصة بعد.",
     "calEventRemove": "حذف",
-    "calEventNote": "تبقى أحداثك في هذا المتصفح فقط وتظهر عند طباعة التقويم أو حفظه."
+    "calEventNote": "تبقى أحداثك في هذا المتصفح فقط وتظهر عند طباعة التقويم أو حفظه.",
+    "wcNextChange": "التغيير القادم للوقت"
   },
   "infoPages": {
     "calendarMonths": {
