@@ -16,6 +16,9 @@ import {
   LineChart, Line, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer,
 } from "@/components/charts/lazy-recharts";
 import type { HistoricalWeatherDay, HistoricalWeatherSummary } from "@/lib/weather-history";
+import type { City } from "@/lib/types";
+
+type InitialCity = Pick<City, "name" | "countryName" | "slug" | "lat" | "lng" | "timezone" | "countryCode" | "region" | "population" | "elevation">;
 
 interface HistoryClientProps {
   initialDays: HistoricalWeatherDay[];
@@ -23,6 +26,7 @@ interface HistoryClientProps {
   initialStart: string;
   initialEnd: string;
   maxDate: string;
+  initialCity?: InitialCity;
 }
 
 export default function CityWeatherHistoryClient({
@@ -31,12 +35,14 @@ export default function CityWeatherHistoryClient({
   initialStart,
   initialEnd,
   maxDate,
+  initialCity,
 }: HistoryClientProps) {
   const te = useTranslations("toolExtras");
   const t = useTranslations("weather");
   const params = useParams();
   const slug = params.city as string;
-  const { city, loading: cityLoading } = useCity(slug);
+  const { city: lookedUpCity, loading: cityLoading } = useCity(slug);
+  const city = lookedUpCity ?? initialCity ?? null;
 
   const [start, setStart] = useState(initialStart);
   const [end, setEnd] = useState(initialEnd);
@@ -71,7 +77,20 @@ export default function CityWeatherHistoryClient({
     }
   };
 
-  if (cityLoading) return <div className="p-8 text-center text-muted-foreground">{te("loadingCity")}</div>;
+  if (!city && cityLoading) return (
+    <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+      <Breadcrumbs
+        items={[
+          { label: t("nav.weather"), href: "/weather" },
+          { label: slug, href: `/weather/${slug}` },
+          { label: te("histWeatherTitle") },
+        ]}
+        className="mb-6"
+      />
+      <h1 className="text-3xl sm:text-4xl font-bold mb-2">{te("histWeatherTitle")} — {slug}</h1>
+      <p className="text-muted-foreground">{te("loadingCity")}</p>
+    </div>
+  );
   if (!city) notFound();
 
   const chartData = days.map((d) => ({

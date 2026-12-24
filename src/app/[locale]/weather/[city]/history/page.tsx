@@ -64,6 +64,7 @@ export default async function CityWeatherHistoryPage({ params }: { params: Promi
         initialStart={start}
         initialEnd={end}
         maxDate={getLatestArchiveDate()}
+        initialCity={{ name: city.name, countryName: city.countryName, slug: city.slug, lat: city.lat, lng: city.lng, timezone: city.timezone, countryCode: city.countryCode, region: city.region, population: city.population, elevation: city.elevation }}
       />
     </>
   );

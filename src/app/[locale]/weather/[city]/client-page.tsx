@@ -13,17 +13,21 @@ import { notFound } from "next/navigation";
 import type { WeatherData, OpenMeteoResponse } from "@/lib/weather-types";
 import { mapWeatherData } from "@/lib/weather-types";
 import { LineChart, Line, BarChart, Bar, ComposedChart, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from "@/components/charts/lazy-recharts";
+import type { City } from "@/lib/types";
 
 const CACHE_KEY_PREFIX = "weather_cache_";
 const CACHE_TTL_MS = 10 * 60 * 1000;
 
-export default function CityWeatherClient({ initialWeather }: { initialWeather?: WeatherData | null }) {
+type InitialCity = Pick<City, "name" | "countryName" | "slug" | "lat" | "lng" | "timezone" | "countryCode" | "region" | "population" | "elevation">;
+
+export default function CityWeatherClient({ initialWeather, initialCity }: { initialWeather?: WeatherData | null; initialCity?: InitialCity }) {
   const te = useTranslations("toolExtras");
   const params = useParams();
   const slug = params.city as string;
   const t = useTranslations("weather");
   const x = useTranslations("toolExtras");
-  const { city, loading: cityLoading } = useCity(slug);
+  const { city: lookedUpCity, loading: cityLoading } = useCity(slug);
+  const city = lookedUpCity ?? initialCity ?? null;
   const [weather, setWeather] = useState<WeatherData | null>(initialWeather ?? null);
   const [weatherLoading, setWeatherLoading] = useState(!initialWeather);
   const [error, setError] = useState<string | null>(null);
@@ -85,7 +89,13 @@ export default function CityWeatherClient({ initialWeather }: { initialWeather?:
     return () => clearInterval(refreshTimer);
   }, [city, slug, initialWeather]);
 
-  if (cityLoading) return <div className="p-8 text-center text-muted-foreground">{x("loadingCity")}</div>;
+  if (!city && cityLoading) return (
+    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+      <Breadcrumbs items={[{ label: t("nav.weather"), href: "/weather" }, { label: slug }]} className="mb-6" />
+      <h1 className="text-3xl sm:text-4xl font-bold mb-2">{t("inCity", { city: slug })}</h1>
+      <p className="text-muted-foreground">{x("loadingCity")}</p>
+    </div>
+  );
   if (!city) notFound();
 
   const windDir = (deg: number) => {

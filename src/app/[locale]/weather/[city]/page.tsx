@@ -56,7 +56,10 @@ export default async function CityWeatherPage({ params }: { params: Promise<{ lo
           {city.name}, {city.countryName}: {Math.round(initialWeather.current.temp)}°C, {initialWeather.current.description}. {Math.round(initialWeather.daily[0]?.tempMax ?? 0)}°C / {Math.round(initialWeather.daily[0]?.tempMin ?? 0)}°C.
         </p>
       )}
-      <CityWeatherClient initialWeather={initialWeather} />
+      <CityWeatherClient
+        initialWeather={initialWeather}
+        initialCity={{ name: city.name, countryName: city.countryName, slug: city.slug, lat: city.lat, lng: city.lng, timezone: city.timezone, countryCode: city.countryCode, region: city.region, population: city.population, elevation: city.elevation }}
+      />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
         <MatrixNavigation
           locale={locale}
