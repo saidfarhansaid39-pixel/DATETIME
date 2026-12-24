@@ -8,7 +8,11 @@ import Script from "next/script";
 export function GoogleMapsScript() {
   const apiKey = process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY;
   if (!apiKey) return null;
-  const callback = typeof window !== "undefined" && typeof (window as any).initMap === "function" ? "&callback=initMap" : "";
+  const callback =
+    typeof window !== "undefined" &&
+    typeof (window as Window & { initMap?: () => void }).initMap === "function"
+      ? "&callback=initMap"
+      : "";
   const src = `https://maps.googleapis.com/maps/api/js?key=${encodeURIComponent(apiKey)}&libraries=places${callback}`;
   return <Script src={src} strategy="afterInteractive" />;
 }

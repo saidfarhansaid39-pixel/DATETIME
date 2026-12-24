@@ -48,18 +48,20 @@ const moreItems = [
 export function Navbar() {
   const t = useTranslations("common");
   const pathname = usePathname();
-  const [mobileOpen, setMobileOpen] = useState(false);
-  const [moreOpen, setMoreOpen] = useState(false);
+  const [mobileOpenFor, setMobileOpenFor] = useState<string | null>(null);
+  const [moreOpenFor, setMoreOpenFor] = useState<string | null>(null);
   const moreRef = useRef<HTMLDivElement>(null);
+  const mobileOpen = mobileOpenFor === pathname;
+  const moreOpen = moreOpenFor === pathname;
 
   useEffect(() => {
     const onClickOutside = (e: MouseEvent) => {
-      if (moreRef.current && !moreRef.current.contains(e.target as Node)) setMoreOpen(false);
+      if (moreRef.current && !moreRef.current.contains(e.target as Node)) setMoreOpenFor(null);
     };
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
-        setMoreOpen(false);
-        setMobileOpen(false);
+        setMoreOpenFor(null);
+        setMobileOpenFor(null);
       }
     };
     document.addEventListener("mousedown", onClickOutside);
@@ -69,13 +71,6 @@ export function Navbar() {
       document.removeEventListener("keydown", onKeyDown);
     };
   }, []);
-
-  const prevPathname = useRef(pathname);
-  if (prevPathname.current !== pathname) {
-    prevPathname.current = pathname;
-    if (mobileOpen) setMobileOpen(false);
-    if (moreOpen) setMoreOpen(false);
-  }
 
   const moreActive = moreItems.some((item) => pathname.startsWith(item.href));
 
@@ -118,7 +113,7 @@ export function Navbar() {
                   title={t("nav.more")}
                   aria-label={t("nav.more")}
                   aria-expanded={moreOpen}
-                  onClick={() => setMoreOpen((o) => !o)}
+                  onClick={() => setMoreOpenFor((v) => (v === pathname ? null : pathname))}
                   className={cn(
                     "flex items-center gap-1 px-2.5 py-2 text-sm rounded-lg transition-colors whitespace-nowrap",
                     moreActive || moreOpen
@@ -140,7 +135,7 @@ export function Navbar() {
                         <Link
                           key={item.href}
                           href={item.href}
-                          onClick={() => setMoreOpen(false)}
+                          onClick={() => setMoreOpenFor(null)}
                           className={cn(
                             "flex items-center gap-2.5 px-3 py-2 text-sm rounded-lg transition-colors",
                             isActive
@@ -167,7 +162,7 @@ export function Navbar() {
               variant="ghost"
               size="icon"
               className="lg:hidden"
-              onClick={() => setMobileOpen(!mobileOpen)}
+              onClick={() => setMobileOpenFor(mobileOpen ? null : pathname)}
               aria-label={mobileOpen ? t("closeMenu") : t("openMenu")}
               aria-expanded={mobileOpen}
               aria-controls="mobile-nav"
@@ -188,7 +183,7 @@ export function Navbar() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  onClick={() => setMobileOpen(false)}
+                  onClick={() => setMobileOpenFor(null)}
                   className={cn(
                     "flex items-center gap-3 px-3 py-3 text-sm rounded-xl transition-colors",
                     isActive

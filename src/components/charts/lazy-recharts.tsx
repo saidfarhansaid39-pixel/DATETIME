@@ -3,11 +3,16 @@
 import dynamic from "next/dynamic";
 import type { ComponentType } from "react";
 
-function lazyRecharts(name: string): ComponentType<any> {
+type RechartsComponent = ComponentType<Record<string, unknown>>;
+
+function lazyRecharts(name: string): RechartsComponent {
   return dynamic(
-    () => import("recharts").then((mod) => ({ default: (mod as unknown as Record<string, ComponentType<any>>)[name] })),
+    () =>
+      import("recharts").then((mod) => ({
+        default: (mod as unknown as Record<string, RechartsComponent>)[name],
+      })),
     { ssr: false, loading: () => null }
-  );
+  ) as RechartsComponent;
 }
 
 export const Area = lazyRecharts("Area");
