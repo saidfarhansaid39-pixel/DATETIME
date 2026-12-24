@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { SearchBar } from "@/components/shared/search-bar";
 import { ToolCard } from "@/components/shared/tool-card";
+import { HomeWorldClock } from "@/components/home/home-world-clock";
 import { Button } from "@/components/ui/button";
 import { countries, cities, languages } from "@/lib/data";
 import type { ToolCardData } from "@/lib/types";
@@ -36,6 +37,10 @@ export default function HomePage() {
   const tAstro = useTranslations("astronomy");
   const tCalc = useTranslations("calculators");
   const commonT = useTranslations("common");
+  const worldClockCities = ["new-york", "london", "paris", "dubai", "tokyo", "sydney"]
+    .map((slug) => cities.find((c) => c.slug === slug))
+    .filter((c): c is NonNullable<typeof c> => Boolean(c))
+    .map((c) => ({ name: c.name, slug: c.slug, timezone: c.timezone, countryName: c.countryName }));
   const popularTools: ToolCardData[] = [
     { id: "world-clock", title: tTime("worldClock"), description: tTime("worldClockDesc"), icon: "🕐", href: "/time/world-clock", category: commonT("nav.time") },
     { id: "timezone-converter", title: tTime("timezoneConverter"), description: tTime("timezoneConverterDesc"), icon: "🔄", href: "/time/timezone-converter", category: commonT("nav.time") },
@@ -77,6 +82,30 @@ export default function HomePage() {
                 {tool.title}
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-10 sm:py-16 bg-muted/20 border-y border-border/60">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <HomeWorldClock cities={worldClockCities} label={tTime("worldClock")} />
+          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            <Link href="/weather" className="rounded-xl border border-border bg-card p-4 hover:border-primary/30 transition-all">
+              <p className="font-semibold">{commonT("nav.weather")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{t("exploreCities")}</p>
+            </Link>
+            <Link href="/astronomy" className="rounded-xl border border-border bg-card p-4 hover:border-primary/30 transition-all">
+              <p className="font-semibold">{commonT("nav.astronomy")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{tAstro("moonPhase")}</p>
+            </Link>
+            <Link href="/holidays" className="rounded-xl border border-border bg-card p-4 hover:border-primary/30 transition-all">
+              <p className="font-semibold">{commonT("nav.holidays")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{t("exploreCountries")}</p>
+            </Link>
+            <Link href="/timers" className="rounded-xl border border-border bg-card p-4 hover:border-primary/30 transition-all">
+              <p className="font-semibold">{commonT("nav.timers")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{t("popularTools")}</p>
+            </Link>
           </div>
         </div>
       </section>
