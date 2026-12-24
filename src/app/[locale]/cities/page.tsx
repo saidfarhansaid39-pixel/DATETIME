@@ -7,8 +7,15 @@ import { JsonLd } from "@/components/shared/json-ld";
 import MatrixNavigation from "@/components/mesh/MatrixNavigation";
 import CitiesClient from "./client-page";
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+type Props = {
+  params: Promise<{ locale: string }>;
+  searchParams?: Promise<Record<string, string | string[] | undefined>>;
+};
+
+export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const { locale } = await params;
+  const sp = (await searchParams) || {};
+  const hasCountryFilter = Boolean(sp.country);
   const t = await getTranslations({ locale, namespace: "cities" });
   return {
     title: t("title"),
@@ -20,7 +27,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       type: "website",
     },
     alternates: getAlternates(locale, "/cities"),
-    robots: getRobotsForLocalePath(locale, "/cities"),
+    robots: hasCountryFilter
+      ? { index: false, follow: true }
+      : getRobotsForLocalePath(locale, "/cities"),
   };
 }
 
