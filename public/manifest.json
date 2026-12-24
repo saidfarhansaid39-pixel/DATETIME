@@ -1,6 +1,6 @@
 {
-  "name": "datetimefrom.com — Time, Date & Astronomy Tools",
-  "short_name": "datetimefrom.com",
+  "name": "DateTime — Time, Date & Astronomy Tools",
+  "short_name": "DateTime",
   "description": "World clock, timezone converter, astronomy tools, weather, holidays, and calculators — all in one place.",
   "start_url": "/en",
   "display": "standalone",

@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: `${common("siteName")} — ${t("heroTitle")}`,
     description: t("heroDescription"),
-    keywords: ["world clock", "time converter", "date calculator", "unit converter", "online tools", "utility hub", "timezone converter", "currency converter"],
+    keywords: ["world clock", "time converter", "date calculator", "unit converter", "online tools", "datetime tools", "timezone converter", "currency converter"],
     openGraph: {
       title: common("siteName"),
       description: t("heroDescription"),

@@ -1,4 +1,4 @@
-const CACHE_NAME = "datetimefrom.com-v1";
+const CACHE_NAME = "datetime-v1";
 const STATIC_ASSETS = [
   "/",
   "/manifest.json",

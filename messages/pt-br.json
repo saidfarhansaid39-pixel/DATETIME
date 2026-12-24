@@ -1,6 +1,6 @@
 {
   "common": {
-    "siteName": "datetimefrom.com",
+    "siteName": "DateTime",
     "tagline": "Ferramentas de hora, data e conversão de classe mundial",
     "search": "Buscar",
     "nav": {
@@ -27,7 +27,7 @@
       "apiDocs": "Documentação da API"
     },
     "footer": {
-      "description": "datetimefrom.com — Utilitários de classe mundial para hora, data, cálculos e muito mais.",
+      "description": "DateTime — Utilitários de classe mundial para hora, data, cálculos e muito mais.",
       "tools": "Ferramentas",
       "resources": "Recursos",
       "legal": "Legal",
@@ -36,7 +36,7 @@
       "contact": "Contato",
       "rights": "Todos os direitos reservados.",
       "about": "Sobre",
-      "copyright": "© 2026 datetimefrom.com. Todos os direitos reservados."
+      "copyright": "© 2026 DateTime. Todos os direitos reservados."
     },
     "time": {
       "worldClock": "Relógio Mundial",
@@ -1375,7 +1375,7 @@
     "cat_weight": "Peso",
     "cat_volume": "Volume",
     "daylightDurationThroughoutYear": "Duração da luz do dia durante todo o ano",
-    "widgetsIntro": "Incorpore um relógio ao vivo, contagem regressiva ou widget de previsão do tempo em qualquer site com uma linha de HTML. Os widgets são hospedados por datetimefrom.com, portanto não há nada para instalar.",
+    "widgetsIntro": "Incorpore um relógio ao vivo, contagem regressiva ou widget de previsão do tempo em qualquer site com uma linha de HTML. Os widgets são hospedados por DateTime, portanto não há nada para instalar.",
     "yourWebsiteAddress": "Endereço do seu site",
     "optionalAbsoluteUrl": "Opcional? usado para gerar um URL de incorporação absoluto.",
     "showsCurrentTimeInSelectedCity": "Mostra a hora atual na cidade selecionada.",

@@ -2,7 +2,7 @@ export function organizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "datetimefrom.com",
+    name: "DateTime",
     url: "https://datetimefrom.com",
     logo: "https://datetimefrom.com/icons/icon-512.svg",
     description:
@@ -48,8 +48,8 @@ export function websiteSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "datetimefrom.com",
-    alternateName: "UtilityHub",
+    name: "DateTime",
+    alternateName: "DateTime",
     url: "https://datetimefrom.com",
     inLanguage: ["en", "fr", "ar"],
     description: "World clock, timezone converter, astronomy tools, weather, holidays, and calculators.",

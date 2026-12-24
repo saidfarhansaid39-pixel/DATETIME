@@ -17,7 +17,7 @@ function buildIcs(events: { date: string; name: string; description?: string }[]
   const lines: string[] = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//datetimefrom.com//Holidays//EN",
+    "PRODID:-//DateTime//Holidays//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "X-WR-CALNAME:Holidays - " + countryCode.toUpperCase(),
@@ -26,7 +26,7 @@ function buildIcs(events: { date: string; name: string; description?: string }[]
   for (const ev of events) {
     const dateEnd = new Date(ev.date);
     dateEnd.setDate(dateEnd.getDate() + 1);
-    const uid = `${ev.date}-${ev.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${countryCode.toLowerCase()}@datetimefrom.com.com`;
+    const uid = `${ev.date}-${ev.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${countryCode.toLowerCase()}@datetimefrom.com`;
     lines.push("BEGIN:VEVENT");
     lines.push(`DTSTART;VALUE=DATE:${toIcsDate(ev.date)}`);
     lines.push(`DTEND;VALUE=DATE:${toIcsDate(dateEnd.toISOString().split("T")[0])}`);

@@ -145,7 +145,7 @@ export default function CountdownClient() {
     if (description) { ctx.font="24px system-ui,Segoe UI,sans-serif"; ctx.fillStyle="rgba(255,255,255,0.8)"; ctx.fillText(description.slice(0,80), 90, 215); }
     const labels = [t("daysUpper"),t("hoursUpper"),t("minutesUpper"),t("secondsUpper")]; const vals = [p.days,p.hours,p.minutes,p.seconds];
     vals.forEach((v,i)=>{ const x=90+i*260; ctx.fillStyle="#fff"; ctx.font="bold 72px system-ui,Segoe UI,sans-serif"; ctx.fillText(String(v).padStart(2,"0"), x+55, 405); ctx.font="20px system-ui,Segoe UI,sans-serif"; ctx.fillStyle="rgba(255,255,255,0.85)"; ctx.fillText(labels[i], x+60, 445); });
-    ctx.font="22px system-ui,Segoe UI,sans-serif"; ctx.fillStyle="rgba(255,255,255,0.75)"; ctx.fillText("datetimefrom.com", 90, 560);
+    ctx.font="22px system-ui,Segoe UI,sans-serif"; ctx.fillStyle="rgba(255,255,255,0.75)"; ctx.fillText("DateTime", 90, 560);
     const a=document.createElement("a"); a.href=canvas.toDataURL("image/png"); a.download=`countdown-${(name||"event").replace(/[^a-z0-9]+/gi,'-').toLowerCase()}.png`; a.click();
   };
 

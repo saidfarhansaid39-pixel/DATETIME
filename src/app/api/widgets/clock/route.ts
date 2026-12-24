@@ -61,7 +61,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
 <div class="clock" id="clock">--:--:--</div>
 <div class="date" id="date">--</div>
 <div class="abbr">${abbr}</div>
-<div class="footer"><a href="https://timeanddate.org" target="_blank" rel="noopener">Powered by datetimefrom.com</a></div>
+<div class="footer"><a href="https://datetimefrom.com" target="_blank" rel="noopener">Powered by DateTime</a></div>
 </div>
 <script>
 (function(){
@@ -82,7 +82,9 @@ update();
     headers: {
       "Content-Type": "text/html; charset=utf-8",
       "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store, max-age=0",
       "Content-Security-Policy": CSP,
+      "Referrer-Policy": "no-referrer",
       "X-Content-Type-Options": "nosniff",
     },
   });

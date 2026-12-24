@@ -67,7 +67,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
 <div class="card">
 <div class="city">${cityName}</div>
 <div class="unavailable">${unavailableLabel}</div>
-<div class="footer"><a href="https://timeanddate.org" target="_blank" rel="noopener">Powered by datetimefrom.com</a></div>
+<div class="footer"><a href="https://datetimefrom.com" target="_blank" rel="noopener">Powered by DateTime</a></div>
 </div>
 </body>
 </html>`;
@@ -75,6 +75,10 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
       headers: {
         "Content-Type": "text/html; charset=utf-8",
         "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "no-store, max-age=0",
+        "Content-Security-Policy": CSP,
+        "Referrer-Policy": "no-referrer",
+        "X-Content-Type-Options": "nosniff",
       },
     });
   }
@@ -110,7 +114,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
 <div>${humidityLabel}<span>${weather.humidity}%</span></div>
 <div>${windLabel}<span>${weather.windKph} km/h</span></div>
 </div>
-<div class="footer"><a href="https://timeanddate.org" target="_blank" rel="noopener">Powered by datetimefrom.com</a></div>
+<div class="footer"><a href="https://datetimefrom.com" target="_blank" rel="noopener">Powered by DateTime</a></div>
 </div>
 </body>
 </html>`;
@@ -119,7 +123,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
     headers: {
       "Content-Type": "text/html; charset=utf-8",
       "Access-Control-Allow-Origin": "*",
+      "Cache-Control": "no-store, max-age=0",
       "Content-Security-Policy": CSP,
+      "Referrer-Policy": "no-referrer",
       "X-Content-Type-Options": "nosniff",
     },
   });

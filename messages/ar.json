@@ -1,6 +1,6 @@
 {
   "common": {
-    "siteName": "datetimefrom.com",
+    "siteName": "DateTime",
     "tagline": "منصة الأدوات الشاملة الخاصة بك",
     "search": "ابحث عن أدوات، مدن، دول...",
     "nav": {
@@ -23,7 +23,7 @@
       "cities": "المدن"
     },
     "footer": {
-      "description": "datetimefrom.com — أدوات عالمية المستوى للوقت والتواريخ والحسابات والمزيد.",
+      "description": "DateTime — أدوات عالمية المستوى للوقت والتواريخ والحسابات والمزيد.",
       "tools": "الأدوات",
       "resources": "الموارد",
       "legal": "قانوني",
@@ -1344,7 +1344,7 @@
     "cat_weight": "Weight",
     "cat_volume": "Volume",
     "daylightDurationThroughoutYear": "مدة النهار طوال العام",
-    "widgetsIntro": "قم بتضمين أداة الساعة المباشرة أو العد التنازلي أو الطقس على أي موقع ويب باستخدام سطر واحد من HTML. تتم استضافة الأدوات بواسطة datetimefrom.com، لذلك لا يوجد شيء لتثبيته.",
+    "widgetsIntro": "قم بتضمين أداة الساعة المباشرة أو العد التنازلي أو الطقس على أي موقع ويب باستخدام سطر واحد من HTML. تتم استضافة الأدوات بواسطة DateTime، لذلك لا يوجد شيء لتثبيته.",
     "yourWebsiteAddress": "عنوان موقع الويب الخاص بك",
     "optionalAbsoluteUrl": "اختياري؟ يستخدم لإنشاء عنوان URL للتضمين المطلق.",
     "showsCurrentTimeInSelectedCity": "يظهر الوقت الحالي في المدينة المختارة.",

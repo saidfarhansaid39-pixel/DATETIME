@@ -1,6 +1,6 @@
 {
   "common": {
-    "siteName": "datetimefrom.com",
+    "siteName": "DateTime",
     "tagline": "Zeit, Datum und Umrechnungstools der Weltklasse",
     "search": "Suchen",
     "nav": {
@@ -31,8 +31,8 @@
       "privacy": "Datenschutz",
       "terms": "Nutzungsbedingungen",
       "contact": "Kontakt",
-      "copyright": "© 2026 datetimefrom.com. Alle Rechte vorbehalten.",
-      "description": "datetimefrom.com – erstklassige Dienstprogramme für Uhrzeit, Datum, Berechnungen und mehr.",
+      "copyright": "© 2026 DateTime. Alle Rechte vorbehalten.",
+      "description": "DateTime – erstklassige Dienstprogramme für Uhrzeit, Datum, Berechnungen und mehr.",
       "tools": "Werkzeuge",
       "resources": "Ressourcen",
       "legal": "Rechtliches",
@@ -1375,7 +1375,7 @@
     "cat_weight": "Gewicht",
     "cat_volume": "Volumen",
     "daylightDurationThroughoutYear": "Tageslichtdauer im Laufe des Jahres",
-    "widgetsIntro": "Betten Sie mit einer HTML-Zeile eine Live-Uhr, einen Countdown oder ein Wetter-Widget auf einer beliebigen Website ein. Widgets werden von datetimefrom.com gehostet, es ist also nichts zu installieren.",
+    "widgetsIntro": "Betten Sie mit einer HTML-Zeile eine Live-Uhr, einen Countdown oder ein Wetter-Widget auf einer beliebigen Website ein. Widgets werden von DateTime gehostet, es ist also nichts zu installieren.",
     "yourWebsiteAddress": "Adresse deiner Website",
     "optionalAbsoluteUrl": "Optional ? wird verwendet, um eine absolute Einbettungs-URL zu erzeugen.",
     "showsCurrentTimeInSelectedCity": "Zeigt die aktuelle Uhrzeit in der ausgewählten Stadt an.",

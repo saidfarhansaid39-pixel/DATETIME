@@ -30,7 +30,7 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           <div className="space-y-4">
-            <Link href="/" className="flex items-center gap-2" aria-label="datetimefrom.com home">
+            <Link href="/" className="flex items-center gap-2" aria-label="DateTime home">
               <LogoMark className="h-9 w-9" />
               <LogoWordmark className="text-lg" />
             </Link>

@@ -21,11 +21,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "datetimefrom.com - World-Class Time, Date & Conversion Tools",
-    template: "%s | datetimefrom.com",
+    default: "DateTime - World-Class Time, Date & Conversion Tools",
+    template: "%s | DateTime",
   },
   description:
-    "datetimefrom.com provides world-class time, date, calendar, calculator, and conversion utilities. Free online tools for every need.",
+    "DateTime provides world-class time, date, calendar, calculator, and conversion utilities. Free online tools for every need.",
   keywords: [
     "time converter",
     "date calculator",
@@ -36,21 +36,21 @@ export const metadata: Metadata = {
     "unit converter",
     "currency converter",
   ],
-  authors: [{ name: "datetimefrom.com" }],
-  creator: "datetimefrom.com",
-  publisher: "datetimefrom.com",
+  authors: [{ name: "DateTime" }],
+  creator: "DateTime",
+  publisher: "DateTime",
   metadataBase: new URL("https://datetimefrom.com"),
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "datetimefrom.com",
-    title: "datetimefrom.com - World-Class Time, Date & Conversion Tools",
+    siteName: "DateTime",
+    title: "DateTime - World-Class Time, Date & Conversion Tools",
     description:
       "World-class utilities for time, date, calculations, and more.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "datetimefrom.com",
+    title: "DateTime",
     description: "World-class utilities for time, date, calculations, and more.",
   },
   robots: {

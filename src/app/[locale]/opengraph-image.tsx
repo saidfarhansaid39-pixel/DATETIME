@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "datetimefrom.com — World clock, timezone converter, date calculators & more";
+export const alt = "DateTime — World clock, timezone converter, date calculators & more";
 export const size = {
   width: 1200,
   height: 630,
@@ -82,8 +82,8 @@ export default async function Image() {
         </div>
 
         <div style={{ display: "flex", fontSize: 92, fontWeight: 700, letterSpacing: -3 }}>
-          <span>datetimefrom</span>
-          <span style={{ color: "#a1a1aa" }}>.com</span>
+          <span>Date</span>
+          <span style={{ color: "#a1a1aa" }}>Time</span>
         </div>
 
         <div style={{ display: "flex", fontSize: 30, color: "#a1a1aa", marginTop: 18 }}>
