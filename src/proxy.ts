@@ -24,6 +24,15 @@ export default function middleware(req: NextRequest) {
   if (holidayMatch && locales.includes(holidayMatch[1] as (typeof locales)[number]) && !VALID_HOLIDAY_SLUGS.has(holidayMatch[2])) {
     return new NextResponse("Not Found", { status: 404, headers: { "x-robots-tag": "noindex" } });
   }
+  // Redirect legacy index aliases before streaming so they emit a real 3xx
+  // status instead of a streamed meta-refresh with duplicate metadata.
+  const aliasMatch = req.nextUrl.pathname.match(/^\/([^/]+)(\/calendar\/holidays|\/time\/city)\/?$/);
+  if (aliasMatch && locales.includes(aliasMatch[1] as (typeof locales)[number])) {
+    const target = aliasMatch[2] === "/calendar/holidays" ? "/holidays" : "/time";
+    const url = req.nextUrl.clone();
+    url.pathname = `/${aliasMatch[1]}${target}`;
+    return NextResponse.redirect(url, 307);
+  }
   return intlMiddleware(req);
 }
 
