@@ -4,6 +4,7 @@ import { getStaticCitySlugs } from "@/lib/cities-server";
 import { getAllHolidaySlugs } from "@/lib/holiday-engine";
 import { locales } from "@/i18n/locale-registry";
 import { isIndexableLocalePath } from "@/i18n/pilot-policy";
+import { prisma } from "@/lib/prisma";
 
 const BASE_URL = "https://datetimefrom.com";
 const CHUNK_SIZE = 45000;
@@ -13,10 +14,24 @@ function localeUrl(locale: string, path: string): string {
 }
 
 function shouldIncludeInSitemap(locale: string, path: string): boolean {
+  // Alias pages with a canonical to another URL must not appear in the sitemap.
+  if (path === "/time/personal-world-clock") return false;
   return isIndexableLocalePath(locale, path);
 }
 
 async function buildEntries(): Promise<MetadataRoute.Sitemap> {
+  // Keyboard pages require a DB Layout row for their key map; omit them when unavailable.
+  let keyboardLanguages = new Set<string>();
+  try {
+    const rows = await prisma.layout.findMany({
+      where: { languageCode: { in: languages.map((l) => l.code) } },
+      select: { languageCode: true },
+    });
+    keyboardLanguages = new Set(rows.map((r) => r.languageCode));
+  } catch {
+    // Database unavailable or schema not migrated — no keyboard URLs in sitemap.
+  }
+
   const staticPaths = [
     { path: "", priority: 1.0 },
     { path: "/time", priority: 0.9 },
@@ -178,7 +193,7 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       });
 
       const kp = `/keyboards/${lang.code}`;
-      if (shouldIncludeInSitemap(locale, kp)) entries.push({
+      if (keyboardLanguages.has(lang.code) && shouldIncludeInSitemap(locale, kp)) entries.push({
         url: localeUrl(locale, kp),
         changeFrequency: "monthly" as const,
         priority: 0.4,

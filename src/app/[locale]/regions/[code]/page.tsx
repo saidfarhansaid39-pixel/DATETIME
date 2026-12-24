@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     // Database unavailable or schema not migrated — no metadata for unknown regions.
   }
 
-  if (!region) return {};
+  if (!region) notFound();
 
   const country = countries.find((c) => c.code === region.countryCode);
   const te = await getTranslations({ locale, namespace: "toolExtras" });

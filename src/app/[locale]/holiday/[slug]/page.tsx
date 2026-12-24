@@ -22,14 +22,15 @@ import {
   computeHoliday,
 } from "@/lib/holiday-engine";
 import { JsonLd } from "@/components/shared/json-ld";
+import { locales } from "@/i18n/locale-registry";
 
 const YEARS = [2026, 2027, 2028, 2029, 2030];
 
 export const revalidate = 2592000;
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   const slugs = getAllHolidaySlugs();
-  const locales = ["en", "fr", "ar"];
   const params: { locale: string; slug: string }[] = [];
   for (const locale of locales) {
     for (const slug of slugs) {
@@ -47,7 +48,7 @@ export async function generateMetadata({
   const { locale, slug } = await params;
   const hp = await getTranslations({ locale, namespace: "holidays.holidayPage" });
   const def = getHolidayDefinitionBySlug(slug);
-  if (!def) return { title: hp("notFound") };
+  if (!def) notFound();
 
   const countryCodeList = Array.from(
     new Set(getAllDefinitions().filter((d) => d.slug === slug).map((d) => d.countryCode))

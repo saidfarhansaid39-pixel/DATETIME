@@ -16,7 +16,7 @@ function stripHtml(html: string): string {
 export async function generateMetadata({ params }: { params: Promise<{ language: string; locale: string }> }): Promise<Metadata> {
   const { language, locale } = await params;
   const lang = languages.find((l) => l.code === language);
-  if (!lang) return {};
+  if (!lang) notFound();
 
   let layout: { seoContent: string | null } | null = null;
   try {
@@ -27,8 +27,9 @@ export async function generateMetadata({ params }: { params: Promise<{ language:
   } catch {
     layout = null;
   }
+  if (!layout) notFound();
 
-  const description = layout?.seoContent
+  const description = layout.seoContent
     ? stripHtml(layout.seoContent).slice(0, 160)
     : `Free online ${lang.name} keyboard - type in ${lang.nativeName} with virtual keyboard layout`;
 
