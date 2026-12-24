@@ -6,6 +6,7 @@ import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { SearchBar } from "@/components/shared/search-bar";
 import { ToolCard } from "@/components/shared/tool-card";
 import { HomeWorldClock } from "@/components/home/home-world-clock";
+import { LocalInfoPanel } from "@/components/home/local-info-panel";
 import { Button } from "@/components/ui/button";
 import { countries, cities, languages } from "@/lib/data";
 import type { ToolCardData } from "@/lib/types";
@@ -85,6 +86,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <LocalInfoPanel />
 
       <section className="py-10 sm:py-16 bg-muted/20 border-y border-border/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
