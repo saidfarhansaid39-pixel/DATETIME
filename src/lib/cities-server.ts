@@ -58,6 +58,10 @@ function loadAll(): City[] {
   return _cached;
 }
 
+export function getAllCities(): City[] {
+  return loadAll();
+}
+
 export function getCityBySlug(slug: string): City | undefined {
   const all = loadAll();
   let city = all.find((c) => c.slug === slug);

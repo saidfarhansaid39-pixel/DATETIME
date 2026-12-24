@@ -13,7 +13,7 @@ import { LiveMinuteClock } from "@/components/shared/live-clock";
 import { getAstronomyData } from "@/lib/astronomy";
 import { JsonLd } from "@/components/shared/json-ld";
 import { getNearbyCities } from "@/lib/nearby-cities";
-import { prisma } from "@/lib/prisma";
+import { getSameTimezoneCities } from "@/lib/city-db-fallback";
 
 export const revalidate = 86400;
 
@@ -83,11 +83,10 @@ export default async function WhatTimeIsItInCityPage({ params }: { params: Promi
 
   const countryNameMap = new Map(countries.map(c => [c.code, c.name]));
 
-  const sameTzCities = cityTimezone ? (await prisma.city.findMany({
-    where: { timezone: cityTimezone.name, NOT: { id: city.slug } },
-    orderBy: { population: "desc" },
-    take: 5,
-  })).map(c => ({ ...c, countryName: countryNameMap.get(c.countryCode) || c.countryCode })) : [];
+  const sameTzCities = cityTimezone
+    ? (await getSameTimezoneCities(cityTimezone.name, city.slug, 5))
+        .map(c => ({ ...c, countryName: countryNameMap.get(c.countryCode) || c.countryCode }))
+    : [];
 
   const jsonLd = {
     "@context": "https://schema.org",

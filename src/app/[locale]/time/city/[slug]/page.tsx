@@ -16,7 +16,7 @@ import { getAstronomyData } from "@/lib/astronomy";
 import { CitySEOContent } from "@/components/seo/city-seo-content";
 import { TimeComparison } from "@/components/seo/time-comparison";
 import { generateDescription } from "@/lib/seo-content";
-import { prisma } from "@/lib/prisma";
+import { getSameTimezoneCities } from "@/lib/city-db-fallback";
 import { getWeatherForCity } from "@/lib/api/weatherService";
 import { getExchangeRate } from "@/lib/api/exchangeService";
 import { JsonLd } from "@/components/shared/json-ld";
@@ -68,19 +68,9 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
   const astronomy = getAstronomyData(city.lat, city.lng);
   const cityTimezone = timezones.find((tz) => tz.name === city.timezone);
 
-  let sameTzCities: Array<{ id: string; name: string; countryCode: string; population: number }> = [];
-  if (cityTimezone) {
-    try {
-      sameTzCities = await prisma.city.findMany({
-        where: { timezone: cityTimezone.name, NOT: { id: city.slug } },
-        orderBy: { population: "desc" },
-        take: 6,
-        select: { id: true, name: true, countryCode: true, population: true },
-      });
-    } catch {
-      sameTzCities = [];
-    }
-  }
+  const sameTzCities = cityTimezone
+    ? await getSameTimezoneCities(cityTimezone.name, city.slug, 6)
+    : [];
 
   let weather: Awaited<ReturnType<typeof getWeatherForCity>> | null = null;
   let exchangeRate: Awaited<ReturnType<typeof getExchangeRate>> | null = null;

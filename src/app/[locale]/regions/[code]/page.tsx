@@ -15,9 +15,15 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const countryCode = param.substring(0, 2).toUpperCase();
   const regionCode = param.substring(3);
 
-  const region = await prisma.region.findFirst({
-    where: { code: regionCode, countryCode },
-  });
+  let region: { name: string; countryCode: string } | null = null;
+  try {
+    region = await prisma.region.findFirst({
+      where: { code: regionCode, countryCode },
+      select: { name: true, countryCode: true },
+    });
+  } catch {
+    // Database unavailable or schema not migrated — no metadata for unknown regions.
+  }
 
   if (!region) return {};
 
@@ -31,16 +37,26 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   };
 }
 
+const findRegionWithCities = (countryCode: string, regionCode: string) =>
+  prisma.region.findFirst({
+    where: { code: regionCode, countryCode },
+    include: { cities: { orderBy: { population: "desc" }, take: 100 } },
+  });
+
+type RegionWithCities = Awaited<ReturnType<typeof findRegionWithCities>>;
+
 export default async function RegionDetailPage({ params }: { params: Promise<{ locale: string; code: string }> }) {
   const { locale, code: param } = await params;
   const te = await getTranslations({ locale, namespace: "toolExtras" });
   const countryCode = param.substring(0, 2).toUpperCase();
   const regionCode = param.substring(3);
 
-  const region = await prisma.region.findFirst({
-    where: { code: regionCode, countryCode },
-    include: { cities: { orderBy: { population: "desc" }, take: 100 } },
-  });
+  let region: RegionWithCities = null;
+  try {
+    region = await findRegionWithCities(countryCode, regionCode);
+  } catch {
+    // Database unavailable or schema not migrated — treat as unknown region.
+  }
 
   if (!region) notFound();
 

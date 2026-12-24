@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getAlternates } from "@/lib/seo-helpers";
 import { countries, getCountrySlug, timezones } from "@/lib/data";
-import { prisma } from "@/lib/prisma";
+import { getCountryCities } from "@/lib/city-db-fallback";
 import { getWeatherForCity } from "@/lib/api/weatherService";
 import { getExchangeRate } from "@/lib/api/exchangeService";
 import { JsonLd } from "@/components/shared/json-ld";
@@ -35,13 +35,7 @@ export default async function CountryPage({ params }: { params: Promise<{ locale
   const country = countries.find((c) => getCountrySlug(c) === slug);
   if (!country) notFound();
 
-  const prismaCityCount = await prisma.city.count({ where: { countryCode: country.code } });
-  const topCities = await prisma.city.findMany({
-    where: { countryCode: country.code },
-    orderBy: { population: "desc" },
-    take: 50,
-    select: { id: true, name: true, population: true, timezone: true, lat: true, lng: true },
-  });
+  const { count: prismaCityCount, cities: topCities } = await getCountryCities(country.code, 50);
 
   const capitalSlug = topCities.find(c => c.name.toLowerCase() === country.capital.toLowerCase())?.id;
   let weather: Awaited<ReturnType<typeof getWeatherForCity>> | null = null;
