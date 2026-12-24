@@ -17,6 +17,7 @@ import {
   Wrench,
   Timer,
   Code2,
+  CloudSun,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { usePathname } from "@/i18n/navigation";
@@ -29,16 +30,18 @@ import { LogoMark, LogoWordmark } from "./logo";
 
 const primaryItems = [
   { href: "/time", label: "nav.time", icon: Clock },
-  { href: "/date", label: "nav.date", icon: Calendar },
   { href: "/calendar/2026", label: "nav.calendar", icon: Calendar },
+  { href: "/weather", label: "nav.weather", icon: CloudSun },
   { href: "/calculators", label: "nav.calculators", icon: Calculator },
-  { href: "/converters", label: "nav.converters", icon: ArrowLeftRight },
   { href: "/holidays", label: "nav.holidays", icon: Globe },
+  { href: "/converters", label: "nav.converters", icon: ArrowLeftRight },
 ];
 
 const moreItems = [
   { href: "/astronomy", label: "nav.astronomy", icon: Sun },
+  { href: "/date", label: "nav.date", icon: Calendar },
   { href: "/timers", label: "nav.timers", icon: Timer },
+  { href: "/cities", label: "nav.cities", icon: Globe },
   { href: "/widgets", label: "nav.widgets", icon: Code2 },
   { href: "/languages", label: "nav.languages", icon: Languages },
   { href: "/keyboards", label: "nav.keyboards", icon: Keyboard },
