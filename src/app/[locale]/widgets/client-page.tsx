@@ -21,7 +21,7 @@ function Code({ value }: { value: string }) {
   };
   return (
     <div className="mt-3">
-      <pre className="overflow-x-auto rounded-lg bg-muted p-3 text-xs"><code>{value}</code></pre>
+      <pre className="max-w-full overflow-x-auto rounded-lg bg-muted p-3 text-xs"><code>{value}</code></pre>
       <Button size="sm" variant="outline" className="mt-2" onClick={copy}>{copied ? t("copiedCode") : t("copyCode")}</Button>
     </div>
   );
@@ -41,16 +41,16 @@ export default function Client() {
       <Breadcrumbs items={[{ label: commonT("nav.widgets") }]} className="mb-6" />
       <h1 className="text-3xl sm:text-4xl font-bold mb-4">{t("widgetsTitle")}</h1>
       <p className="text-muted-foreground mb-8 max-w-2xl">{t("widgetsIntro")}</p>
-      <Card className="mb-6">
-        <CardContent className="p-6">
+      <Card className="mb-6 min-w-0">
+        <CardContent className="p-4 sm:p-6">
           <CardTitle className="text-lg mb-1">{t("yourWebsiteAddress")}</CardTitle>
           <CardDescription className="mb-3">{t("optionalAbsoluteUrl")}</CardDescription>
           <Input value={origin} onChange={(e) => setOrigin(e.target.value)} placeholder="https://example.com" />
         </CardContent>
       </Card>
-      <div className="grid gap-5 md:grid-cols-2">
-        <Card>
-          <CardContent className="p-6">
+      <div className="grid gap-5 md:grid-cols-2 min-w-0">
+        <Card className="min-w-0">
+          <CardContent className="p-4 sm:p-6">
             <CardTitle className="text-lg mb-1">{t("clockEmbed")}</CardTitle>
             <CardDescription className="mb-3">{t("showsCurrentTimeInSelectedCity")}</CardDescription>
             <select value={city} onChange={(e) => setCity(e.target.value)} className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm">
@@ -60,8 +60,8 @@ export default function Client() {
             <div className="mt-3 border rounded-lg overflow-hidden"><iframe src={`/api/widgets/clock/${city}`} title={t("clockPreview")} className="w-full h-40" /></div>
           </CardContent>
         </Card>
-        <Card>
-          <CardContent className="p-6">
+        <Card className="min-w-0">
+          <CardContent className="p-4 sm:p-6">
             <CardTitle className="text-lg mb-1">{t("countdownEmbed")}</CardTitle>
             <CardDescription className="mb-3">{t("countsDownToAnyDate")}</CardDescription>
             <div className="space-y-2">
@@ -72,16 +72,16 @@ export default function Client() {
             <div className="mt-3 border rounded-lg overflow-hidden"><iframe src={`/api/widgets/countdown?target=${target}&label=${encodeURIComponent(label)}`} title={t("countdownPreview")} className="w-full h-44" /></div>
           </CardContent>
         </Card>
-        <Card>
-          <CardContent className="p-6">
+        <Card className="min-w-0">
+          <CardContent className="p-4 sm:p-6">
             <CardTitle className="text-lg mb-1">{t("weatherWidget")}</CardTitle>
             <CardDescription className="mb-3">{t("showsCurrentWeatherForSelectedCity")}</CardDescription>
             <Code value={`<iframe src="${base}/api/widgets/weather/${city}" width="320" height="180" frameborder="0" title="${city} weather"></iframe>`} />
             <div className="mt-3 border rounded-lg overflow-hidden"><iframe src={`/api/widgets/weather/${city}`} title={t("weatherPreview")} className="w-full h-44" /></div>
           </CardContent>
         </Card>
-        <Card>
-          <CardContent className="p-6">
+        <Card className="min-w-0">
+          <CardContent className="p-4 sm:p-6">
             <CardTitle className="text-lg mb-1">{t("worldClockWidget")}</CardTitle>
             <CardDescription className="mb-3">{t("compactClockNoCity")}</CardDescription>
             <Code value={`<iframe src="${base}/api/widgets/clock" width="320" height="160" frameborder="0" title="${t("worldClock")}"></iframe>`} />
