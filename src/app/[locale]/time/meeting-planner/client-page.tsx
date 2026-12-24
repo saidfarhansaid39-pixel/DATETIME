@@ -225,23 +225,23 @@ export default function TimeMeetingPlannerClient() {
                 return (
                   <div key={p.id} className="rounded-xl border border-border p-3 space-y-3">
                     <div className="flex flex-wrap items-center gap-2 justify-between">
-                      <div className="flex items-center gap-2">
-                        <span className="text-xs text-muted-foreground">#{idx+1}</span>
-                        <select value={p.citySlug} onChange={(e) => updateParticipant(p.id, { citySlug: e.target.value })} className="rounded-lg border border-border bg-background px-3 py-2 text-sm min-w-[180px]">
+                      <div className="flex items-center gap-2 min-w-0 flex-1">
+                        <span className="text-xs text-muted-foreground shrink-0">#{idx+1}</span>
+                        <select value={p.citySlug} onChange={(e) => updateParticipant(p.id, { citySlug: e.target.value })} className="rounded-lg border border-border bg-background px-3 py-2 text-sm min-w-0 w-full sm:w-auto sm:min-w-[180px]">
                           {CITY_OPTIONS.map((c) => <option key={c.slug} value={c.slug}>{c.name}, {c.countryName}</option>)}
                         </select>
                         <span className="text-xs text-muted-foreground hidden sm:inline">{city.timezone}</span>
                       </div>
-                      <Button variant="ghost" size="icon" className="h-8 w-8" onClick={() => removeParticipant(p.id)} disabled={participants.length <= 2} aria-label={x("remove")}><Trash2 className="h-4 w-4" /></Button>
+                      <Button variant="ghost" size="icon" className="h-11 w-11 sm:h-9 sm:w-9 shrink-0" onClick={() => removeParticipant(p.id)} disabled={participants.length <= 2} aria-label={x("remove")}><Trash2 className="h-4 w-4" /></Button>
                     </div>
                     <div className="flex flex-wrap gap-3 items-end">
                       <label className="text-xs block">{x("workStart")}
-                        <select value={p.workStart} onChange={(e) => updateParticipant(p.id, { workStart: Number(e.target.value) })} className="mt-1 rounded-lg border border-border bg-background px-2 py-1.5 text-sm">
+                        <select value={p.workStart} onChange={(e) => updateParticipant(p.id, { workStart: Number(e.target.value) })} className="mt-1 rounded-lg border border-border bg-background px-2 py-2.5 sm:py-1.5 text-sm">
                           {Array.from({length:24},(_,i)=><option key={i} value={i}>{String(i).padStart(2,"0")}:00</option>)}
                         </select>
                       </label>
                       <label className="text-xs block">{x("workEnd")}
-                        <select value={p.workEnd} onChange={(e) => updateParticipant(p.id, { workEnd: Number(e.target.value) })} className="mt-1 rounded-lg border border-border bg-background px-2 py-1.5 text-sm">
+                        <select value={p.workEnd} onChange={(e) => updateParticipant(p.id, { workEnd: Number(e.target.value) })} className="mt-1 rounded-lg border border-border bg-background px-2 py-2.5 sm:py-1.5 text-sm">
                           {Array.from({length:24},(_,i)=>i+1).map((i)=><option key={i} value={i}>{String(i).padStart(2,"0")}:00</option>)}
                         </select>
                       </label>
@@ -250,7 +250,7 @@ export default function TimeMeetingPlannerClient() {
                         <div className="flex flex-wrap gap-1">
                           {DAY_LABELS.map((label, d) => {
                             const active = p.workDays.includes(d);
-                            return <button key={d} type="button" onClick={() => updateParticipant(p.id, { workDays: active ? p.workDays.filter(x=>x!==d) : [...p.workDays,d].sort() })} className={`px-2 py-1 rounded border text-xs ${active ? "bg-primary text-primary-foreground border-primary" : "border-border text-muted-foreground"}`}>{label}</button>;
+                            return <button key={d} type="button" onClick={() => updateParticipant(p.id, { workDays: active ? p.workDays.filter(x=>x!==d) : [...p.workDays,d].sort() })} className={`inline-flex items-center justify-center min-h-10 sm:min-h-7 min-w-10 sm:min-w-0 px-2.5 sm:px-2 py-1 rounded border text-xs ${active ? "bg-primary text-primary-foreground border-primary" : "border-border text-muted-foreground"}`}>{label}</button>;
                           })}
                         </div>
                       </div>
