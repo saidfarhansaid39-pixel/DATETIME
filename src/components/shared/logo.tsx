@@ -50,8 +50,8 @@ export function LogoMark({ className = "h-8 w-8" }: LogoMarkProps) {
 export function LogoWordmark({ className = "" }: { className?: string }) {
   return (
     <span className={`inline-flex items-baseline font-semibold tracking-tight ${className}`}>
-      <span className="text-foreground">Date</span>
-      <span className="text-muted-foreground">Time</span>
+      <span className="text-foreground">Time</span>
+      <span className="text-muted-foreground">Date</span>
     </span>
   );
 }

@@ -2,7 +2,7 @@ export function organizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "DateTime",
+    name: "TimeDate",
     url: "https://timedate.online",
     logo: "https://timedate.online/icons/icon-512.svg",
     description:
@@ -48,8 +48,8 @@ export function websiteSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "DateTime",
-    alternateName: "DateTime",
+    name: "TimeDate",
+    alternateName: "TimeDate",
     url: "https://timedate.online",
     inLanguage: ["en", "fr", "ar"],
     description: "World clock, timezone converter, astronomy tools, weather, holidays, and calculators.",

@@ -22,8 +22,8 @@ model SearchEntry {
   rank      Int      // base rank (cities=1000, countries=800, timezones=500, calculators=300, holidays=200)
   popularity Int     @default(0) // incremented on each search click-through
   metadata  Json?    // extra payload (slug, href, icon, etc.)
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
+  createdAt TimeDate @default(now())
+  updatedAt TimeDate @updatedAt
 
   @@index([name, entityType])
   @@index([entityType, rank])

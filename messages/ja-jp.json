@@ -1,6 +1,6 @@
 {
   "common": {
-    "siteName": "DateTime",
+    "siteName": "TimeDate",
     "tagline": "世界水準の時刻・日付・変換ツール",
     "search": "検索",
     "nav": {
@@ -27,7 +27,7 @@
       "apiDocs": "APIドキュメント"
     },
     "footer": {
-      "description": "DateTime — 時間、日付、計算などのための世界クラスのユーティリティ。",
+      "description": "TimeDate — 時間、日付、計算などのための世界クラスのユーティリティ。",
       "tools": "Tools",
       "resources": "Resources",
       "legal": "Legal",
@@ -36,7 +36,7 @@
       "contact": "お問い合わせ",
       "rights": "無断転載を禁じます。",
       "about": "概要",
-      "copyright": "© 2026 DateTime. All rights reserved."
+      "copyright": "© 2026 TimeDate. All rights reserved."
     },
     "time": {
       "worldClock": "世界時計",
@@ -1398,7 +1398,7 @@
     "cat_weight": "Weight",
     "cat_volume": "Volume",
     "daylightDurationThroughoutYear": "年間を通しての日照時間",
-    "widgetsIntro": "1 行の HTML を使用して、ライブ時計、カウントダウン、天気予報のウィジェットを Web サイトに埋め込みます。ウィジェットは DateTime によってホストされているため、インストールするものは何もありません。",
+    "widgetsIntro": "1 行の HTML を使用して、ライブ時計、カウントダウン、天気予報のウィジェットを Web サイトに埋め込みます。ウィジェットは TimeDate によってホストされているため、インストールするものは何もありません。",
     "yourWebsiteAddress": "ウェブサイトのアドレス",
     "optionalAbsoluteUrl": "オプション?絶対埋め込み URL を生成するために使用されます。",
     "showsCurrentTimeInSelectedCity": "選択した都市の現在時刻を表示します。",

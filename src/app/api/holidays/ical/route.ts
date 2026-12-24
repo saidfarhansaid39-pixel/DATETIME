@@ -17,7 +17,7 @@ function buildIcs(events: { date: string; name: string; description?: string }[]
   const lines: string[] = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//DateTime//Holidays//EN",
+    "PRODID:-//TimeDate//Holidays//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "X-WR-CALNAME:Holidays - " + countryCode.toUpperCase(),

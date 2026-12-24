@@ -1,6 +1,6 @@
 {
   "common": {
-    "siteName": "DateTime",
+    "siteName": "TimeDate",
     "tagline": "Votre Plateforme Universelle d'Utilitaires",
     "search": "Rechercher outils, villes, pays...",
     "nav": {
@@ -23,7 +23,7 @@
       "cities": "Villes"
     },
     "footer": {
-      "description": "DateTime — Utilitaires de classe mondiale pour le temps, les dates, les calculs et plus.",
+      "description": "TimeDate — Utilitaires de classe mondiale pour le temps, les dates, les calculs et plus.",
       "tools": "Outils",
       "resources": "Ressources",
       "legal": "Juridique",
@@ -1367,7 +1367,7 @@
     "cat_weight": "Poids",
     "cat_volume": "Volume",
     "daylightDurationThroughoutYear": "Durée du jour tout au long de l'année",
-    "widgetsIntro": "Intégrez une horloge en direct, un compte à rebours ou un widget météo sur n'importe quel site Web avec une seule ligne HTML. Les widgets sont hébergés par DateTime, il n’y a donc rien à installer.",
+    "widgetsIntro": "Intégrez une horloge en direct, un compte à rebours ou un widget météo sur n'importe quel site Web avec une seule ligne HTML. Les widgets sont hébergés par TimeDate, il n’y a donc rien à installer.",
     "yourWebsiteAddress": "Adresse de votre site web",
     "optionalAbsoluteUrl": "Facultatif ? utilisé pour générer une URL d'intégration absolue.",
     "showsCurrentTimeInSelectedCity": "Affiche l'heure actuelle dans la ville sélectionnée.",

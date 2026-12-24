@@ -21,11 +21,11 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "DateTime - World-Class Time, Date & Conversion Tools",
-    template: "%s | DateTime",
+    default: "TimeDate - World-Class Time, Date & Conversion Tools",
+    template: "%s | TimeDate",
   },
   description:
-    "DateTime provides world-class time, date, calendar, calculator, and conversion utilities. Free online tools for every need.",
+    "TimeDate provides world-class time, date, calendar, calculator, and conversion utilities. Free online tools for every need.",
   keywords: [
     "time converter",
     "date calculator",
@@ -36,21 +36,21 @@ export const metadata: Metadata = {
     "unit converter",
     "currency converter",
   ],
-  authors: [{ name: "DateTime" }],
-  creator: "DateTime",
-  publisher: "DateTime",
+  authors: [{ name: "TimeDate" }],
+  creator: "TimeDate",
+  publisher: "TimeDate",
   metadataBase: new URL("https://timedate.online"),
   openGraph: {
     type: "website",
     locale: "en_US",
-    siteName: "DateTime",
-    title: "DateTime - World-Class Time, Date & Conversion Tools",
+    siteName: "TimeDate",
+    title: "TimeDate - World-Class Time, Date & Conversion Tools",
     description:
       "World-class utilities for time, date, calculations, and more.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "DateTime",
+    title: "TimeDate",
     description: "World-class utilities for time, date, calculations, and more.",
   },
   robots: {

@@ -1,6 +1,6 @@
 {
   "common": {
-    "siteName": "DateTime",
+    "siteName": "TimeDate",
     "tagline": "Strumenti di data, ora e conversione di livello mondiale",
     "search": "Cerca",
     "nav": {
@@ -36,7 +36,7 @@
       "contact": "Contatto",
       "rights": "Tutti i diritti riservati.",
       "about": "Chi siamo",
-      "copyright": "© 2026 DateTime. Tutti i diritti riservati."
+      "copyright": "© 2026 TimeDate. Tutti i diritti riservati."
     },
     "time": {
       "worldClock": "Orologio mondiale",
@@ -1398,7 +1398,7 @@
     "cat_weight": "Peso",
     "cat_volume": "Volume",
     "daylightDurationThroughoutYear": "Durata della luce diurna durante l'anno",
-    "widgetsIntro": "Incorpora un orologio live, un conto alla rovescia o un widget meteo su qualsiasi sito con una sola riga di HTML. I widget sono ospitati da DateTime, non c'? nulla da installare.",
+    "widgetsIntro": "Incorpora un orologio live, un conto alla rovescia o un widget meteo su qualsiasi sito con una sola riga di HTML. I widget sono ospitati da TimeDate, non c'? nulla da installare.",
     "yourWebsiteAddress": "Indirizzo del tuo sito web",
     "optionalAbsoluteUrl": "Opzionale ? usato per generare un URL di incorporamento assoluto.",
     "showsCurrentTimeInSelectedCity": "Mostra l'ora attuale nella citt? selezionata.",

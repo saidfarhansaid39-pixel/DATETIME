@@ -28,8 +28,8 @@ model Tool {
   countryTools CountryTool[]
   langTools    LanguageTool[]
 
-  createdAt    DateTime      @default(now())
-  updatedAt    DateTime      @updatedAt
+  createdAt    TimeDate      @default(now())
+  updatedAt    TimeDate      @updatedAt
 }
 
 // ── NEW MODEL: CityTool (junction) ───────────────────────

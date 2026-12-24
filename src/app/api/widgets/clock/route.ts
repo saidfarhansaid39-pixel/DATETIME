@@ -61,7 +61,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
 <div class="clock" id="clock">--:--:--</div>
 <div class="date" id="date">--</div>
 <div class="abbr">${abbr}</div>
-<div class="footer"><a href="https://timedate.online" target="_blank" rel="noopener">Powered by DateTime</a></div>
+<div class="footer"><a href="https://timedate.online" target="_blank" rel="noopener">Powered by TimeDate</a></div>
 </div>
 <script>
 (function(){

@@ -1,6 +1,6 @@
 {
   "common": {
-    "siteName": "DateTime",
+    "siteName": "TimeDate",
     "tagline": "Your Universal Utility Platform",
     "search": "Search tools, cities, countries...",
     "nav": {
@@ -23,7 +23,7 @@
       "cities": "Cities"
     },
     "footer": {
-      "description": "DateTime — World-class utilities for time, date, calculations, and more.",
+      "description": "TimeDate — World-class utilities for time, date, calculations, and more.",
       "tools": "Tools",
       "resources": "Resources",
       "legal": "Legal",
@@ -1368,7 +1368,7 @@
     "cat_weight": "Weight",
     "cat_volume": "Volume",
     "daylightDurationThroughoutYear": "Daylight duration throughout the year",
-    "widgetsIntro": "Embed a live clock, countdown, or weather widget on any website with one line of HTML. Widgets are hosted by DateTime, so there is nothing to install.",
+    "widgetsIntro": "Embed a live clock, countdown, or weather widget on any website with one line of HTML. Widgets are hosted by TimeDate, so there is nothing to install.",
     "yourWebsiteAddress": "Your website address",
     "optionalAbsoluteUrl": "Optional ? used to generate an absolute embed URL.",
     "showsCurrentTimeInSelectedCity": "Shows the current time in the selected city.",
