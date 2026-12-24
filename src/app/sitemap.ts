@@ -7,7 +7,7 @@ import { isIndexableLocalePath } from "@/i18n/pilot-policy";
 import { prisma } from "@/lib/prisma";
 
 const BASE_URL = "https://datetimefrom.com";
-const CHUNK_SIZE = 45000;
+const CHUNK_SIZE = 20000;
 
 function localeUrl(locale: string, path: string): string {
   return `${BASE_URL}/${locale}${path}`;
@@ -118,7 +118,9 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
   ];
 
   const allCitySlugs = await getStaticCitySlugs();
-  const topCities = allCitySlugs.slice(0, 13000);
+  // Limit sitemap city pages to the most significant cities to protect crawl
+  // budget; all city routes remain live and reachable via internal links.
+  const topCities = allCitySlugs.slice(0, 2000);
 
   const entries: MetadataRoute.Sitemap = [];
 
@@ -137,7 +139,7 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
         url: localeUrl(locale, p),
-        changeFrequency: "hourly" as const,
+        changeFrequency: "daily" as const,
         priority: 0.7,
       });
     }
@@ -148,7 +150,7 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
       if (!shouldIncludeInSitemap(locale, p)) continue;
       entries.push({
         url: localeUrl(locale, p),
-        changeFrequency: "daily" as const,
+        changeFrequency: "weekly" as const,
         priority: 0.5,
       });
     }
@@ -275,17 +277,14 @@ async function buildEntries(): Promise<MetadataRoute.Sitemap> {
     }
   }
 
-  const topSeoCities = topCities.slice(0, 2000);
   const sunMoonCities = topCities.slice(0, 300);
   const sunMoonYears = [2025, 2026, 2027];
   for (const locale of locales) {
-    for (const slug of topSeoCities) {
+    for (const slug of topCities) {
+      // Only canonical URLs belong in the sitemap; /current-time-in/* and
+      // /what-time-is-it-in/* are aliases canonicalizing to /time/city/*.
       const wp = `/weather/${slug}`;
-      if (shouldIncludeInSitemap(locale, wp)) entries.push({ url: localeUrl(locale, wp), changeFrequency: "hourly" as const, priority: 0.6 });
-      const cp = `/current-time-in/${slug}`;
-      if (shouldIncludeInSitemap(locale, cp)) entries.push({ url: localeUrl(locale, cp), changeFrequency: "hourly" as const, priority: 0.6 });
-      const qp = `/what-time-is-it-in/${slug}`;
-      if (shouldIncludeInSitemap(locale, qp)) entries.push({ url: localeUrl(locale, qp), changeFrequency: "hourly" as const, priority: 0.5 });
+      if (shouldIncludeInSitemap(locale, wp)) entries.push({ url: localeUrl(locale, wp), changeFrequency: "daily" as const, priority: 0.6 });
     }
     for (const slug of sunMoonCities) {
       for (const year of sunMoonYears) {
