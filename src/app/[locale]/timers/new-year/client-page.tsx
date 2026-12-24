@@ -95,7 +95,7 @@ export default function NewYearClient() {
                   <CardTitle className="text-base">{zone.label}</CardTitle>
                   <Badge variant={i === 0 ? "default" : "secondary"}>UTC{zone.offset >= 0 ? "+" : ""}{zone.offset}</Badge>
                 </div>
-                {(zone.noteKey ? t(zone.noteKey as any) : zone.note) && <p className="text-xs text-muted-foreground mt-1">{zone.noteKey ? t(zone.noteKey as any) : zone.note}</p>}
+                {(zone.noteKey ? t(zone.noteKey as Parameters<typeof t>[0]) : zone.note) && <p className="text-xs text-muted-foreground mt-1">{zone.noteKey ? t(zone.noteKey as Parameters<typeof t>[0]) : zone.note}</p>}
                 <Countdown target={baseUtc - zone.offset * 3_600_000} now={now} />
               </CardContent>
             </Card>

@@ -1,6 +1,6 @@
 "use client";
-import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
+import { useNow } from "@/hooks/use-now";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
 import { Link } from "@/i18n/navigation";
@@ -27,12 +27,7 @@ function next(t: Theme, now: Date) {
 export default function Client() {
   const commonT = useTranslations("common");
   const te = useTranslations("toolExtras");
-  const [now, setNow] = useState<Date | null>(null);
-  useEffect(() => {
-    setNow(new Date());
-    const id = setInterval(() => setNow(new Date()), 1000);
-    return () => clearInterval(id);
-  }, []);
+  const now = useNow(1000);
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
       <Breadcrumbs items={[{ label: commonT("nav.timers"), href: "/timers" }, { label: te("themedCountdowns") }]} className="mb-6" />
@@ -46,7 +41,7 @@ export default function Client() {
             <Card key={t.key}>
               <CardContent className="p-6">
                 <div className="text-3xl mb-2">{t.emoji}</div>
-                <p className="font-semibold text-lg">{te(t.key as any)}</p>
+                <p className="font-semibold text-lg">{te(t.key as Parameters<typeof te>[0])}</p>
                 <p className="text-sm text-muted-foreground">{target ? new Intl.DateTimeFormat(undefined, { dateStyle: "long" }).format(target) : "—"}</p>
                 <p className="text-3xl font-bold mt-4">
                   {days ?? "—"}

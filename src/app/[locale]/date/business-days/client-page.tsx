@@ -49,12 +49,12 @@ export default function DateBusinessDaysClient() {
   }, [startDate, endDate]);
 
   useEffect(() => {
-    if (!excludeHolidays) { setHolidays([]); setHolidayStatus("idle"); return; }
+    if (!excludeHolidays) return;
     let cancelled=false;
     (async()=>{
       setHolidayStatus("loading");
       try {
-        const res = await Promise.all(years.map(async (y)=>{ const r=await fetch(`/api/holidays?country=${encodeURIComponent(country)}&year=${y}`); if(!r.ok) throw new Error(); const d=await r.json(); return (d.holidays||[]).map((h:any)=>String(h.date).slice(0,10)); }));
+        const res = await Promise.all(years.map(async (y)=>{ const r=await fetch(`/api/holidays?country=${encodeURIComponent(country)}&year=${y}`); if(!r.ok) throw new Error(); const d=await r.json(); return (d.holidays||[]).map((h: { date?: unknown })=>String(h.date).slice(0,10)); }));
         if(cancelled) return;
         setHolidays(Array.from(new Set(res.flat())));
         setHolidayStatus("ready");

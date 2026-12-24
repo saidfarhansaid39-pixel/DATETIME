@@ -28,7 +28,7 @@ function uid() { return Math.random().toString(36).slice(2, 10); }
 function defaultDateTime(daysAhead = 7) { const d = new Date(); d.setDate(d.getDate() + daysAhead); d.setSeconds(0,0); const pad=(n:number)=>String(n).padStart(2,"0"); return { date: `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`, time: `${pad(d.getHours())}:${pad(d.getMinutes())}` }; }
 function browserTz() { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC"; } catch { return "UTC"; } }
 function allTimeZones(): string[] {
-  try { const fn = (Intl as any).supportedValuesOf; if (typeof fn === "function") { const vals = fn("timeZone"); if (Array.isArray(vals) && vals.length) return ["UTC", ...vals.filter((v:string)=>v!=="UTC")]; } } catch {}
+  try { const intl = Intl as typeof Intl & { supportedValuesOf?: (key: string) => string[] }; if (typeof intl.supportedValuesOf === "function") { const vals = intl.supportedValuesOf("timeZone"); if (Array.isArray(vals) && vals.length) return ["UTC", ...vals.filter((v)=>v!=="UTC")]; } } catch {}
   return ["UTC","America/New_York","America/Chicago","America/Denver","America/Los_Angeles","America/Toronto","America/Sao_Paulo","Europe/London","Europe/Paris","Europe/Berlin","Europe/Madrid","Europe/Rome","Africa/Cairo","Asia/Dubai","Asia/Riyadh","Asia/Kolkata","Asia/Singapore","Asia/Tokyo","Asia/Shanghai","Australia/Sydney","Pacific/Auckland"];
 }
 const ZONES = allTimeZones();
@@ -39,13 +39,13 @@ function isValidTimeZone(tz: string): boolean {
 
 function parseEvent(raw: string | null): CountdownEvent | null {
   if (!raw) return null;
-  const p = decodeSharePayload<any>(raw);
+  const p = decodeSharePayload<Record<string, unknown>>(raw);
   if (!p || typeof p !== "object" || typeof p.name !== "string" || typeof p.date !== "string" || typeof p.time !== "string" || typeof p.timezone !== "string") return null;
   const date = p.date.slice(0, 10);
   const time = p.time.slice(0, 5);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || isNaN(Date.parse(`${date}T00:00:00Z`)) || !/^\d{1,2}:\d{2}$/.test(time)) return null;
   const timezone = isValidTimeZone(p.timezone) ? p.timezone : "UTC";
-  const theme: Theme = (["slate","ocean","sunset","forest","rose"] as string[]).includes(p.theme) ? p.theme : "ocean";
+  const theme: Theme = typeof p.theme === "string" && (["slate","ocean","sunset","forest","rose"] as string[]).includes(p.theme) ? p.theme as Theme : "ocean";
   return { id: typeof p.id === "string" ? p.id : uid(), name: p.name.slice(0,100), date, time, timezone, description: typeof p.description === "string" ? p.description.slice(0,280) : "", theme, createdAt: typeof p.createdAt === "string" ? p.createdAt : new Date().toISOString() };
 }
 
@@ -87,11 +87,15 @@ export default function CountdownClient() {
 
 
   useEffect(() => {
-    const ev = parseEvent(searchParams.get("event"));
-    if (ev) { setName(ev.name); setDate(ev.date); setTime(ev.time); setTimezone(ev.timezone); setDescription(ev.description); setTheme(ev.theme); setSharedMode(true); setEditingId(null); }
-    else { const d = defaultDateTime(7); setDate(d.date); setTime(d.time); setTimezone(browserTz()); }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+    let cancelled = false;
+    Promise.resolve().then(() => {
+      if (cancelled) return;
+      const ev = parseEvent(searchParams.get("event"));
+      if (ev) { setName(ev.name); setDate(ev.date); setTime(ev.time); setTimezone(ev.timezone); setDescription(ev.description); setTheme(ev.theme); setSharedMode(true); setEditingId(null); }
+      else { const d = defaultDateTime(7); setDate(d.date); setTime(d.time); setTimezone(browserTz()); }
+    });
+    return () => { cancelled = true; };
+  }, [searchParams]);
 
   const persistSaved = (next: CountdownEvent[]) => { setSaved(next); try { localStorage.setItem(STORAGE_KEY, JSON.stringify(next)); } catch {} };
 

@@ -65,7 +65,7 @@ export default function ConvertersUnitClient() {
               <SelectTrigger><SelectValue /></SelectTrigger>
               <SelectContent>
                 {Object.keys(categories).map((c) => (
-                  <SelectItem key={c} value={c}>{te(("cat_" + c) as any)}</SelectItem>
+                  <SelectItem key={c} value={c}>{te(("cat_" + c) as Parameters<typeof te>[0])}</SelectItem>
                 ))}
               </SelectContent>
             </Select>

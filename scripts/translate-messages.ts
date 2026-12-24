@@ -2,6 +2,7 @@
 import path from "path";
 
 type Json = string | number | boolean | null | Json[] | { [k: string]: Json };
+type JsonObject = { [k: string]: Json };
 
 const ROOT = process.cwd();
 const MESSAGES_DIR = path.join(ROOT, "messages");
@@ -26,9 +27,10 @@ function loadDotEnv() {
   }
 }
 
-function flatten(obj: any, prefix = ""): Record<string, string> {
+function flatten(obj: unknown, prefix = ""): Record<string, string> {
   const out: Record<string, string> = {};
-  for (const [k, v] of Object.entries(obj || {})) {
+  if (!obj || typeof obj !== "object" || Array.isArray(obj)) return out;
+  for (const [k, v] of Object.entries(obj as Record<string, unknown>)) {
     const key = prefix ? `${prefix}.${k}` : k;
     if (v && typeof v === "object" && !Array.isArray(v)) Object.assign(out, flatten(v, key));
     else if (typeof v === "string") out[key] = v;
@@ -36,17 +38,18 @@ function flatten(obj: any, prefix = ""): Record<string, string> {
   return out;
 }
 
-function getAt(obj: any, key: string) {
-  return key.split(".").reduce((o, p) => (o && typeof o === "object" ? o[p] : undefined), obj);
+function getAt(obj: unknown, key: string): unknown {
+  return key.split(".").reduce<unknown>((o, p) => (o && typeof o === "object" ? (o as Record<string, unknown>)[p] : undefined), obj);
 }
 
-function setAt(obj: any, key: string, value: string) {
+function setAt(obj: JsonObject, key: string, value: string) {
   const parts = key.split(".");
   let cur = obj;
   for (let i = 0; i < parts.length - 1; i++) {
     const p = parts[i];
-    if (!cur[p] || typeof cur[p] !== "object" || Array.isArray(cur[p])) cur[p] = {};
-    cur = cur[p];
+    const next = cur[p];
+    if (!next || typeof next !== "object" || Array.isArray(next)) cur[p] = {};
+    cur = cur[p] as JsonObject;
   }
   cur[parts[parts.length - 1]] = value;
 }
@@ -116,10 +119,10 @@ async function groqTranslate(model: string, locale: string, entries: Record<stri
     const text = await res.text().catch(() => "");
     throw new Error(`Groq API error ${res.status}: ${text.slice(0,500)}`);
   }
-  const data: any = await res.json();
+  const data = (await res.json()) as { choices?: { message?: { content?: unknown } }[] };
   const content = data?.choices?.[0]?.message?.content;
   if (!content || typeof content !== "string") throw new Error("Groq API returned no content");
-  let parsed: any;
+  let parsed: unknown;
   try { parsed = JSON.parse(content); } catch { throw new Error("Groq API returned invalid JSON"); }
   if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) throw new Error("Groq API returned non-object JSON");
   return parsed as Record<string, string>;

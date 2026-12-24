@@ -36,16 +36,19 @@ function defaultParticipants(): Participant[] {
 
 function parsePlan(raw: string | null): PlanState | null {
   if (!raw) return null;
-  const p = decodeSharePayload<any>(raw);
+  const p = decodeSharePayload<Record<string, unknown>>(raw);
   if (!p || typeof p !== "object") return null;
   if (typeof p.date !== "string" || !Array.isArray(p.participants)) return null;
-  const participants: Participant[] = p.participants.map((x: any, i: number) => ({
-    id: typeof x?.id === "string" ? x.id : `p-${i}`,
-    citySlug: typeof x?.citySlug === "string" && CITY_BY_SLUG.has(x.citySlug) ? x.citySlug : "london",
-    workStart: clamp(Number(x?.workStart ?? 9), 0, 23, 9),
-    workEnd: clamp(Number(x?.workEnd ?? 17), 1, 24, 17),
-    workDays: Array.isArray(x?.workDays) ? x.workDays.map(Number).filter((d: number) => Number.isInteger(d) && d >= 0 && d <= 6) : [...DEFAULT_WORK_DAYS],
-  })).slice(0, 8);
+  const participants: Participant[] = p.participants.map((x: unknown, i: number) => {
+    const item = (x && typeof x === "object" ? x : {}) as Record<string, unknown>;
+    return {
+      id: typeof item.id === "string" ? item.id : `p-${i}`,
+      citySlug: typeof item.citySlug === "string" && CITY_BY_SLUG.has(item.citySlug) ? item.citySlug : "london",
+      workStart: clamp(Number(item.workStart ?? 9), 0, 23, 9),
+      workEnd: clamp(Number(item.workEnd ?? 17), 1, 24, 17),
+      workDays: Array.isArray(item.workDays) ? item.workDays.map(Number).filter((d: number) => Number.isInteger(d) && d >= 0 && d <= 6) : [...DEFAULT_WORK_DAYS],
+    };
+  }).slice(0, 8);
   if (participants.length < 2) return null;
   return {
     date: isISODate(p.date) ? p.date : new Date().toISOString().slice(0, 10),
@@ -82,22 +85,26 @@ export default function TimeMeetingPlannerClient() {
   const [date, setDate] = useState("2000-01-01");
   const [duration, setDuration] = useState(60);
   const [participants, setParticipants] = useState<Participant[]>(defaultParticipants());
-  const [selectedSlot, setSelectedSlot] = useState<number>(14);
+  const [userSlot, setSelectedSlot] = useState<number>(14);
   const [copied, setCopied] = useState(false);
   const [hour12, setHour12] = useState(false);
 
   useEffect(() => {
-    const plan = parsePlan(searchParams.get("plan"));
-    if (plan) {
-      setDate(plan.date);
-      setDuration(plan.duration);
-      setParticipants(plan.participants);
-      if (typeof plan.slot === "number") setSelectedSlot(plan.slot);
-    } else {
-      setDate(new Date().toISOString().slice(0, 10));
-    }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+    let cancelled = false;
+    Promise.resolve().then(() => {
+      if (cancelled) return;
+      const plan = parsePlan(searchParams.get("plan"));
+      if (plan) {
+        setDate(plan.date);
+        setDuration(plan.duration);
+        setParticipants(plan.participants);
+        if (typeof plan.slot === "number") setSelectedSlot(plan.slot);
+      } else {
+        setDate(new Date().toISOString().slice(0, 10));
+      }
+    });
+    return () => { cancelled = true; };
+  }, [searchParams]);
 
   const slots = useMemo(() => Array.from({ length: 24 }, (_, h) => h), []);
 
@@ -133,9 +140,9 @@ export default function TimeMeetingPlannerClient() {
     return good[0];
   }, [evaluation]);
 
-  useEffect(() => {
-    if (bestSlot) setSelectedSlot((prev) => evaluation.find((s) => s.utcHour === prev && s.allOk) ? prev : bestSlot.utcHour);
-  }, [bestSlot, evaluation]);
+  const selectedSlot = bestSlot && !evaluation.some((s) => s.utcHour === userSlot && s.allOk)
+    ? bestSlot.utcHour
+    : userSlot;
 
   const selected = evaluation.find((s) => s.utcHour === selectedSlot) || evaluation[0];
 

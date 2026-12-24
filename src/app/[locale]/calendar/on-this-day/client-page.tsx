@@ -26,13 +26,14 @@ export default function Client({ initialDate, initialEvents }: { initialDate: st
     const parts = date.split("-");
     if (parts.length !== 3) return;
     const controller = new AbortController();
-    setLoading(true);
+    let cancelled = false;
+    Promise.resolve().then(() => { if (!cancelled) setLoading(true); });
     fetch(`/api/history/on-this-day?month=${Number(parts[1])}&day=${Number(parts[2])}`, { signal: controller.signal })
       .then((r) => r.json())
-      .then((d: { events?: Event[] }) => setEvents(Array.isArray(d.events) ? d.events : []))
-      .catch(() => setEvents([]))
-      .finally(() => setLoading(false));
-    return () => controller.abort();
+      .then((d: { events?: Event[] }) => { if (!cancelled) setEvents(Array.isArray(d.events) ? d.events : []); })
+      .catch(() => { if (!cancelled) setEvents([]); })
+      .finally(() => { if (!cancelled) setLoading(false); });
+    return () => { cancelled = true; controller.abort(); };
   }, [date, initialEvents]);
 
   const label = date ? new Intl.DateTimeFormat(locale, { month: "long", day: "numeric" }).format(new Date(date + "T12:00:00")) : "";

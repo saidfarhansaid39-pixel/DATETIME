@@ -45,9 +45,14 @@ export default function DateCalcClient(){
 
   useEffect(() => {
     const today = new Date().toISOString().slice(0, 10);
-    setEnd((prev) => prev || today);
-    setBase((prev) => prev || today);
-    setAgeAsOf((prev) => prev || today);
+    let cancelled = false;
+    Promise.resolve().then(() => {
+      if (cancelled) return;
+      setEnd((prev) => prev || today);
+      setBase((prev) => prev || today);
+      setAgeAsOf((prev) => prev || today);
+    });
+    return () => { cancelled = true; };
   }, []);
 
   const yearsRange = useMemo(()=>{
@@ -59,9 +64,9 @@ export default function DateCalcClient(){
   },[start,end,base,ageAsOf]);
 
   useEffect(()=>{
-    if(!excludeHolidays){ setHolidays([]); setHolidayStatus("idle"); return; }
+    if(!excludeHolidays) return;
     let cancelled=false;
-    (async()=>{ setHolidayStatus("loading"); try { const res=await Promise.all(yearsRange.map(async(y)=>{ const r=await fetch(`/api/holidays?country=${encodeURIComponent(country)}&year=${y}`); if(!r.ok) throw new Error(); const d=await r.json(); return (d.holidays||[]).map((h:any)=>String(h.date).slice(0,10)); })); if(cancelled) return; setHolidays(Array.from(new Set(res.flat()))); setHolidayStatus("ready"); } catch { if(!cancelled){ setHolidays([]); setHolidayStatus("error"); } } })();
+    (async()=>{ setHolidayStatus("loading"); try { const res=await Promise.all(yearsRange.map(async(y)=>{ const r=await fetch(`/api/holidays?country=${encodeURIComponent(country)}&year=${y}`); if(!r.ok) throw new Error(); const d=await r.json(); return (d.holidays||[]).map((h: { date?: unknown })=>String(h.date).slice(0,10)); })); if(cancelled) return; setHolidays(Array.from(new Set(res.flat()))); setHolidayStatus("ready"); } catch { if(!cancelled){ setHolidays([]); setHolidayStatus("error"); } } })();
     return ()=>{cancelled=true;};
   },[country,yearsRange,excludeHolidays]);
 

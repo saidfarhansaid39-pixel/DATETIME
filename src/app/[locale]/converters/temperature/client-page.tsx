@@ -40,7 +40,7 @@ export default function ConvertersTemperatureClient() {
                 <SelectTrigger><SelectValue /></SelectTrigger>
                 <SelectContent>
                   {scales.map((s) => (
-                    <SelectItem key={s.id} value={s.id}>{te(s.labelKey as any)}</SelectItem>
+                    <SelectItem key={s.id} value={s.id}>{te(s.labelKey as Parameters<typeof te>[0])}</SelectItem>
                   ))}
                 </SelectContent>
               </Select>
@@ -49,7 +49,7 @@ export default function ConvertersTemperatureClient() {
           <div className="grid grid-cols-1 gap-3 min-[400px]:grid-cols-3 sm:gap-4">
             {scales.map((scale) => (
               <div key={scale.id} className="min-w-0 rounded-xl bg-primary/5 p-3 text-center sm:p-4">
-                <p className="text-xs text-muted-foreground sm:text-sm">{te(scale.labelKey as any)}</p>
+                <p className="text-xs text-muted-foreground sm:text-sm">{te(scale.labelKey as Parameters<typeof te>[0])}</p>
                 <p className="break-words text-xl font-bold tabular-nums sm:text-2xl">{scale.fromKelvin(kelvin).toFixed(2)}°</p>
               </div>
             ))}

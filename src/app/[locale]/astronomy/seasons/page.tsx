@@ -10,10 +10,13 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return infoMetadata(locale, await getLocalizedInfoConfig(locale, "astronomySeasons", "/astronomy/seasons"));
 }
 
+type SeasonsConfig = Awaited<ReturnType<typeof getLocalizedInfoConfig>> &
+  Pick<Parameters<typeof Client>[0], "labels" | "eventNames" | "seasonNames">;
+
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const common = await getTranslations({ locale, namespace: "common" });
-  const config = await getLocalizedInfoConfig(locale, "astronomySeasons", "/astronomy/seasons") as any;
+  const config = (await getLocalizedInfoConfig(locale, "astronomySeasons", "/astronomy/seasons")) as SeasonsConfig;
   return (
     <>
       <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, ...config.crumbs, { label: config.title }]} />

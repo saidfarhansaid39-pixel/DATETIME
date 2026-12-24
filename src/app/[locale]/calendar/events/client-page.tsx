@@ -53,10 +53,15 @@ export default function CalendarEventsClient() {
   const [type, setType] = useState("personal");
 
   useEffect(() => {
-    try {
-      const raw = localStorage.getItem(KEY);
-      if (raw) setPersonal(JSON.parse(raw) as CalEvent[]);
-    } catch { /* ignore malformed storage */ }
+    let cancelled = false;
+    Promise.resolve().then(() => {
+      if (cancelled) return;
+      try {
+        const raw = localStorage.getItem(KEY);
+        if (raw) setPersonal(JSON.parse(raw) as CalEvent[]);
+      } catch { /* ignore malformed storage */ }
+    });
+    return () => { cancelled = true; };
   }, []);
 
   const save = (next: CalEvent[]) => {

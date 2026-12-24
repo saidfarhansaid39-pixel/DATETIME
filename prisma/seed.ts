@@ -10,7 +10,7 @@ async function main() {
 
   await prisma.layout.deleteMany();
 
-  const keyboardData: Record<string, any> = {
+  const keyboardData: Record<string, { row1: string[]; row2: string[]; row3: string[] }> = {
     en: {
       row1: ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
       row2: ["a", "s", "d", "f", "g", "h", "j", "k", "l"],

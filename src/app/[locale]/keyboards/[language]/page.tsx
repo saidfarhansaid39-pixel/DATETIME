@@ -51,10 +51,11 @@ export default async function KeyboardPage({ params }: { params: Promise<{ langu
   const lang = languages.find((l) => l.code === language);
   if (!lang) notFound();
 
-  let layout: any = null;
+  let layout: { faqContent: unknown; seoContent: string | null; keyMap: unknown } | null = null;
   try {
     layout = await prisma.layout.findUnique({
       where: { languageCode: language },
+      select: { faqContent: true, seoContent: true, keyMap: true },
     });
   } catch {
     layout = null;

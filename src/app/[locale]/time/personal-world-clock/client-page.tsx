@@ -15,11 +15,18 @@ export default function Client(){
   const commonT = useTranslations("common");
   const te = useTranslations("toolExtras");
   const [q,setQ]=useState(""); const [items,setItems]=useState<Item[]>([]); const now = useNow(1000);
-  useEffect(()=>{ try{ const raw=localStorage.getItem(KEY); if(raw) setItems(JSON.parse(raw)); }catch{} },[]);
+  useEffect(()=>{
+    let cancelled=false;
+    Promise.resolve().then(()=>{
+      if(cancelled) return;
+      try{ const raw=localStorage.getItem(KEY); if(raw) setItems(JSON.parse(raw) as Item[]); }catch{}
+    });
+    return ()=>{cancelled=true;};
+  },[]);
 
   const save=(next:Item[])=>{ setItems(next); try{ localStorage.setItem(KEY, JSON.stringify(next)); }catch{} };
   const results = useMemo(()=> q.trim().length<2?[]:cities.filter(c=>`${c.name} ${c.countryCode} ${c.timezone}`.toLowerCase().includes(q.toLowerCase())).slice(0,8),[q]);
-  const add=(c:any)=>{ if(items.some(i=>i.slug===c.slug)) return; save([...items,{slug:c.slug,name:c.name,timezone:c.timezone,countryCode:c.countryCode}]); setQ(""); };
+  const add=(c:(typeof cities)[number])=>{ if(items.some(i=>i.slug===c.slug)) return; save([...items,{slug:c.slug,name:c.name,timezone:c.timezone,countryCode:c.countryCode}]); setQ(""); };
   const remove=(slug:string)=>save(items.filter(i=>i.slug!==slug));
   return (<div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
     <Breadcrumbs items={[{label:commonT("nav.time"),href:"/time"},{label:t("personalWorldClock")}]} className="mb-6" />
