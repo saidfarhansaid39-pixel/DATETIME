@@ -312,7 +312,30 @@
     "months": "Months of the Year",
     "monthsDesc": "Month lengths and the origin of their names.",
     "days": "Days of the Week",
-    "daysDesc": "Weekday names, abbreviations and origins."
+    "daysDesc": "Weekday names, abbreviations and origins.",
+    "eventsAbout": "Track notable public holidays, observances, seasonal milestones, and your own personal events in one easy-to-scan calendar. Birthdays, meetings, appointments, and special dates are grouped by month so you can see what is coming up at a glance.",
+    "eventsHowTo": [
+      "Choose a date and enter a name for your event.",
+      "Pick an event type such as personal, meeting, birthday, or appointment.",
+      "Click Add Event to save it to your local calendar.",
+      "Browse the built-in 2026 holidays and observances grouped by month.",
+      "Remove any personal event with the Delete button whenever you like."
+    ],
+    "eventsFeatures": [
+      "Built-in list of major 2026 holidays, observances, and astronomical events",
+      "Add personal events with custom dates and categories",
+      "Events are saved locally in your browser — no account required",
+      "Month-by-month overview sorted by date",
+      "Event names localized for English, French, Arabic, German, Spanish, Italian, Portuguese, and Japanese"
+    ],
+    "eventsFAQ1Q": "Where are my personal events stored?",
+    "eventsFAQ1A": "Your events are stored in your browser's local storage on this device. They are never uploaded to a server, and no account is needed.",
+    "eventsFAQ2Q": "Can I delete an event I added?",
+    "eventsFAQ2A": "Yes. Every personal event you add has a Delete button next to it. Built-in public holidays and observances are read-only.",
+    "eventsFAQ3Q": "Which events are included by default?",
+    "eventsFAQ3A": "The calendar includes major 2026 public holidays, cultural observances, and seasonal events such as equinoxes and solstices, with names localized where available.",
+    "eventsFAQ4Q": "Does this calendar work offline?",
+    "eventsFAQ4A": "Yes. Once the page is loaded, adding, viewing, and deleting your local events works without an internet connection."
   },
   "calculators": {
     "title": "Calculators",

@@ -340,7 +340,30 @@
     "months": "Mesi dell'anno",
     "monthsDesc": "Durata dei mesi e origine dei loro nomi.",
     "days": "Giorni della settimana",
-    "daysDesc": "Nomi, abbreviazioni e origini dei giorni."
+    "daysDesc": "Nomi, abbreviazioni e origini dei giorni.",
+    "eventsAbout": "Tieni traccia di festività, ricorrenze, eventi stagionali e dei tuoi eventi personali in un calendario facile da leggere. Compleanni, riunioni, appuntamenti e date speciali sono raggruppati per mese.",
+    "eventsHowTo": [
+      "Scegli una data e inserisci il nome dell'evento.",
+      "Seleziona un tipo: personale, riunione, compleanno o appuntamento.",
+      "Fai clic su Aggiungi evento per salvarlo nel calendario locale.",
+      "Sfoglia le festività e le ricorrenze del 2026 raggruppate per mese.",
+      "Rimuovi qualsiasi evento personale con il pulsante Elimina."
+    ],
+    "eventsFeatures": [
+      "Elenco integrato delle principali festività, ricorrenze ed eventi astronomici del 2026",
+      "Aggiungi eventi personali con data e categoria personalizzate",
+      "Salvati localmente nel browser, senza account",
+      "Panoramica mensile ordinata per data",
+      "Nomi degli eventi disponibili in più lingue"
+    ],
+    "eventsFAQ1Q": "Dove vengono salvati i miei eventi personali?",
+    "eventsFAQ1A": "Vengono salvati nell'archiviazione locale del browser su questo dispositivo, non inviati a un server e senza bisogno di un account.",
+    "eventsFAQ2Q": "Posso eliminare un evento che ho aggiunto?",
+    "eventsFAQ2A": "Sì. Ogni evento personale ha un pulsante Elimina. Le festività e le ricorrenze integrate sono di sola lettura.",
+    "eventsFAQ3Q": "Quali eventi sono inclusi per impostazione predefinita?",
+    "eventsFAQ3A": "Il calendario include le principali festività e ricorrenze del 2026 ed eventi stagionali come equinozi e solstizi.",
+    "eventsFAQ4Q": "Il calendario funziona offline?",
+    "eventsFAQ4A": "Sì. Dopo il caricamento della pagina puoi aggiungere, visualizzare ed eliminare gli eventi locali senza connessione Internet."
   },
   "calculators": {
     "title": "Calculators",

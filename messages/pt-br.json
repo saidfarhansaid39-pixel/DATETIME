@@ -340,7 +340,30 @@
     "months": "Meses do ano",
     "monthsDesc": "Duração dos meses e origem dos seus nomes.",
     "days": "Dias da semana",
-    "daysDesc": "Nomes, abreviações e origens dos dias."
+    "daysDesc": "Nomes, abreviações e origens dos dias.",
+    "eventsAbout": "Acompanhe feriados, comemorações, marcos sazonais e seus próprios eventos pessoais em um calendário fácil de consultar. Aniversários, reuniões, compromissos e datas especiais são agrupados por mês.",
+    "eventsHowTo": [
+      "Escolha uma data e digite o nome do evento.",
+      "Selecione um tipo: pessoal, reunião, aniversário ou compromisso.",
+      "Clique em Adicionar evento para salvá-lo no seu calendário local.",
+      "Navegue pelos feriados e comemorações de 2026 agrupados por mês.",
+      "Remova qualquer evento pessoal quando quiser com o botão Excluir."
+    ],
+    "eventsFeatures": [
+      "Lista integrada dos principais feriados, comemorações e eventos astronômicos de 2026",
+      "Adicione eventos pessoais com data e categoria personalizadas",
+      "Salvos localmente no navegador, sem conta",
+      "Visão mensal ordenada por data",
+      "Nomes de eventos disponíveis em vários idiomas"
+    ],
+    "eventsFAQ1Q": "Onde meus eventos pessoais são armazenados?",
+    "eventsFAQ1A": "Seus eventos ficam no armazenamento local do navegador neste dispositivo. Eles nunca são enviados a um servidor e não exigem conta.",
+    "eventsFAQ2Q": "Posso excluir um evento que adicionei?",
+    "eventsFAQ2A": "Sim. Cada evento pessoal tem um botão Excluir. Os feriados e comemorações integrados são somente leitura.",
+    "eventsFAQ3Q": "Quais eventos estão incluídos por padrão?",
+    "eventsFAQ3A": "O calendário inclui os principais feriados e comemorações de 2026 e eventos sazonais como equinócios e solstícios.",
+    "eventsFAQ4Q": "O calendário funciona offline?",
+    "eventsFAQ4A": "Sim. Após carregar a página, você pode adicionar, visualizar e excluir seus eventos locais sem conexão com a Internet."
   },
   "calculators": {
     "title": "Calculators",

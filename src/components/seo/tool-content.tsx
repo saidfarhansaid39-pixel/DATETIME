@@ -18,6 +18,8 @@ export async function ToolContent({ locale, ns, toolKey }: ToolContentProps) {
   const howToKey = `${toolKey}HowTo`;
   const featuresKey = `${toolKey}Features`;
 
+  if (!t.has(aboutKey) || !t.has(howToKey) || !t.has(featuresKey)) return null;
+
   let aboutText: string;
   let howToSteps: string[];
   let features: string[];
@@ -34,6 +36,7 @@ export async function ToolContent({ locale, ns, toolKey }: ToolContentProps) {
 
   const faqItems: { question: string; answer: string }[] = [];
   for (let i = 1; i <= 4; i++) {
+    if (!t.has(`${toolKey}FAQ${i}Q`) || !t.has(`${toolKey}FAQ${i}A`)) break;
     try {
       faqItems.push({
         question: t(`${toolKey}FAQ${i}Q`),

@@ -340,7 +340,30 @@
     "months": "Monate des Jahres",
     "monthsDesc": "Monatslängen und Herkunft ihrer Namen.",
     "days": "Wochentage",
-    "daysDesc": "Wochentagsnamen, Abkürzungen und Herkunft."
+    "daysDesc": "Wochentagsnamen, Abkürzungen und Herkunft.",
+    "eventsAbout": "Behalten Sie Feiertage, Gedenktage, Jahreszeiten-Meilensteine und Ihre eigenen persönlichen Termine in einem übersichtlichen Kalender im Blick. Geburtstage, Besprechungen, Termine und besondere Daten sind nach Monaten gruppiert.",
+    "eventsHowTo": [
+      "Wählen Sie ein Datum und geben Sie einen Namen für den Termin ein.",
+      "Wählen Sie einen Typ wie Persönlich, Besprechung, Geburtstag oder Termin.",
+      "Klicken Sie auf Termin hinzufügen, um ihn lokal zu speichern.",
+      "Durchsehen Sie die integrierten Feiertage und Gedenktage für 2026 nach Monaten.",
+      "Entfernen Sie eigene Termine jederzeit über die Schaltfläche Löschen."
+    ],
+    "eventsFeatures": [
+      "Integrierte Liste wichtiger Feiertage, Gedenktage und astronomischer Ereignisse 2026",
+      "Eigene Termine mit Datum und Kategorie hinzufügen",
+      "Lokale Speicherung im Browser – kein Konto erforderlich",
+      "Monatsübersicht nach Datum sortiert",
+      "Terminnamen in mehreren Sprachen"
+    ],
+    "eventsFAQ1Q": "Wo werden meine persönlichen Termine gespeichert?",
+    "eventsFAQ1A": "Ihre Termine werden im lokalen Speicher Ihres Browsers auf diesem Gerät abgelegt, nicht auf einem Server, und es ist kein Konto nötig.",
+    "eventsFAQ2Q": "Kann ich einen hinzugefügten Termin löschen?",
+    "eventsFAQ2A": "Ja. Jeder eigene Termin hat eine Löschen-Schaltfläche. Die integrierten Feiertage und Gedenktage sind schreibgeschützt.",
+    "eventsFAQ3Q": "Welche Ereignisse sind standardmäßig enthalten?",
+    "eventsFAQ3A": "Der Kalender enthält wichtige Feiertage und Gedenktage für 2026 sowie saisonale Ereignisse wie Tagundnachtgleichen und Sonnenwenden.",
+    "eventsFAQ4Q": "Funktioniert der Kalender offline?",
+    "eventsFAQ4A": "Ja. Nach dem Laden der Seite können Sie lokale Termine hinzufügen, ansehen und löschen, ohne Internetverbindung."
   },
   "calculators": {
     "title": "Calculators",

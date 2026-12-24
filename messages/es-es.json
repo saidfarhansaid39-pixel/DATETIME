@@ -340,7 +340,30 @@
     "months": "Meses del año",
     "monthsDesc": "Duración de los meses y origen de sus nombres.",
     "days": "Días de la semana",
-    "daysDesc": "Nombres, abreviaturas y orígenes de los días."
+    "daysDesc": "Nombres, abreviaturas y orígenes de los días.",
+    "eventsAbout": "Sigue los días festivos, conmemoraciones, hitos estacionales y tus propios eventos personales en un calendario fácil de consultar. Cumpleaños, reuniones, citas y fechas especiales se agrupan por mes.",
+    "eventsHowTo": [
+      "Elige una fecha y escribe el nombre del evento.",
+      "Selecciona un tipo: personal, reunión, cumpleaños o cita.",
+      "Haz clic en Añadir evento para guardarlo en tu calendario local.",
+      "Explora los festivos y conmemoraciones de 2026 agrupados por mes.",
+      "Elimina cualquier evento personal cuando quieras con el botón Eliminar."
+    ],
+    "eventsFeatures": [
+      "Lista integrada de festivos, conmemoraciones y eventos astronómicos de 2026",
+      "Añade eventos personales con fecha y categoría personalizadas",
+      "Guardado localmente en tu navegador, sin cuenta",
+      "Vista mensual ordenada por fecha",
+      "Nombres de eventos disponibles en varios idiomas"
+    ],
+    "eventsFAQ1Q": "¿Dónde se guardan mis eventos personales?",
+    "eventsFAQ1A": "Se guardan en el almacenamiento local de tu navegador en este dispositivo. Nunca se envían a un servidor y no necesitas una cuenta.",
+    "eventsFAQ2Q": "¿Puedo eliminar un evento que añadí?",
+    "eventsFAQ2A": "Sí. Cada evento personal tiene un botón Eliminar. Los festivos y conmemoraciones integrados son de solo lectura.",
+    "eventsFAQ3Q": "¿Qué eventos se incluyen por defecto?",
+    "eventsFAQ3A": "El calendario incluye los principales festivos y conmemoraciones de 2026 y eventos estacionales como equinoccios y solsticios.",
+    "eventsFAQ4Q": "¿Funciona el calendario sin conexión?",
+    "eventsFAQ4A": "Sí. Una vez cargada la página, puedes añadir, ver y eliminar tus eventos locales sin conexión a Internet."
   },
   "calculators": {
     "title": "Calculators",

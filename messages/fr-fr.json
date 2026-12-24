@@ -312,7 +312,30 @@
     "months": "Mois de l'année",
     "monthsDesc": "Durée des mois et origine de leurs noms.",
     "days": "Jours de la semaine",
-    "daysDesc": "Noms des jours, abréviations et origines."
+    "daysDesc": "Noms des jours, abréviations et origines.",
+    "eventsAbout": "Suivez les jours fériés, les célébrations, les événements saisonniers et vos propres événements personnels dans un calendrier facile à consulter. Anniversaires, réunions, rendez-vous et dates spéciales sont regroupés par mois pour voir d'un coup d'œil ce qui arrive.",
+    "eventsHowTo": [
+      "Choisissez une date et saisissez le nom de votre événement.",
+      "Sélectionnez un type : personnel, réunion, anniversaire ou rendez-vous.",
+      "Cliquez sur Ajouter un événement pour l'enregistrer dans votre calendrier local.",
+      "Parcourez les jours fériés et célébrations de 2026 regroupés par mois.",
+      "Supprimez un événement personnel à tout moment avec le bouton Supprimer."
+    ],
+    "eventsFeatures": [
+      "Liste intégrée des principaux jours fériés, célébrations et événements astronomiques de 2026",
+      "Ajout d'événements personnels avec date et catégorie personnalisées",
+      "Événements enregistrés localement dans votre navigateur — sans compte",
+      "Vue mensuelle triée par date",
+      "Noms d'événements localisés en plusieurs langues"
+    ],
+    "eventsFAQ1Q": "Où sont stockés mes événements personnels ?",
+    "eventsFAQ1A": "Vos événements sont enregistrés dans le stockage local de votre navigateur sur cet appareil. Ils ne sont jamais envoyés à un serveur et aucun compte n'est nécessaire.",
+    "eventsFAQ2Q": "Puis-je supprimer un événement ajouté ?",
+    "eventsFAQ2A": "Oui. Chaque événement personnel comporte un bouton Supprimer. Les jours fériés et célébrations intégrés sont en lecture seule.",
+    "eventsFAQ3Q": "Quels événements sont inclus par défaut ?",
+    "eventsFAQ3A": "Le calendrier comprend les principaux jours fériés et célébrations de 2026 ainsi que des événements saisonniers comme les équinoxes et les solstices.",
+    "eventsFAQ4Q": "Ce calendrier fonctionne-t-il hors ligne ?",
+    "eventsFAQ4A": "Oui. Une fois la page chargée, vous pouvez ajouter, consulter et supprimer vos événements locaux sans connexion Internet."
   },
   "calculators": {
     "title": "Calculatrices",
