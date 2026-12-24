@@ -52,6 +52,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       description: te("whatTimeMetaDescShort", { city: city.name, country: countryName }),
     },
     alternates: getAlternates(locale, `/what-time-is-it-in/${slug}`, `/time/city/${slug}`),
+    robots: { index: false, follow: true },
   };
 }
 
