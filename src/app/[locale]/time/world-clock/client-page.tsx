@@ -257,13 +257,13 @@ export default function WorldClockClient() {
                   </span>
                   {!query && (
                     <>
-                      <Button size="icon" variant="ghost" className="h-7 w-7" onClick={() => move(city.slug, -1)} disabled={index === 0} aria-label={`${x("moveUp")} ${city.name}`}>
+                      <Button size="icon" variant="ghost" className="h-11 w-11 sm:h-7 sm:w-7" onClick={() => move(city.slug, -1)} disabled={index === 0} aria-label={`${x("moveUp")} ${city.name}`}>
                         <ArrowUp className="h-3.5 w-3.5" />
                       </Button>
-                      <Button size="icon" variant="ghost" className="h-7 w-7" onClick={() => move(city.slug, 1)} disabled={index === filtered.length - 1} aria-label={`${x("moveDown")} ${city.name}`}>
+                      <Button size="icon" variant="ghost" className="h-11 w-11 sm:h-7 sm:w-7" onClick={() => move(city.slug, 1)} disabled={index === filtered.length - 1} aria-label={`${x("moveDown")} ${city.name}`}>
                         <ArrowDown className="h-3.5 w-3.5" />
                       </Button>
-                      <Button size="icon" variant="ghost" className="h-7 w-7" onClick={() => removeCity(city.slug)} aria-label={`${x("remove")} ${city.name}`}>
+                      <Button size="icon" variant="ghost" className="h-11 w-11 sm:h-7 sm:w-7" onClick={() => removeCity(city.slug)} aria-label={`${x("remove")} ${city.name}`}>
                         <X className="h-3.5 w-3.5" />
                       </Button>
                     </>
