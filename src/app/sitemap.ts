@@ -6,7 +6,7 @@ import { locales } from "@/i18n/locale-registry";
 import { isIndexableLocalePath } from "@/i18n/pilot-policy";
 import { prisma } from "@/lib/prisma";
 
-const BASE_URL = "https://datetimefrom.com";
+const BASE_URL = "https://timedate.online";
 const CHUNK_SIZE = 20000;
 
 function localeUrl(locale: string, path: string): string {

@@ -32,7 +32,7 @@ export default async function FinancePage({ params }: { params: Promise<{ locale
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: t("finance"),
-    url: `https://datetimefrom.com/${locale}/calculators/finance`,
+    url: `https://timedate.online/${locale}/calculators/finance`,
     applicationCategory: "FinanceApplication",
     operatingSystem: "All",
   };

@@ -48,7 +48,7 @@ export default async function CitiesIndexPage({ params }: { params: Promise<{ lo
       "@type": "ListItem",
       position: i + 1,
       name: `${city.name}, ${city.countryName}`,
-      url: `https://datetimefrom.com/cities/${city.slug}`,
+      url: `https://timedate.online/cities/${city.slug}`,
     })),
   };
   return (

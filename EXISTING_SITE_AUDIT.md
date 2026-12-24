@@ -42,7 +42,7 @@ Scope: Read-only codebase audit (no source-code changes made). Dev server was al
 
 ## 5. Existing SEO metadata
 
-- Global metadata in `src/app/layout.tsx`: title template, description, keywords, OG/Twitter, robots index/follow, `metadataBase=https://datetimefrom.com`.
+- Global metadata in `src/app/layout.tsx`: title template, description, keywords, OG/Twitter, robots index/follow, `metadataBase=https://timedate.online`.
 - 105/105 locale pages export `generateMetadata` (static scan).
 - 93/105 locale pages call `getAlternates()` (static scan). 12 pages do not call `getAlternates()`.
 - Canonical/hreflang helper: `getAlternates()` sets canonical for locale+path and `languages` alternates for all configured locales plus `x-default` -> default locale (`en`).
@@ -51,7 +51,7 @@ Scope: Read-only codebase audit (no source-code changes made). Dev server was al
 
 ## 6. Canonical URLs
 
-- Canonical is generated per locale as `https://datetimefrom.com/{locale}{path}` by default (`src/lib/seo-helpers.ts`).
+- Canonical is generated per locale as `https://timedate.online/{locale}{path}` by default (`src/lib/seo-helpers.ts`).
 - `x-default` points to English URL for same path.
 - No country-specific canonicals (no en-US/en-GB etc).
 - Risk: duplicate/near-duplicate intent pages exist (`/time/city/[slug]`, `/current-time-in/[slug]`, `/what-time-is-it-in/[slug]`) with self-canonicals; this may split signals.
@@ -65,7 +65,7 @@ Scope: Read-only codebase audit (no source-code changes made). Dev server was al
 
 ## 8. Sitemap and robots.txt
 
-- `src/app/robots.ts`: allows `/`, disallows `/api/`, `/_next/`; sitemap `https://datetimefrom.com/sitemap-index.xml`.
+- `src/app/robots.ts`: allows `/`, disallows `/api/`, `/_next/`; sitemap `https://timedate.online/sitemap-index.xml`.
 - `src/app/sitemap.ts`: dynamic sitemap builder with `generateSitemaps()` chunking (`CHUNK_SIZE=45000`), uses static path list + generated city/country/timezone/language/holiday/compare/sun-moon/distance/climate/geography/economy URLs for each locale.
 - `src/app/sitemap-index.xml/route.ts`: manual sitemap index route serving `/sitemap/[id].xml` locs.
 - `src/proxy.ts`: redirects `/sitemap.xml` to `/sitemap-index.xml`.

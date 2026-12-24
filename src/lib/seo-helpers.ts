@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { defaultLocale, getHreflang, locales } from "@/i18n/locale-registry";
 import { isIndexableLocalePath, isPilotLimitedLocale } from "@/i18n/pilot-policy";
 
-const BASE_URL = "https://datetimefrom.com";
+const BASE_URL = "https://timedate.online";
 
 export function getAlternates(
   locale: string,

@@ -30,7 +30,7 @@ export default async function SunriseSunsetPage({ params }: { params: Promise<{ 
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: t("sunriseSunset"),
-    url: `https://datetimefrom.com/${locale}/astronomy/sunrise-sunset`,
+    url: `https://timedate.online/${locale}/astronomy/sunrise-sunset`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

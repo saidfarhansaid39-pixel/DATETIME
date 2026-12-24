@@ -30,7 +30,7 @@ export default async function MoonPhasePage({ params }: { params: Promise<{ loca
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: t("moonPhase"),
-    url: `https://datetimefrom.com/${locale}/astronomy/moon-phase`,
+    url: `https://timedate.online/${locale}/astronomy/moon-phase`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

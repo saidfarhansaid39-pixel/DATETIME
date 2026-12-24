@@ -32,7 +32,7 @@ export default async function YearCalendarPage({ params }: { params: Promise<{ l
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: `${year} Calendar`,
-    url: `https://datetimefrom.com/${locale}/calendar/${year}`,
+    url: `https://timedate.online/${locale}/calendar/${year}`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

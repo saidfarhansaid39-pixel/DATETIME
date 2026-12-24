@@ -12,7 +12,7 @@ interface Props {
 
 export function EmbedWidget({ citySlug, cityName }: Props) {
   const te = useTranslations("toolExtras");
-  const widgetUrl = `https://datetimefrom.com/api/widgets/clock/${citySlug}`;
+  const widgetUrl = `https://timedate.online/api/widgets/clock/${citySlug}`;
   const iframeCode = `<iframe src="${widgetUrl}" width="300" height="250" frameborder="0" title="Current time in ${cityName}"></iframe>`;
   const [copied, setCopied] = useState(false);
 

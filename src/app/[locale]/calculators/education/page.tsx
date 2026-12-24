@@ -32,7 +32,7 @@ export default async function EducationPage({ params }: { params: Promise<{ loca
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: t("education"),
-    url: `https://datetimefrom.com/${locale}/calculators/education`,
+    url: `https://timedate.online/${locale}/calculators/education`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

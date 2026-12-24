@@ -9,7 +9,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t("personalWorldClock"),
     description: t("personalWorldClockDesc"),
-    alternates: { canonical: `https://datetimefrom.com/${locale}/time/world-clock` },
+    alternates: { canonical: `https://timedate.online/${locale}/time/world-clock` },
     robots: { index: false, follow: true },
   };
 }

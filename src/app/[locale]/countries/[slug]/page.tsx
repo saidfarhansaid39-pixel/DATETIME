@@ -68,9 +68,9 @@ export default async function CountryPage({ params }: { params: Promise<{ locale
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://datetimefrom.com" },
-          { "@type": "ListItem", position: 2, name: "Countries", item: "https://datetimefrom.com/en/countries" },
-          { "@type": "ListItem", position: 3, name: country.name, item: `https://datetimefrom.com/en/countries/${slug}` },
+          { "@type": "ListItem", position: 1, name: "Home", item: "https://timedate.online" },
+          { "@type": "ListItem", position: 2, name: "Countries", item: "https://timedate.online/en/countries" },
+          { "@type": "ListItem", position: 3, name: country.name, item: `https://timedate.online/en/countries/${slug}` },
         ],
       },
       {

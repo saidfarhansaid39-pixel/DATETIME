@@ -26,7 +26,7 @@ function buildIcs(events: { date: string; name: string; description?: string }[]
   for (const ev of events) {
     const dateEnd = new Date(ev.date);
     dateEnd.setDate(dateEnd.getDate() + 1);
-    const uid = `${ev.date}-${ev.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${countryCode.toLowerCase()}@datetimefrom.com`;
+    const uid = `${ev.date}-${ev.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${countryCode.toLowerCase()}@timedate.online`;
     lines.push("BEGIN:VEVENT");
     lines.push(`DTSTART;VALUE=DATE:${toIcsDate(ev.date)}`);
     lines.push(`DTEND;VALUE=DATE:${toIcsDate(dateEnd.toISOString().split("T")[0])}`);

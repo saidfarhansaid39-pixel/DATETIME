@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   authors: [{ name: "DateTime" }],
   creator: "DateTime",
   publisher: "DateTime",
-  metadataBase: new URL("https://datetimefrom.com"),
+  metadataBase: new URL("https://timedate.online"),
   openGraph: {
     type: "website",
     locale: "en_US",

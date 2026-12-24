@@ -33,7 +33,7 @@ export default async function AgeCalculatorPage({ params }: { params: Promise<{ 
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: t("ageCalculator"),
-    url: `https://datetimefrom.com/${locale}/date/age-calculator`,
+    url: `https://timedate.online/${locale}/date/age-calculator`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

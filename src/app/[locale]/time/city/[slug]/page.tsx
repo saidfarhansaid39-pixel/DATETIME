@@ -91,7 +91,7 @@ export default async function CityTimePage({ params }: { params: Promise<{ local
         timezone: city.timezone,
         potentialAction: {
           "@type": "SearchAction",
-          target: `https://datetimefrom.com/${locale}/time/city/${city.slug}`,
+          target: `https://timedate.online/${locale}/time/city/${city.slug}`,
           "query-input": "required",
         },
       },

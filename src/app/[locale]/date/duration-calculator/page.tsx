@@ -32,7 +32,7 @@ export default async function DurationCalculatorPage({ params }: { params: Promi
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: t("durationCalculator"),
-    url: `https://datetimefrom.com/${locale}/date/duration-calculator`,
+    url: `https://timedate.online/${locale}/date/duration-calculator`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

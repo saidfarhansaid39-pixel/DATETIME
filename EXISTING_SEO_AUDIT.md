@@ -16,7 +16,7 @@ The site has a solid baseline (locale-prefixed routes, metadata API, canonical/h
 
 ## Canonicals
 
-- Helper (`src/lib/seo-helpers.ts`): canonical = `https://datetimefrom.com/{locale}{path}`; optional `canonicalPath` supported.
+- Helper (`src/lib/seo-helpers.ts`): canonical = `https://timedate.online/{locale}{path}`; optional `canonicalPath` supported.
 - Positive: canonical is locale-aware and consistent for pages using helper.
 - Risk: duplicate-intent pages self-canonicalize separately:
   - `/time/city/[slug]`
@@ -33,7 +33,7 @@ The site has a solid baseline (locale-prefixed routes, metadata API, canonical/h
 
 ## Robots / crawl controls
 
-- `src/app/robots.ts`: `allow: /`, `disallow: /api/, /_next/`, sitemap points to `https://datetimefrom.com/sitemap-index.xml`.
+- `src/app/robots.ts`: `allow: /`, `disallow: /api/, /_next/`, sitemap points to `https://timedate.online/sitemap-index.xml`.
 - No noindex rules found in page metadata by static scan (`robots` not detected in locale pages).
 - API routes correctly disallowed by robots.
 

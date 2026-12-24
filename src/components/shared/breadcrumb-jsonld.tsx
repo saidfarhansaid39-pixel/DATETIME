@@ -1,6 +1,6 @@
 import { JsonLd } from "@/components/shared/json-ld";
 
-const BASE_URL = "https://datetimefrom.com";
+const BASE_URL = "https://timedate.online";
 
 interface BreadcrumbItem {
   label: string;

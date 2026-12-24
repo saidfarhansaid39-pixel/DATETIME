@@ -41,7 +41,7 @@ export default function LanguagesPage() {
       "@type": "ListItem",
       position: i + 1,
       name: `${lang.name} (${lang.nativeName})`,
-      url: `https://datetimefrom.com/languages/${lang.code}`,
+      url: `https://timedate.online/languages/${lang.code}`,
     })),
   };
 

@@ -67,7 +67,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
 <div class="card">
 <div class="city">${cityName}</div>
 <div class="unavailable">${unavailableLabel}</div>
-<div class="footer"><a href="https://datetimefrom.com" target="_blank" rel="noopener">Powered by DateTime</a></div>
+<div class="footer"><a href="https://timedate.online" target="_blank" rel="noopener">Powered by DateTime</a></div>
 </div>
 </body>
 </html>`;
@@ -114,7 +114,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
 <div>${humidityLabel}<span>${weather.humidity}%</span></div>
 <div>${windLabel}<span>${weather.windKph} km/h</span></div>
 </div>
-<div class="footer"><a href="https://datetimefrom.com" target="_blank" rel="noopener">Powered by DateTime</a></div>
+<div class="footer"><a href="https://timedate.online" target="_blank" rel="noopener">Powered by DateTime</a></div>
 </div>
 </body>
 </html>`;

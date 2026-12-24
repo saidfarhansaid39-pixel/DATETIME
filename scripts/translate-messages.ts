@@ -93,7 +93,7 @@ async function groqTranslate(model: string, locale: string, entries: Record<stri
     "Rules:",
     "- Return ONLY valid JSON object with the exact same keys.",
     "- Keep placeholders unchanged (e.g. {name}, {year}, {count}, {city}, {country}, {date}).",
-    "- Keep brand names/product names/URLs unchanged (UtilityHub, datetimefrom.com).",
+    "- Keep brand names/product names/URLs unchanged (UtilityHub, timedate.online).",
     "- Keep punctuation/meaning natural for UI.",
     "- Do not add or remove keys.",
   ].join("\n");

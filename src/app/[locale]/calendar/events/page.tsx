@@ -33,7 +33,7 @@ export default async function EventsPage({ params }: { params: Promise<{ locale:
     "@type": "WebApplication",
     name: t("events"),
     description: x("eventsDesc"),
-    url: `https://datetimefrom.com/${locale}/calendar/events`,
+    url: `https://timedate.online/${locale}/calendar/events`,
     applicationCategory: "ReferenceApplication",
     operatingSystem: "Web",
     inLanguage: locale,

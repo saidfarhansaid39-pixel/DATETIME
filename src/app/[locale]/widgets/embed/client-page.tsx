@@ -7,7 +7,7 @@ import { Card, CardContent, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 
-const BASE = "https://datetimefrom.com";
+const BASE = "https://timedate.online";
 
 const WIDGETS = [
   { key: "clockEmbed", kind: "clock" },

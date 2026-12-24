@@ -32,7 +32,7 @@ export default async function TemperaturePage({ params }: { params: Promise<{ lo
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: t("temperature"),
-    url: `https://datetimefrom.com/${locale}/converters/temperature`,
+    url: `https://timedate.online/${locale}/converters/temperature`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

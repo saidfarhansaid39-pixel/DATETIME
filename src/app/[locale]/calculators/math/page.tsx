@@ -32,7 +32,7 @@ export default async function MathPage({ params }: { params: Promise<{ locale: s
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: t("math"),
-    url: `https://datetimefrom.com/${locale}/calculators/math`,
+    url: `https://timedate.online/${locale}/calculators/math`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

@@ -33,7 +33,7 @@ export default async function BusinessDaysPage({ params }: { params: Promise<{ l
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: t("businessDays"),
-    url: `https://datetimefrom.com/${locale}/date/business-days`,
+    url: `https://timedate.online/${locale}/date/business-days`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

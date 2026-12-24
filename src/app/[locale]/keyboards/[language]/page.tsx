@@ -81,7 +81,7 @@ export default async function KeyboardPage({ params }: { params: Promise<{ langu
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": `${lang.name} Keyboard`,
-    "url": `https://datetimefrom.com/${language}/keyboards/${lang.code}`,
+    "url": `https://timedate.online/${language}/keyboards/${lang.code}`,
     "applicationCategory": "UtilityApplication",
     "operatingSystem": "All",
     "browserRequirements": "Requires JavaScript",

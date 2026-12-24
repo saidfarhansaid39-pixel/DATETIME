@@ -176,7 +176,7 @@ export default function TimeMeetingPlannerClient() {
     const end = selected.endUtc;
     const summary = `Meeting (${participants.map((p) => CITY_BY_SLUG.get(p.citySlug)?.name).join(", ")})`;
     const desc = selected.per.map((r) => `${r.city.name}: ${formatLocal(r.start.parts, false)}-${formatLocal(r.end.parts, false)} (${formatUtcOffset(r.start.offset)}) ${r.withinHours ? "OK" : "Outside hours"}`).join("\\n");
-    const ics = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//DateTime//Meeting Planner//EN","BEGIN:VEVENT",`UID:${uid()}@datetimefrom.com`,`DTSTAMP:${dt(new Date())}`,`DTSTART:${dt(start)}`,`DTEND:${dt(end)}`,`SUMMARY:${summary}`,`DESCRIPTION:${desc}`,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+    const ics = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//DateTime//Meeting Planner//EN","BEGIN:VEVENT",`UID:${uid()}@timedate.online`,`DTSTAMP:${dt(new Date())}`,`DTSTART:${dt(start)}`,`DTEND:${dt(end)}`,`SUMMARY:${summary}`,`DESCRIPTION:${desc}`,"END:VEVENT","END:VCALENDAR"].join("\r\n");
     const blob = new Blob([ics], { type: "text/calendar;charset=utf-8;" });
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `meeting-${date}.ics`; a.click(); URL.revokeObjectURL(a.href);
   };

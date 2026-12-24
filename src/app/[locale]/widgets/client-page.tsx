@@ -34,7 +34,7 @@ export default function Client() {
   const [city, setCity] = useState("london");
   const [target, setTarget] = useState(() => { const d = new Date(); d.setDate(d.getDate() + 30); return d.toISOString().slice(0, 10); });
   const [label, setLabel] = useState("My event");
-  const base = origin.trim() || "https://datetimefrom.com";
+  const base = origin.trim() || "https://timedate.online";
 
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">

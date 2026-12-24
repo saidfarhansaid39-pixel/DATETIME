@@ -29,7 +29,7 @@ export default async function SunCalculatorPage({ params }: { params: Promise<{ 
     "@type": "WebApplication",
     name: te("sunCalTitle"),
     description: te("sunCalDesc"),
-    url: `https://datetimefrom.com/${locale}/astronomy/sun-calculator`,
+    url: `https://timedate.online/${locale}/astronomy/sun-calculator`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

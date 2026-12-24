@@ -30,7 +30,7 @@ Enabled pilot country-locale market `en-GB` (route locale `en-gb`) end-to-end wi
 - Tests: **9 files passed, 43 tests passed** (`npm run test -- --run`).
 - Typecheck: `npx tsc --noEmit` passed.
 - Smoke (dev server): `/en-gb` 200, `/en-gb/time/world-clock` 200, `/en-gb/converters/currency` 200, `/en-gb/weather/london` 200, `/en-gb/time/city/london` 200, `/en-gb/holidays/gb` 200; existing `/en` `/fr` `/ar` 200.
-- HTML checks (en-gb currency page): `lang="en-GB"`, `dir="ltr"`, canonical `https://datetimefrom.com/en-gb/converters/currency`, hreflang includes `en-GB` and `x-default`.
+- HTML checks (en-gb currency page): `lang="en-GB"`, `dir="ltr"`, canonical `https://timedate.online/en-gb/converters/currency`, hreflang includes `en-GB` and `x-default`.
 - Sitemap: en-gb URLs are limited by pilot allowlist in code (controlled rollout). Dev server may serve cached sitemap until recompile/restart; code path is verified by typecheck/tests.
 
 ## SEO/migration safeguards

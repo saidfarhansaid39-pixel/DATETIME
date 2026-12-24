@@ -77,7 +77,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
 <div class="col"><div class="num" id="mins">--</div><div class="txt">${minsLabel}</div></div>
 <div class="col"><div class="num" id="secs">--</div><div class="txt">${secsLabel}</div></div>
 </div>
-<div class="footer"><a href="https://datetimefrom.com" target="_blank" rel="noopener">Powered by DateTime</a></div>
+<div class="footer"><a href="https://timedate.online" target="_blank" rel="noopener">Powered by DateTime</a></div>
 </div>
 <script>
 (function(){

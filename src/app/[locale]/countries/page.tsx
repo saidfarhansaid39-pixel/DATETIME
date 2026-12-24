@@ -43,7 +43,7 @@ export default async function CountriesIndexPage({ params }: { params: Promise<{
       "@type": "ListItem",
       position: i + 1,
       name: c.name,
-      url: `https://datetimefrom.com/countries/${c.name.toLowerCase().replace(/\s+/g, "-")}`,
+      url: `https://timedate.online/countries/${c.name.toLowerCase().replace(/\s+/g, "-")}`,
     })),
   };
 

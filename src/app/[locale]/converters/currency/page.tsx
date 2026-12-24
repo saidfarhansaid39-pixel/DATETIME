@@ -45,7 +45,7 @@ export default async function CurrencyPage({ params }: { params: Promise<{ local
     "@type": "WebApplication",
     name: t("currency"),
     description: (await getTranslations({ locale, namespace: "toolExtras" }))("currencyDesc"),
-    url: `https://datetimefrom.com/${locale}/converters/currency`,
+    url: `https://timedate.online/${locale}/converters/currency`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "Web",
     inLanguage: locale,

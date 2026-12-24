@@ -1,6 +1,6 @@
 import { generateSitemaps } from "../sitemap";
 
-const BASE_URL = "https://datetimefrom.com";
+const BASE_URL = "https://timedate.online";
 
 export async function GET() {
   const sitemaps = await generateSitemaps();

@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
       // and share/filter query states (wall-clock, countdown, plan, facets).
       disallow: ["/api/", "/*?"],
     },
-    sitemap: "https://datetimefrom.com/sitemap-index.xml",
+    sitemap: "https://timedate.online/sitemap-index.xml",
   };
 }

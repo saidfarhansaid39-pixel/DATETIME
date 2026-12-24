@@ -32,7 +32,7 @@ export default async function UnitConverterPage({ params }: { params: Promise<{ 
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: t("unit"),
-    url: `https://datetimefrom.com/${locale}/converters/unit`,
+    url: `https://timedate.online/${locale}/converters/unit`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

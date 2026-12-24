@@ -41,7 +41,7 @@ export default async function TimezonesIndexPage({ params }: { params: Promise<{
       "@type": "ListItem",
       position: i + 1,
       name: `${tz.name} (${tz.abbreviation}, UTC${tz.offset})`,
-      url: `https://datetimefrom.com/timezones/${getTimezoneSlug(tz)}`,
+      url: `https://timedate.online/timezones/${getTimezoneSlug(tz)}`,
     })),
   };
 

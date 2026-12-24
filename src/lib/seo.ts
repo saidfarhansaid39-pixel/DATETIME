@@ -3,15 +3,15 @@ export function organizationSchema() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "DateTime",
-    url: "https://datetimefrom.com",
-    logo: "https://datetimefrom.com/icons/icon-512.svg",
+    url: "https://timedate.online",
+    logo: "https://timedate.online/icons/icon-512.svg",
     description:
       "World clock, timezone converter, astronomy tools, weather, holidays, and calculators — all in one place.",
     foundingDate: "2026",
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "support",
-      email: "support@datetimefrom.com",
+      email: "support@timedate.online",
     },
   };
 }
@@ -50,7 +50,7 @@ export function websiteSchema() {
     "@type": "WebSite",
     name: "DateTime",
     alternateName: "DateTime",
-    url: "https://datetimefrom.com",
+    url: "https://timedate.online",
     inLanguage: ["en", "fr", "ar"],
     description: "World clock, timezone converter, astronomy tools, weather, holidays, and calculators.",
   };

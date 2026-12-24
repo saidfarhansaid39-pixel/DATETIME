@@ -34,9 +34,9 @@ export default async function TimezoneDetailPage({ params }: { params: Promise<{
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://datetimefrom.com" },
-          { "@type": "ListItem", position: 2, name: "Timezones", item: "https://datetimefrom.com/en/timezones" },
-          { "@type": "ListItem", position: 3, name: displayName, item: `https://datetimefrom.com/en/timezones/${slug}` },
+          { "@type": "ListItem", position: 1, name: "Home", item: "https://timedate.online" },
+          { "@type": "ListItem", position: 2, name: "Timezones", item: "https://timedate.online/en/timezones" },
+          { "@type": "ListItem", position: 3, name: displayName, item: `https://timedate.online/en/timezones/${slug}` },
         ],
       },
       {

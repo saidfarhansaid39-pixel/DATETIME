@@ -37,7 +37,7 @@ export default async function TimeChangesPage({ params }: { params: Promise<{ lo
     "@type": "WebApplication",
     name: te("timeChangesTitle"),
     description: te("timeChangesDesc"),
-    url: `https://datetimefrom.com/${locale}/time/changes`,
+    url: `https://timedate.online/${locale}/time/changes`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

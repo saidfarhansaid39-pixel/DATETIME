@@ -30,7 +30,7 @@ export default async function EclipsePage({ params }: { params: Promise<{ locale
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: t("eclipse"),
-    url: `https://datetimefrom.com/${locale}/astronomy/eclipse`,
+    url: `https://timedate.online/${locale}/astronomy/eclipse`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

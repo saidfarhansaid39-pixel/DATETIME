@@ -29,7 +29,7 @@ export default async function MoonCalculatorPage({ params }: { params: Promise<{
     "@type": "WebApplication",
     name: te("moonCalTitle"),
     description: te("moonCalDesc"),
-    url: `https://datetimefrom.com/${locale}/astronomy/moon-calculator`,
+    url: `https://timedate.online/${locale}/astronomy/moon-calculator`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };

@@ -32,7 +32,7 @@ export default async function HealthPage({ params }: { params: Promise<{ locale:
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: t("health"),
-    url: `https://datetimefrom.com/${locale}/calculators/health`,
+    url: `https://timedate.online/${locale}/calculators/health`,
     applicationCategory: "HealthApplication",
     operatingSystem: "All",
   };

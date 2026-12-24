@@ -45,7 +45,7 @@ export function CitySEOContent({ city, country, tz, astronomy, holidays, faqHead
         "@type": "WebPage",
         name: `${city.name}, ${country?.name || city.countryName}`,
         description: about.paragraphs[0] || `${city.name}, ${country?.name || city.countryName}`,
-        url: `https://datetimefrom.com/${locale || "en"}/time/city/${city.slug}`,
+        url: `https://timedate.online/${locale || "en"}/time/city/${city.slug}`,
       },
       {
         "@type": "FAQPage",

@@ -33,7 +33,7 @@ export default async function TimezoneConverterPage({ params }: { params: Promis
     "@context": "https://schema.org",
     "@type": "WebApplication",
     name: t("timezoneConverter"),
-    url: `https://datetimefrom.com/${locale}/time/timezone-converter`,
+    url: `https://timedate.online/${locale}/time/timezone-converter`,
     applicationCategory: "UtilityApplication",
     operatingSystem: "All",
   };
