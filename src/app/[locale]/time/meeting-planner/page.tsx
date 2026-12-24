@@ -16,7 +16,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   const hasPlan = Boolean(sp.plan);
   const t = await getTranslations({ locale, namespace: "time" });
   const x = await getTranslations({ locale, namespace: "toolExtras" });
-  const title = `${t("meetingPlanner")} - ${t("meetingPlannerDesc")}`;
+  const title = t("meetingPlanner");
   const description = x("meetingPlannerLead");
   return {
     title,

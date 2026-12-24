@@ -12,7 +12,7 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "time" });
-  const title = `${t("worldClock")} - ${t("worldClockDesc")}`;
+  const title = t("worldClock");
   const description = t("worldClockDesc");
   return {
     title,
