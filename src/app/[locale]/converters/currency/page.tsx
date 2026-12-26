@@ -56,6 +56,7 @@ export default async function CurrencyPage({ params }: { params: Promise<{ local
     <>
       <JsonLd data={webAppSchema} />
       <BreadcrumbJsonLd items={[{ label: common("nav.home"), href: "/" }, { label: common("nav.converters"), href: "/converters" }, { label: t("currency") }]} />
+      <h1 className="sr-only">{t("currency")}</h1>
       <ConvertersCurrencyClient initialRates={rateMap} initialCodes={codes} initialUpdatedAt={initialUpdatedAt} />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
         <MatrixNavigation locale={locale} tool="currency" currentPath={`/${locale}/converters/currency`} />
