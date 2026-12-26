@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
-import { Card, CardContent, CardTitle } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Link } from "@/i18n/navigation";
 
 export interface InfoSection {
@@ -47,7 +47,7 @@ export function InfoPage({ config, homeLabel = "Home" }: { config: InfoPageConfi
         {config.sections.map((section, i) => (
           <Card key={i}>
             <CardContent className="p-6">
-              <CardTitle className="text-xl mb-2">{section.title}</CardTitle>
+              <h2 className="text-xl font-semibold leading-tight tracking-tight mb-2">{section.title}</h2>
               {section.body && <p className="text-muted-foreground leading-relaxed mb-3">{section.body}</p>}
               {section.bullets && section.bullets.length > 0 && (
                 <ul className="list-disc pl-5 space-y-1.5 text-sm text-muted-foreground">
