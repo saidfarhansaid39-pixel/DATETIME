@@ -173,7 +173,7 @@ export default function DateCalcClient(){
         <div className="rounded-xl border p-4"><div className="text-sm text-muted-foreground">{t("publicHolidaysExcluded")}</div><div className="text-2xl font-bold">{bizOnly.holidayDays}</div></div>
       </div>
       <div className="border-t pt-4">
-        <h3 className="font-medium mb-3">{t("addBusinessDays")}</h3>
+        <h2 className="text-base font-semibold mb-3">{t("addBusinessDays")}</h2>
         <div className="grid sm:grid-cols-3 gap-3 items-end">
           <label className="text-sm block">{t("startDate")}<Input type="date" value={base} onChange={e=>setBase(e.target.value)} className="mt-1.5" /></label>
           <label className="text-sm block">{t("businessDaysToAdd")}<Input type="number" min={0} value={days} onChange={e=>setDays(Number(e.target.value)||0)} className="mt-1.5" /></label>

@@ -3,7 +3,7 @@
 import { useTranslations, useLocale } from "next-intl";
 import { ErrorBoundary } from "@/components/shared/error-boundary";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
-import { Card, CardContent, CardTitle } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -225,7 +225,7 @@ export default function WorldClockClient() {
 
       <Card className="mb-6">
         <CardContent className="p-4 sm:p-5">
-          <CardTitle className="text-lg mb-4">{x("utcOffsetComparison")}</CardTitle>
+          <h2 className="text-lg font-semibold leading-tight tracking-tight mb-4">{x("utcOffsetComparison")}</h2>
           <div style={{ height: Math.max(256, chartData.length * 24) }}>
             <ResponsiveContainer width="100%" height="100%">
               <BarChart layout="vertical" data={chartData} margin={{ top: 5, right: 12, left: 4, bottom: 5 }}>

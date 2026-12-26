@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { ErrorBoundary } from "@/components/shared/error-boundary";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
-import { Card, CardContent, CardTitle } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
@@ -265,7 +265,7 @@ export default function TimeMeetingPlannerClient() {
 
         <Card>
           <CardContent className="p-4 sm:p-5">
-            <CardTitle className="text-lg mb-3">{x("bestTimes")}</CardTitle>
+            <h2 className="text-lg font-semibold leading-tight tracking-tight mb-3">{x("bestTimes")}</h2>
             {bestSlot ? (
               <div className="mb-4 rounded-xl bg-green-500/10 border border-green-500/20 p-3">
                 <p className="font-medium text-green-700 dark:text-green-400">{x("recommended")}: {String(bestSlot.utcHour).padStart(2,"0")}:00 UTC</p>
@@ -300,7 +300,7 @@ export default function TimeMeetingPlannerClient() {
 
       <Card className="mb-6">
         <CardContent className="p-4 sm:p-5">
-          <CardTitle className="text-lg mb-4">{x("meetingTimeline")}</CardTitle>
+          <h2 className="text-lg font-semibold leading-tight tracking-tight mb-4">{x("meetingTimeline")}</h2>
           <div className="overflow-x-auto">
             <div className="min-w-[760px]">
               <div className="grid" style={{ gridTemplateColumns: `180px repeat(24, minmax(28px, 1fr))` }}>
@@ -337,7 +337,7 @@ export default function TimeMeetingPlannerClient() {
 
       <Card>
         <CardContent className="p-4 sm:p-5">
-          <CardTitle className="text-lg mb-4">{x("selectedSlotDetails")}</CardTitle>
+          <h2 className="text-lg font-semibold leading-tight tracking-tight mb-4">{x("selectedSlotDetails")}</h2>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {selected.per.map((r) => (
               <div key={r.p.id} className={`rounded-xl border p-3 ${r.withinHours ? "border-green-500/30 bg-green-500/5" : r.inconvenient ? "border-amber-500/30 bg-amber-500/5" : "border-border bg-muted/20"}`}>
