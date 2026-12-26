@@ -264,6 +264,39 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="py-10 sm:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-2 sm:mb-8">
+            <h2 className="text-xl font-bold sm:text-3xl">{commonT("nav.calculators")} & {commonT("nav.timers")}</h2>
+            <Button variant="ghost" size="sm" asChild>
+              <Link href="/calculators">{t("viewAll")}</Link>
+            </Button>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <Link href="/date/duration-calculator" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">📅</p>
+              <p className="font-semibold">{tDate("durationCalculator")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{tDate("durationCalculatorDesc")}</p>
+            </Link>
+            <Link href="/date/date-calculator" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">🧮</p>
+              <p className="font-semibold">{tDate("dateCalculator")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{tDate("dateCalculatorDesc")}</p>
+            </Link>
+            <Link href="/timers/countdown" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">⏳</p>
+              <p className="font-semibold">{te("countdownTitle")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{te("countdownLead")}</p>
+            </Link>
+            <Link href="/timers/stopwatch" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">⏱️</p>
+              <p className="font-semibold">{te("stopwatchTitle")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{te("stopwatchDesc")}</p>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       <section className="py-10 sm:py-20 bg-muted/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl sm:text-3xl font-bold mb-4">{t("guidesTitle")}</h2>
