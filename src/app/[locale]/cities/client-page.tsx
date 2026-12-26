@@ -15,6 +15,7 @@ const PER_PAGE = 60;
 
 export default function CitiesClient() {
   const t = useTranslations("cities");
+  const commonT = useTranslations("common");
   const searchParams = useSearchParams();
   const countryFilter = searchParams.get("country");
 
@@ -95,6 +96,17 @@ export default function CitiesClient() {
           <Button variant="outline" size="sm" disabled={page >= totalPages} onClick={() => setPage(page + 1)}>{t("next")}</Button>
         </div>
       )}
+
+      <div className="mt-12 border-t border-border pt-8">
+        <h2 className="text-xl font-semibold mb-3">{commonT("nav.countries")} &amp; {commonT("nav.timezones")}</h2>
+        <p className="text-sm text-muted-foreground mb-4 max-w-3xl">{t("description")}</p>
+        <div className="flex flex-wrap gap-2">
+          <Link href="/countries" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent transition-colors">{commonT("nav.countries")}</Link>
+          <Link href="/regions" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent transition-colors">{commonT("nav.regions")}</Link>
+          <Link href="/timezones" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent transition-colors">{commonT("nav.timezones")}</Link>
+          <Link href="/time/world-clock" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent transition-colors">{commonT("nav.worldClock")}</Link>
+        </div>
+      </div>
     </div>
     </ErrorBoundary>
   );

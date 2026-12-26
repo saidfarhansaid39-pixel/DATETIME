@@ -63,7 +63,36 @@ export default async function RegionsIndexPage({ params }: { params: Promise<{ l
         {t("description")}
       </p>
 
-      {sortedCodes.map((countryCode) => {
+      {sortedCodes.length === 0 ? (
+        <div className="space-y-8">
+          <div>
+            <h2 className="text-xl font-semibold mb-4">{common("nav.countries")}</h2>
+            <p className="text-sm text-muted-foreground mb-4">{t("description")}</p>
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+              {countries.slice(0, 24).map((country) => {
+                const countrySlug = country.name.toLowerCase().replace(/\s+/g, "-");
+                return (
+                  <Link key={country.code} href={`/countries/${countrySlug}`}>
+                    <Card className="h-full hover:border-primary/20 hover:shadow-md transition-all group">
+                      <CardContent className="p-4">
+                        <CardTitle className="text-sm group-hover:text-primary transition-colors">
+                          {country.flag ? `${country.flag} ${country.name}` : country.name}
+                        </CardTitle>
+                        <CardDescription className="text-xs">{common("nav.countries")}</CardDescription>
+                      </CardContent>
+                    </Card>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            <Link href="/countries" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent transition-colors">{common("nav.countries")}</Link>
+            <Link href="/cities" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent transition-colors">{common("nav.cities")}</Link>
+            <Link href="/timezones" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent transition-colors">{common("nav.timezones")}</Link>
+          </div>
+        </div>
+      ) : sortedCodes.map((countryCode) => {
         const country = countries.find((c) => c.code === countryCode);
         const countryName = country?.name || countryCode;
         const countrySlug = countryName.toLowerCase().replace(/\s+/g, "-");
