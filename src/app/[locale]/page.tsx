@@ -297,6 +297,25 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="py-10 sm:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="rounded-2xl border border-border bg-card p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h2 className="text-xl sm:text-2xl font-bold mb-2">{te("widgetsTitle")}</h2>
+              <p className="text-muted-foreground max-w-2xl">{te("widgetsDesc")}</p>
+            </div>
+            <div className="flex flex-wrap gap-3">
+              <Button asChild>
+                <Link href="/widgets">{commonT("nav.widgets")}</Link>
+              </Button>
+              <Button variant="outline" asChild>
+                <Link href="/widgets/embed">{te("embedTitle")}</Link>
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="py-10 sm:py-20 bg-muted/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl sm:text-3xl font-bold mb-4">{t("guidesTitle")}</h2>
