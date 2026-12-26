@@ -4,7 +4,7 @@ import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
-import { Card, CardContent, CardDescription, CardTitle } from "@/components/ui/card";
+import { Card, CardContent, CardDescription } from "@/components/ui/card";
 import { Timer, Hourglass, AlarmClock } from "lucide-react";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -43,7 +43,7 @@ export default async function TimersPage({ params }: { params: Promise<{ locale:
               <Card className="h-full hover:border-primary/20 hover:shadow-lg transition-all">
                 <CardContent className="p-6">
                   <Icon className="h-8 w-8 text-primary mb-3" />
-                  <CardTitle className="text-lg mb-1">{item.title}</CardTitle>
+                  <h2 className="text-lg font-semibold leading-tight tracking-tight mb-1">{item.title}</h2>
                   <CardDescription>{item.desc}</CardDescription>
                 </CardContent>
               </Card>

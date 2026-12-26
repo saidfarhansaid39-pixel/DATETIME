@@ -4,7 +4,7 @@ import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
-import { Card, CardContent, CardTitle, CardDescription } from "@/components/ui/card";
+import { Card, CardContent, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -32,7 +32,7 @@ export default async function CompareIndexPage({ params }: { params: Promise<{ l
       <div className="grid sm:grid-cols-2 gap-6">
         <Card>
           <CardContent className="p-4 sm:p-6">
-            <CardTitle className="text-xl mb-2">{t("compareCitiesTitle")}</CardTitle>
+            <h2 className="text-xl font-semibold leading-tight tracking-tight mb-2">{t("compareCitiesTitle")}</h2>
             <CardDescription className="mb-4">{t("compareCitiesDesc")}</CardDescription>
             <Button asChild>
               <Link href="/cities">{t("browseCities")}</Link>
@@ -41,7 +41,7 @@ export default async function CompareIndexPage({ params }: { params: Promise<{ l
         </Card>
         <Card>
           <CardContent className="p-4 sm:p-6">
-            <CardTitle className="text-xl mb-2">{t.has("compareCountriesCardTitle") ? t("compareCountriesCardTitle") : t("compareCountriesTitle", { a: "", b: "" }).replace(/\s*(vs)?\s*$/, "").trim() || "Compare Countries"}</CardTitle>
+            <h2 className="text-xl font-semibold leading-tight tracking-tight mb-2">{t.has("compareCountriesCardTitle") ? t("compareCountriesCardTitle") : t("compareCountriesTitle", { a: "", b: "" }).replace(/\s*(vs)?\s*$/, "").trim() || "Compare Countries"}</h2>
             <CardDescription className="mb-4">{t.has("compareCountriesCardDesc") ? t("compareCountriesCardDesc") : t("compareDesc")}</CardDescription>
             <Button asChild>
               <Link href="/countries">{t("browseCountries")}</Link>

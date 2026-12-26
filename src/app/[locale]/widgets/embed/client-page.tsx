@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
-import { Card, CardContent, CardTitle } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 
@@ -44,7 +44,7 @@ export default function EmbedWidgetsClient() {
         {items.map((w) => (
           <Card key={w.key}>
             <CardContent className="p-5">
-              <CardTitle className="text-lg mb-4">{t(w.key)}</CardTitle>
+              <h2 className="text-lg font-semibold leading-tight tracking-tight mb-4">{t(w.key)}</h2>
               <div className="rounded-xl border border-border bg-muted/30 p-2 mb-4">
                 <iframe src={w.src} title={t(w.key)} className="w-full h-[200px] border-0 rounded-lg" loading="lazy" />
               </div>
