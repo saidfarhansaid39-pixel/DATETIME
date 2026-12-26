@@ -1,7 +1,7 @@
 import { Link } from "@/i18n/navigation";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent, CardTitle, CardDescription } from "@/components/ui/card";
@@ -34,6 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: te("regionTitle", { region: region.name, country: cname }),
     description: te("citiesInRegion", { region: region.name, country: cname }),
     alternates: getAlternates(locale, `/regions/${param}`),
+    robots: getRobotsForLocalePath(locale, `/regions/${param}`),
   };
 }
 

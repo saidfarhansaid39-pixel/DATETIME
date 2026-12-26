@@ -5,7 +5,7 @@ import { KeyboardClientPage } from "./keyboard-client-page";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Badge } from "@/components/ui/badge";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { JsonLd } from "@/components/shared/json-ld";
 import { prisma } from "@/lib/prisma";
 
@@ -41,6 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ language:
       description,
     },
     alternates: getAlternates(locale, `/keyboards/${language}`),
+    robots: getRobotsForLocalePath(locale, `/keyboards/${language}`),
   };
 }
 

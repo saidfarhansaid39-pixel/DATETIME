@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -22,6 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: te("climateTitle", { name: country.name }),
     description: te("climateDesc", { name: country.name }),
     alternates: getAlternates(locale, `/climate/${slug}`),
+    robots: getRobotsForLocalePath(locale, `/climate/${slug}`),
   };
 }
 

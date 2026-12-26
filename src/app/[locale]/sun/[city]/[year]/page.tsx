@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
@@ -92,6 +92,7 @@ export async function generateMetadata({
       "sunrise sunset times",
     ],
     alternates: getAlternates(locale, `/sun/${slug}/${year}`),
+    robots: getRobotsForLocalePath(locale, `/sun/${slug}/${year}`),
   };
 }
 

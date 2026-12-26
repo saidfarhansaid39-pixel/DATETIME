@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { timezones, getTimezoneSlug } from "@/lib/data";
 import { JsonLd } from "@/components/shared/json-ld";
 import MatrixNavigation from "@/components/mesh/MatrixNavigation";
@@ -21,6 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       description: tz ? `Timezone information for ${tz.name}: abbreviation ${tz.abbreviation}, UTC offset ${tz.offset}${tz.hasDST ? `, DST observed` : ", no DST"}.` : `Timezone information for ${tzName}.`,
     },
     alternates: getAlternates(locale, `/timezones/${slug}`),
+    robots: getRobotsForLocalePath(locale, `/timezones/${slug}`),
   };
 }
 

@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -40,6 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: `Distance Between ${cityA.name} and ${cityB.name}`,
     description: `Calculate the distance between ${cityA.name}, ${cityA.countryName} and ${cityB.name}, ${cityB.countryName}. View in kilometers and miles, plus estimated flight and driving times.`,
     alternates: getAlternates(locale, `/distance/${cityASlug}/${cityBSlug}`),
+    robots: getRobotsForLocalePath(locale, `/distance/${cityASlug}/${cityBSlug}`),
   };
 }
 

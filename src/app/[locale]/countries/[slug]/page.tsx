@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { countries, getCountrySlug, timezones } from "@/lib/data";
 import { getCountryCities } from "@/lib/city-db-fallback";
 import { getWeatherForCity } from "@/lib/api/weatherService";
@@ -26,6 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       type: "website",
     },
     alternates: getAlternates(locale, `/countries/${slug}`),
+    robots: getRobotsForLocalePath(locale, `/countries/${slug}`),
   };
 }
 

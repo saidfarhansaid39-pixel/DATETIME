@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -32,6 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     keywords: [`${city.name} timezone`, `${city.name} population`, `${city.name} ${countryName}`, `time in ${city.name}`, `${city.name} sunrise sunset`],
     openGraph: { title: `${city.name}, ${countryName}`, description: desc },
     alternates: getAlternates(locale, `/cities/${slug}`, `/time/city/${slug}`),
+    robots: getRobotsForLocalePath(locale, `/cities/${slug}`),
   };
 }
 

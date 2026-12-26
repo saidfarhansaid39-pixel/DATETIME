@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -30,6 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: te("compareCountriesTitle", { a: cA.name, b: cB.name }),
     description: te("compareCountriesDesc", { a: cA.name, b: cB.name }),
     alternates: getAlternates(locale, `/compare/countries/${pair}`),
+    robots: getRobotsForLocalePath(locale, `/compare/countries/${pair}`),
   };
 }
 

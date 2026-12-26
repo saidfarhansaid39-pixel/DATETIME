@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { languages } from "@/lib/data";
 import { getTranslations } from "next-intl/server";
 import MatrixNavigation from "@/components/mesh/MatrixNavigation";
@@ -15,6 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       ? `${te("languageInfoAbout", { name: lang.name })} ${lang.speakers > 0 ? te("approxSpeakers", { count: (lang.speakers / 1e6).toFixed(0) }) : ""} ${te("directionLabel")}: ${lang.direction === "rtl" ? te("rightToLeft") : te("leftToRight")}.`
       : `${te("languageInfoCode", { code: language })}`,
     alternates: getAlternates(locale, `/languages/${language}`),
+    robots: getRobotsForLocalePath(locale, `/languages/${language}`),
   };
 }
 

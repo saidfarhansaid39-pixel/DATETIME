@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { Badge } from "@/components/ui/badge";
@@ -58,6 +58,7 @@ export async function generateMetadata({
     title: hp("title", { name: def.name }),
     description: hp("description", { name: def.name, count: countryCodeList.length }),
     alternates: getAlternates(locale, `/holiday/${slug}`),
+    robots: getRobotsForLocalePath(locale, `/holiday/${slug}`),
   };
 }
 
