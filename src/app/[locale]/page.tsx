@@ -1,5 +1,5 @@
 import { Link } from "@/i18n/navigation";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
@@ -7,6 +7,7 @@ import { SearchBar } from "@/components/shared/search-bar";
 import { ToolCard } from "@/components/shared/tool-card";
 import { HomeWorldClock } from "@/components/home/home-world-clock";
 import { LocalInfoPanel } from "@/components/home/local-info-panel";
+import { HomeMiniCalendar } from "@/components/home/home-mini-calendar";
 import { Button } from "@/components/ui/button";
 import { countries, cities, languages } from "@/lib/data";
 import type { ToolCardData } from "@/lib/types";
@@ -40,6 +41,7 @@ export default function HomePage() {
   const tCal = useTranslations("calendar");
   const te = useTranslations("toolExtras");
   const commonT = useTranslations("common");
+  const locale = useLocale();
   const year = new Date().getFullYear();
   const worldClockCities = ["new-york", "london", "paris", "dubai", "tokyo", "sydney"]
     .map((slug) => cities.find((c) => c.slug === slug))
@@ -128,15 +130,15 @@ export default function HomePage() {
             <h2 className="text-xl font-bold sm:text-3xl">{commonT("nav.calendar")} / {commonT("nav.weather")} / {commonT("nav.astronomy")}</h2>
           </div>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            <div className="rounded-2xl border border-border bg-card p-5">
-              <h3 className="text-lg font-semibold mb-3">{commonT("nav.calendar")}</h3>
-              <div className="flex flex-col gap-2 text-sm">
-                <Link href={`/calendar/${year}`} className="text-primary hover:underline underline-offset-4">{year} {commonT("nav.calendar")}</Link>
-                <Link href="/calendar/monthly" className="text-muted-foreground hover:text-foreground transition-colors">{tCal("monthly")}</Link>
-                <Link href="/calendar/printable" className="text-muted-foreground hover:text-foreground transition-colors">{tCal("printable")}</Link>
-                <Link href="/holidays" className="text-muted-foreground hover:text-foreground transition-colors">{commonT("nav.holidays")}</Link>
-              </div>
-            </div>
+            <HomeMiniCalendar
+              locale={locale}
+              labels={{
+                fullYear: `${year} ${commonT("nav.calendar")}`,
+                monthly: tCal("monthly"),
+                printable: tCal("printable"),
+                holidays: commonT("nav.holidays"),
+              }}
+            />
             <div className="rounded-2xl border border-border bg-card p-5">
               <h3 className="text-lg font-semibold mb-3">{commonT("nav.weather")}</h3>
               <div className="flex flex-col gap-2 text-sm">
