@@ -39,6 +39,7 @@ export default function HomePage() {
   const tAstro = useTranslations("astronomy");
   const tCalc = useTranslations("calculators");
   const tCal = useTranslations("calendar");
+  const tWeather = useTranslations("weather");
   const te = useTranslations("toolExtras");
   const commonT = useTranslations("common");
   const locale = useLocale();
@@ -165,6 +166,68 @@ export default function HomePage() {
                 <Link href="/timers/new-year" className="text-muted-foreground hover:text-foreground transition-colors">{te("newYearCountdownTitle")}</Link>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-10 sm:py-20 bg-muted/20 border-y border-border/60">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-2 sm:mb-8">
+            <h2 className="text-xl font-bold sm:text-3xl">{commonT("nav.astronomy")}</h2>
+            <Button variant="ghost" size="sm" asChild>
+              <Link href="/astronomy">{t("viewAll")}</Link>
+            </Button>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <Link href="/astronomy/sunrise-sunset" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">☀️</p>
+              <p className="font-semibold">{tAstro("sunriseSunset")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{tAstro("sunriseSunsetDesc")}</p>
+            </Link>
+            <Link href="/astronomy/moon-phase" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">🌙</p>
+              <p className="font-semibold">{tAstro("moonPhase")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{tAstro("moonPhaseDesc")}</p>
+            </Link>
+            <Link href="/astronomy/eclipse" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">🌘</p>
+              <p className="font-semibold">{tAstro("eclipse")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{tAstro("eclipseDesc")}</p>
+            </Link>
+            <Link href="/astronomy/night-sky" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">✨</p>
+              <p className="font-semibold">{tAstro("nightSky")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{tAstro("nightSkyDesc")}</p>
+            </Link>
+          </div>
+
+          <div className="mt-12 mb-5 flex flex-wrap items-center justify-between gap-2 sm:mb-8">
+            <h2 className="text-xl font-bold sm:text-3xl">{commonT("nav.weather")}</h2>
+            <Button variant="ghost" size="sm" asChild>
+              <Link href="/weather">{t("viewAll")}</Link>
+            </Button>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <Link href="/weather" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">🌤️</p>
+              <p className="font-semibold">{commonT("nav.weather")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{tWeather("description")}</p>
+            </Link>
+            <Link href="/weather/forecast" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">📅</p>
+              <p className="font-semibold">{tWeather("forecastGuide")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{tWeather("forecastGuideDesc")}</p>
+            </Link>
+            <Link href="/cities" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">🏙️</p>
+              <p className="font-semibold">{commonT("nav.cities")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{t("exploreCities")}</p>
+            </Link>
+            <Link href="/holidays" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">🎉</p>
+              <p className="font-semibold">{commonT("nav.holidays")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{t("exploreCountries")}</p>
+            </Link>
           </div>
         </div>
       </section>
