@@ -1,7 +1,7 @@
 import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
@@ -12,7 +12,8 @@ import { languages } from "@/lib/data";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "keyboards" });
-  return { title: t("title"), description: t("description"), alternates: getAlternates(locale, "/keyboards") };
+  return { title: t("title"), description: t("description"), alternates: getAlternates(locale, "/keyboards"),
+    robots: getRobotsForLocalePath(locale, "/keyboards"), };
 }
 
 export default function KeyboardsPage() {

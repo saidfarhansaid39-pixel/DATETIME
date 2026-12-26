@@ -6,7 +6,7 @@ import { Card, CardContent, CardTitle, CardDescription } from "@/components/ui/c
 import { prisma } from "@/lib/prisma";
 import { countries } from "@/lib/data";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import MatrixNavigation from "@/components/mesh/MatrixNavigation";
 
 export const dynamic = "force-dynamic";
@@ -24,6 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       type: "website",
     },
     alternates: getAlternates(locale, "/regions"),
+    robots: getRobotsForLocalePath(locale, "/regions"),
   };
 }
 

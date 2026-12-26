@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
 import StopwatchClient from "./client-page";
@@ -11,6 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: t("stopwatchTitle"),
     description: t("stopwatchDesc"),
     alternates: getAlternates(locale, "/timers/stopwatch"),
+    robots: getRobotsForLocalePath(locale, "/timers/stopwatch"),
   };
 }
 

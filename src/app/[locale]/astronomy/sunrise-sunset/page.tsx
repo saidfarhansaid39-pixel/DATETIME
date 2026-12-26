@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/components/shared/json-ld";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     keywords: ["sunrise time today", "sunset time tonight", "golden hour calculator", "daylight hours", "twilight times", "sun calculator"],
     openGraph: { title, description, type: "website" },
     alternates: getAlternates(locale, "/astronomy/sunrise-sunset"),
+    robots: getRobotsForLocalePath(locale, "/astronomy/sunrise-sunset"),
   };
 }
 

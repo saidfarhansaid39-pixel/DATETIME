@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
 import ThemedTimersClient from "./client-page";
@@ -7,7 +7,8 @@ import ThemedTimersClient from "./client-page";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "toolExtras" });
-  return { title: t("themedTimersTitle"), description: t("themedTimersDesc"), alternates: getAlternates(locale, "/timers/themed") };
+  return { title: t("themedTimersTitle"), description: t("themedTimersDesc"), alternates: getAlternates(locale, "/timers/themed"),
+    robots: getRobotsForLocalePath(locale, "/timers/themed"), };
 }
 
 export default async function ThemedTimersPage({ params }: { params: Promise<{ locale: string }> }) {

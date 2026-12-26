@@ -1,5 +1,5 @@
 ﻿import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/components/shared/json-ld";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     keywords: ["moon phase today", "tonights moon phase", "full moon calendar", "lunar calendar", "new moon dates", "moon illumination"],
     openGraph: { title, description, type: "website" },
     alternates: getAlternates(locale, "/astronomy/moon-phase"),
+    robots: getRobotsForLocalePath(locale, "/astronomy/moon-phase"),
   };
 }
 

@@ -1,6 +1,6 @@
 import { Link } from "@/i18n/navigation";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
@@ -14,6 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: t("timersTitle"),
     description: t("timersDesc"),
     alternates: getAlternates(locale, "/timers"),
+    robots: getRobotsForLocalePath(locale, "/timers"),
   };
 }
 

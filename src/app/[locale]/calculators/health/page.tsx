@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { JsonLd } from "@/components/shared/json-ld";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
@@ -20,6 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       type: "website",
     },
     alternates: getAlternates(locale, "/calculators/health"),
+    robots: getRobotsForLocalePath(locale, "/calculators/health"),
   };
 }
 

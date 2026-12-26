@@ -5,7 +5,7 @@ import { Card, CardContent, CardTitle, CardDescription } from "@/components/ui/c
 import { timezones, getTimezoneSlug } from "@/lib/data";
 import { JsonLd } from "@/components/shared/json-ld";
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import MatrixNavigation from "@/components/mesh/MatrixNavigation";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -15,6 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: t("title"),
     description: t("description"),
     alternates: getAlternates(locale, "/timezones"),
+    robots: getRobotsForLocalePath(locale, "/timezones"),
   };
 }
 

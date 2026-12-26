@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
 import TimerClient from "./client-page";
@@ -7,7 +7,8 @@ import TimerClient from "./client-page";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "toolExtras" });
-  return { title: t("timerTitle"), description: t("timerDesc"), alternates: getAlternates(locale, "/timers/timer") };
+  return { title: t("timerTitle"), description: t("timerDesc"), alternates: getAlternates(locale, "/timers/timer"),
+    robots: getRobotsForLocalePath(locale, "/timers/timer"), };
 }
 
 export default async function TimerPage({ params }: { params: Promise<{ locale: string }> }) {

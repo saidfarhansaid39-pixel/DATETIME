@@ -1,5 +1,5 @@
 ﻿import type { Metadata } from "next";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
 import DateCalcClient from "./client-page";
@@ -11,6 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: t("smartDateCalculator"),
     description: t("smartDateCalculatorDesc"),
     alternates: getAlternates(locale, "/date/date-calculator"),
+    robots: getRobotsForLocalePath(locale, "/date/date-calculator"),
   };
 }
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
