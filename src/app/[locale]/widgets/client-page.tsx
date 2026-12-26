@@ -2,7 +2,7 @@
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
-import { Card, CardContent, CardDescription, CardTitle } from "@/components/ui/card";
+import { Card, CardContent, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Link } from "@/i18n/navigation";
@@ -43,7 +43,7 @@ export default function Client() {
       <p className="text-muted-foreground mb-8 max-w-2xl">{t("widgetsIntro")}</p>
       <Card className="mb-6 min-w-0">
         <CardContent className="p-4 sm:p-6">
-          <CardTitle className="text-lg mb-1">{t("yourWebsiteAddress")}</CardTitle>
+          <h2 className="text-lg font-semibold leading-tight tracking-tight mb-1">{t("yourWebsiteAddress")}</h2>
           <CardDescription className="mb-3">{t("optionalAbsoluteUrl")}</CardDescription>
           <Input value={origin} onChange={(e) => setOrigin(e.target.value)} placeholder="https://example.com" />
         </CardContent>
@@ -51,7 +51,7 @@ export default function Client() {
       <div className="grid gap-5 md:grid-cols-2 min-w-0">
         <Card className="min-w-0">
           <CardContent className="p-4 sm:p-6">
-            <CardTitle className="text-lg mb-1">{t("clockEmbed")}</CardTitle>
+            <h2 className="text-lg font-semibold leading-tight tracking-tight mb-1">{t("clockEmbed")}</h2>
             <CardDescription className="mb-3">{t("showsCurrentTimeInSelectedCity")}</CardDescription>
             <select value={city} onChange={(e) => setCity(e.target.value)} className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm">
               {cities.map((c) => <option key={c.slug} value={c.slug}>{c.name}</option>)}
@@ -62,7 +62,7 @@ export default function Client() {
         </Card>
         <Card className="min-w-0">
           <CardContent className="p-4 sm:p-6">
-            <CardTitle className="text-lg mb-1">{t("countdownEmbed")}</CardTitle>
+            <h2 className="text-lg font-semibold leading-tight tracking-tight mb-1">{t("countdownEmbed")}</h2>
             <CardDescription className="mb-3">{t("countsDownToAnyDate")}</CardDescription>
             <div className="space-y-2">
               <Input type="date" value={target} onChange={(e) => setTarget(e.target.value)} />
@@ -74,7 +74,7 @@ export default function Client() {
         </Card>
         <Card className="min-w-0">
           <CardContent className="p-4 sm:p-6">
-            <CardTitle className="text-lg mb-1">{t("weatherWidget")}</CardTitle>
+            <h2 className="text-lg font-semibold leading-tight tracking-tight mb-1">{t("weatherWidget")}</h2>
             <CardDescription className="mb-3">{t("showsCurrentWeatherForSelectedCity")}</CardDescription>
             <Code value={`<iframe src="${base}/api/widgets/weather/${city}" width="320" height="180" frameborder="0" title="${city} weather"></iframe>`} />
             <div className="mt-3 border rounded-lg overflow-hidden"><iframe src={`/api/widgets/weather/${city}`} title={t("weatherPreview")} className="w-full h-44" /></div>
@@ -82,7 +82,7 @@ export default function Client() {
         </Card>
         <Card className="min-w-0">
           <CardContent className="p-4 sm:p-6">
-            <CardTitle className="text-lg mb-1">{t("worldClockWidget")}</CardTitle>
+            <h2 className="text-lg font-semibold leading-tight tracking-tight mb-1">{t("worldClockWidget")}</h2>
             <CardDescription className="mb-3">{t("compactClockNoCity")}</CardDescription>
             <Code value={`<iframe src="${base}/api/widgets/clock" width="320" height="160" frameborder="0" title="${t("worldClock")}"></iframe>`} />
           </CardContent>

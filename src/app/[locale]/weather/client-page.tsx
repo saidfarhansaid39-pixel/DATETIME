@@ -4,7 +4,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useEffect, useState } from "react";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
-import { Card, CardContent, CardTitle, CardDescription } from "@/components/ui/card";
+import { Card, CardContent, CardDescription } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { cities } from "@/lib/data";
 
@@ -62,7 +62,7 @@ export default function WeatherHubClient() {
                 <CardContent className="p-5">
                   <div className="flex items-start justify-between gap-2">
                     <div>
-                      <CardTitle className="text-base group-hover:text-primary transition-colors">{city.name}</CardTitle>
+                      <h2 className="text-base font-semibold leading-tight tracking-tight group-hover:text-primary transition-colors">{city.name}</h2>
                       <CardDescription>{city.countryName}</CardDescription>
                     </div>
                     {live && (

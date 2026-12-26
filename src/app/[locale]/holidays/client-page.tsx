@@ -4,7 +4,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useState } from "react";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
-import { Card, CardContent, CardTitle, CardDescription } from "@/components/ui/card";
+import { Card, CardContent, CardDescription } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { countries } from "@/lib/data";
 
@@ -57,9 +57,9 @@ export default function HolidaysHubClient() {
                 <div className="flex items-center gap-3">
                   <span className="text-2xl">{country.flag}</span>
                   <div>
-                    <CardTitle className="text-base group-hover:text-primary transition-colors">
+                    <h2 className="text-base font-semibold leading-tight tracking-tight group-hover:text-primary transition-colors">
                       {country.name}
-                    </CardTitle>
+                    </h2>
                     <CardDescription>{country.code} · {country.capital}</CardDescription>
                   </div>
                 </div>
