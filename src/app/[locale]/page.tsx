@@ -40,6 +40,7 @@ export default function HomePage() {
   const tCalc = useTranslations("calculators");
   const tCal = useTranslations("calendar");
   const tWeather = useTranslations("weather");
+  const tHolidays = useTranslations("holidays");
   const te = useTranslations("toolExtras");
   const commonT = useTranslations("common");
   const locale = useLocale();
@@ -325,7 +326,7 @@ export default function HomePage() {
               href="/guides/timezones"
               className="rounded-xl border border-border bg-card p-5 hover:border-primary/30 hover:shadow-lg transition-all group"
             >
-              <p className="text-lg mb-1">🕐</p>
+              <p className="text-lg mb-1">??</p>
               <p className="font-semibold group-hover:text-primary transition-colors">{t("guideTimezonesTitle")}</p>
               <p className="text-sm text-muted-foreground mt-1">{t("guideTimezonesDesc")}</p>
             </Link>
@@ -333,7 +334,7 @@ export default function HomePage() {
               href="/guides/dst"
               className="rounded-xl border border-border bg-card p-5 hover:border-primary/30 hover:shadow-lg transition-all group"
             >
-              <p className="text-lg mb-1">🌞</p>
+              <p className="text-lg mb-1">???</p>
               <p className="font-semibold group-hover:text-primary transition-colors">{t("guideDstTitle")}</p>
               <p className="text-sm text-muted-foreground mt-1">{t("guideDstDesc")}</p>
             </Link>
@@ -341,9 +342,37 @@ export default function HomePage() {
               href="/holidays/today"
               className="rounded-xl border border-border bg-card p-5 hover:border-primary/30 hover:shadow-lg transition-all group"
             >
-              <p className="text-lg mb-1">🎉</p>
+              <p className="text-lg mb-1">??</p>
               <p className="font-semibold group-hover:text-primary transition-colors">{t("guideHolidaysTitle")}</p>
               <p className="text-sm text-muted-foreground mt-1">{t("guideHolidaysDesc")}</p>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-10 sm:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-2 sm:mb-8">
+            <h2 className="text-xl font-bold sm:text-3xl">{te("onThisDayTitle")} / {commonT("nav.holidays")}</h2>
+            <Button variant="ghost" size="sm" asChild>
+              <Link href="/calendar/on-this-day">{t("viewAll")}</Link>
+            </Button>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <Link href="/calendar/on-this-day" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">📜</p>
+              <p className="font-semibold">{te("onThisDayTitle")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{te("onThisDayDesc")}</p>
+            </Link>
+            <Link href="/holidays/today" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">📆</p>
+              <p className="font-semibold">{tHolidays("title")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{tHolidays("todayDesc")}</p>
+            </Link>
+            <Link href="/holidays/upcoming" className="rounded-2xl border border-border bg-card p-5 hover:border-primary/20 hover:shadow-lg transition-all">
+              <p className="text-2xl mb-2">🗓️</p>
+              <p className="font-semibold">{commonT("nav.holidays")}</p>
+              <p className="text-sm text-muted-foreground mt-1">{tHolidays("upcomingDesc")}</p>
             </Link>
           </div>
         </div>
