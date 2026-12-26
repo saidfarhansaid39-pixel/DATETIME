@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import { useMemo } from "react";
 import { ErrorBoundary } from "@/components/shared/error-boundary";
 import { Breadcrumbs } from "@/components/shared/breadcrumbs";
-import { Card, CardContent, CardTitle } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "@/i18n/navigation";
 import { isToday } from "date-fns";
@@ -59,7 +59,7 @@ export default function CalendarYearClient() {
           return (
             <Card key={monthIdx}>
               <CardContent className="p-4">
-                <CardTitle className="text-base mb-3">{monthNames[monthIdx]} {year}</CardTitle>
+                <h2 className="text-base font-semibold leading-tight tracking-tight mb-3">{monthNames[monthIdx]} {year}</h2>
                 <div className="grid grid-cols-7 gap-0 text-center">
                   {dayNames.map((d) => (
                     <div key={d} className="text-[10px] font-medium text-muted-foreground py-1">

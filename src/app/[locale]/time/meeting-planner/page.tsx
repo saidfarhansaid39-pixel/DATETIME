@@ -1,6 +1,6 @@
 ﻿import type { Metadata } from "next";
 import { Suspense } from "react";
-import { getAlternates } from "@/lib/seo-helpers";
+import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { getTranslations } from "next-intl/server";
 import { BreadcrumbJsonLd } from "@/components/shared/breadcrumb-jsonld";
 import TimeMeetingPlannerClient from "./client-page";
@@ -22,7 +22,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
     title,
     description,
     alternates: getAlternates(locale, "/time/meeting-planner"),
-    robots: hasPlan ? { index: false, follow: true } : undefined,
+    robots: hasPlan ? { index: false, follow: true } : getRobotsForLocalePath(locale, "/time/meeting-planner"),
     openGraph: { title, description, type: "website" },
   };
 }
