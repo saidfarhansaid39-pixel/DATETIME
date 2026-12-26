@@ -37,7 +37,10 @@ export default function HomePage() {
   const tConv = useTranslations("converters");
   const tAstro = useTranslations("astronomy");
   const tCalc = useTranslations("calculators");
+  const tCal = useTranslations("calendar");
+  const te = useTranslations("toolExtras");
   const commonT = useTranslations("common");
+  const year = new Date().getFullYear();
   const worldClockCities = ["new-york", "london", "paris", "dubai", "tokyo", "sydney"]
     .map((slug) => cities.find((c) => c.slug === slug))
     .filter((c): c is NonNullable<typeof c> => Boolean(c))
@@ -92,6 +95,12 @@ export default function HomePage() {
       <section className="py-10 sm:py-16 bg-muted/20 border-y border-border/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <HomeWorldClock cities={worldClockCities} label={tTime("worldClock")} />
+          <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+            <Link href="/time/dst-changes" className="text-primary hover:underline underline-offset-4">{tTime("dstChanges")}</Link>
+            <Link href="/time/timezone-converter" className="text-primary hover:underline underline-offset-4">{tTime("timezoneConverter")}</Link>
+            <Link href="/time/meeting-planner" className="text-primary hover:underline underline-offset-4">{tTime("meetingPlanner")}</Link>
+            <Link href="/time/personal-world-clock" className="text-primary hover:underline underline-offset-4">{tTime("personalWorldClock")}</Link>
+          </div>
           <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             <Link href="/weather" className="rounded-xl border border-border bg-card p-4 hover:border-primary/30 transition-all">
               <p className="font-semibold">{commonT("nav.weather")}</p>
@@ -109,6 +118,51 @@ export default function HomePage() {
               <p className="font-semibold">{commonT("nav.timers")}</p>
               <p className="text-sm text-muted-foreground mt-1">{t("popularTools")}</p>
             </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-10 sm:py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-2 sm:mb-8">
+            <h2 className="text-xl font-bold sm:text-3xl">{commonT("nav.calendar")} / {commonT("nav.weather")} / {commonT("nav.astronomy")}</h2>
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="rounded-2xl border border-border bg-card p-5">
+              <h3 className="text-lg font-semibold mb-3">{commonT("nav.calendar")}</h3>
+              <div className="flex flex-col gap-2 text-sm">
+                <Link href={`/calendar/${year}`} className="text-primary hover:underline underline-offset-4">{year} {commonT("nav.calendar")}</Link>
+                <Link href="/calendar/monthly" className="text-muted-foreground hover:text-foreground transition-colors">{tCal("monthly")}</Link>
+                <Link href="/calendar/printable" className="text-muted-foreground hover:text-foreground transition-colors">{tCal("printable")}</Link>
+                <Link href="/holidays" className="text-muted-foreground hover:text-foreground transition-colors">{commonT("nav.holidays")}</Link>
+              </div>
+            </div>
+            <div className="rounded-2xl border border-border bg-card p-5">
+              <h3 className="text-lg font-semibold mb-3">{commonT("nav.weather")}</h3>
+              <div className="flex flex-col gap-2 text-sm">
+                <Link href="/weather" className="text-primary hover:underline underline-offset-4">{commonT("nav.weather")}</Link>
+                <Link href="/weather/forecast" className="text-muted-foreground hover:text-foreground transition-colors">{t("exploreCities")}</Link>
+                <Link href="/cities" className="text-muted-foreground hover:text-foreground transition-colors">{commonT("nav.cities")}</Link>
+              </div>
+            </div>
+            <div className="rounded-2xl border border-border bg-card p-5">
+              <h3 className="text-lg font-semibold mb-3">{commonT("nav.astronomy")}</h3>
+              <div className="flex flex-col gap-2 text-sm">
+                <Link href="/astronomy/sunrise-sunset" className="text-primary hover:underline underline-offset-4">{tAstro("sunriseSunset")}</Link>
+                <Link href="/astronomy/moon-phase" className="text-muted-foreground hover:text-foreground transition-colors">{tAstro("moonPhase")}</Link>
+                <Link href="/astronomy/eclipse" className="text-muted-foreground hover:text-foreground transition-colors">{tAstro("eclipse")}</Link>
+                <Link href="/astronomy/night-sky" className="text-muted-foreground hover:text-foreground transition-colors">{tAstro("nightSky")}</Link>
+              </div>
+            </div>
+            <div className="rounded-2xl border border-border bg-card p-5">
+              <h3 className="text-lg font-semibold mb-3">{commonT("nav.timers")}</h3>
+              <div className="flex flex-col gap-2 text-sm">
+                <Link href="/timers/countdown" className="text-primary hover:underline underline-offset-4">{te("countdownTitle")}</Link>
+                <Link href="/timers/stopwatch" className="text-muted-foreground hover:text-foreground transition-colors">{te("stopwatchTitle")}</Link>
+                <Link href="/timers/timer" className="text-muted-foreground hover:text-foreground transition-colors">{te("timerTitle")}</Link>
+                <Link href="/timers/new-year" className="text-muted-foreground hover:text-foreground transition-colors">{te("newYearCountdownTitle")}</Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>
