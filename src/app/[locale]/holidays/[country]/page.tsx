@@ -9,9 +9,12 @@ import CountryHolidaysClient from "./client-page";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; country: string }> }): Promise<Metadata> {
   const { locale, country } = await params;
+  const code = country.toUpperCase();
+  const countryData = countries.find((c) => c.code === code);
+  const name = countryData?.name || code;
   return {
-    title: `Holidays in ${country.toUpperCase()}`,
-    description: `Public holidays for ${country.toUpperCase()}.`,
+    title: `Public Holidays in ${name}`,
+    description: `Public holidays, bank holidays, and observances in ${name}. See dates and plan ahead with the ${name} holiday calendar.`,
     alternates: getAlternates(locale, `/holidays/${country}`),
     robots: getRobotsForLocalePath(locale, `/holidays/${country}`),
   };

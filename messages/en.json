@@ -99,7 +99,7 @@
   },
   "time": {
     "title": "Time Tools",
-    "description": "World clock, timezone converter, meeting planner and more.",
+    "description": "World clock, timezone converter, meeting planner, time difference, and current local time tools.",
     "introTitle": "Why Use Our Time Tools?",
     "introContent": "Our time tools help you stay connected across the globe. Whether you need to check the current time in another city, convert between time zones, or schedule meetings with international colleagues, our suite of time utilities provides accurate real-time information. All tools are free, responsive, and work on any device.",
     "worldClock": "World Clock",
@@ -195,7 +195,7 @@
   },
   "date": {
     "title": "Date Tools",
-    "description": "Date duration, age calculator, business days and more.",
+    "description": "Date duration, age calculator, business days, week numbers, and date difference tools.",
     "introTitle": "Plan and Calculate with Precision",
     "introContent": "Our date tools make it easy to measure time between dates, calculate exact ages, and determine business days for project planning. Whether you are tracking milestones, preparing contracts, or simply curious, these calculators deliver accurate results instantly.",
     "durationCalculator": "Date Duration Calculator",
@@ -641,7 +641,7 @@
   },
   "countries": {
     "title": "Countries",
-    "description": "Browse all countries and their timezones, holidays, and cities.",
+    "description": "Browse all countries with local time, time zones, public holidays, cities, and key facts.",
     "searchPlaceholder": "Search countries...",
     "capital": "Capital",
     "region": "Region",
@@ -659,7 +659,7 @@
   },
   "timezones": {
     "title": "Timezones",
-    "description": "Browse all IANA timezones with UTC offsets and DST information.",
+    "description": "Browse all IANA time zones with current UTC offsets, DST changes, and major cities.",
     "searchPlaceholder": "Search timezones...",
     "dstInfo": "DST Information",
     "utcOffset": "UTC Offset",
@@ -1279,7 +1279,7 @@
     "astronomyTodayIn": "Astronomy today in {name}",
     "sameTimezoneCities": "Same timezone cities",
     "countryDetailsArrow": "Country details ?",
-    "yearlyCalendarFor": "Yearly calendar for {year}. View all months, weeks, and days for {year}.",
+    "yearlyCalendarFor": "Yearly calendar for {year}. View all months, weeks, dates, and holidays in one place for {year}.",
     "yearlyCalendarForShort": "Yearly calendar for {year}.",
     "printableCalendarTitle": "Printable Calendar {year} - {name}",
     "cityTimeWeatherMore": "{city}, {country}: Time, Weather & More",
