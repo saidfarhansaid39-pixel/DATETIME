@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { searchCache } from "@/lib/redis";
-import { popularQueries } from "@/app/api/search/route";
+import { popularQueries } from "@/app/api/search/search-state";
 
 export async function GET() {
   const fromRedis = await searchCache.getPopularQueries();

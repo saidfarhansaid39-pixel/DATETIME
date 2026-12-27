@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { searchCache } from "@/lib/redis";
 import { SearchEntry } from "@prisma/client";
+import { trackPopularQuery } from "./search-state";
 
 const rateLimit = new Map<string, { count: number; resetAt: number }>();
 function checkRateLimit(ip: string): boolean {
@@ -23,14 +24,6 @@ interface HotCacheEntry {
 
 const hotCache = new Map<string, HotCacheEntry>();
 const HOT_TTL = 10_000;
-
-// In-memory popular query counter (fallback when Redis is unavailable)
-export const popularQueries = new Map<string, number>();
-
-function trackPopularQuery(q: string) {
-  const key = q.toLowerCase().trim();
-  popularQueries.set(key, (popularQueries.get(key) || 0) + 1);
-}
 
 export async function GET(req: NextRequest) {
   const ip = req.headers.get("x-forwarded-for") || "unknown";

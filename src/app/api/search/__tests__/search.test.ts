@@ -32,8 +32,9 @@ describe("Search API", () => {
   beforeEach(async () => {
     vi.clearAllMocks();
     const mod = await import("../route");
+    const state = await import("../search-state");
     GET = mod.GET;
-    popularQueries = mod.popularQueries;
+    popularQueries = state.popularQueries;
     popularQueries.clear();
   });
 
