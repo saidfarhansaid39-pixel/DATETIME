@@ -50,7 +50,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ],
     openGraph: { title, description: desc },
     alternates: getAlternates(locale, `/time/city/${slug}`),
-    robots: getRobotsForLocalePath(locale, `/time/city/${slug}`, { indexTier: getPopulationTier(city.population) }),
+    robots: getRobotsForLocalePath(locale, `/time/city/${slug}`),
   };
 }
 
