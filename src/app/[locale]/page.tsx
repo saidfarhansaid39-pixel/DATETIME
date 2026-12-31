@@ -9,6 +9,7 @@ import { HomeWorldClock } from "@/components/home/home-world-clock";
 import { LocalInfoPanel } from "@/components/home/local-info-panel";
 import { HomeMiniCalendar } from "@/components/home/home-mini-calendar";
 import { Button } from "@/components/ui/button";
+import { Globe2, Sun } from "lucide-react";
 import { countries, cities, languages } from "@/lib/data";
 import type { ToolCardData } from "@/lib/types";
 
@@ -326,7 +327,9 @@ export default function HomePage() {
               href="/guides/timezones"
               className="rounded-xl border border-border bg-card p-5 hover:border-primary/30 hover:shadow-lg transition-all group"
             >
-              <p className="text-lg mb-1">??</p>
+              <span className="inline-flex h-8 w-8 items-center justify-center mb-2 rounded-lg bg-primary/10 text-primary">
+                <Globe2 className="h-5 w-5" aria-hidden="true" />
+              </span>
               <p className="font-semibold group-hover:text-primary transition-colors">{t("guideTimezonesTitle")}</p>
               <p className="text-sm text-muted-foreground mt-1">{t("guideTimezonesDesc")}</p>
             </Link>
@@ -334,17 +337,11 @@ export default function HomePage() {
               href="/guides/dst"
               className="rounded-xl border border-border bg-card p-5 hover:border-primary/30 hover:shadow-lg transition-all group"
             >
-              <p className="text-lg mb-1">???</p>
+              <span className="inline-flex h-8 w-8 items-center justify-center mb-2 rounded-lg bg-primary/10 text-primary">
+                <Sun className="h-5 w-5" aria-hidden="true" />
+              </span>
               <p className="font-semibold group-hover:text-primary transition-colors">{t("guideDstTitle")}</p>
               <p className="text-sm text-muted-foreground mt-1">{t("guideDstDesc")}</p>
-            </Link>
-            <Link
-              href="/holidays/today"
-              className="rounded-xl border border-border bg-card p-5 hover:border-primary/30 hover:shadow-lg transition-all group"
-            >
-              <p className="text-lg mb-1">??</p>
-              <p className="font-semibold group-hover:text-primary transition-colors">{t("guideHolidaysTitle")}</p>
-              <p className="text-sm text-muted-foreground mt-1">{t("guideHolidaysDesc")}</p>
             </Link>
           </div>
         </div>
