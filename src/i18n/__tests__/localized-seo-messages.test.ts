@@ -38,4 +38,33 @@ describe("localized homepage SEO messages", () => {
     expect(fr.some((k) => /fuseaux|date|âge|devises/.test(k))).toBe(true);
     expect(es.some((k) => /zonas horarias|fechas|edad|divisas/.test(k))).toBe(true);
   });
+
+  it("keeps ICU placeholders and clean Unicode characters in localized messages", () => {
+    const en = loadMessages("en");
+    const placeholders = (value: string) => (value.match(/\{[^{}]+\}/g) || []).sort().join(",");
+    const flatten = (obj: Record<string, unknown>, prefix = "", out: Record<string, unknown> = {}): Record<string, unknown> => {
+      for (const [key, value] of Object.entries(obj)) {
+        const path = prefix ? `${prefix}.${key}` : key;
+        if (value && typeof value === "object" && !Array.isArray(value)) {
+          flatten(value as Record<string, unknown>, path, out);
+        } else {
+          out[path] = value;
+        }
+      }
+      return out;
+    };
+    const enFlat = flatten(en as unknown as Record<string, unknown>);
+    for (const locale of locales) {
+      const flat = flatten(loadMessages(locale) as unknown as Record<string, unknown>);
+      for (const [key, enValue] of Object.entries(enFlat)) {
+        const value = flat[key];
+        if (typeof value !== "string" || typeof enValue !== "string") continue;
+        expect(value, `${locale}.${key} private-use chars`).not.toMatch(/[\uE000-\uF8FF]/u);
+        expect(placeholders(value), `${locale}.${key} placeholders`).toBe(placeholders(enValue));
+        if ((locale === "ar" || locale === "ar-sa") && key.startsWith("toolExtras.") && placeholders(value)) {
+          expect(value, `${locale}.${key} numeric placeholder artifacts`).not.toMatch(/(?<![\d{.])\b(?:0(?:\.000)?|000|1)\b(?![\d}])/);
+        }
+      }
+    }
+  });
 });

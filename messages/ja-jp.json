@@ -1263,7 +1263,7 @@
     "noCitiesFound": "都市が見つかりませんでした。",
     "language": "Language",
     "languageInfoAbout": "{name} 言語に関する情報。",
-    "approxSpeakers": "世界中で約 0 万人のスピーカーがいます。 {count}",
+    "approxSpeakers": "世界中で約 {count} 百万人の話者がいます。",
     "directionLabel": "Direction",
     "rightToLeft": "Right-to-Left",
     "leftToRight": "Left-to-Right",
