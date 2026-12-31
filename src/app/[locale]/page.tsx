@@ -45,7 +45,8 @@ export default function HomePage() {
   const te = useTranslations("toolExtras");
   const commonT = useTranslations("common");
   const locale = useLocale();
-  const year = new Date().getFullYear();
+  const initialNowMs = Date.now();
+  const year = new Date(initialNowMs).getFullYear();
   const worldClockCities = ["new-york", "london", "paris", "dubai", "tokyo", "sydney"]
     .map((slug) => cities.find((c) => c.slug === slug))
     .filter((c): c is NonNullable<typeof c> => Boolean(c))
@@ -95,11 +96,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      <LocalInfoPanel />
+      <LocalInfoPanel initialNowMs={initialNowMs} />
 
       <section className="py-10 sm:py-16 bg-muted/20 border-y border-border/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <HomeWorldClock cities={worldClockCities} label={tTime("worldClock")} />
+          <HomeWorldClock cities={worldClockCities} label={tTime("worldClock")} initialNowMs={initialNowMs} />
           <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
             <Link href="/time/dst-changes" className="text-primary hover:underline underline-offset-4">{tTime("dstChanges")}</Link>
             <Link href="/time/timezone-converter" className="text-primary hover:underline underline-offset-4">{tTime("timezoneConverter")}</Link>

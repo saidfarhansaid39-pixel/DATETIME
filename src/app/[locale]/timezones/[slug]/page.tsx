@@ -55,7 +55,7 @@ export default async function TimezoneDetailPage({ params }: { params: Promise<{
   return (
     <>
       {tzSchema && <JsonLd data={tzSchema as Record<string, unknown>} />}
-      <TimezonesSlugClient />
+      <TimezonesSlugClient initialNowMs={Date.now()} />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
         <MatrixNavigation
           locale={locale}

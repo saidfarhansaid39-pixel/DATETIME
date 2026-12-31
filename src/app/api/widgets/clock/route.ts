@@ -37,6 +37,17 @@ export async function GET(req: NextRequest) {
   const tzInfo = getTimezoneByName(tzRaw);
   const abbr = escapeHtml(tzInfo?.abbreviation || "");
 
+  const now = new Date();
+  let initialTime = "--:--:--";
+  let initialDate = "--";
+  try {
+    initialTime = now.toLocaleTimeString("en-US", { timeZone: tzRaw, hour: "2-digit", minute: "2-digit", hour12: false });
+    initialDate = now.toLocaleDateString("en-US", { timeZone: tzRaw, weekday: "long", year: "numeric", month: "long", day: "numeric" });
+  } catch {
+    initialTime = now.toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", hour12: false });
+    initialDate = now.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
+  }
+
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -58,8 +69,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;d
 <body>
 <div class="card">
 <div class="tzname">${tz}</div>
-<div class="clock" id="clock">--:--:--</div>
-<div class="date" id="date">--</div>
+<div class="clock" id="clock">${escapeHtml(initialTime)}</div>
+<div class="date" id="date">${escapeHtml(initialDate)}</div>
 <div class="abbr">${abbr}</div>
 <div class="footer"><a href="https://timedate.online" target="_blank" rel="noopener">Powered by TimeDate</a></div>
 </div>

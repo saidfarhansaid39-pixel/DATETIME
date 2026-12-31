@@ -33,15 +33,21 @@ function haversineKm(lat1: number, lon1: number, lat2: number, lon2: number) {
   return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
-export function LocalInfoPanel() {
+export function LocalInfoPanel({ initialNowMs }: { initialNowMs: number }) {
   const locale = useLocale();
   const t = useTranslations("home");
   const [geo, setGeo] = useState<GeoState>({ status: "idle" });
   const [weather, setWeather] = useState<WeatherSnap | null>(null);
   const [weatherError, setWeatherError] = useState<string | null>(null);
-  const [now, setNow] = useState<Date | null>(null);
+  const [now, setNow] = useState<Date>(() => new Date(initialNowMs));
+  const [browserTimezone, setBrowserTimezone] = useState("UTC");
 
   useEffect(() => {
+    try {
+      setBrowserTimezone(Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC");
+    } catch {
+      // Keep UTC fallback.
+    }
     const update = () => setNow(new Date());
     update();
     const id = setInterval(update, 1000);
@@ -67,13 +73,8 @@ export function LocalInfoPanel() {
   }, []);
 
   const fallbackCity = useMemo(() => {
-    try {
-      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-      return cities.find((c) => c.timezone === tz) || cities[0] || null;
-    } catch {
-      return cities[0] || null;
-    }
-  }, []);
+    return cities.find((c) => c.timezone === browserTimezone) || cities[0] || null;
+  }, [browserTimezone]);
 
   const nearest = useMemo(() => {
     if (geo.status === "ready") {
@@ -128,9 +129,9 @@ export function LocalInfoPanel() {
     return () => { cancelled = true; };
   }, [geo, nearest]);
 
-  const tz = weather?.timezone || nearest?.city.timezone || Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
-  const timeStr = now ? new Intl.DateTimeFormat(locale, { timeZone: tz, hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false }).format(now) : "--:--:--";
-  const dateStr = now ? new Intl.DateTimeFormat(locale, { timeZone: tz, weekday: "long", year: "numeric", month: "long", day: "numeric" }).format(now) : "";
+  const tz = weather?.timezone || nearest?.city.timezone || browserTimezone;
+  const timeStr = new Intl.DateTimeFormat(locale, { timeZone: tz, hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false }).format(now);
+  const dateStr = new Intl.DateTimeFormat(locale, { timeZone: tz, weekday: "long", year: "numeric", month: "long", day: "numeric" }).format(now);
   const codeInfo = weather ? (WEATHER_CODES[weather.code] || { description: "Weather", icon: "🌤️" }) : null;
   const sunrise = weather?.sunrise ? weather.sunrise.split("T")[1]?.slice(0, 5) : null;
   const sunset = weather?.sunset ? weather.sunset.split("T")[1]?.slice(0, 5) : null;
@@ -161,8 +162,8 @@ export function LocalInfoPanel() {
             <CardContent className="p-5">
               <p className="text-sm text-muted-foreground">{label("localTime", "Local time")}</p>
               <p className="mt-2 text-3xl font-mono font-bold tabular-nums" suppressHydrationWarning>{timeStr}</p>
-              <p className="mt-2 text-sm text-muted-foreground">{dateStr}</p>
-              <p className="mt-1 text-xs text-muted-foreground">{tz}</p>
+              <p className="mt-2 text-sm text-muted-foreground" suppressHydrationWarning>{dateStr}</p>
+              <p className="mt-1 text-xs text-muted-foreground" suppressHydrationWarning>{tz}</p>
             </CardContent>
           </Card>
 
@@ -178,8 +179,14 @@ export function LocalInfoPanel() {
                   <p className="mt-2 text-sm text-muted-foreground">{codeInfo?.description}</p>
                   <p className="mt-1 text-xs text-muted-foreground">{label("feelsLike", "Feels like")} {Math.round(weather.feelsLike)}°C</p>
                 </>
+              ) : weatherError ? (
+                <p className="mt-3 text-sm text-muted-foreground">{weatherError}</p>
               ) : (
-                <p className="mt-3 text-sm text-muted-foreground">{weatherError || label("detectingLocation", "Loading...")}</p>
+                <div className="mt-3 animate-pulse space-y-2" aria-label={label("detectingLocation", "Loading weather")}>
+                  <div className="h-9 w-28 rounded-lg bg-muted" />
+                  <div className="h-4 w-36 rounded bg-muted" />
+                  <div className="h-3 w-24 rounded bg-muted" />
+                </div>
               )}
             </CardContent>
           </Card>
@@ -195,7 +202,12 @@ export function LocalInfoPanel() {
                   <div className="flex justify-between"><span className="text-muted-foreground">{label("sunset", "Sunset")}</span><span className="font-medium">{sunset || "—"}</span></div>
                 </div>
               ) : (
-                <p className="mt-3 text-sm text-muted-foreground">{label("detectingLocation", "Loading...")}</p>
+                <div className="mt-3 animate-pulse space-y-2" aria-label={label("detectingLocation", "Loading conditions")}>
+                  <div className="h-3 w-full rounded bg-muted" />
+                  <div className="h-3 w-4/5 rounded bg-muted" />
+                  <div className="h-3 w-3/4 rounded bg-muted" />
+                  <div className="h-3 w-2/3 rounded bg-muted" />
+                </div>
               )}
             </CardContent>
           </Card>

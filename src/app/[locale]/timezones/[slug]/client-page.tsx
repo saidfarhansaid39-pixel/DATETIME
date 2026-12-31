@@ -10,6 +10,7 @@ import { Button } from "@/components/ui/button";
 import { timezones, getTimezoneSlug, getCitiesByTimezone, countries } from "@/lib/data";
 import { notFound } from "next/navigation";
 import { useState, useEffect } from "react";
+import { formatTimezoneDetailTime } from "@/lib/clock-format";
 
 function getDSTInfo(tzName: string): { hasDST: boolean; currentOffset: string; standardOffset: string; dstOffset: string | null } {
   const jan = new Date(new Date().getFullYear(), 0, 1);
@@ -27,18 +28,18 @@ function getDSTInfo(tzName: string): { hasDST: boolean; currentOffset: string; s
   };
 }
 
-export default function TimezonesSlugClient() {
+export default function TimezonesSlugClient({ initialNowMs }: { initialNowMs: number }) {
   const params = useParams();
   const locale = useLocale();
   const slug = params.slug as string;
   const t = useTranslations("timezones");
   const te = useTranslations("toolExtras");
   const commonT = useTranslations("common");
-  const [currentTime, setCurrentTime] = useState("");
-  const [liveTzInfo, setLiveTzInfo] = useState<{ abbreviation: string; dst: boolean; utcOffset: string; rawOffset: number; datetime: string } | null>(null);
-
   const timezone = timezones.find((tz) => getTimezoneSlug(tz) === slug);
   if (!timezone) notFound();
+
+  const [currentTime, setCurrentTime] = useState(() => formatTimezoneDetailTime(timezone.name, new Date(initialNowMs)));
+  const [liveTzInfo, setLiveTzInfo] = useState<{ abbreviation: string; dst: boolean; utcOffset: string; rawOffset: number; datetime: string } | null>(null);
 
   const tzCities = getCitiesByTimezone(timezone.name);
   const tzCountries = [...new Set(tzCities.map((c) => c.countryCode))].map((code) => countries.find((c) => c.code === code)).filter(Boolean);
@@ -46,23 +47,7 @@ export default function TimezonesSlugClient() {
 
   useEffect(() => {
     const update = () => {
-      try {
-        setCurrentTime(
-          new Date().toLocaleString("en-US", {
-            timeZone: timezone.name,
-            weekday: "long",
-            year: "numeric",
-            month: "long",
-            day: "numeric",
-            hour: "2-digit",
-            minute: "2-digit",
-            second: "2-digit",
-            hour12: true,
-          })
-        );
-      } catch {
-        setCurrentTime("N/A");
-      }
+      setCurrentTime(formatTimezoneDetailTime(timezone.name, new Date()));
     };
     update();
     const interval = setInterval(update, 1000);
@@ -93,7 +78,7 @@ export default function TimezonesSlugClient() {
           <Card className="mb-6">
             <CardContent className="p-4 sm:p-8 text-center">
               <p className="text-sm text-muted-foreground mb-1">{t("currentTime")}</p>
-              <p className="text-4xl sm:text-5xl font-bold tabular-nums tracking-tight">{currentTime || "--:--:--"}</p>
+              <p className="text-4xl sm:text-5xl font-bold tabular-nums tracking-tight" suppressHydrationWarning>{currentTime}</p>
             </CardContent>
           </Card>
 
