@@ -9,18 +9,19 @@ import { getServerNowMs } from "@/lib/server-time";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
   const { locale, slug } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
+  const tt = await getTranslations({ locale, namespace: "time" });
   const tz = timezones.find(t => getTimezoneSlug(t) === slug);
   const tzName = tz?.name || slug.replace(/-/g, "/").replace(/(^|\/)(\w)/g, (_, p, c) => p + c.toUpperCase());
+  const title = te("timezoneTitle", { name: tzName });
+  const description = tz
+    ? `${tz.name} — ${tz.abbreviation}, UTC ${tz.offset}${tz.hasDST ? `, DST: ${tz.dstAbbreviation} ${tz.dstOffset}` : ""}.`
+    : `${tzName} — ${tt("timezone").toLowerCase()}.`;
   return {
-    title: `${tzName} Timezone`,
-    description: tz
-      ? `Timezone information for ${tz.name}: abbreviation ${tz.abbreviation}, UTC offset ${tz.offset}${tz.hasDST ? `, DST observed (${tz.dstAbbreviation} ${tz.dstOffset})` : ", no DST"}.`
-      : `Detailed timezone information for ${tzName}.`,
-    keywords: [`${tzName} timezone`, `${tzName} time`, `${tzName} UTC offset`, `${tzName} current time`, `timezone ${tzName}`],
-    openGraph: {
-      title: `${tzName} Timezone`,
-      description: tz ? `Timezone information for ${tz.name}: abbreviation ${tz.abbreviation}, UTC offset ${tz.offset}${tz.hasDST ? `, DST observed` : ", no DST"}.` : `Timezone information for ${tzName}.`,
-    },
+    title,
+    description,
+    keywords: [title, `${tzName} ${tt("currentTime").toLowerCase()}`, `UTC ${tz?.offset ?? ""}`.trim(), tz?.abbreviation ?? tzName],
+    openGraph: { title, description },
     alternates: getAlternates(locale, `/timezones/${slug}`),
     robots: getRobotsForLocalePath(locale, `/timezones/${slug}`),
   };

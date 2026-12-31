@@ -33,12 +33,16 @@ function formatDuration(hours: number): string {
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; cityA: string; cityB: string }> }): Promise<Metadata> {
   const { locale, cityA: cityASlug, cityB: cityBSlug } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   const cityA = getCityBySlug(cityASlug);
   const cityB = getCityBySlug(cityBSlug);
   if (!cityA || !cityB) return {};
+  const title = te("distanceBetween", { nameA: cityA.name, nameB: cityB.name });
+  const description = te("distanceMetaDesc", { a: cityA.name, aCountry: cityA.countryName, b: cityB.name, bCountry: cityB.countryName });
   return {
-    title: `Distance Between ${cityA.name} and ${cityB.name}`,
-    description: `Calculate the distance between ${cityA.name}, ${cityA.countryName} and ${cityB.name}, ${cityB.countryName}. View in kilometers and miles, plus estimated flight and driving times.`,
+    title,
+    description,
+    openGraph: { title, description },
     alternates: getAlternates(locale, `/distance/${cityASlug}/${cityBSlug}`),
     robots: getRobotsForLocalePath(locale, `/distance/${cityASlug}/${cityBSlug}`),
   };

@@ -21,15 +21,22 @@ import { LocationMap } from "@/components/shared/location-map";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
   const { locale, slug } = await params;
   const te = await getTranslations({ locale, namespace: "toolExtras" });
+  const tt = await getTranslations({ locale, namespace: "time" });
   const city = getCityBySlug(slug);
   if (!city) return {};
   const countryName = countries.find((c) => c.code === city.countryCode)?.name || city.countryName;
   const cityTimezone = timezones.find((tz) => tz.name === city.timezone);
-  const desc = generateDescription(city, countryName, cityTimezone);
+  const desc = generateDescription(city, countryName, cityTimezone, locale);
+  const title = te("cityTimeWeatherMore", { city: city.name, country: countryName });
   return {
-    title: te("cityTimeWeatherMore", { city: city.name, country: countryName }),
+    title,
     description: desc,
-    keywords: [`${city.name} timezone`, `${city.name} population`, `${city.name} ${countryName}`, `time in ${city.name}`, `${city.name} sunrise sunset`],
+    keywords: [
+      `${city.name} ${tt("timezone").toLowerCase()}`,
+      `${city.name} ${countryName}`,
+      te("timeIn", { name: city.name }),
+      `${city.name} sunrise sunset`,
+    ],
     openGraph: { title: `${city.name}, ${countryName}`, description: desc },
     alternates: getAlternates(locale, `/cities/${slug}`, `/time/city/${slug}`),
     robots: getRobotsForLocalePath(locale, `/cities/${slug}`),

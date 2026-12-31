@@ -9,12 +9,16 @@ import CountryHolidaysClient from "./client-page";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; country: string }> }): Promise<Metadata> {
   const { locale, country } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   const code = country.toUpperCase();
   const countryData = countries.find((c) => c.code === code);
   const name = countryData?.name || code;
+  const title = te("holidaysIn", { name });
+  const description = te("publicHolidaysFor", { name });
   return {
-    title: `Public Holidays in ${name}`,
-    description: `Public holidays, bank holidays, and observances in ${name}. See dates and plan ahead with the ${name} holiday calendar.`,
+    title,
+    description,
+    openGraph: { title, description },
     alternates: getAlternates(locale, `/holidays/${country}`),
     robots: getRobotsForLocalePath(locale, `/holidays/${country}`),
   };

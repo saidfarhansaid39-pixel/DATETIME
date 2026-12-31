@@ -28,19 +28,29 @@ export const revalidate = 86400;
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
   const { locale, slug } = await params;
   const te = await getTranslations({ locale, namespace: "toolExtras" });
+  const tt = await getTranslations({ locale, namespace: "time" });
   if (!slug) return {};
   const city = getCityBySlug(slug);
   if (!city) return {};
   const countryName = countries.find((c) => c.code === city.countryCode)?.name || city.countryName;
   const cityTimezone = timezones.find((tz) => tz.name === city.timezone);
-  const desc = generateDescription(city, countryName, cityTimezone);
+  const desc = generateDescription(city, countryName, cityTimezone, locale);
+  const abbr = cityTimezone?.abbreviation ? ` (${cityTimezone.abbreviation})` : "";
+  const title = `${te("timeIn", { name: city.name })}, ${countryName}${abbr}`;
+  const tzLabel = cityTimezone?.abbreviation || city.timezone;
   return {
-    title: `Time in ${city.name}, ${countryName}${cityTimezone?.abbreviation ? ` (${cityTimezone.abbreviation})` : ""}`,
+    title,
     description: desc,
-    keywords: [`time in ${city.name}`, `${city.name} current time`, `${city.name} timezone`, `${city.name} ${countryName} time`, `${cityTimezone?.abbreviation || city.timezone} time`],
-    openGraph: { title: `Time in ${city.name}, ${countryName}`, description: desc },
+    keywords: [
+      te("timeIn", { name: city.name }),
+      `${city.name} ${tt("currentTime").toLowerCase()}`,
+      `${city.name} ${tt("timezone").toLowerCase()}`,
+      `${city.name} ${countryName}`,
+      `${tzLabel} ${tt("timezone").toLowerCase()}`,
+    ],
+    openGraph: { title, description: desc },
     alternates: getAlternates(locale, `/time/city/${slug}`),
-    robots: getRobotsForLocalePath(locale, `/time/city/${slug}`),
+    robots: getRobotsForLocalePath(locale, `/time/city/${slug}`, { indexTier: getPopulationTier(city.population) }),
   };
 }
 
