@@ -39,6 +39,9 @@ export const metadata: Metadata = {
   authors: [{ name: "TimeDate" }],
   creator: "TimeDate",
   publisher: "TimeDate",
+  verification: {
+    google: "znjZGMP4g_L033i4p5ZKO8GcYd4FY0yN3xInNHa7x78",
+  },
   metadataBase: new URL("https://timedate.online"),
   openGraph: {
     type: "website",
