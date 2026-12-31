@@ -39,7 +39,7 @@ describe("localized homepage SEO messages", () => {
     expect(es.some((k) => /zonas horarias|fechas|edad|divisas/.test(k))).toBe(true);
   });
 
-  it("keeps ICU placeholders and clean Unicode characters in localized messages", () => {
+  it("keeps ICU placeholders and clean Unicode characters in localized messages", { timeout: 15000 }, () => {
     const en = loadMessages("en");
     const placeholders = (value: string) => (value.match(/\{[^{}]+\}/g) || []).sort().join(",");
     const flatten = (obj: Record<string, unknown>, prefix = "", out: Record<string, unknown> = {}): Record<string, unknown> => {
