@@ -1175,7 +1175,7 @@
     "updatedJustNow": "Updated just now",
     "viewWeather": "View Weather",
     "fullDetails": "Full details",
-    "fullCityDetails": "Full city details ?",
+    "fullCityDetails": "Full city details →",
     "todaysSunriseSunset": "Today's Sunrise & Sunset",
     "upcomingHolidays": "Upcoming Holidays",
     "timezoneDetails": "Timezone Details",
@@ -1252,7 +1252,7 @@
     "whatTimeIn": "What Time in {name}?",
     "timeIn": "Time in {name}",
     "distanceBetween": "Distance Between {nameA} and {nameB}",
-    "distanceInfo": "{nameA} to {nameB}: {km} km ({mi} mi) ? flight time, time difference & more.",
+    "distanceInfo": "{nameA} to {nameB}: {km} km ({mi} mi) — flight time, time difference & more.",
     "km": "km",
     "miles": "miles",
     "flightTime": "Flight Time",
@@ -1272,7 +1272,7 @@
     "aboutEconomy": "About {name} economy",
     "geographicFacts": "Geographic facts and figures for {name}.",
     "allMajorMoonPhases": "All major moon phases in {year}",
-    "moonAppearanceNote": "Each dot shows the moon's appearance every night ? hover for details.",
+    "moonAppearanceNote": "Each dot shows the moon's appearance every night — hover for details.",
     "dailyMoonData": "Daily moon data for {name} ({year})",
     "moonPhasesNear": "Moon phases near {name}",
     "todayInCity": "Today in {name}",
@@ -1280,7 +1280,7 @@
     "monthlySunSummary": "Monthly sun summary for {name} ({year})",
     "fullSunCalendar": "Full {year} sunrise & sunset calendar for {name}",
     "sunriseSunsetNear": "Sunrise & sunset near {name}",
-    "viewFullCityDetails": "View full city details ?",
+    "viewFullCityDetails": "View full city details →",
     "astronomyTodayIn": "Astronomy today in {name}",
     "sameTimezoneCities": "Same timezone cities",
     "countryDetailsArrow": "Country details ?",
@@ -1348,7 +1348,7 @@
     "jumpToToday": "Jump to today",
     "browseAnyMonth": "Browse any month. Today is highlighted.",
     "weekday": "Weekday",
-    "doomsdayNote": "Doomsday dates: 1/3 (1/4 in leap years), 2/28 (2/29), 3/7, 4/4, 5/9, 6/6, 7/11, 8/8, 9/5, 10/10, 11/7, 12/12 ? all fall on the same weekday in a given year.",
+    "doomsdayNote": "Doomsday dates: 1/3 (1/4 in leap years), 2/28 (2/29), 3/7, 4/4, 5/9, 6/6, 7/11, 8/8, 9/5, 10/10, 11/7, 12/12 — all fall on the same weekday in a given year.",
     "dayOfWeek": "Day of week",
     "unixTimestamp": "Unix timestamp",
     "iso8601": "ISO 8601",
@@ -1374,7 +1374,7 @@
     "daylightDurationThroughoutYear": "Daylight duration throughout the year",
     "widgetsIntro": "Embed a live clock, countdown, or weather widget on any website with one line of HTML. Widgets are hosted by TimeDate, so there is nothing to install.",
     "yourWebsiteAddress": "Your website address",
-    "optionalAbsoluteUrl": "Optional ? used to generate an absolute embed URL.",
+    "optionalAbsoluteUrl": "Optional — used to generate an absolute embed URL.",
     "showsCurrentTimeInSelectedCity": "Shows the current time in the selected city.",
     "countsDownToAnyDate": "Counts down to any date you choose.",
     "weatherWidget": "Weather widget",
@@ -1717,7 +1717,7 @@
     "timezonesMap": {
       "title": "World Time Zone Map",
       "description": "Understand the world time zone map: how UTC offsets divide the globe, why boundaries bend, and how daylight saving changes them seasonally.",
-      "intro": "A time zone map shows how the world is divided into regions that share the same standard time. Boundaries rarely follow straight lines ? they bend around countries, states, and islands for political and practical reasons.",
+      "intro": "A time zone map shows how the world is divided into regions that share the same standard time. Boundaries rarely follow straight lines — they bend around countries, states, and islands for political and practical reasons.",
       "crumbs": [
         {
           "label": "Time Zones",
@@ -1785,7 +1785,7 @@
     },
     "weatherForecast": {
       "title": "Weather Forecast Guide",
-      "description": "Understand weather forecasts: 2-week outlooks, hourly predictions, historical weather, and climate normals ? and where to find them for any city.",
+      "description": "Understand weather forecasts: 2-week outlooks, hourly predictions, historical weather, and climate normals — and where to find them for any city.",
       "intro": "Weather data answers different questions depending on the time range. Short-term forecasts are highly accurate, while longer-range outlooks and climate averages describe patterns rather than exact conditions.",
       "crumbs": [
         {

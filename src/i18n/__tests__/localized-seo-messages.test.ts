@@ -61,6 +61,8 @@ describe("localized homepage SEO messages", () => {
         if (typeof value !== "string" || typeof enValue !== "string") continue;
         expect(value, `${locale}.${key} private-use chars`).not.toMatch(/[\uE000-\uF8FF]/u);
         expect(placeholders(value), `${locale}.${key} placeholders`).toBe(placeholders(enValue));
+        expect(value, `${locale}.${key} replacement-char/mojibake`).not.toMatch(/[\uFFFD]|\u00E2\u20AC/u);
+        expect(value, `${locale}.${key} broken question-mark corruption`).not.toMatch(/\?\?|(?<=\p{L})\?(?=\p{L})|(?<=\p{L})\?\s+(?=\p{Ll})/u);
         if ((locale === "ar" || locale === "ar-sa") && key.startsWith("toolExtras.") && placeholders(value)) {
           expect(value, `${locale}.${key} numeric placeholder artifacts`).not.toMatch(/(?<![\d{.])\b(?:0(?:\.000)?|000|1)\b(?![\d}])/);
         }
