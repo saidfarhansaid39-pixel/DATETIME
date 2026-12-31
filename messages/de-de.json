@@ -106,6 +106,10 @@
   "home": {
     "heroTitle": "Die weltweit besten Tools für Zeit, Datum und Umrechnung",
     "heroDescription": "Weltklasse-Tools für Zeit, Datum, Wetter, Feiertage und Umrechnungen — für Deutschland und weltweit.",
+    "metaTitle": "Weltuhr, Zeitumrechner & Datumsrechner",
+    "metaDescription": "Kostenlose Zeit- und Datums-Tools: Weltuhr, Zeitzonen-Umrechner, Datums- und Altersrechner, Einheiten- und Währungsumrechner, Feiertage und Wetter.",
+    "metaKeywords": ["Weltuhr","Zeitzonen Umrechner","Datumsrechner","Altersrechner","Einheitenumrechner","Währungsrechner","Feiertage","Online Tools"],
+    "popularLabel": "Beliebt:",
     "popularTools": "Beliebte Tools",
     "trendingCalculators": "Beliebte Rechner",
     "exploreCountries": "Länder entdecken",

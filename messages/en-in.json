@@ -82,6 +82,10 @@
   "home": {
     "heroTitle": "Your Universal Utility Platform",
     "heroDescription": "World-class utilities for time, date, weather, holidays, and conversions — built for India and worldwide.",
+    "metaTitle": "World Clock, IST Time & Date Tools for India",
+    "metaDescription": "Free time and date tools for India: IST world clock, time zone converter, date and age calculators, unit and INR currency converters, Indian holidays and weather.",
+    "metaKeywords": ["IST time now","world clock India","time zone converter","date calculator","age calculator","INR currency converter","Indian holidays","unit converter"],
+    "popularLabel": "Popular:",
     "popularTools": "Popular Tools",
     "trendingCalculators": "Trending Calculators",
     "exploreCountries": "Explore Countries",

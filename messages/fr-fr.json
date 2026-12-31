@@ -82,6 +82,10 @@
   "home": {
     "heroTitle": "Votre Plateforme Universelle d'Utilitaires",
     "heroDescription": "Des outils de référence pour l’heure, la date, la météo, les jours fériés et les conversions — pour la France et le monde entier.",
+    "metaTitle": "Heure en France, horloge mondiale et calculs",
+    "metaDescription": "Outils gratuits pour la France : heure locale et horloge mondiale, convertisseur de fuseaux horaires, calculateur de date et d'âge, conversions, jours fériés en France et météo.",
+    "metaKeywords": ["heure France","horloge mondiale","convertisseur fuseau horaire","calculateur de date","calculateur d'âge","jours fériés France","convertisseur de devises","météo"],
+    "popularLabel": "Populaire :",
     "popularTools": "Outils Populaires",
     "trendingCalculators": "Calculatrices Tendance",
     "exploreCountries": "Explorer les Pays",

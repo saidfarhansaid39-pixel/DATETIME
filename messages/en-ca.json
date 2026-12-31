@@ -82,6 +82,10 @@
   "home": {
     "heroTitle": "Your Universal Utility Platform",
     "heroDescription": "World-class utilities for time, date, weather, holidays, and conversions — built for Canada and worldwide.",
+    "metaTitle": "World Clock & Time Tools for Canada",
+    "metaDescription": "Free Canadian time tools: world clock, time zone converter, date and age calculators, unit and currency converters, Canadian holidays and weather.",
+    "metaKeywords": ["world clock Canada","time zone converter","date calculator","age calculator","Canadian holidays","currency converter","unit converter","time tools"],
+    "popularLabel": "Popular:",
     "popularTools": "Popular Tools",
     "trendingCalculators": "Trending Calculators",
     "exploreCountries": "Explore Countries",

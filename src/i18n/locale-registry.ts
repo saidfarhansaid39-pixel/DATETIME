@@ -117,6 +117,22 @@ export function getHtmlLang(locale: string): string {
 }
 
 export function getOgLocale(locale: string): string {
-  const map: Record<string, string> = { en: "en_US", fr: "fr_FR", ar: "ar_SA" };
+  const map: Record<string, string> = {
+    en: "en_US",
+    "en-us": "en_US",
+    "en-gb": "en_GB",
+    "en-ca": "en_CA",
+    "en-au": "en_AU",
+    "en-in": "en_IN",
+    fr: "fr_FR",
+    "fr-fr": "fr_FR",
+    "de-de": "de_DE",
+    "es-es": "es_ES",
+    "it-it": "it_IT",
+    "pt-br": "pt_BR",
+    ar: "ar_SA",
+    "ar-sa": "ar_SA",
+    "ja-jp": "ja_JP",
+  };
   return map[locale] ?? "en_US";
 }

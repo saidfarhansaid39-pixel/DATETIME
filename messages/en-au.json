@@ -82,6 +82,10 @@
   "home": {
     "heroTitle": "Your Universal Utility Platform",
     "heroDescription": "World-class utilities for time, date, weather, holidays, and conversions — built for Australia and worldwide.",
+    "metaTitle": "World Clock & Time Tools for Australia",
+    "metaDescription": "Free Australian time tools: world clock, AEST/AEDT time zone converter, date and age calculators, unit and currency converters, Australian holidays and weather.",
+    "metaKeywords": ["world clock Australia","AEST AEDT converter","date calculator","age calculator","Australian holidays","currency converter","unit converter","time tools"],
+    "popularLabel": "Popular:",
     "popularTools": "Popular Tools",
     "trendingCalculators": "Trending Calculators",
     "exploreCountries": "Explore Countries",

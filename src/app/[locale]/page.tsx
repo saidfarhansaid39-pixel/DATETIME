@@ -3,6 +3,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import { getAlternates, getRobotsForLocalePath } from "@/lib/seo-helpers";
+import { getOgLocale } from "@/i18n/locale-registry";
 import { SearchBar } from "@/components/shared/search-bar";
 import { ToolCard } from "@/components/shared/tool-card";
 import { HomeWorldClock } from "@/components/home/home-world-clock";
@@ -12,24 +13,37 @@ import { Button } from "@/components/ui/button";
 import { Globe2, Sun } from "lucide-react";
 import { countries, cities, languages } from "@/lib/data";
 import type { ToolCardData } from "@/lib/types";
+import { getServerNowMs } from "@/lib/server-time";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "home" });
-  const common = await getTranslations({ locale, namespace: "common" });
-  const te = await getTranslations({ locale, namespace: "toolExtras" });
+  const description = t("metaDescription");
+  const rawKeywords = t.raw("metaKeywords");
   return {
-    title: `${common("siteName")} — ${t("heroTitle")}`,
-    description: t("heroDescription"),
-    keywords: ["world clock", "time converter", "date calculator", "unit converter", "online tools", "datetime tools", "timezone converter", "currency converter"],
+    title: t("metaTitle"),
+    description,
+    keywords: Array.isArray(rawKeywords) ? (rawKeywords as string[]) : [],
     openGraph: {
-      title: common("siteName"),
-      description: t("heroDescription"),
+      title: t("metaTitle"),
+      description,
+      locale: getOgLocale(locale),
       type: "website",
+      siteName: "TimeDate",
     },
     alternates: getAlternates(locale, ""),
     robots: getRobotsForLocalePath(locale, ""),
   };
+}
+
+async function LocalInfoSection() {
+  const initialNowMs = await getServerNowMs();
+  return <LocalInfoPanel initialNowMs={initialNowMs} />;
+}
+
+async function HomeWorldClockSection({ cities, label }: { cities: { name: string; slug: string; timezone: string; countryName: string }[]; label: string }) {
+  const initialNowMs = await getServerNowMs();
+  return <HomeWorldClock cities={cities} label={label} initialNowMs={initialNowMs} />;
 }
 
 export default function HomePage() {
@@ -45,8 +59,7 @@ export default function HomePage() {
   const te = useTranslations("toolExtras");
   const commonT = useTranslations("common");
   const locale = useLocale();
-  const initialNowMs = Date.now();
-  const year = new Date(initialNowMs).getFullYear();
+  const year = new Date().getFullYear();
   const worldClockCities = ["new-york", "london", "paris", "dubai", "tokyo", "sydney"]
     .map((slug) => cities.find((c) => c.slug === slug))
     .filter((c): c is NonNullable<typeof c> => Boolean(c))
@@ -96,11 +109,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      <LocalInfoPanel initialNowMs={initialNowMs} />
+      <LocalInfoSection />
 
       <section className="py-10 sm:py-16 bg-muted/20 border-y border-border/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <HomeWorldClock cities={worldClockCities} label={tTime("worldClock")} initialNowMs={initialNowMs} />
+          <HomeWorldClockSection cities={worldClockCities} label={tTime("worldClock")} />
           <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
             <Link href="/time/dst-changes" className="text-primary hover:underline underline-offset-4">{tTime("dstChanges")}</Link>
             <Link href="/time/timezone-converter" className="text-primary hover:underline underline-offset-4">{tTime("timezoneConverter")}</Link>

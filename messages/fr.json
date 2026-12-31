@@ -82,6 +82,10 @@
   "home": {
     "heroTitle": "Votre Plateforme Universelle d'Utilitaires",
     "heroDescription": "Des outils de classe mondiale pour le temps, les dates, les calculs, les conversions et plus — tout en un seul endroit.",
+    "metaTitle": "Heure mondiale, convertisseurs et calculs de dates",
+    "metaDescription": "Outils gratuits d'heure et de date : horloge mondiale, convertisseur de fuseaux horaires, calcul de date et d'âge, conversions d'unités et de devises, jours fériés et météo.",
+    "metaKeywords": ["heure mondiale","convertisseur fuseau horaire","calculateur de date","calculateur d'âge","convertisseur d'unités","convertisseur de devises","jours fériés","outils en ligne"],
+    "popularLabel": "Populaire :",
     "popularTools": "Outils Populaires",
     "trendingCalculators": "Calculatrices Tendance",
     "exploreCountries": "Explorer les Pays",

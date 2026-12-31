@@ -41,9 +41,13 @@ export function HomeMiniCalendar({ locale, labels }: Props) {
   const [cursor, setCursor] = useState({ year: 2026, month: 0 });
 
   useEffect(() => {
-    const d = new Date();
-    setCursor({ year: d.getFullYear(), month: d.getMonth() });
-    setMounted(true);
+    // Sync to the browser's current month after hydration to avoid SSR/client mismatch.
+    const id = window.setTimeout(() => {
+      const d = new Date();
+      setCursor({ year: d.getFullYear(), month: d.getMonth() });
+      setMounted(true);
+    }, 0);
+    return () => window.clearTimeout(id);
   }, []);
 
   const todayIso = useMemo(() => {

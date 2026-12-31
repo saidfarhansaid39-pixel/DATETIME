@@ -5,6 +5,7 @@ import {
   getDirection,
   getHreflang,
   getHtmlLang,
+  getOgLocale,
   getMarketByLocale,
   isActiveLocale,
   locales,
@@ -52,5 +53,28 @@ describe("locale registry", () => {
     expect(getMarketByLocale("en-ca")?.defaults.currency).toBe("CAD");
     expect(getMarketByLocale("en-au")?.defaults.currency).toBe("AUD");
     expect(getMarketByLocale("en-in")?.defaults.currency).toBe("INR");
+  });
+
+  it("maps every active locale to its Open Graph locale", () => {
+    const expected: Record<string, string> = {
+      en: "en_US",
+      "en-us": "en_US",
+      "en-gb": "en_GB",
+      "en-ca": "en_CA",
+      "en-au": "en_AU",
+      "en-in": "en_IN",
+      fr: "fr_FR",
+      "fr-fr": "fr_FR",
+      "de-de": "de_DE",
+      "es-es": "es_ES",
+      "it-it": "it_IT",
+      "pt-br": "pt_BR",
+      ar: "ar_SA",
+      "ar-sa": "ar_SA",
+      "ja-jp": "ja_JP",
+    };
+    for (const locale of locales) {
+      expect(getOgLocale(locale)).toBe(expected[locale]);
+    }
   });
 });

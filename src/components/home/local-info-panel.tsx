@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Card, CardContent } from "@/components/ui/card";
@@ -13,6 +13,20 @@ type GeoState =
   | { status: "loading" }
   | { status: "denied"; message: string }
   | { status: "ready"; lat: number; lng: number };
+
+const emptySubscribe = () => () => {};
+
+function getBrowserTimezone(): string {
+  try {
+    return Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+  } catch {
+    return "UTC";
+  }
+}
+
+function getServerTimezone(): string {
+  return "UTC";
+}
 
 type WeatherSnap = {
   temp: number;
@@ -40,14 +54,9 @@ export function LocalInfoPanel({ initialNowMs }: { initialNowMs: number }) {
   const [weather, setWeather] = useState<WeatherSnap | null>(null);
   const [weatherError, setWeatherError] = useState<string | null>(null);
   const [now, setNow] = useState<Date>(() => new Date(initialNowMs));
-  const [browserTimezone, setBrowserTimezone] = useState("UTC");
+  const browserTimezone = useSyncExternalStore(emptySubscribe, getBrowserTimezone, getServerTimezone);
 
   useEffect(() => {
-    try {
-      setBrowserTimezone(Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC");
-    } catch {
-      // Keep UTC fallback.
-    }
     const update = () => setNow(new Date());
     update();
     const id = setInterval(update, 1000);
@@ -68,8 +77,9 @@ export function LocalInfoPanel({ initialNowMs }: { initialNowMs: number }) {
   };
 
   useEffect(() => {
-    // automatic detection attempt
-    detect();
+    // Defer the geolocation prompt until after hydration.
+    const id = window.setTimeout(() => detect(), 0);
+    return () => window.clearTimeout(id);
   }, []);
 
   const fallbackCity = useMemo(() => {

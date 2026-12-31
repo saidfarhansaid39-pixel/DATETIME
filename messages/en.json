@@ -82,6 +82,10 @@
   "home": {
     "heroTitle": "Your Universal Utility Platform",
     "heroDescription": "World-class tools for time, date, calculations, conversions, and more — all in one place.",
+    "metaTitle": "World Clock, Time & Date Calculators",
+    "metaDescription": "Free world clock, time zone converter, date calculator, age calculator, unit and currency converter, holidays, weather and astronomy tools — all in one place.",
+    "metaKeywords": ["world clock","time zone converter","date calculator","age calculator","unit converter","currency converter","holidays today","online time tools"],
+    "popularLabel": "Popular:",
     "popularTools": "Popular Tools",
     "trendingCalculators": "Trending Calculators",
     "exploreCountries": "Explore Countries",

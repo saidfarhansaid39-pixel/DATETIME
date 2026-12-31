@@ -5,6 +5,7 @@ import { timezones, getTimezoneSlug } from "@/lib/data";
 import { JsonLd } from "@/components/shared/json-ld";
 import MatrixNavigation from "@/components/mesh/MatrixNavigation";
 import TimezonesSlugClient from "./client-page";
+import { getServerNowMs } from "@/lib/server-time";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
   const { locale, slug } = await params;
@@ -52,10 +53,12 @@ export default async function TimezoneDetailPage({ params }: { params: Promise<{
     ],
   } : null;
 
+  const initialNowMs = await getServerNowMs();
+
   return (
     <>
       {tzSchema && <JsonLd data={tzSchema as Record<string, unknown>} />}
-      <TimezonesSlugClient initialNowMs={Date.now()} />
+      <TimezonesSlugClient initialNowMs={initialNowMs} />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
         <MatrixNavigation
           locale={locale}
