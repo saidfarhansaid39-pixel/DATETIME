@@ -1,3 +1,5 @@
+import { activeMarkets } from "@/i18n/locale-registry";
+
 export function organizationSchema() {
   return {
     "@context": "https://schema.org",
@@ -51,7 +53,7 @@ export function websiteSchema() {
     name: "TimeDate",
     alternateName: "TimeDate",
     url: "https://timedate.online",
-    inLanguage: ["en", "fr", "ar"],
+    inLanguage: activeMarkets.map((m) => m.htmlLang),
     description: "World clock, timezone converter, astronomy tools, weather, holidays, and calculators.",
   };
 }

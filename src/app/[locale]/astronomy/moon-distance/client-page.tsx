@@ -54,6 +54,7 @@ function extremeInWindow(date: Date, wantPerigee: boolean): Date {
 export default function MoonDistanceClient() {
   const t = useTranslations("toolExtras");
   const commonT = useTranslations("common");
+  const tAstro = useTranslations("astronomy");
   const [date, setDate] = useState(() => new Date().toISOString().slice(0, 10));
   const [time, setTime] = useState(() => new Date().toISOString().slice(11, 16));
 
@@ -136,7 +137,7 @@ export default function MoonDistanceClient() {
             <p className="text-sm text-muted-foreground leading-relaxed">{t("moonDistanceAbout")}</p>
             <div className="flex flex-wrap gap-2 mt-4">
               <Link href="/astronomy/moon-phase" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent">{t("moonPhase")} →</Link>
-              <Link href="/astronomy/night-sky" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent">Night sky →</Link>
+              <Link href="/astronomy/night-sky" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent">{tAstro("nightSky")} →</Link>
               <Link href="/astronomy" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent">{commonT("nav.astronomy")} →</Link>
             </div>
           </CardContent>
