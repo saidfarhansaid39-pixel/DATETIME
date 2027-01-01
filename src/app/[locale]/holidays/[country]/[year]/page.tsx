@@ -60,11 +60,12 @@ export async function generateMetadata({
 export default async function CountryYearPage({
   params,
 }: {
-  params: Promise<{ country: string; year: string }>;
+  params: Promise<{ locale: string; country: string; year: string }>;
 }) {
-  const { country: countryCode, year: yearStr } = await params;
+  const { locale, country: countryCode, year: yearStr } = await params;
   const year = parseInt(yearStr);
   const commonT = await getTranslations("common");
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
 
   const country = countries.find(
     (c) => c.code.toLowerCase() === countryCode.toLowerCase()
@@ -83,7 +84,7 @@ export default async function CountryYearPage({
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: `Public Holidays in ${country.name} ${year}`,
+    name: te("publicHolidaysInYear", { name: country.name, year }),
     itemListElement: holidays.map((h, i) => ({
       "@type": "ListItem",
       position: i + 1,
@@ -115,7 +116,7 @@ export default async function CountryYearPage({
         <span className="text-4xl">{country.flag}</span>
         <div className="flex-1">
           <h1 className="text-3xl sm:text-4xl font-bold">
-            Public Holidays in {country.name} {year}
+            {te("publicHolidaysInYear", { name: country.name, year })}
           </h1>
           <p className="text-muted-foreground mt-1">
             {holidays.length} holidays in {year}

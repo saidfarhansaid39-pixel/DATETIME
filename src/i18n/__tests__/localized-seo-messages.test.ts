@@ -48,6 +48,7 @@ describe("localized homepage SEO messages", () => {
       "embeddableWidgetsGuide",
       "freeApiDocs",
       "viewAllCount",
+      "viewAllCities",
       "fullCityDetails",
       "viewFullCityDetails",
       "countryDetails",
@@ -58,6 +59,7 @@ describe("localized homepage SEO messages", () => {
       for (const key of linkLabelKeys) {
         expect(toolExtras[key] ?? "", `${locale}.toolExtras.${key} link label`).not.toMatch(/[?？؟→←]\s*$/u);
       }
+      expect(toolExtras.viewAllCities, `${locale}.viewAllCities`).toContain("{count}");
       expect(toolExtras.isoWeek ?? "", `${locale} isoWeek`).not.toMatch(/\?/u);
     }
     expect(loadMessages("es-es") as unknown as { common: { openMenu: string; closeMenu: string } })

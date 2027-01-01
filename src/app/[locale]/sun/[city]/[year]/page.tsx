@@ -282,7 +282,7 @@ export default async function SunCityYearPage({
       <Breadcrumbs
         items={[
           { label: commonT("nav.astronomy"), href: "/astronomy" },
-          { label: "Sunrise & Sunset", href: "/astronomy/sunrise-sunset" },
+          { label: te("todaysSunriseSunset"), href: "/astronomy/sunrise-sunset" },
           { label: `${city.name} ${year}` },
         ]}
         className="mb-6"

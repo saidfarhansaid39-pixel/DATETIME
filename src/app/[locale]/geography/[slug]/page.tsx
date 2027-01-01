@@ -47,7 +47,7 @@ export default async function GeographyPage({ params }: { params: Promise<{ loca
     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
       <Breadcrumbs
         items={[
-          { label: "Countries", href: "/countries" },
+          { label: te("browseCountries"), href: "/countries" },
           { label: country.name, href: `/countries/${slug}` },
           { label: "Geography" },
         ]}

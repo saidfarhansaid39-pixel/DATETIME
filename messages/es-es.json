@@ -1568,7 +1568,8 @@
     "calEventEmpty": "Aún no hay eventos personalizados.",
     "calEventRemove": "Eliminar",
     "calEventNote": "Tus eventos se guardan solo en este navegador y aparecen al imprimir o guardar el calendario.",
-    "wcNextChange": "Próximo cambio de hora"
+    "wcNextChange": "Próximo cambio de hora",
+    "viewAllCities": "Ver las {count} ciudades"
   },
   "infoPages": {
     "calendarMonths": {

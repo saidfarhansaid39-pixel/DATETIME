@@ -135,9 +135,9 @@ export default function MoonDistanceClient() {
             <CardTitle className="text-lg mb-2">{t("aboutCalculation")}</CardTitle>
             <p className="text-sm text-muted-foreground leading-relaxed">{t("moonDistanceAbout")}</p>
             <div className="flex flex-wrap gap-2 mt-4">
-              <Link href="/astronomy/moon-phase" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent">Moon phase →</Link>
+              <Link href="/astronomy/moon-phase" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent">{t("moonPhase")} →</Link>
               <Link href="/astronomy/night-sky" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent">Night sky →</Link>
-              <Link href="/astronomy" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent">Astronomy →</Link>
+              <Link href="/astronomy" className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-accent">{commonT("nav.astronomy")} →</Link>
             </div>
           </CardContent>
         </Card>

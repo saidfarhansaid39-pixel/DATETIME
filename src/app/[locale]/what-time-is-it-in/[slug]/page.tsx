@@ -132,8 +132,8 @@ export default async function WhatTimeIsItInCityPage({ params }: { params: Promi
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://timedate.online" },
-          { "@type": "ListItem", position: 2, name: "Time", item: "https://timedate.online/time" },
+          { "@type": "ListItem", position: 1, name: commonT("nav.home"), item: "https://timedate.online" },
+          { "@type": "ListItem", position: 2, name: commonT("nav.time"), item: "https://timedate.online/time" },
           { "@type": "ListItem", position: 3, name: city.name, item: `https://timedate.online/what-time-is-it-in/${city.slug}` },
         ],
       },
@@ -147,7 +147,7 @@ export default async function WhatTimeIsItInCityPage({ params }: { params: Promi
         items={[
           { label: commonT("nav.time"), href: "/time" },
           { label: commonT("time.worldClock"), href: "/time/world-clock" },
-          { label: `${city.name} Time` },
+          { label: te("timeIn", { name: city.name }) },
         ]}
         className="mb-6"
       />

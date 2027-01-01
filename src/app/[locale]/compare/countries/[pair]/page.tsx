@@ -68,7 +68,7 @@ export default async function CountryComparisonPage({ params }: { params: Promis
 
       <h1 className="text-3xl sm:text-4xl font-bold mb-2">{cA.flag} {cA.name} vs {cB.flag} {cB.name}</h1>
       <p className="text-muted-foreground mb-6">
-        Side by side comparison of {cA.name} and {cB.name}.
+        {te("compareCountriesDesc", { a: cA.name, b: cB.name })}
       </p>
 
       <Card className="mb-6">

@@ -1568,7 +1568,8 @@
     "calEventEmpty": "Noch keine eigenen Termine.",
     "calEventRemove": "Entfernen",
     "calEventNote": "Ihre Termine bleiben nur in diesem Browser und erscheinen beim Drucken oder Speichern des Kalenders.",
-    "wcNextChange": "Nächste Zeitumstellung"
+    "wcNextChange": "Nächste Zeitumstellung",
+    "viewAllCities": "Alle {count} Städte anzeigen"
   },
   "infoPages": {
     "calendarMonths": {

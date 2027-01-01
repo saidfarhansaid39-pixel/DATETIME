@@ -35,6 +35,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function CountryPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
   const { locale, slug } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
+  const common = await getTranslations({ locale, namespace: "common" });
 
   const country = countries.find((c) => getCountrySlug(c) === slug);
   if (!country) notFound();
@@ -72,8 +74,8 @@ export default async function CountryPage({ params }: { params: Promise<{ locale
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://timedate.online" },
-          { "@type": "ListItem", position: 2, name: "Countries", item: "https://timedate.online/en/countries" },
+          { "@type": "ListItem", position: 1, name: common("nav.home"), item: "https://timedate.online" },
+          { "@type": "ListItem", position: 2, name: te("browseCountries"), item: "https://timedate.online/en/countries" },
           { "@type": "ListItem", position: 3, name: country.name, item: `https://timedate.online/en/countries/${slug}` },
         ],
       },

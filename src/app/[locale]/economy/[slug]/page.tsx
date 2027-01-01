@@ -56,7 +56,7 @@ export default async function EconomyPage({ params }: { params: Promise<{ locale
       <JsonLd data={jsonLd as Record<string, unknown>} />
       <Breadcrumbs
         items={[
-          { label: "Countries", href: "/countries" },
+          { label: te("browseCountries"), href: "/countries" },
           { label: country.name, href: `/countries/${slug}` },
           { label: "Economy" },
         ]}

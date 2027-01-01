@@ -22,7 +22,7 @@ export function CalendarCard() {
       <CardContent className="p-4 sm:p-6">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-base font-semibold sm:text-lg">📅 {monthName}</h2>
-          <Button variant="link" size="sm" className="px-0 sm:px-3" asChild><Link href={`/calendar/${year}`}>Full calendar →</Link></Button>
+          <Button variant="link" size="sm" className="px-0 sm:px-3" asChild><Link href={`/calendar/${year}`}>{te("fullCalendar")} →</Link></Button>
         </div>
         <div className="grid grid-cols-7 gap-0 text-center text-xs">
           {dayNames.map((d) => (

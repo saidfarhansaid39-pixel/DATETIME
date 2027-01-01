@@ -73,12 +73,12 @@ export default async function ClimatePage({ params }: { params: Promise<{ locale
         items={[
           { label: countryT("title"), href: "/countries" },
           { label: country.name, href: `/countries/${slug}` },
-          { label: "Climate" },
+          { label: te("climate") },
         ]}
         className="mb-6"
       />
 
-      <h1 className="text-3xl sm:text-4xl font-bold mb-2">{country.name} Climate</h1>
+      <h1 className="text-3xl sm:text-4xl font-bold mb-2">{te("climateTitle", { name: country.name })}</h1>
       <p className="text-muted-foreground mb-6">{te("climateDataInfo", { name: country.name })}</p>
 
       <div className="flex flex-wrap gap-2 mb-8">

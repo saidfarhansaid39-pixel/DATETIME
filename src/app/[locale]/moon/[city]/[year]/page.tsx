@@ -238,7 +238,7 @@ export default async function MoonCityYearPage({
       <Breadcrumbs
         items={[
           { label: commonT("nav.astronomy"), href: "/astronomy" },
-          { label: "Moon Phase", href: "/astronomy/moon-phase" },
+          { label: te("moonPhase"), href: "/astronomy/moon-phase" },
           { label: `${city.name} ${year}` },
         ]}
         className="mb-6"

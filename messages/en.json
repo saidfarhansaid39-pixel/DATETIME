@@ -1537,7 +1537,8 @@
     "calEventEmpty": "No custom events yet.",
     "calEventRemove": "Remove",
     "calEventNote": "Your events stay in this browser only and are included when you print or save the calendar.",
-    "wcNextChange": "Next clock change"
+    "wcNextChange": "Next clock change",
+    "viewAllCities": "View all {count} cities"
   },
   "infoPages": {
     "calendarMonths": {

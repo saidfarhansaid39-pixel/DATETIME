@@ -1537,7 +1537,8 @@
     "calEventEmpty": "لا توجد أحداث مخصصة بعد.",
     "calEventRemove": "حذف",
     "calEventNote": "تبقى أحداثك في هذا المتصفح فقط وتظهر عند طباعة التقويم أو حفظه.",
-    "wcNextChange": "التغيير القادم للوقت"
+    "wcNextChange": "التغيير القادم للوقت",
+    "viewAllCities": "عرض جميع المدن ({count})"
   },
   "infoPages": {
     "calendarMonths": {

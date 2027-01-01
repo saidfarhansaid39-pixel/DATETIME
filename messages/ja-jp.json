@@ -1568,7 +1568,8 @@
     "calEventEmpty": "カスタムイベントはまだありません。",
     "calEventRemove": "削除",
     "calEventNote": "イベントはこのブラウザにのみ保存され、印刷または保存時にカレンダーへ反映されます。",
-    "wcNextChange": "次の時刻変更"
+    "wcNextChange": "次の時刻変更",
+    "viewAllCities": "すべての {count} 都市を見る"
   },
   "infoPages": {
     "calendarMonths": {

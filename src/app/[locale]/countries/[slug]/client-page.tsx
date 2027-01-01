@@ -295,7 +295,7 @@ export default function CountryDetailClient({ countryCode, capital, topCities, c
               {cityCount > topCities.length && (
                 <div className="mt-4">
                   <Button variant="link" size="sm" asChild>
-                    <Link href={`/cities?country=${country.code.toLowerCase()}`}>View all {cityCount} cities &rarr;</Link>
+                    <Link href={`/cities?country=${country.code.toLowerCase()}`}>{te("viewAllCities", { count: cityCount })} &rarr;</Link>
                   </Button>
                 </div>
               )}

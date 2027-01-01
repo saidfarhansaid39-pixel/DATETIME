@@ -29,6 +29,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function TimezoneDetailPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
   const { locale, slug } = await params;
+  const common = await getTranslations({ locale, namespace: "common" });
+  const tzT = await getTranslations({ locale, namespace: "timezones" });
   const tz = timezones.find(t => getTimezoneSlug(t) === slug);
   const displayName = tz?.name.split("/").pop()?.replace(/_/g, " ") || "";
   const tzSchema = tz ? {
@@ -37,8 +39,8 @@ export default async function TimezoneDetailPage({ params }: { params: Promise<{
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: "https://timedate.online" },
-          { "@type": "ListItem", position: 2, name: "Timezones", item: "https://timedate.online/en/timezones" },
+          { "@type": "ListItem", position: 1, name: common("nav.home"), item: "https://timedate.online" },
+          { "@type": "ListItem", position: 2, name: tzT("title"), item: "https://timedate.online/en/timezones" },
           { "@type": "ListItem", position: 3, name: displayName, item: `https://timedate.online/en/timezones/${slug}` },
         ],
       },
