@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t("moonDistanceTitle"),
     description: t("moonDistanceDesc"),
-    keywords: ["moon distance", "how far is the moon", "perigee", "apogee", "lunar distance calculator"],
+    keywords: [t("moonDistanceTitle"), t("moonDistanceDesc")],
     openGraph: {
       title: t("moonDistanceTitle"),
       description: t("moonDistanceDesc"),

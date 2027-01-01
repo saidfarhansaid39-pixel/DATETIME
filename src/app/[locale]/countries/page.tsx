@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t("title"),
     description: t("description"),
-    keywords: ["world countries", "countries by region", "country information", "countries timezone", "world nations"],
+    keywords: [t("title"), t("description")],
     openGraph: {
       title: t("title"),
       description: t("description"),

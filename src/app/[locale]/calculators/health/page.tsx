@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: `${t("health")}`,
     description: t("healthDesc"),
-    keywords: ["health calculator", "BMI calculator", "BMR calculator", "fitness calculator", "body mass index"],
+    keywords: [t("health"), t("bmiCalculator"), t("healthDesc")],
     openGraph: {
       title: `${t("health")}`,
       description: t("healthDesc"),

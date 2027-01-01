@@ -84,13 +84,7 @@ export async function generateMetadata({
   return {
     title: te("sunMetaTitle", { city: city.name, country: city.countryName, year: String(year) }),
     description: te("sunMetaDesc", { city: city.name, country: city.countryName, year: String(year) }),
-    keywords: [
-      `sunrise time ${city.name}`,
-      `sunset time ${city.name}`,
-      `golden hour ${city.name}`,
-      `daylight hours ${city.name}`,
-      "sunrise sunset times",
-    ],
+    keywords: [te("sunMetaTitle", { city: city.name, country: city.countryName, year: String(year) }), te("sunriseSunsetDetails"), te("fullCalendar")],
     alternates: getAlternates(locale, `/sun/${slug}/${year}`),
     robots: getRobotsForLocalePath(locale, `/sun/${slug}/${year}`),
   };

@@ -39,6 +39,33 @@ describe("localized homepage SEO messages", () => {
     expect(es.some((k) => /zonas horarias|fechas|edad|divisas/.test(k))).toBe(true);
   });
 
+  it("does not use question marks in link labels or as replacement for accented characters", () => {
+    const linkLabelKeys = [
+      "viewWeather",
+      "fullDetails",
+      "fullCalendar",
+      "sunriseSunsetDetails",
+      "embeddableWidgetsGuide",
+      "freeApiDocs",
+      "viewAllCount",
+      "fullCityDetails",
+      "viewFullCityDetails",
+      "countryDetails",
+      "countryDetailsArrow",
+    ];
+    for (const locale of locales) {
+      const { toolExtras } = loadMessages(locale) as unknown as { toolExtras: Record<string, string> };
+      for (const key of linkLabelKeys) {
+        expect(toolExtras[key] ?? "", `${locale}.toolExtras.${key} link label`).not.toMatch(/[?？؟→←]\s*$/u);
+      }
+      expect(toolExtras.isoWeek ?? "", `${locale} isoWeek`).not.toMatch(/\?/u);
+    }
+    expect(loadMessages("es-es") as unknown as { common: { openMenu: string; closeMenu: string } })
+      .toMatchObject({ common: { openMenu: "Abrir menú", closeMenu: "Cerrar menú" } });
+    expect((loadMessages("fr") as unknown as { toolExtras: { humidity: string } }).toolExtras.humidity).toBe("Humidité");
+    expect((loadMessages("it-it") as unknown as { toolExtras: { cities: string } }).toolExtras.cities).toBe("Città");
+  });
+
   it("keeps ICU placeholders and clean Unicode characters in localized messages", { timeout: 15000 }, () => {
     const en = loadMessages("en");
     const placeholders = (value: string) => (value.match(/\{[^{}]+\}/g) || []).sort().join(",");

@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: `${t("unit")}`,
     description: t("unitDesc"),
-    keywords: ["unit converter", "measurement converter", "length converter", "weight converter", "metric converter"],
+    keywords: [t("unit"), t("unitDesc")],
     openGraph: {
       title: `${t("unit")}`,
       description: t("unitDesc"),

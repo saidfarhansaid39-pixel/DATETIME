@@ -15,6 +15,7 @@ function stripHtml(html: string): string {
 
 export async function generateMetadata({ params }: { params: Promise<{ language: string; locale: string }> }): Promise<Metadata> {
   const { language, locale } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
   const lang = languages.find((l) => l.code === language);
   if (!lang) notFound();
 
@@ -29,15 +30,16 @@ export async function generateMetadata({ params }: { params: Promise<{ language:
   }
   if (!layout) notFound();
 
+  const title = te("keyboardMetaTitle", { name: lang.name });
   const description = layout.seoContent
     ? stripHtml(layout.seoContent).slice(0, 160)
-    : `Free online ${lang.name} keyboard - type in ${lang.nativeName} with virtual keyboard layout`;
+    : te("keyboardMetaTitleAlt", { name: lang.name, native: lang.nativeName });
 
   return {
-    title: `${lang.name} Keyboard - Free Online Virtual ${lang.name} Typing Tool`,
+    title,
     description,
     openGraph: {
-      title: `${lang.name} Keyboard - Type in ${lang.nativeName} Online`,
+      title: te("keyboardMetaTitleAlt", { name: lang.name, native: lang.nativeName }),
       description,
     },
     alternates: getAlternates(locale, `/keyboards/${language}`),

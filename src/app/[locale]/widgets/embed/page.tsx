@@ -10,7 +10,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t("embedTitle"),
     description: t("embedDesc"),
-    keywords: ["embed clock widget", "countdown widget", "weather widget", "free html widget"],
+    keywords: [t("embedTitle"), t("embedDesc")],
     alternates: getAlternates(locale, "/widgets/embed"),
     robots: getRobotsForLocalePath(locale, "/widgets/embed"),
   };

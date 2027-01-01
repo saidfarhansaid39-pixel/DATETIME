@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t("today"),
     description: t("todayDesc"),
-    keywords: ["holidays today", "today's holidays", "what holiday is today", "holidays on this date", "observances today"],
+    keywords: [t("today"), t("todayDesc")],
     alternates: getAlternates(locale, "/holidays/today"),
     robots: getRobotsForLocalePath(locale, "/holidays/today"),
   };

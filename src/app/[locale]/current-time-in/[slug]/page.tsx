@@ -45,7 +45,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: te("currentTimeMetaTitle", { city: city.name, country: countryName }),
     description: te("currentTimeMetaDescShort", { city: city.name, country: countryName }),
-    keywords: [`current time in ${city.name}`, `local time ${city.name}`, `${city.name} time now`, `${city.name} clock`, `${city.name} ${countryName} time`],
+    keywords: [te("currentTimeMetaTitleShort", { city: city.name, country: countryName }), te("timeIn", { name: city.name }), `${city.name} ${countryName}`, te("currentLocalTimeIn", { name: city.name })],
     openGraph: {
       title: te("currentTimeMetaTitleShort", { city: city.name, country: countryName }),
       description: te("currentTimeMetaDescShort", { city: city.name, country: countryName }),

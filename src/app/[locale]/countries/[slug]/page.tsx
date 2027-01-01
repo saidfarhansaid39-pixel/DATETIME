@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import { getAlternates ,  getRobotsForLocalePath } from "@/lib/seo-helpers";
 import { countries, getCountrySlug, timezones } from "@/lib/data";
@@ -12,14 +13,16 @@ import CountryDetailClient from "./client-page";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
   const { locale, slug } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
+  const th = await getTranslations({ locale, namespace: "holidays" });
   const country = countries.find((c) => getCountrySlug(c) === slug);
   if (!country) return {};
-  const title = `Current Time in ${country.name} — Timezones, Cities & Holidays`;
-  const description = `Current local time in ${country.name}, including timezones, major cities, holidays, weather, and country facts. Plan travel and calls with accurate ${country.name} time information.`;
+  const title = `${te("currentLocalTimeIn", { name: country.name })} — ${te("timezone")}, ${th("title")}`;
+  const description = te("currentTimeMetaDescShort", { city: country.name, country: country.name });
   return {
     title,
     description,
-    keywords: [`${country.name}`, `${country.name} current time`, `${country.name} timezone`, `${country.name} holidays`, `${country.name} cities`, `${country.name} information`],
+    keywords: [country.name, te("currentTimeMetaTitleShort", { city: country.name, country: country.name }), te("timezone"), th("title"), te("countryDetails")],
     openGraph: {
       title,
       description,

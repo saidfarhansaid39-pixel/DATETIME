@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title,
     description,
-    keywords: ["next eclipse", "solar eclipse dates", "lunar eclipse calendar", "eclipse visibility map", "when is the next eclipse"],
+    keywords: [t("eclipse"), t("eclipseDesc"), t("moonPhase")],
     openGraph: { title, description, type: "website" },
     alternates: getAlternates(locale, "/astronomy/eclipse"),
     robots: getRobotsForLocalePath(locale, "/astronomy/eclipse"),

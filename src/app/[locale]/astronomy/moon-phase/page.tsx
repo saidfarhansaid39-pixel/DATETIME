@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title,
     description,
-    keywords: ["moon phase today", "tonights moon phase", "full moon calendar", "lunar calendar", "new moon dates", "moon illumination"],
+    keywords: [t("moonPhase"), t("moonPhaseDesc"), t("moonDistance")],
     openGraph: { title, description, type: "website" },
     alternates: getAlternates(locale, "/astronomy/moon-phase"),
     robots: getRobotsForLocalePath(locale, "/astronomy/moon-phase"),

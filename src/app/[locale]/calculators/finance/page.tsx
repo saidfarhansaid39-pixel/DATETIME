@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: `${t("finance")}`,
     description: t("financeDesc"),
-    keywords: ["finance calculator", "loan calculator", "tip calculator", "mortgage calculator", "financial tools"],
+    keywords: [t("finance"), t("loanCalculator"), t("tipCalculator"), t("financeDesc")],
     openGraph: {
       title: `${t("finance")}`,
       description: t("financeDesc"),

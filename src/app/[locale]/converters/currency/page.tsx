@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: `${t("currency")}`,
     description: x("currencyDesc"),
-    keywords: ["currency converter", "exchange rate", "forex converter", "money converter", "currency exchange"],
+    keywords: [t("currency"), x("currencyDesc"), t("convertCurrencies")],
     openGraph: {
       title: `${t("currency")}`,
       description: x("currencyDesc"),

@@ -21,7 +21,6 @@ import { LocationMap } from "@/components/shared/location-map";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
   const { locale, slug } = await params;
   const te = await getTranslations({ locale, namespace: "toolExtras" });
-  const tt = await getTranslations({ locale, namespace: "time" });
   const city = getCityBySlug(slug);
   if (!city) return {};
   const countryName = countries.find((c) => c.code === city.countryCode)?.name || city.countryName;
@@ -32,10 +31,10 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title,
     description: desc,
     keywords: [
-      `${city.name} ${tt("timezone").toLowerCase()}`,
+      `${city.name} ${te("timezone").toLowerCase()}`,
       `${city.name} ${countryName}`,
       te("timeIn", { name: city.name }),
-      `${city.name} sunrise sunset`,
+      `${city.name} ${te("sunriseSunsetDetails")}`,
     ],
     openGraph: { title: `${city.name}, ${countryName}`, description: desc },
     alternates: getAlternates(locale, `/cities/${slug}`, `/time/city/${slug}`),

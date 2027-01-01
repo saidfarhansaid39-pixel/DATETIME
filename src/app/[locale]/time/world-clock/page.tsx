@@ -19,7 +19,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   return {
     title,
     description,
-    keywords: ["world clock", "current time", "time zones", "international clock", "UTC time", "GMT"],
+    keywords: [title, description, t("timeLabel"), t("timezoneConverter")],
     alternates: getAlternates(locale, "/time/world-clock"),
     robots: hasShareParams
       ? { index: false, follow: true }

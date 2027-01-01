@@ -20,7 +20,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   return {
     title: t("title"),
     description: t("description"),
-    keywords: ["world cities", "city time", "city weather", "cities by country", "city database"],
+    keywords: [t("title"), t("description")],
     openGraph: {
       title: t("title"),
       description: t("description"),

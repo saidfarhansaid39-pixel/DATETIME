@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t("title"),
     description: t("description"),
-    keywords: ["time tools", "world clock", "timezone converter", "meeting planner", "current time"],
+    keywords: [t("title"), t("worldClock"), t("timezoneConverter"), t("meetingPlanner")],
     openGraph: {
       title: t("title"),
       description: t("description"),

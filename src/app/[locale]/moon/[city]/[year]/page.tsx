@@ -148,13 +148,7 @@ export async function generateMetadata({
   return {
     title: te("moonMetaTitle", { city: city.name, country: city.countryName, year: String(year) }),
     description: te("moonMetaDesc", { city: city.name, year: String(year) }),
-    keywords: [
-      `moon phase today ${city.name}`,
-      `full moon ${year}`,
-      `full moon calendar ${city.name}`,
-      `moonrise moonset ${city.name}`,
-      "lunar calendar",
-    ],
+    keywords: [te("moonMetaTitle", { city: city.name, country: city.countryName, year: String(year) }), te("moonIn", { city: city.name }), te("fullCalendar")],
     alternates: getAlternates(locale, `/moon/${slug}/${year}`),
     robots: getRobotsForLocalePath(locale, `/moon/${slug}/${year}`),
   };

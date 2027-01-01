@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title,
     description,
-    keywords: ["sunrise time today", "sunset time tonight", "golden hour calculator", "daylight hours", "twilight times", "sun calculator"],
+    keywords: [title, description, t("sunrise"), t("sunset")],
     openGraph: { title, description, type: "website" },
     alternates: getAlternates(locale, "/astronomy/sunrise-sunset"),
     robots: getRobotsForLocalePath(locale, "/astronomy/sunrise-sunset"),

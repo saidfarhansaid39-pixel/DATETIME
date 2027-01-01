@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title,
     description,
-    keywords: ["time changes worldwide", "DST change dates", "daylight saving time transitions", "clock change schedule", "spring forward fall back"],
+    keywords: [te("timeChangesTitle"), te("timeChangesDesc")],
     openGraph: { title, description, type: "website" },
     alternates: getAlternates(locale, "/time/changes"),
     robots: getRobotsForLocalePath(locale, "/time/changes"),

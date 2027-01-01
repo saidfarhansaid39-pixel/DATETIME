@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t("temperature"),
     description: t("temperatureDesc"),
-    keywords: ["temperature converter", "celsius to fahrenheit", "fahrenheit to celsius", "kelvin converter", "temperature conversion"],
+    keywords: [t("temperature"), t("temperatureDesc")],
     openGraph: {
       title: t("temperature"),
       description: t("temperatureDesc"),

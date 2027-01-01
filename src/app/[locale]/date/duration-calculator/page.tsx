@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: `${t("durationCalculator")}`,
     description: t("durationCalculatorDesc"),
-    keywords: ["date duration calculator", "days between dates", "date difference", "time between dates", "date calculator"],
+    keywords: [t("durationCalculator"), t("durationCalculatorDesc"), t("dateCalculator")],
     openGraph: {
       title: `${t("durationCalculator")}`,
       description: t("durationCalculatorDesc"),

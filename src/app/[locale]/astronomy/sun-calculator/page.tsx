@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title,
     description,
-    keywords: ["sun calculator", "sunrise sunset calculator", "solar altitude azimuth", "twilight times", "golden hour calculator"],
+    keywords: [title, description],
     openGraph: { title, description, type: "website" },
     alternates: getAlternates(locale, "/astronomy/sun-calculator"),
     robots: getRobotsForLocalePath(locale, "/astronomy/sun-calculator"),

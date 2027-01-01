@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t("upcoming"),
     description: t("upcomingDesc"),
-    keywords: ["upcoming holidays", "holidays this month", "next month holidays", "public holidays calendar", "observances coming up"],
+    keywords: [t("upcoming"), t("upcomingDesc")],
     alternates: getAlternates(locale, "/holidays/upcoming"),
     robots: getRobotsForLocalePath(locale, "/holidays/upcoming"),
   };

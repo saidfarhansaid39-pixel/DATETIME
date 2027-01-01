@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: `${t("ageCalculator")}`,
     description: t("ageCalculatorDesc"),
-    keywords: ["age calculator", "how old am i", "calculate age", "birthday calculator", "age by date of birth"],
+    keywords: [t("ageCalculator"), t("ageCalculatorDesc")],
     openGraph: {
       title: `${t("ageCalculator")}`,
       description: t("ageCalculatorDesc"),

@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t("newYearTitle"),
     description: t("newYearDesc"),
-    keywords: ["new year countdown", "who celebrates new year first", "new year around the world", "kiritimati new year"],
+    keywords: [t("newYearTitle"), t("newYearDesc")],
     openGraph: {
       title: t("newYearTitle"),
       description: t("newYearDesc"),

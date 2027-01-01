@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t("title"),
     description: t("description"),
-    keywords: ["public holidays", "national holidays", "bank holidays", "holidays by country", "observances"],
+    keywords: [t("title"), t("description"), t("today"), t("upcoming")],
     openGraph: {
       title: t("title"),
       description: t("description"),

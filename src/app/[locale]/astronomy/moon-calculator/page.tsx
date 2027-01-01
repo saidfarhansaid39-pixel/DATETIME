@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title,
     description,
-    keywords: ["moon calculator", "moon phase calendar", "moonrise moonset", "full moon dates", "moon illumination"],
+    keywords: [title, description],
     openGraph: { title, description, type: "website" },
     alternates: getAlternates(locale, "/astronomy/moon-calculator"),
     robots: getRobotsForLocalePath(locale, "/astronomy/moon-calculator"),

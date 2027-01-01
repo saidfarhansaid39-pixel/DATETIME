@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t("apiDocsTitle"),
     description: t("apiDocsDesc"),
-    keywords: ["free time API", "date API", "exchange rate API", "holiday API", "timezone API"],
+    keywords: [t("apiDocsTitle"), t("apiDocsDesc")],
     alternates: getAlternates(locale, "/api-docs"),
     robots: getRobotsForLocalePath(locale, "/api-docs"),
   };

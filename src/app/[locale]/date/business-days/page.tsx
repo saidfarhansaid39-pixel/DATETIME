@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: `${t("businessDays")}`,
     description: x("businessDaysLead"),
-    keywords: ["business days calculator", "working days", "weekdays calculator", "business day counter", "work days between dates"],
+    keywords: [t("businessDays"), x("businessDaysLead")],
     openGraph: {
       title: `${t("businessDays")}`,
       description: x("businessDaysLead"),

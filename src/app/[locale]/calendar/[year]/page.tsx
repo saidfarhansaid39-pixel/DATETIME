@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: `${year} ${t("title")}`,
     description: te("yearlyCalendarFor", { year }),
-    keywords: [`calendar ${year}`, `year ${year}`, `${year} calendar`, `yearly calendar ${year}`, `${year} months`],
+    keywords: [`${year} ${t("title")}`, te("yearlyCalendarForShort", { year }), t("yearlyCalendar"), t("monthly")],
     openGraph: {
       title: `${year} ${t("title")}`,
       description: te("yearlyCalendarForShort", { year }),
