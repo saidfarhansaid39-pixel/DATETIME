@@ -99,18 +99,26 @@ export default async function PrintableCalendarPage({
     mainEntity: faqHolidays.length > 0
       ? faqHolidays.map((h) => ({
           "@type": "Question",
-          name: `When is ${h.name} in ${country.name} in ${year}?`,
+          name: te("faqHolidayWhenQ", { holiday: h.name, country: country.name, year }),
           acceptedAnswer: {
             "@type": "Answer",
-            text: `${h.name} in ${country.name} is on ${new Date(h.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" })}.`,
+            text: te("faqHolidayWhenA", {
+              holiday: h.name,
+              country: country.name,
+              date: new Date(h.date + "T12:00:00").toLocaleDateString(locale, { weekday: "long", month: "long", day: "numeric", year: "numeric" }),
+            }),
           },
         }))
       : [{
           "@type": "Question",
-          name: `When is New Year's Day in ${country.name} in ${year}?`,
+          name: te("faqHolidayWhenQ", { holiday: "New Year's Day", country: country.name, year }),
           acceptedAnswer: {
             "@type": "Answer",
-            text: `New Year's Day in ${country.name} is on January 1, ${year}.`,
+            text: te("faqHolidayWhenA", {
+              holiday: "New Year's Day",
+              country: country.name,
+              date: new Date(`${year}-01-01T12:00:00`).toLocaleDateString(locale, { weekday: "long", month: "long", day: "numeric", year: "numeric" }),
+            }),
           },
         }],
   };

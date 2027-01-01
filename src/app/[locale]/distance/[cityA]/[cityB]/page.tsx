@@ -70,18 +70,21 @@ export default async function DistancePage({ params }: { params: Promise<{ local
         mainEntity: [
           {
             "@type": "Question",
-            name: `How far is ${cityA.name} from ${cityB.name}?`,
+            name: te("faqDistanceQ", { a: cityA.name, b: cityB.name }),
             acceptedAnswer: {
               "@type": "Answer",
-              text: `The distance between ${cityA.name} (${cityA.lat.toFixed(2)}, ${cityA.lng.toFixed(2)}) and ${cityB.name} (${cityB.lat.toFixed(2)}, ${cityB.lng.toFixed(2)}) is approximately ${distKm.toLocaleString()} km (${distMi.toLocaleString()} miles).`,
+              text: te("faqDistanceA", {
+                a: cityA.name, b: cityB.name,
+                km: distKm.toLocaleString(locale), mi: distMi.toLocaleString(locale),
+              }),
             },
           },
           {
             "@type": "Question",
-            name: `How long does it take to fly from ${cityA.name} to ${cityB.name}?`,
+            name: te("faqFlightQ", { a: cityA.name, b: cityB.name }),
             acceptedAnswer: {
               "@type": "Answer",
-              text: `The estimated flight time between ${cityA.name} and ${cityB.name} is approximately ${formatDuration(flightHours)} at typical cruising speed.`,
+              text: te("faqFlightA", { a: cityA.name, b: cityB.name, duration: formatDuration(flightHours) }),
             },
           },
         ],

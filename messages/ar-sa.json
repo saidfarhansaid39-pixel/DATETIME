@@ -1539,7 +1539,25 @@
     "calEventRemove": "حذف",
     "calEventNote": "تبقى أحداثك في هذا المتصفح فقط وتظهر عند طباعة التقويم أو حفظه.",
     "wcNextChange": "التغيير القادم للوقت",
-    "viewAllCities": "عرض جميع المدن ({count})"
+    "viewAllCities": "عرض جميع المدن ({count})",
+    "faqHolidayWhenQ": "متى يحتفل بـ{holiday} في {country} عام {year}؟",
+    "faqHolidayWhenA": "يحتفل بـ{holiday} في {country} بتاريخ {date}.",
+    "faqTimezonesQ": "ما المناطق الزمنية التي تستخدمها {country}؟",
+    "faqTimezonesA": "المناطق الزمنية في {country}: {zones}.",
+    "faqCityTimeDiffQ": "ما الفرق الزمني بين {a} و{b}؟",
+    "faqCityTimeDiffA": "الفرق الزمني هو {diff}. تقع {a} في {tzA} (UTC{offsetA}) وتقع {b} في {tzB} (UTC{offsetB}).",
+    "faqCityLargerQ": "أي مدينة أكبر، {a} أم {b}؟",
+    "faqCityLargerA": "تضم {larger} عدد سكان أكبر يبلغ {population} نسمة، مقارنة بـ{otherPopulation} في {smaller}.",
+    "faqCountryDiffQ": "ما الفرق بين {a} و{b}؟",
+    "faqCountryDiffA": "تختلف {a} (العاصمة: {capitalA}) و{b} (العاصمة: {capitalB}) في العملة ({currencyA} مقابل {currencyB}) والمنطقة ({regionA} مقابل {regionB}) والمناطق الزمنية.",
+    "faqDistanceQ": "ما المسافة بين {a} و{b}؟",
+    "faqDistanceA": "تبلغ المسافة بين {a} و{b} نحو {km} كم ({mi} ميلاً).",
+    "faqFlightQ": "كم تستغرق الرحلة الجوية من {a} إلى {b}؟",
+    "faqFlightA": "يبلغ زمن الرحلة الجوية المقدّر بين {a} و{b} نحو {duration} بسرعة طيران معتادة.",
+    "faqCurrencyQ": "ما عملة {country}؟",
+    "faqCurrencyA": "عملة {country} هي {currency}.",
+    "faqPhoneCodeQ": "ما رمز الهاتف الدولي لـ{country}؟",
+    "faqPhoneCodeA": "رمز الهاتف الدولي لـ{country} هو {code}."
   },
   "infoPages": {
     "calendarMonths": {

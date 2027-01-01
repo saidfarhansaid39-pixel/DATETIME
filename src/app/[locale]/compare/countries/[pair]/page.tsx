@@ -53,8 +53,11 @@ export default async function CountryComparisonPage({ params }: { params: Promis
         mainEntity: [
           {
             "@type": "Question",
-            name: `What is the difference between ${cA.name} and ${cB.name}?`,
-            acceptedAnswer: { "@type": "Answer", text: `${cA.name} (capital: ${cA.capital}) and ${cB.name} (capital: ${cB.capital}) differ in currency (${cA.currency} vs ${cB.currency}), region (${cA.region} vs ${cB.region}), and timezones.` },
+            name: te("faqCountryDiffQ", { a: cA.name, b: cB.name }),
+            acceptedAnswer: { "@type": "Answer", text: te("faqCountryDiffA", {
+              a: cA.name, capitalA: cA.capital, currencyA: cA.currency, regionA: cA.region,
+              b: cB.name, capitalB: cB.capital, currencyB: cB.currency, regionB: cB.region,
+            }) },
           },
         ],
       },

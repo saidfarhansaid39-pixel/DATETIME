@@ -38,13 +38,13 @@ export default async function EconomyPage({ params }: { params: Promise<{ locale
         mainEntity: [
           {
             "@type": "Question",
-            name: `What is the currency of ${country.name}?`,
-            acceptedAnswer: { "@type": "Answer", text: `The currency of ${country.name} is the ${country.currency}.` },
+            name: te("faqCurrencyQ", { country: country.name }),
+            acceptedAnswer: { "@type": "Answer", text: te("faqCurrencyA", { country: country.name, currency: country.currency }) },
           },
           {
             "@type": "Question",
-            name: `What is the phone code for ${country.name}?`,
-            acceptedAnswer: { "@type": "Answer", text: `The international dialing code for ${country.name} is ${country.phoneCode}.` },
+            name: te("faqPhoneCodeQ", { country: country.name }),
+            acceptedAnswer: { "@type": "Answer", text: te("faqPhoneCodeA", { country: country.name, code: country.phoneCode }) },
           },
         ],
       },

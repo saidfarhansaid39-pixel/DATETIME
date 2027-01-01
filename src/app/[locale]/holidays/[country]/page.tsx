@@ -30,6 +30,7 @@ export default async function CountryHolidaysPage({
   params: Promise<{ locale: string; country: string }>;
 }) {
   const { locale, country } = await params;
+  const te = await getTranslations({ locale, namespace: "toolExtras" });
 
   const countryData = countries.find((c) => c.code === country.toUpperCase());
   if (!countryData) notFound();
@@ -45,8 +46,8 @@ export default async function CountryHolidaysPage({
       },
       {
         "@type": "WebPage",
-        name: `Holidays in ${countryData.name}`,
-        description: `Public holidays, bank holidays, and observances in ${countryData.name}.`,
+        name: te("holidaysIn", { name: countryData.name }),
+        description: te("publicHolidaysInCountry", { name: countryData.name }),
       },
     ],
   } : null;

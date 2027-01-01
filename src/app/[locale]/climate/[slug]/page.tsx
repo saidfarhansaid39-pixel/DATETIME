@@ -55,10 +55,10 @@ export default async function ClimatePage({ params }: { params: Promise<{ locale
         mainEntity: [
           {
             "@type": "Question",
-            name: `What time zones does ${country.name} use?`,
+            name: te("faqTimezonesQ", { country: country.name }),
             acceptedAnswer: {
               "@type": "Answer",
-              text: `${country.name} uses the following time zone${country.timezones.length > 1 ? "s" : ""}: ${country.timezones.join(", ")}.`,
+              text: te("faqTimezonesA", { country: country.name, zones: country.timezones.join(", ") }),
             },
           },
         ],

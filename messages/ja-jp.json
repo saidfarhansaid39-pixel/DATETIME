@@ -1569,7 +1569,25 @@
     "calEventRemove": "削除",
     "calEventNote": "イベントはこのブラウザにのみ保存され、印刷または保存時にカレンダーへ反映されます。",
     "wcNextChange": "次の時刻変更",
-    "viewAllCities": "すべての {count} 都市を見る"
+    "viewAllCities": "すべての {count} 都市を見る",
+    "faqHolidayWhenQ": "{year}年に{country}で{holiday}はいつですか？",
+    "faqHolidayWhenA": "{country}での{holiday}は{date}です。",
+    "faqTimezonesQ": "{country}はどのタイムゾーンを使用していますか？",
+    "faqTimezonesA": "{country}のタイムゾーン：{zones}。",
+    "faqCityTimeDiffQ": "{a}と{b}の時差はどれくらいですか？",
+    "faqCityTimeDiffA": "時差は{diff}です。{a}は{tzA}（UTC{offsetA}）、{b}は{tzB}（UTC{offsetB}）です。",
+    "faqCityLargerQ": "{a}と{b}ではどちらの都市が大きいですか？",
+    "faqCityLargerA": "{larger}の人口は{population}人で、{smaller}の{otherPopulation}人より多くなっています。",
+    "faqCountryDiffQ": "{a}と{b}の違いは何ですか？",
+    "faqCountryDiffA": "{a}（首都：{capitalA}）と{b}（首都：{capitalB}）は、通貨（{currencyA}と{currencyB}）、地域（{regionA}と{regionB}）、タイムゾーンが異なります。",
+    "faqDistanceQ": "{a}から{b}までの距離はどれくらいですか？",
+    "faqDistanceA": "{a}と{b}の距離は約{km} km（{mi}マイル）です。",
+    "faqFlightQ": "{a}から{b}までの飛行時間はどれくらいですか？",
+    "faqFlightA": "{a}と{b}間の推定飛行時間は、通常の巡航速度で約{duration}です。",
+    "faqCurrencyQ": "{country}の通貨は何ですか？",
+    "faqCurrencyA": "{country}の通貨は{currency}です。",
+    "faqPhoneCodeQ": "{country}の電話番号の国コードは何ですか？",
+    "faqPhoneCodeA": "{country}の国際電話コードは{code}です。"
   },
   "infoPages": {
     "calendarMonths": {

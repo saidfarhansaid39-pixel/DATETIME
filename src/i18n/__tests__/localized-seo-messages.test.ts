@@ -60,6 +60,16 @@ describe("localized homepage SEO messages", () => {
         expect(toolExtras[key] ?? "", `${locale}.toolExtras.${key} link label`).not.toMatch(/[?？؟→←]\s*$/u);
       }
       expect(toolExtras.viewAllCities, `${locale}.viewAllCities`).toContain("{count}");
+      for (const key of [
+        "faqHolidayWhenQ", "faqHolidayWhenA", "faqTimezonesQ", "faqTimezonesA",
+        "faqCityTimeDiffQ", "faqCityTimeDiffA", "faqCityLargerQ", "faqCityLargerA",
+        "faqCountryDiffQ", "faqCountryDiffA", "faqDistanceQ", "faqDistanceA",
+        "faqFlightQ", "faqFlightA", "faqCurrencyQ", "faqCurrencyA",
+        "faqPhoneCodeQ", "faqPhoneCodeA",
+      ]) {
+        expect(typeof toolExtras[key], `${locale}.toolExtras.${key}`).toBe("string");
+        expect(toolExtras[key].length, `${locale}.toolExtras.${key} length`).toBeGreaterThan(10);
+      }
       expect(toolExtras.isoWeek ?? "", `${locale} isoWeek`).not.toMatch(/\?/u);
     }
     expect(loadMessages("es-es") as unknown as { common: { openMenu: string; closeMenu: string } })

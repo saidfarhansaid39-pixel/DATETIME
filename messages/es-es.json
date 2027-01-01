@@ -1569,7 +1569,25 @@
     "calEventRemove": "Eliminar",
     "calEventNote": "Tus eventos se guardan solo en este navegador y aparecen al imprimir o guardar el calendario.",
     "wcNextChange": "Próximo cambio de hora",
-    "viewAllCities": "Ver las {count} ciudades"
+    "viewAllCities": "Ver las {count} ciudades",
+    "faqHolidayWhenQ": "¿Cuándo es {holiday} en {country} en {year}?",
+    "faqHolidayWhenA": "{holiday} en {country} se celebra el {date}.",
+    "faqTimezonesQ": "¿Qué zonas horarias utiliza {country}?",
+    "faqTimezonesA": "Zonas horarias en {country}: {zones}.",
+    "faqCityTimeDiffQ": "¿Cuál es la diferencia horaria entre {a} y {b}?",
+    "faqCityTimeDiffA": "La diferencia horaria es de {diff}. {a} está en {tzA} (UTC{offsetA}) y {b} en {tzB} (UTC{offsetB}).",
+    "faqCityLargerQ": "¿Qué ciudad es más grande, {a} o {b}?",
+    "faqCityLargerA": "{larger} tiene una población mayor con {population} habitantes, frente a {otherPopulation} de {smaller}.",
+    "faqCountryDiffQ": "¿Cuál es la diferencia entre {a} y {b}?",
+    "faqCountryDiffA": "{a} (capital: {capitalA}) y {b} (capital: {capitalB}) difieren en moneda ({currencyA} frente a {currencyB}), región ({regionA} frente a {regionB}) y zonas horarias.",
+    "faqDistanceQ": "¿A qué distancia está {a} de {b}?",
+    "faqDistanceA": "La distancia entre {a} y {b} es de aproximadamente {km} km ({mi} millas).",
+    "faqFlightQ": "¿Cuánto dura el vuelo de {a} a {b}?",
+    "faqFlightA": "El tiempo de vuelo estimado entre {a} y {b} es de aproximadamente {duration} a velocidad de crucero habitual.",
+    "faqCurrencyQ": "¿Cuál es la moneda de {country}?",
+    "faqCurrencyA": "La moneda de {country} es {currency}.",
+    "faqPhoneCodeQ": "¿Cuál es el prefijo telefónico de {country}?",
+    "faqPhoneCodeA": "El código telefónico internacional de {country} es {code}."
   },
   "infoPages": {
     "calendarMonths": {

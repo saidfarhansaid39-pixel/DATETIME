@@ -69,13 +69,19 @@ export default async function CityComparisonPage({ params }: { params: Promise<{
         mainEntity: [
           {
             "@type": "Question",
-            name: `What is the time difference between ${cityA.name} and ${cityB.name}?`,
-            acceptedAnswer: { "@type": "Answer", text: `The time difference is ${timeDiffStr}. ${cityA.name} is in ${cityA.timezone} (${tzA?.abbreviation || ""}, UTC${tzA?.offset || ""}) and ${cityB.name} is in ${cityB.timezone} (${tzB?.abbreviation || ""}, UTC${tzB?.offset || ""}).` },
+            name: te("faqCityTimeDiffQ", { a: cityA.name, b: cityB.name }),
+            acceptedAnswer: { "@type": "Answer", text: te("faqCityTimeDiffA", {
+              diff: timeDiffStr,
+              a: cityA.name, tzA: cityA.timezone, offsetA: tzA?.offset || "",
+              b: cityB.name, tzB: cityB.timezone, offsetB: tzB?.offset || "",
+            }) },
           },
           {
             "@type": "Question",
-            name: `Which city is larger, ${cityA.name} or ${cityB.name}?`,
-            acceptedAnswer: { "@type": "Answer", text: cityA.population > cityB.population ? `${cityA.name} has a larger population with ${cityA.population.toLocaleString()} people, compared to ${cityB.name}'s ${cityB.population.toLocaleString()}.` : `${cityB.name} has a larger population with ${cityB.population.toLocaleString()} people, compared to ${cityA.name}'s ${cityA.population.toLocaleString()}.` },
+            name: te("faqCityLargerQ", { a: cityA.name, b: cityB.name }),
+            acceptedAnswer: { "@type": "Answer", text: cityA.population > cityB.population
+              ? te("faqCityLargerA", { larger: cityA.name, population: cityA.population.toLocaleString(locale), smaller: cityB.name, otherPopulation: cityB.population.toLocaleString(locale) })
+              : te("faqCityLargerA", { larger: cityB.name, population: cityB.population.toLocaleString(locale), smaller: cityA.name, otherPopulation: cityA.population.toLocaleString(locale) }) },
           },
         ],
       },
